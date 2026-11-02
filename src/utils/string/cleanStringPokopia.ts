@@ -9,8 +9,8 @@ export function preprocessStringPokopia(s: string) {
     .replaceAll('<clear>', '\\c')
     .replaceAll('<br>', '\\n')
     // U+00A0: non-breaking space (encoded directly)
-    .replaceAll('<nbs>', '\u2002') // wide space -> en space
-    .replaceAll('<nbs2>', '\uE025') // slightly wider space -> four-per-em space
+    .replaceAll('<nbs>', '\u00A0') // non-breaking space
+    .replaceAll('<nbs2>', '\uE025') // half space
     .replaceAll('<nbs4>', '\u202F') // narrow non-breaking space
 
     // Furigana
