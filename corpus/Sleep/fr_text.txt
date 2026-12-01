@@ -27,6 +27,23 @@ PM
 ~~~~~~~~~~~~~~~
 Text File : AutoCooking_SCENE
 ~~~~~~~~~~~~~~~
+Voir la recette
+Aucune recette ne remplit ces conditions.
+[Name:CookingGenreName idx="1" ] avec [Digit:Digit3 ] ingrédient[FR:Qty P="s" ]
+[Name:CookingGenreName idx="1" ] avec [Digit:Digit3 ] ingrédient[FR:Qty P="s" ]
+Puissance
+Total : [Digit:Digit3 ]
+Vos ingrédients
+Réinitialiser
+Choisissez un critère de tri
+Autres critères
+Options
+Ingrédients
+Recettes : [Digit:Digit3 ]/[Digit:Digit3 idx="1" ]
+Vous possédez tous\nles ingrédients
+Il y a assez de place\ndans votre marmite
+Préparations culinaires avec tous les\ningrédients (recherche multicritères)
+Trier
 Vous pouvez sélectionner jusqu'à [Digit:Digit2 ] ingrédient[FR:Qty P="s" ]\nà conserver. Ceux-ci ne seront pas versés\ndans la marmite quand vous utilisez\nla fonction cuisine automatique.
 Exclure des ingrédients favoris ([Digit:Digit2 ] max.)
 Infos ingrédients
@@ -49,8 +66,11 @@ Bonus de niveau\n+ [Digit:Digit10 separator="Default" ] %
 Astuce de sommeil nº [Digit:Digit3 ]
 Choisir les ingrédients soi-même
 Pas de recette
-Les [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ] sont à l'honneur\nau cours de cet évènement.
-La [System:Color r="255" g="107" b="55" a="255" ]puissance[System:Color a="255" ] obtenue en cuisinant sera\n[System:Color r="255" g="107" b="55" a="255" ]multipliée par[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ][System:Color a="255" ].
+Puissance obtenue en cuisinant : [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ][System:Color a="255" ]
+Puissance obtenue à partir des ingrédients nécessaires lorsque vous cuisinez une préparation contenant [System:Color r="255" g="107" b="55" a="255" ]« [Name:Item idx="1" ] »[System:Color a="255" ] : [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
+Puissance pour chaque utilisation de l'ingrédient [System:Color r="255" g="107" b="55" a="255" ]« [Name:Item idx="1" ] » [System:Color a="255" ]en dehors de ceux nécessaires : [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
+La puissance obtenue en cuisinant\nsera augmentée.
+Augmentation de la puissance du repas
 Max. : [Digit:Digit4 separator="Default" ]
 En cours...
 Recettes
@@ -84,6 +104,7 @@ Recettes
 Tout réinitialiser
 Commencer
 Choisissez les ingrédients
+Cuisiner
 [Name:RecipeSortType ]
 Cuisine automatique
 Requête de la semaine : [Name:CookingGenreName ]
@@ -391,6 +412,8 @@ Lire l'annonce
 L'usage de l'application est limité\ntemporairement à cause de la densité\ndu trafic sur le serveur.\nVeuillez attendre un moment avant de\nréessayer.
 La création de nouveaux comptes\na été temporairement suspendue\nà cause de la densité du trafic\nsur le serveur.\nVeuillez attendre un moment avant de\nréessayer.
 Surcharge du serveur
+Contacter
+Échec du processus.\nVeuillez contacter Kids Web Services\npour plus d'informations.
 L'heure et la date de votre appareil\nsont peut-être erronées.\nVeuillez vérifier ces paramètres\net réessayer plus tard.\nCode d'erreur : [Digit:Digit6 0fill="1" ]
 Le surnom que vous avez saisi\ncontient un ou plusieurs caractères\nqui ne peuvent pas être utilisés.\nVeuillez saisir un autre nom.
 Le surnom que vous avez saisi\nne peut pas être utilisé.\nVeuillez réessayer.
@@ -516,6 +539,10 @@ Text File : CookingGenre
 Currys et ragoûts
 Salades
 Desserts et boissons
+Peu importe !
+Curry
+Salade
+Dessert
 Curry/Ragoût
 Salade
 Dessert/Boisson
@@ -701,6 +728,7 @@ Le [System:Color r="255" g="107" b="55" a="255" ]nombre d'objets[System:Color a=
 Le [System:Color r="255" g="107" b="55" a="255" ]nombre d'objets[System:Color a="255" ] récoltés par la compétence principale Chanceux (Pioche à Ingrédient S) est [System:Color r="255" g="107" b="55" a="255" ]multiplié par[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ][System:Color a="255" ].
 Chaque fois qu'un Pokémon doté de la spécialité « Ingrédients » [System:Color r="255" g="107" b="55" a="255" ]vous rapportera des ingrédients, vous en obtiendrez [Digit:Digit3 ] en plus[System:Color a="255" ].
 Chaque fois qu'un Pokémon de soutien doté de la spécialité « Compétences » [System:Color r="255" g="107" b="55" a="255" ]vous rapporte des ingrédients, vous en obtenez [Digit:Digit3 ] en plus[System:Color a="255" ].
+Chaque fois qu'un Pokémon de soutien doté de la spécialité « Ingrédients » vous apportera des ingrédients, [System:Color r="255" g="107" b="55" a="255" ]vous en obtiendrez [Digit:Digit3 ] en plus, et vous obtiendrez également [Digit:Digit3 idx="3" ] × [Name:Item type="Coin" idx="2" ][System:Color a="255" ].
 Le [System:Color r="255" g="107" b="55" a="255" ]nombre de Baies[System:Color a="255" ] récoltées par la compétence principale Baies à gogo est [System:Color r="255" g="107" b="55" a="255" ]multiplié par [Digit:Digit3 ][System:Color a="255" ].
 Chaque fois qu'un Pokémon doté de la spécialité « Baies »[System:Color r="255" g="107" b="55" a="255" ] vous rapporte des Baies, vous en obtenez [Digit:Digit3 ] en plus[System:Color a="255" ].
 Chaque fois qu'un Pokémon de soutien doté de la spécialité « Baies »[System:Color r="255" g="107" b="55" a="255" ] vous rapporte des Baies, vous en obtenez [Digit:Digit3 ] en plus[System:Color a="255" ].
@@ -716,6 +744,7 @@ Le [System:Color r="255" g="107" b="55" a="255" ]nombre d'ingrédients[System:Co
 Votre dodoforce sera multipliée par [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ][System:Color a="255" ] si [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ] [System:Color a="255" ]ou [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ] [System:Color a="255" ]font partie de votre équipe quand vous dormez.
 Votre dodoforce sera multipliée par [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ][System:Color a="255" ] si [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ] et [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] font partie de votre équipe quand vous dormez.
 [System:Color r="255" g="107" b="55" a="255" ]Capacité maximale[System:Color a="255" ] des Pokémon de soutien [System:Color r="255" g="107" b="55" a="255" ]+ [Digit:Digit3 ][System:Color a="255" ]
+[System:Color r="255" g="107" b="55" a="255" ]Nombre maximal de Baies et ingrédients[System:Color a="255" ] portés par un Pokémon de soutien doté de la spécialité « Ingrédients »[System:Color r="255" g="107" b="55" a="255" ] + [Digit:Digit3 ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ]La compétence principale[System:Color a="255" ] des Pokémon de soutien de type [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ] gagnera [Digit:Digit3 idx="1" ] niveau[FR:Qty P="x" ] quand elle se déclenchera[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]La compétence principale[System:Color a="255" ] des Pokémon de soutien de type [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ] [System:Color a="255" ]et [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]gagne [Digit:Digit3 idx="2" ] niveau[FR:Qty P="x" idx="2" ] lorsqu'elle se déclenche[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]La compétence principale[System:Color a="255" ] des Pokémon de soutien de type [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] et [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]gagne [Digit:Digit3 idx="3" ] niveau[FR:Qty P="x" idx="3" ] quand elle se déclenche[System:Color a="255" ].
@@ -724,8 +753,12 @@ La probabilité que [System:Color r="255" g="107" b="55" a="255" ]la compétence
 La probabilité qu'un Pokémon de soutien de type [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] ou [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ] active sa compétence principale est multipliée par [Digit:Digit3 idx="3" ][System:Color a="255" ].
 Le [System:Color r="255" g="107" b="55" a="255" ]Bonus Dodo[System:Color a="255" ] des Pokémon de soutien [System:Color r="255" g="107" b="55" a="255" ]va être multiplié par [Digit:Digit4 separator="Default" ][System:Color a="255" ].
 Les [System:Color r="255" g="107" b="55" a="255" ]points de recherche[System:Color a="255" ] obtenus à partir des recherches sur le sommeil seront [System:Color r="255" g="107" b="55" a="255" ]multipliés par [Digit:Digit3 ][System:Color a="255" ].
-Le nombre de [System:Color r="255" g="107" b="55" a="255" ]Bonbons obtenus[System:Color a="255" ] au cours de vos recherches sur le sommeil[System:Color r="255" g="107" b="55" a="255" ] va être multiplié par [Digit:Digit4 separator="Default" ][System:Color a="255" ] (une fois par jour).
+Le nombre de [System:Color r="255" g="107" b="55" a="255" ]Bonbons obtenus [System:Color a="255" ]au cours de vos recherches sur le sommeil [System:Color r="255" g="107" b="55" a="255" ]va être multiplié par [Digit:Digit4 separator="Default" ][System:Color a="255" ] (une fois par jour).
+[System:Color r="255" g="107" b="55" a="255" ]Bonbons obtenus[System:Color a="255" ] grâce aux recherches sur un Pokémon doté de la spécialité « Ingrédients » [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ][System:Color a="255" ]
+[System:Color r="255" g="107" b="55" a="255" ]Bonbons obtenus[System:Color a="255" ] grâce aux recherches sur un Pokémon doté de la compétence principale [System:Color r="255" g="107" b="55" a="255" ]Pioche à Ingrédient S[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ][System:Color a="255" ]
 Le nombre de [System:Color r="255" g="107" b="55" a="255" ]Fragments de Rêve obtenus[System:Color a="255" ] au cours de vos recherches sur le sommeil [System:Color r="255" g="107" b="55" a="255" ]va être multiplié par [Digit:Digit4 separator="Default" ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Fragments de Rêve obtenus[System:Color a="255" ] grâce aux recherches sur un Pokémon doté de la spécialité « Ingrédients » [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ][System:Color a="255" ]
+[System:Color r="255" g="107" b="55" a="255" ]Fragments de Rêve obtenus[System:Color a="255" ] grâce aux recherches sur un Pokémon doté de la compétence principale [System:Color r="255" g="107" b="55" a="255" ]Pioche à Ingrédient S[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ][System:Color a="255" ]
 Rencontres avec les [System:Color r="255" g="107" b="55" a="255" ]Pokémon chromatiques[System:Color a="255" ] plus fréquentes
 Vous aurez plus de chances de rencontrer certains [System:Color r="255" g="107" b="55" a="255" ]Pokémon chromatiques[System:Color a="255" ].
 Rencontres avec [System:Color r="255" g="107" b="55" a="255" ]certains Pokémon spéciaux[System:Color a="255" ] un peu plus fréquentes
@@ -736,7 +769,8 @@ Certaines espèces de Pokémon [System:Color r="255" g="107" b="55" a="255" ]ser
 Les Pokémon suivants [System:Color r="255" g="107" b="55" a="255" ]seront plus difficiles à rassasier[System:Color a="255" ] lors du premier goûter :
 Les [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ] sont à l'honneur au cours de cet évènement.
 La [System:Color r="255" g="107" b="55" a="255" ]puissance[System:Color a="255" ] obtenue en cuisinant sera [System:Color r="255" g="107" b="55" a="255" ]multipliée par[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ][System:Color a="255" ].
-Les Pokémon récupéreront [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]points d'énergie supplémentaires[System:Color a="255" ] grâce aux plats.
+Les Pokémon [System:Color r="255" g="107" b="55" a="255" ]récupéreront [Digit:Digit3 ] points d'énergie supplémentaires[System:Color a="255" ] grâce aux préparations culinaires.
+Pendant cet évènement, les préparations culinaires demandées par Ronflex sont paramétrées sur [System:Color r="255" g="107" b="55" a="255" ]« Peu importe ! »[System:Color a="255" ] et vous [System:Color r="255" g="107" b="55" a="255" ]pouvez cuisiner n'importe laquelle[System:Color a="255" ].
 Votre marmite sera [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] fois plus grande[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Possibilité de prise de clichés miraculeux[System:Color a="255" ] au cours de la première recherche sur le sommeil du jour uniquement
 [System:Color r="255" g="107" b="55" a="255" ]Bonbons obtenus[System:Color a="255" ] grâce aux clichés miraculeux [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ] par rapport à la quantité habituelle[System:Color a="255" ]
@@ -808,13 +842,11 @@ Liste des zones
 Évènement
 Cette zone sera débloquée lorsque\nvous aurez étudié [Digit:Digit4 separator="Default" ] styles\nde dodo dans le Dododex.
 Cette zone sera débloquée lorsque\nRonflex atteindra le rang\n« Master [Digit:Digit3 idx="1" ] » dans la zone\n« [Name:FieldIndirect ] ».
-Vous devez d'abord débloquer la zone\n« [Name:FieldIndirect ] ».
 Cette zone sera débloquée lorsque\nRonflex atteindra le rang\n« Master [Digit:Digit3 idx="2" ] » dans les zones\n« [Name:FieldIndirect ] »\net « [Name:FieldIndirect idx="1" ] ».
 Zones à débloquer
 Détails
 Effets du mode expert
 Bonus du mode expert
-La limite de votre bonus du mode expert\nactuelle est de [System:Color r="255" g="107" b="55" a="255" ]+ [Digit:Digit4 separator="Default" ] %[System:Color a="255" ].
 La limite de votre bonus du mode expert\nactuelle est de [System:Color r="255" g="107" b="55" a="255" ]+ [Digit:Digit4 separator="Default" ] %[System:Color a="255" ]. (Si vous avez\natteint le bonus de zone max, le bonus\nsera automatiquement divisé et réparti\nsur les autres zones du mode expert).
 Si un bonus du mode expert dépasse sa\nlimite, l'excédent [System:Color r="255" g="107" b="55" a="255" ]ne sera pas transféré[System:Color a="255" ]\nvers le bonus de zone normal\n(et vice versa).
 Quand une nouvelle semaine commence,\nle bonus du mode expert de la zone\ndans laquelle vous venez de terminer\nvos recherches [System:Color r="255" g="107" b="55" a="255" ]augmente de [Digit:Digit4 separator="Default" ] %[System:Color a="255" ].\nAccomplissez les objectifs du Dododex\npour repousser la limite de ces bonus.
@@ -1527,6 +1559,18 @@ Text File : HomeMenu_SCENE
 Une notification sera envoyée\nau bout d'un certain temps après\nque le Pokémon a passé sept jours\nsur l'Île Roupillon.
 Sept jours passés sur l'Île Roupillon
 Sept jours passés sur l'Île Roupillon
+Renvoyer l'e-mail
+Annuler
+Suivant
+Pour utiliser « Groupe de recherche »,\nil vous faut l'autorisation d'un parent,\nd'un tuteur ou d'une tutrice.
+Une fois que vous aurez reçu\nl'autorisation, veuillez toucher\nle bouton « Suivant » ci-dessous.
+Processus d'autorisation parentale
+Fermer
+E-mail renvoyé.
+Le processus d'autorisation parentale,\ndu tuteur ou de la tutrice n'est\npas terminé.
+Vous pouvez à présent\nutiliser la fonctionnalité\n« Groupe de recherche ».
+La connexion a expiré.
+Confirmation
 [Digit:Digit3 ]
 Ajout de données
 Moyenne de\nla semaine
@@ -1912,7 +1956,7 @@ Ronflex est monté en rang !
 Nouveau rang : [Name:SnorlaxRank sub="1" ]
 La dodoforce de Ronflex a augmenté !\nDavantage de styles de dodo seront\nvisibles dans cette zone.
 [Name:SnorlaxRank sub="1" ]
-Désactiver la notification de rang.
+Désactiver la notification pour\nles rangs déjà atteints.
 (Peut être modifié dans\nles paramètres.)
 Rang de Ronflex : [Name:SnorlaxRank sub="1" ]
 [Digit:Digit4 separator="Default" ]
@@ -2074,6 +2118,7 @@ Compétence secondaire
  × [Digit:Digit4 separator="Default" ]
 + [Digit:Digit4 separator="Default" ]
 Le bonus de cliché miraculeux ne\ns'applique qu'aux photos de styles de\ndodo sur lesquelles [Name:PokemonName ] est visible.
+Ce bonus s'applique uniquement\naux Pokémon dotés de la spécialité\n« Ingrédients » et aux Pokémon\ndotés de la compétence principale\nPioche à Ingrédient S.
 Confirmation
 Tous les Pokémon dans votre Boîte\nrécupéreront une quantité d'énergie égale\nà 5 % de votre score de sommeil.
 Cela ne s'applique pas aux Pokémon\nactuellement dans votre équipe.
@@ -2256,7 +2301,6 @@ Le [System:Color r="255" g="107" b="55" a="255" ]nombre de Fragments de Rêve ob
 Vous pouvez utiliser la [System:Color r="255" g="107" b="55" a="255" ]fonctionnalité\nBoost Bonbon[System:Color a="255" ] pour augmenter le niveau\nde vos Pokémon de soutien.
 Vous pouvez obtenir des objets une fois par jour en ouvrant le [System:Color r="255" g="107" b="55" a="255" ]Cadeau de Rêve [System:Color a="255" ]qui se trouve à côté de Ronflex.
 L'[System:Color r="255" g="107" b="55" a="255" ]échange de l'évènement[System:Color a="255" ] est disponible.
-Le [System:Color r="255" g="107" b="55" a="255" ]NigoMix 3000 à Bonbons\n[System:Color a="255" ]est disponible.
 [System:Color r="255" g="107" b="55" a="255" ]La compétence principale[System:Color a="255" ] de tous les\nPokémon de soutien [System:Color r="255" g="107" b="55" a="255" ]gagnera [Digit:Digit1 ] niveau[FR:Qty P="x" ]\nquand elle se déclenchera.[System:Color a="255" ]
 La [System:Color r="255" g="107" b="55" a="255" ]compétence principale [System:Color a="255" ]des Pokémon de\nsoutien avec la spécialité « Compétences »\n[System:Color r="255" g="107" b="55" a="255" ]augmentera de [Digit:Digit1 ] niveau[FR:Qty P="x" ] à l'activation[System:Color a="255" ].
 La [System:Color r="255" g="107" b="55" a="255" ]compétence principale [System:Color a="255" ]des Pokémon de\nsoutien avec la spécialité « Compétences »\n[System:Color r="255" g="107" b="55" a="255" ]aura [Digit:Digit3 ] fois plus de chances de s'activer[System:Color a="255" ].
@@ -2666,12 +2710,15 @@ Gardez l'application ouverte\npour pouvoir mesurer efficacement !
 Mesure du sommeil en cours...
 Tâchez de vous coucher avant [Digit:Digit2 idx="1" ]:[Digit:Digit2 idx="2" 0fill="1" ].\n[Name:PokemonNickname ] est fatigué !
 Tâchez de vous coucher avant [Date:Date label="hhhmmm" idx="1" ]. [Name:PokemonNickname ] a l'air fatigué !
+Tâchez de vous coucher avant [Date:Date label="hhhmmm" idx="1" ]. [Name:PokemonNickname ] a l'air fatigué ! 💤
 [Name:PokemonNickname ] est prêt pour\nune bonne nuit de sommeil ! Au dodo !
+[Name:PokemonNickname ] est prêt pour\nune bonne nuit de sommeil ! ✨ Au dodo ! 🛏
 [Name:PokemonNickname ] semble vouloir dormir à vos côtés 💤\nEssayez de vous coucher à [Date:Date label="hhhmmm" idx="1" ] !
 L'heure du coucher est arrivée 🌙\nSi vous dormez avec [Name:PokemonNickname ], vous pourrez voir différents styles de dodo de Pokémon à votre réveil 👀
 C'est l'heure du coucher !
 C'est bientôt l'heure de dormir ✨
 Dormez avec [Name:PokemonNickname ] 💤
+C'est l'heure du coucher ! 🛏
 Des données du [Digit:Digit2 idx="1" ] [Date:Month type="1" ] n'ont pas\nencore été consultées.
 Consultez vos rapports de sommeil !
 ~~~~~~~~~~~~~~~
@@ -2829,7 +2876,8 @@ Donner [Digit:Digit2 ] biscuit[FR:Qty P="s" ]
 Utiliser [Digit:Digit2 ] bonbon[FR:Qty P="s" ]
 Utiliser [Digit:Digit2 ] encens
 Obtenir [Digit:Digit2 ] cliché[FR:Qty P="s" ] miraculeux grâce à vos recherches
-Ajouter un Pokémon de type [Name:PokemonType ] et dormir pendant [Digit:Digit2 idx="1" ] [FR:Qty S="heure" P="heures" ].
+Utiliser [Digit:Digit2 idx="2" ] × [Name:Item idx="1" ] en cuisinant
+Ajouter un Pokémon de type [Name:PokemonType ] et dormir pendant [Digit:Digit2 idx="1" ] [FR:Qty S="heure" P="heures" idx="1" ].
 ~~~~~~~~~~~~~~~
 Text File : MD_achievements
 ~~~~~~~~~~~~~~~
@@ -2915,7 +2963,7 @@ Rang atteint par un Ronflex\ndu Rivage Lapis-lazuli
 Temps total de sommeil enregistré\nvia l'association avec Santé d'Apple
 Temps total de sommeil enregistré\nvia l'association avec Santé Connect
 Temps total de sommeil que\nvous avez enregistré depuis\nle [Date:Date label="yyyyyMMMddd_hh:mm" ]
-Rang atteint par un Ronflex\nde l'Île Vertepousse (mode expert)
+Rang atteint par un Ronflex\nde l'Île Vertepousse (expert)
 Rang atteint par Ronflex\nau Canyon Ambre
 Rang atteint par un Ronflex\nde la Plage Cyan (expert)
 Nombre de Pokémon amis
@@ -2959,7 +3007,7 @@ Rivage Lapis-lazuli
 Temps de sommeil\n(Santé d'Apple)
 Temps de sommeil\n(Santé Connect)
 Mesurer le sommeil avec\nle Pokémon GO Plus +
-Île Vertepousse\n(mode expert)
+Île Vertepousse\n(expert)
 Canyon Ambre
 Plage Cyan (expert)
 Pokémon amis
@@ -3003,7 +3051,7 @@ Rivage Lapis-lazuli
 Santé d'Apple
 Santé Connect
 Pokémon GO\nPlus +
-Île Vertepousse\n(mode expert)
+Île Vertepousse\n(expert)
 Canyon Ambre
 Plage Cyan (expert)
 ~~~~~~~~~~~~~~~
@@ -3583,6 +3631,27 @@ Remarque : ceci a été ajusté depuis le dernier évènement.
 • <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
 • Puissance obtenue grâce aux préparations culinaires <strong>× [News:Num_Count idx="1" ]</strong> (<b>× [News:Num_Count idx="2" ] pour celles qui obtiennent la mention « Super bon ! » et × [News:Num_Count idx="3" ] pour celles qui obtiennent la mention « Super bon ! » le dimanche</b>).
 Remarque : ceci a été ajusté depuis le dernier évènement.
+La Semaine culinaire&nbsp;XXL va avoir de quoi rassasier tout le monde&nbsp;!
+Lors de cet évènement spécial d'une semaine, les <strong>Pokémon de soutien dotés de la spécialité «&nbsp;Ingrédients&nbsp;» auront l'occasion de briller</strong>.
+Au cours de l'évènement, <strong>certains Pokémon dotés de la spécialité « Ingrédients »</strong> seront plus susceptibles d'apparaître, et votre marmite sera <strong>100 % plus grande</strong> (ou <b>300 % plus grande</b> le dimanche). Cela signifie qu'elle pourra contenir plus d'ingrédients !
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Zones de l'évènement&nbsp;:
+• Toutes
+Période des missions&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• <strong>Apparition plus probable de certains Pokémon</strong> pendant vos recherches sur le sommeil
+• Marmite <strong>[News:Num_Count ]&nbsp;fois plus grande</strong> ([News:Num_Count idx="1" ]&nbsp;fois plus grande le dimanche) pouvant ainsi contenir plus d'ingrédients
+• Les Pokémon récupéreront <strong>[News:Num_Count ]&nbsp;points d'énergie supplémentaires</strong> grâce aux préparations culinaires.
+• Ingrédients supplémentaires rapportés par les Pokémon de soutien dotés de la <b>spécialité «&nbsp;Ingrédients&nbsp;»</b> <strong>+&nbsp;[News:Num_Count ]</strong>
+• Fonctionnalité à durée limitée <strong>Mini Boost Bonbon</strong> disponible
+• <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
+• Puissance obtenue grâce aux préparations culinaires <strong>×&nbsp;[News:Num_Count ]</strong> (<b>×&nbsp;[News:Num_Count idx="1" ] pour celles qui obtiennent la mention «&nbsp;Super bon&nbsp;!&nbsp;» et ×&nbsp;[News:Num_Count idx="2" ] pour celles qui obtiennent la mention «&nbsp;Super bon&nbsp;!&nbsp;» le dimanche</b>)
+• Le nombre d'ingrédients récoltés par les compétences principales sera <strong>multiplié par [News:Num_Count ]</strong>.
+Remarque&nbsp;: si une compétence principale a plusieurs effets, seul le nombre d'ingrédients sera augmenté.
 Pendant la Semaine Fragments de Rêve, obtenez des Fragments de Rêve à foison&nbsp;!
 Lors de cet évènement spécial, vous aurez l'occasion d'<strong>obtenir beaucoup de Fragments de Rêve</strong>.
 De plus, pendant cet évènement, <strong>la quantité de Fragments de Rêve que vous pouvez obtenir en menant vos recherches sur le sommeil sera multipliée par&nbsp;1,5</strong>.
@@ -3601,6 +3670,48 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • Nombre de Fragments de Rêve obtenus via les compétences principales <strong>×&nbsp;[News:Num_Count ]</strong>
 • Fonctionnalité à durée limitée <strong>Mini Boost Bonbon</strong> disponible
 Remarque&nbsp;: si une compétence principale a plusieurs effets, seul le nombre de Fragments de Rêve sera augmenté.
+Pendant la Semaine Fragments de Rêve, obtenez des Fragments de Rêve à foison&nbsp;!
+Lors de cet évènement spécial, vous aurez l'occasion d'<strong>obtenir beaucoup de Fragments de Rêve</strong>.
+De plus, pendant cet évènement, <strong>la quantité de Fragments de Rêve que vous pouvez obtenir en menant vos recherches sur le sommeil sera multipliée par&nbsp;1,5</strong>.
+En outre, la fonctionnalité à durée limitée <strong>Mini Boost Bonbon</strong> sera également disponible.
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Zones de l'évènement&nbsp;:
+• Toutes
+Période des missions&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• <strong>Fragments de Rêve</strong> obtenus au cours de vos recherches sur le sommeil&nbsp;×&nbsp;[News:Num_Count ]
+• Nombre de Fragments de Rêve obtenus via les compétences principales <strong>×&nbsp;[News:Num_Count ]</strong>
+• Probabilité de <strong>déclenchement de la compétence principale ×&nbsp;[News:Num_Count ]</strong> pour tous les Pokémon de soutien
+• Fonctionnalité à durée limitée <strong>Mini Boost Bonbon</strong> disponible
+Remarque&nbsp;: si une compétence principale a plusieurs effets, seul le nombre de Fragments de Rêve sera augmenté.
+De nouvelles préparations culinaires pourront être dévorées lors de la semaine du buffet garni&nbsp;!
+Lors de cet évènement spécial d'une semaine, vous pourrez <strong>facilement tester de nouveaux ingrédients et de nouvelles recettes</strong>.
+Lorsque l'évènement débutera le&nbsp;<b>[News:Date_mdahm ]</b>, le nouvel ingrédient <strong>Noix à grignoter</strong> ainsi qu'<strong>une nouvelle recette de la catégorie «&nbsp;Currys et ragoûts&nbsp;», une nouvelle recette de la catégorie «&nbsp;Salades&nbsp;» et une nouvelle recette de la catégorie «&nbsp;Desserts et boissons&nbsp;» seront ajoutés</strong>&nbsp;!
+Au cours de l'évènement, Ronflex ne demandera que des repas de type <strong>«&nbsp;Peu importe&nbsp;!&nbsp;»</strong>, et <strong>vous pourrez confectionner n'importe quelle préparation culinaire</strong>.
+Parmi ces préparations culinaires, il semblerait qu'il préfère celles contenant le nouvel ingrédient «&nbsp;Noix à grignoter&nbsp;».
+De plus, pendant cet évènement, les Pokémon de soutien dotés de la spécialité «&nbsp;Ingrédients&nbsp;» vous <strong>apporteront</strong> des Noix à grignoter <strong>supplémentaires</strong>, essayez donc d'en ajouter aux différentes préparations culinaires pour Ronflex&nbsp;!
+D'autre part, vous aurez plus de chances de rencontrer les Pokémon qui récoltent les Noix à grignoter nécessaires aux nouvelles recettes (<strong>[News:PokemonNamesList Type="And" ]</strong>).
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Zones de l'évènement&nbsp;:
+• Toutes
+Période des missions&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• Lors de cet évènement, Ronflex ne demandera que des repas de type <strong>«&nbsp;Peu importe&nbsp;!&nbsp;»</strong>, <strong>vous permettant de confectionner n'importe quelle préparation culinaire</strong>.
+• Chaque fois qu'un Pokémon de soutien doté de la spécialité «&nbsp;Ingrédients&nbsp;» <strong>vous apportera des ingrédients, vous en obtiendrez [News:Num_Count ]&nbsp;en plus, et vous obtiendrez également [News:Num_Count idx="2" ] ×&nbsp;[News:ItemName idx="1" ]</strong>.
+• <strong>Nombre maximal de Baies et ingrédients</strong> portés par un Pokémon de soutien doté de la spécialité «&nbsp;Ingrédients&nbsp;» </strong>+&nbsp;[News:Num_Count ]</strong>
+• Puissance obtenue grâce aux ingrédients nécessaires en préparant une recette contenant <strong>«&nbsp;[News:ItemName ]&nbsp;»</strong>&nbsp;: <strong>×&nbsp;[News:Num_Count idx="1" ]</strong>
+• <strong>Puissance obtenue pour chaque utilisation de l'ingrédient «&nbsp;[News:ItemName ]&nbsp;»</strong> en dehors de ceux nécessaires&nbsp;: <strong>×&nbsp;[News:Num_Count idx="1" ]</strong>
+• Capacité maximale de la marmite&nbsp;: <strong>+&nbsp;[News:Num_Count ] ingrédients</strong>
+• <strong>Apparition plus probable de certains Pokémon</strong> pendant vos recherches sur le sommeil
+• <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
 Profitez de la pleine lune pour faire le plein de sommeil !
 Cet évènement a lieu une fois par mois pendant trois jours : le jour de la pleine lune, ainsi que la veille et le lendemain. Il permet de profiter d'une dodoforce renforcée tout au long de ces trois jours !
 Profitez de cet évènement pour trouver votre meilleur sommeil et découvrir de nombreux styles de dodo !
@@ -3919,6 +4030,56 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • Dodoforce <strong>×&nbsp;[News:Num_Count ]</strong>
 • Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
 • Dodopoints bonus <strong>+&nbsp;[News:Num_Count ]</strong>
+Profitez de la pleine lune pour faire le plein de sommeil&nbsp;!
+Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la pleine lune, la veille, ainsi que le lendemain. Au cours de celui-ci, vous pouvez profiter d'une dodoforce renforcée.
+Profitez donc de cet évènement pour trouver votre meilleur sommeil et découvrir de nombreux styles de dodo&nbsp;!
+Cet évènement est également l'occasion d'obtenir des dodopoints bonus et de bénéficier du Bonus Dodo&nbsp;!
+De plus, à partir de cette journée du doux dodo, vous pourrez rencontrer <strong>[News:PokemonName ]</strong> avec un taux d'apparition spécial&nbsp;!
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Remarque&nbsp;: la nuit de la pleine lune aura lieu le <strong>[News:Date_mda ]</strong>.
+Zones de l'évènement&nbsp;:
+• Toutes
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• <strong>Apparition spéciale</strong> des Pokémon fabuleux
+• <strong>Apparition plus probable des Pokémon aux styles de dodo n'ayant pas encore été découverts</strong> pendant vos recherches sur le sommeil
+• Pokémon bénéficiant du taux d'apparition spécial <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
+• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+—&nbsp;Jour&nbsp;2 (la nuit de la pleine lune)&nbsp;—
+• Dodoforce <strong>×&nbsp;[News:Num_Count ]</strong>
+• Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
+• Dodopoints bonus <strong>+&nbsp;[News:Num_Count ]</strong>
+—&nbsp;Jours&nbsp;1 et&nbsp;3&nbsp;—
+• Dodoforce <strong>×&nbsp;[News:Num_Count ]</strong>
+• Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
+• Dodopoints bonus <strong>+&nbsp;[News:Num_Count ]</strong>
+Profitez de la pleine lune pour faire le plein de sommeil&nbsp;!
+Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la pleine lune, la veille, ainsi que le lendemain. Au cours de celui-ci, vous pouvez profiter d'une dodoforce renforcée.
+Profitez donc de cet évènement pour trouver votre meilleur sommeil et découvrir de nombreux styles de dodo&nbsp;!
+Cet évènement est également l'occasion d'obtenir des dodopoints bonus et de bénéficier du Bonus Dodo&nbsp;!
+De plus, vous pourriez rencontrer <strong>[News:PokemonName ]</strong> avec un taux d'apparition spécial&nbsp;!
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Remarque&nbsp;: la nuit de la pleine lune aura lieu le <strong>[News:Date_mda ]</strong>.
+Zones de l'évènement&nbsp;:
+• Toutes
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• <strong>Apparition spéciale</strong> des Pokémon fabuleux
+• <strong>Apparition plus probable des Pokémon aux styles de dodo n'ayant pas encore été découverts</strong> pendant vos recherches sur le sommeil
+• Pokémon bénéficiant du taux d'apparition spécial <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
+• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+—&nbsp;Jour&nbsp;2 (la nuit de la pleine lune)&nbsp;—
+• Dodoforce <strong>×&nbsp;[News:Num_Count ]</strong>
+• Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
+• Dodopoints bonus <strong>+&nbsp;[News:Num_Count ]</strong>
+—&nbsp;Jours&nbsp;1 et&nbsp;3&nbsp;—
+• Dodoforce <strong>×&nbsp;[News:Num_Count ]</strong>
+• Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
+• Dodopoints bonus <strong>+&nbsp;[News:Num_Count ]</strong>
 Des bonbons ou un sort !
 Lors de cet évènement spécial d'une semaine, vous pouvez rencontrer plus de <strong>Pokémon de type Spectre</strong> que d'habitude !
 Au cours de l'évènement, vous pourriez même croiser des <strong>[News:PokemonName idx="1" ], [News:PokemonName idx="2" ], et [News:PokemonName idx="3" ] portant un chapeau d'Halloween</strong>.
@@ -3947,6 +4108,32 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Bonbons obtenus</strong> au cours des premières recherches sur le sommeil du jour <strong>× [News:Num_Count ]</strong>
 — Autres jours (du [News:Date_md idx="1" ] au [News:Date_md idx="2" ] / [News:Date_md idx="3" ]) —
 • <strong>Bonbons obtenus</strong> au cours des premières recherches sur le sommeil du jour <strong>× [News:Num_Count ]</strong>
+Des bonbons ou un sort !
+Lors de cet évènement spécial d'une semaine, vous pouvez rencontrer plus de <strong>Pokémon de type Spectre</strong> que d'habitude !
+Au cours de l'évènement, vous pourriez même croiser des <strong>[News:PokemonNamesList Type="And" ] et [News:PokemonName idx="1" ] portant un chapeau d'Halloween</strong>.
+De plus, vous pouvez également obtenir <strong>au moins 2 fois plus de bonbons</strong> au cours de vos recherches sur le sommeil !
+Essayez d'en faire le plein pendant l'évènement !
+Durant l'évènement, des Pokémon de type Spectre tels que <strong>[News:PokemonName ]</strong> sont susceptibles d'apparaître sur l'Île Vertepousse et l'Île Vertepousse (expert)&nbsp;!
+De nombreux autres bonus vous attendent également.
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Zones de l'évènement&nbsp;:
+• [News:FieldNamesList Type="And" ]
+Période des missions&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• <strong>Apparition plus probable de certains Pokémon</strong> pendant vos recherches sur le sommeil
+• Chaque fois qu'un Pokémon de soutien vous rapporte des ingrédients, vous en obtenez <strong>[News:Num_Count ] en plus</strong>
+• Probabilité de déclenchement de <strong>la compétence principale des Pokémon de soutien de type Spectre × [News:Num_Count ]</strong>
+• <strong>Niveau de la compétence principale</strong> des Pokémon de soutien de type Spectre <strong>+ [News:Num_Count ]</strong> lorsque celle-ci se déclenche
+• Baie favorite de Ronflex pour la semaine : <strong>Baie Remu</strong> (liée au type Spectre) + sélection aléatoire de ses deux autres Baies préférées
+• <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
+— Halloween ([News:Date_md ]) et dernier jour de l'évènement ([News:Date_md idx="1" ]) —
+• <strong>Bonbons obtenus</strong> au cours des premières recherches sur le sommeil du jour <strong>×&nbsp;[News:Num_Count ]</strong>
+— Autres jours (du&nbsp;[News:Date_md ] au&nbsp;[News:Date_md idx="1" ]) —
+• <strong>Bonbons obtenus</strong> au cours des premières recherches sur le sommeil du jour <strong>×&nbsp;[News:Num_Count ]</strong>
 Joyeuses fêtes&nbsp;!
 Lors de cet évènement spécial d'une semaine, vous serez plus susceptible de rencontrer des <strong>Pokémon de type Glace</strong>&nbsp;!
 Et pour fêter l'arrivée de <strong>[News:PokemonName ]</strong>, un bonus rendra les <strong>Pokémon de type Acier</strong> particulièrement actifs aussi&nbsp;!
@@ -4372,6 +4559,22 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
 • Possibilité de rencontrer des Pokémon chromatiques
 • Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+Rencontres merveilleuses la nuit de la nouvelle lune&nbsp;!
+Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, <strong>les Pokémon sont plus difficilement rassasiés</strong>.
+Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
+De plus, vous pourriez rencontrer <strong>[News:PokemonName ]</strong> avec un taux d'apparition spécial&nbsp;!
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Remarque&nbsp;: la nuit de la nouvelle lune a lieu le&nbsp;[News:Date_mda ].
+Zones de l'évènement&nbsp;:
+• Toutes
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
+• Possibilité de rencontrer des Pokémon chromatiques
+• <strong>Apparition spéciale</strong> des Pokémon fabuleux
+• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 Rencontres spéciales la nuit de la nouvelle lune !
 Cet évènement se tient une fois par mois pendant trois jours : le jour de la nouvelle lune, ainsi que la veille et le lendemain. Celui-ci jouit d'un taux d'apparition spécial et <strong>les Pokémon se rassasient moins facilement</strong>.
 Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong> !
@@ -4516,6 +4719,29 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • Puissance obtenue grâce aux préparations culinaires <strong>×&nbsp;[News:Num_Count idx="1" ]</strong> (<b>×&nbsp;[News:Num_Count idx="2" ] pour celles qui obtiennent la mention «&nbsp;Super bon&nbsp;!&nbsp;» et ×&nbsp;[News:Num_Count idx="3" ] pour celles qui obtiennent la mention «&nbsp;Super bon&nbsp;!&nbsp;» le dimanche</b>)
 • <strong>Niveau de la compétence principale</strong> <strong>+&nbsp;[News:Num_Count ]</strong> pour tous les Pokémon de soutien
 • <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
+Préparez-vous pour le festin lors de la semaine de la popote&nbsp;!
+Lors de cet évènement d'une durée d'une semaine, vous aurez plus de chances de rencontrer des <strong>Pokémon de soutien pouvant collecter plein d'ingrédients nécessaires à la confection de nouvelles préparations culinaires</strong> bientôt disponibles,<b> ainsi que leurs évolutions</b>&nbsp;!
+De plus, [News:PokemonName ] et [News:PokemonName idx="1" ], ainsi que certains autres Pokémon, apparaîtront sur l'Île Vertepousse et l'Île Vertepousse (expert) pour la durée de l'évènement&nbsp;!
+Au début de l'évènement, <b>[News:Num_Count ]&nbsp;styles</b> seront également ajoutés au Dododex en tant que nouvel objectif.
+Atteindre cet objectif vous permettra d'<strong>agrandir davantage la capacité de votre marmite</strong>&nbsp;!
+Vous pouvez vous préparer aux <strong>3&nbsp;nouvelles recettes</strong> qui seront ajoutées lors de la semaine du buffet garni qui débutera le <b>[News:Date_mda ]</b>&nbsp;!
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Zones de l'évènement&nbsp;:
+• Toutes
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• <strong>Apparition plus probable de certains Pokémon</strong> pendant vos recherches sur le sommeil
+• <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
+• Fonctionnalité à durée limitée <strong>Mini Boost Bonbon</strong> disponible
+• La <strong>puissance</strong> obtenue grâce aux préparations culinaires sera <strong>multipliée par&nbsp;[News:Num_Count ]</strong>.
+• Lorsque vous recherchez des Pokémon dotés de la spécialité «&nbsp;Ingrédients&nbsp;», <strong>le nombre de bonbons obtenus sera multiplié par&nbsp;[News:Num_Count ]</strong>.
+• Lorsque vous recherchez des Pokémon dotés de la spécialité «&nbsp;Ingrédients&nbsp;», <strong>le nombre de Fragments de Rêve obtenus sera multiplié par&nbsp;[News:Num_Count ]</strong>.
+Remarque&nbsp;: s'il y a plus d'un bonus disponible sur le nombre de bonbons et de Fragments de Rêve obtenus, seul le bonus le plus élevé sera appliqué.
+• Lorsque vous recherchez des Pokémon dotés de la compétence principale Pioche à Ingrédient&nbsp;S, <strong>le nombre de bonbons obtenus sera multiplié par&nbsp;[News:Num_Count ]</strong>.
+• Lorsque vous recherchez des Pokémon dotés de la compétence principale Pioche à Ingrédient&nbsp;S, <strong>le nombre de Fragments de Rêve obtenus sera multiplié par&nbsp;[News:Num_Count ]</strong>.
+Remarque&nbsp;: cela s'applique également aux compétences principales qui ont «&nbsp;Pioche à Ingrédient&nbsp;S&nbsp;» dans leur nom, comme Hyper Cutter (Pioche à Ingrédient&nbsp;S).
 Le 2e anniversaire, c'est bientôt ! Il est temps de le célébrer comme il se doit !
 Le [News:Date_mda ] marquera le deuxième anniversaire de Pokémon Sleep depuis sa sortie mondiale !
 Cet évènement est l'occasion de célébrer cette étape importante.
@@ -4585,6 +4811,17 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • Les plats seront paramétrés sur <strong>«&nbsp;Salades&nbsp;»</strong>.
 • <strong>Apparition à coup sûr d'un Pokémon affamé pendant vos recherches sur le sommeil</strong> (une fois par jour)
 • <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
+Dormez bien pendant la semaine de la croissance&nbsp;!
+Lors de cet évènement spécial, vous pouvez bénéficier d'un <strong>Bonus Dodo</strong> plus important et obtenir plus de <strong>bonbons</strong> que d'habitude&nbsp;!
+Essayez de dormir suffisamment pour renforcer vos Pokémon de soutien préférés&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Zones de l'évènement&nbsp;:
+• Toutes
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
+• <strong>Bonbons obtenus</strong> grâce à la première recherche sur le sommeil du jour <strong>×&nbsp;[News:Num_Count ]</strong>
 L'été bat son plein&nbsp;! Il est temps de recharger ses batteries avec un festin&nbsp;! C'est la Fête de l'été&nbsp;!
 Lors de cet évènement spécial d'une semaine, <strong>Ronflex ne demandera que des repas de type «&nbsp;Currys et ragoûts&nbsp;», et la puissance finale des repas sera multipliée par&nbsp;1,5</strong>.
 Pour célébrer cet évènement, <strong>deux nouvelles recettes de la catégorie «&nbsp;Currys et ragoûts&nbsp;»</strong> vont être ajoutées à partir du <b>[News:Date_mdahm ]</b>&nbsp;!
@@ -4704,6 +4941,7 @@ Un maïs très sucré typique de l'Île\nVertepousse qui peut se manger cru.
 Si vous en consommez trop, vous\npourriez avoir du mal à vous endormir.\nCependant, cela peut aussi vous\naider à rester en éveil.
 Une grosse citrouille pleine de pulpe.
 Son vert lustré indique qu'il vient\nd'être fraîchement cueilli.
+Leur goût parfumé et leur texture\ncroquante sont très agréables. Vous\npouvez les manger telles quelles\nou en assaisonnement.
 Un curry basique qui laisse s'exprimer\nle goût sucré naturel des pommes.
 Le goût exquis de la queue de Pokémon\nsublime les saveurs de ce curry.
 Un curry préparé avec des tomates\nd'un rouge éclatant gorgées de soleil.
@@ -4729,6 +4967,7 @@ Ce ragoût est aussi joli à regarder\nqu'il est équilibré.
 La sauce blanche savoureuse se marie\nparfaitement à l'onctuosité\nde l'avocat.
 Un concentré des saveurs\nde l'Île Vertepousse dans\nun petit pain au curry.\nCroustillant à l'extérieur,\ngourmand à l'intérieur.
 Les épices apportent une joyeuse\nexplosion de saveurs, mais attention\naux éclaboussures de curry !
+Le naan recouvert de noix se marie\nparfaitement avec le curry au maïs\net à la citrouille.
 Son picotement poivré relève le goût\nsucré de la queue de Pokémon.
 Une salade riche en minéraux\naméliorant la qualité du sommeil.
 Une salade au bacon généreusement\nsaupoudrée de fromage.
@@ -4755,6 +4994,7 @@ L'acidité du vinaigre de pomme \net du yaourt envoûte les papilles.
 Les ingrédients tendres fondent\ndans la bouche.
 Vous pouvez savourer ces chips de\nmaïs croustillantes et aromatiques\navec la texture douce de la sauce.
 Une salade qui se mange chaude\nréalisée avec des ingrédients coupés\ngrossièrement et cuits à la vapeur,\npour donner cette texture aérée.
+Un wrap copieux garni de légumes\nfrais. Avec sa délicieuse sauce au\ngingembre, on ne peut y résister\ntrès longtemps.
 Ces patates douces bien mûres sont\nnaturellement sucrées à souhait.
 Affrontez avec aplomb toutes les\népreuves de la vie grâce à ces cookies.
 Un délicieux jus élaboré\navec les meilleures pommes. 
@@ -4783,6 +5023,7 @@ La douceur des légumes est délicieuse,\nmais regarder ce plat dans les yeux\na
 La douceur des légumes qui\ncomposent ce plat est un pur délice.\nMalheureusement, le regarder\n« droit dans les yeux » a de quoi\nsaisir quiconque d'épouvante.
 Ce plat regorge de nutriments grâce\nau soleil. Il est aussi parfait\npour le petit-déjeuner !
 Cette gourmandise a été préparée\nen mélangeant une pâte amère avec\ndu cacao, avant d'être recouverte\ngénéreusement avec du miel.
+Ce gâteau généreux à la saveur riche\net sucrée ressemble à une Queue\nRamoloss. À savourer dans un moment\nde détente, comme le ferait Ramoloss.
 Gros Poireau
 Champi Exquis
 Œuf Exquis
@@ -4826,6 +5067,7 @@ Ragoût Pitrouille Imitation
 Gratin d'Avocat Engrais
 Petit Pain au Curry Vertepousse
 Udon au Curry Rebond
+Naan et Curry Canon Graine
 Salade Mixte
 Salade Ramoloss au Poivre
 Salade aux Champignons Spore
@@ -4853,6 +5095,7 @@ Salade à la Sauce Yaourt Acide Malique
 Salade d'Avocat Nourrissante
 Chips et Guacamole Piétisol
 Salade Copieuse Ébullition
+Wrap à la salade Nœud Herbe
 Jus Mixte
 Patates Douces Boule de Poils
 Cookies au Gingembre Impassible
@@ -4881,6 +5124,7 @@ Tiramisu au Maïs Brise Moule
 Pancakes Grimace
 Smoothie Phytomixeur
 Gaufre au chocolat Cherche Miel
+Roulé Queue Ramoloss
 Curry Mixte
 Curry aux Pommes\nJuteuses
 Curry Ramoloss
@@ -4907,6 +5151,7 @@ Ragoût Pitrouille\nImitation
 Gratin d'Avocat\nEngrais
 Petit Pain au Curry\nVertepousse
 Udon au Curry Rebond
+Naan et Curry\nCanon Graine
 Salade Mixte
 Salade Ramoloss\nau Poivre
 Salade aux Champignons\nSpore
@@ -4934,6 +5179,7 @@ Salade à la Sauce Yaourt\nAcide Malique
 Salade d'Avocat\nNourrissante
 Chips et Guacamole\nPiétisol
 Salade Copieuse\nÉbullition
+Wrap à la salade\nNœud Herbe
 Jus Mixte
 Patates Douces\nBoule de Poils
 Cookies au Gingembre\nImpassible
@@ -4962,6 +5208,7 @@ Tiramisu au Maïs\nBrise Moule
 Pancakes\nGrimace
 Smoothie\nPhytomixeur
 Gaufre au chocolat\nCherche Miel
+Roulé Queue Ramoloss
 Gros Poireau
 Champi Exquis
 Œuf Exquis
@@ -4981,6 +5228,7 @@ Maïs Vertepousse
 Café Réveil
 Citrouille Dodue
 Avocat Appétissant
+Noix à grignoter
 ~~~~~~~~~~~~~~~
 Text File : MD_dia_products
 ~~~~~~~~~~~~~~~
@@ -5074,6 +5322,8 @@ Semaine de collaboration
 Missions des mini clichés miraculeux
 Recherches en terres inconnues ! Où est Mewtwo ?
 Où est Mewtwo ?
+Semaine de la popote
+Semaine du buffet garni
 Évoli
 Nouvel An 1
 Nouvel An 2
@@ -5127,6 +5377,7 @@ Semaine\nde collab
 Mini clichés
 Mewtwo 1
 Mewtwo 2
+Semaine\ndu buffet
 ~~~~~~~~~~~~~~~
 Text File : MD_event_item_packs
 ~~~~~~~~~~~~~~~
@@ -5341,6 +5592,15 @@ Lot dernière chance de Mewtwo [Digit:Digit2 ] L
 Lot 30 ans de Pokémon S
 Lot 30 ans de Pokémon M
 Lot 30 ans de Pokémon L
+Lot d'Halloween 2026 S
+Lot d'Halloween 2026 M
+Lot d'Halloween 2026 L
+Lot semaine de la popote [Digit:Digit2 ] S
+Lot semaine de la popote [Digit:Digit2 ] M
+Lot semaine de la popote [Digit:Digit2 ] L
+Lot semaine du buffet [Digit:Digit2 ] S
+Lot semaine du buffet [Digit:Digit2 ] M
+Lot semaine du buffet [Digit:Digit2 ] L
 ~~~~~~~~~~~~~~~
 Text File : MD_event_purchase_item_packs
 ~~~~~~~~~~~~~~~
@@ -5397,6 +5657,19 @@ Avec quelques mèches de Crinière\nd'Entei de plus, je pourrai\nfabriquer de l'
 Si tu en utilises au cours de\ntes recherches, tu pourras\nsûrement [System:Color r="255" g="107" b="55" a="255" ]rencontrer Entei [System:Color a="255" ]!
 Allez, c'est parti ! Commençons\nnotre recherche sur Entei !
 La taille de ce Ronflex aurait-elle\nété impactée par la présence\nd'Entei dans cette zone ?
+Oh ! On dirait que ce Ronflex\naime toutes sortes de plats,\n[System:Color r="255" g="107" b="55" a="255" ]et qu'il mange de tout[System:Color a="255" ] !
+Ouah ! Regarde les Pokémon de\nsoutien [System:Color r="255" g="107" b="55" a="255" ]qui récoltent toujours\nbeaucoup d'ingrédients[System:Color a="255" ] !
+Il a l'air de particulièrement\naimer les [System:Color r="255" g="107" b="55" a="255" ]Noix à grignoter[System:Color a="255" ].
+Ils récoltent des [System:Color r="255" g="107" b="55" a="255" ]Noix à\ngrignoter[System:Color a="255" ] en plus de ce\nqu'ils récoltent d'habitude !
+Je pense qu'il deviendra très\ngrand si tu lui prépares [System:Color r="255" g="107" b="55" a="255" ]des\nplats avec des Noix à grignoter[System:Color a="255" ] !
+On dirait bien que ce Ronflex\nraffole vraiment des [System:Color r="255" g="107" b="55" a="255" ]Noix\nà grignoter[System:Color a="255" ] !
+Je sens que les Pokémon de\nsoutien [System:Color r="255" g="107" b="55" a="255" ]doués pour récolter des\ningrédients[System:Color a="255" ] pourront t'aider.
+Peut-être que les Pokémon\nde soutien les récoltent\nspécialement pour Ronflex ?!
+Je suis sûr qu'ils récolteront des\nNoix à grignoter en plus de ce\nqu'ils récoltent d'habitude.
+On dirait aussi que ce Ronflex\n[System:Color r="255" g="107" b="55" a="255" ]mange vraiment de tout[System:Color a="255" ].
+Poursuivons ces recherches\nsur le sommeil avec entrain !
+Nul doute qu'en lui cuisinant des\n[System:Color r="255" g="107" b="55" a="255" ]plats avec des Noix à grignoter[System:Color a="255" ],\ncela le fera grandir encore plus !
+Poursuivons ces recherches\nsur le sommeil avec entrain !
 Bonjour ! Aujourd'hui, j'ai une\nrecherche un peu spéciale à\nte confier !
 Sur [System:Color r="255" g="107" b="55" a="255" ]l'Île Vertepousse comme\nailleurs[System:Color a="255" ], l'environnement a bien\nchangé, ces derniers temps.
 Je suis allé étudier les zones\noù [System:Color r="255" g="107" b="55" a="255" ]Raikou[System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ]Entei[System:Color a="255" ], et [System:Color r="255" g="107" b="55" a="255" ]Suicune\n[System:Color a="255" ]sont actifs...
@@ -5473,6 +5746,31 @@ On pourrait réussir à étudier les\n[System:Color r="255" g="107" b="55" a="25
 Ouah ! Quelle surprise !
 Je n'aurais jamais pensé voir un\nMew curieux se faire repousser\npar un Mewtwo exaspéré !
 Mew avait l'air très content de\npouvoir voir le style de dodo de\nMewtwo, n'est-ce pas ?
+Poursuivons nos recherches\nsur le sommeil avec entrain !
+Ouah ! On a réussi à s'aventurer\ndans un coin vraiment reculé !
+Je pense qu'on a bientôt fini\nnos recherches dans ces terres.\nOn y est presque, courage !
+Tes recherches avancent bien !\nBizarrement, je n'ai pas très\nbien dormi la nuit dernière...
+J'ai senti comme une présence\npuissante et inhabituelle, une\npression très particulière...
+Cette présence puissante venait\nsûrement de Mewtwo. Enfin bon,\ncontinuons nos recherches !
+Et dire que nous sommes tombés\nsur un endroit pareil dans le fin\nfond de ces terres inconnues...
+Peut-être que Mewtwo, animé\npar une grande férocité,\na trouvé cet endroit paisible ?
+Enfin, je l'espère...
+Ouah ! Les styles de dodo des\nPokémon sont si fascinants,\ntu ne trouves pas ?
+Profitons d'être dans ces terres\ninconnues pour continuer nos\nrecherches sur le sommeil !
+Bravo pour tes recherches !
+Je te remercie pour tes efforts\nqui m'ont bien aidé pour cette\nenquête en terres inconnues.
+Je pense m'arrêter là pour\nl'instant. On pourra continuer\nl'enquête une autre fois !
+Ouah ! Quelle surprise !
+Je n'aurais jamais pensé voir un\nMew curieux se faire repousser\npar un Mewtwo exaspéré !
+Mew avait l'air très content de\npouvoir voir le style de dodo de\nMewtwo, n'est-ce pas ?
+Poursuivons nos recherches\nsur le sommeil avec entrain !
+Beau travail, comme toujours !
+On m'a dit que Mewtwo a été\naperçu se rendant vers un coin\nreculé de l'Île Vertepousse.
+Nous devrions aller explorer les\nprofondeurs de ces terres\ninconnues !
+Et dire que nous sommes tombés\nsur un endroit pareil dans un\nlieu reculé de l'Île Vertepousse...
+Peut-être que Mewtwo, animé\npar une grande férocité,\na trouvé cet endroit paisible ?
+Enfin, je l'espère...
+Ouah ! Les styles de dodo des\nPokémon sont si fascinants,\ntu ne trouves pas ?
 Poursuivons nos recherches\nsur le sommeil avec entrain !
 Ouah, ça pour une surprise !\nCe Ronflex a l'air bien [System:Color r="255" g="107" b="55" a="255" ]plus gros[System:Color a="255" ]\nque ses congénères habituels !
 C'est peut-être grâce aux\neffets des Énormes Baies Mago !
@@ -5586,7 +5884,7 @@ Vieille Centrale Dorée
 Volcan Carminé
 Rivage Lapis-lazuli
 Canyon Ambre
-Île Vertepousse (mode expert)
+Île Vertepousse (expert)
 Plage Cyan (expert)
 Île Vertepousse
 Plage Cyan
@@ -5596,7 +5894,7 @@ Vieille Centrale Dorée
 Volcan Carminé
 Rivage Lapis-lazuli
 Canyon Ambre
-Île Vertepousse (mode expert)
+Île Vertepousse (expert)
 Plage Cyan (expert)
 ~~~~~~~~~~~~~~~
 Text File : MD_gpp_voice_list
@@ -5761,6 +6059,7 @@ Les Pokémon sur l'Île Roupillon\nobtiendront 450 Points d'Expérience\nen plus
 La durée de l'effet ne diminue\nque quand les Pokémon sont\nsur l'Île Roupillon.
 Une graine mystérieuse qui augmente\nd'un niveau la compétence principale\nd'un Pokémon concerné.
 Les Pokémon concernés sont :
+Une pierre étrange qui fait évoluer\ncertaines espèces de Pokémon.\nElle est rouge comme le soleil.
 Double les points de recherche\nobtenus pendant les recherches.
 Double les Fragments de Rêve\nobtenus pendant les recherches.
 Double les Points d'Expérience\nobtenus par les Pokémon de soutien\npendant les recherches.
@@ -5816,6 +6115,7 @@ Une friandise spéciale réservée\nà Latias. Renforce vos liens\nde 6 points 
 Une friandise spéciale réservée\nà Latias et Latios. Renforce vos\nliens de 6 points d'amitié.
 Facilite le renforcement de votre\nPokémon sur l'Île Roupillon\npendant 7 jours.
 Une graine mystérieuse qui augmente\nd'un niveau la compétence principale\nd'un Pokémon concerné.
+Une pierre étrange qui fait évoluer\ncertaines espèces de Pokémon.\nElle est rouge comme le soleil.
 Crinière de Raikou
 Crinière d'Entei
 Crinière de Suicune
@@ -5935,6 +6235,7 @@ Ticket Expert
 Jus de Baie
 Ticket Roupillon
 Graine de Compétence Principale ([Name:PokemonName ])
+Pierre Soleil
 ~~~~~~~~~~~~~~~
 Text File : MD_item_packs
 ~~~~~~~~~~~~~~~
@@ -6052,6 +6353,12 @@ Tu y trouveras sans doute de\nnouvelles espèces de Pokémon\nde types [System:C
 Rends-toi là-bas pour remplir\nl'objectif suivant du Dododex :\n[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ][System:Color a="255" ] styles de dodo !
 Pendant que tu explores, je vais\ntrouver de [System:Color r="255" g="107" b="55" a="255" ]nouveaux moyens\n[System:Color a="255" ]de t'aider dans ta progression !
 Poursuivons ces recherches\nsur le sommeil avec entrain !
+Un grand bravo à toi ! Tu as\nenregistré [Digit:Digit4 separator="Default" ] styles de dodo\ndans ton Dododex ! Bien joué !
+Tu as bien mérité une\nrécompense adéquate. La voici !\nCe sont trois Hyper Biscuits !
+As-tu déjà donné un Hyper\nBiscuit à un Pokémon ?\nAvec un seul de ces biscuits...
+[System:Color r="255" g="107" b="55" a="255" ]Tu peux augmenter[System:Color a="255" ] les [System:Color r="255" g="107" b="55" a="255" ]points\nd'amitié[System:Color a="255" ] d'un Pokémon de [System:Color r="255" g="107" b="55" a="255" ]5[System:Color a="255" ] !\nPas mal pour un biscuit, non ?
+Lie-toi d'amitié avec plein de\nPokémon, et renforce Ronflex\npour qu'il grandisse !
+Poursuivons ces recherches\nsur le sommeil avec entrain !
 Je t'offre un petit quelque chose\npour t'aider dans tes futurs\nobjectifs de Dododex !
 ~~~~~~~~~~~~~~~
 Text File : MD_pokedex_data
@@ -6151,6 +6458,7 @@ Pokémon Soleil
 Pokémon Lune
 Pokémon Obscurité
 Pokémon Royal
+Pokémon Strident
 Pokémon Patient
 Pokémon Serpenfer
 Pokémon Pourri
@@ -6221,6 +6529,7 @@ Pokémon Étincelle
 Pokémon Brillœil
 Pokémon Bouboule
 Pokémon Ballon
+Pokémon Magique
 Pokémon Big Boss
 Pokémon Bonsaï
 Pokémon Mime
@@ -6242,8 +6551,12 @@ Pokémon Lunaire
 Pokémon Noirtotal
 Pokémon Mangerêve
 Pokémon Rêveur
+Pokémon Boule Coton
+Pokémon Vole Vent
 Pokémon Lithicole
 Pokémon Lapidicole
+Pokémon Champignon
+Pokémon Champignon
 Pokémon Aiglon
 Pokémon Vaillant
 Pokémon Prince
@@ -6386,6 +6699,7 @@ Le joyau sur son front accumule de la force\npsychique lorsqu'il est exposé à 
 Ses anneaux brillent lorsqu'ils sont exposés\nà la lumière de la lune. Ce Pokémon résolument\nnocturne est très difficile à trouver endormi\npendant la nuit.
 Il est fasciné par tout ce qui brille et il cache\ntout objet étincelant qu'il trouve dans un endroit\nsecret. Parfois, il s'endort avant d'avoir pu\ncacher toutes ses gemmes, peut-être parce\nqu'il est épuisé.
 Surnommé « le Grand Sage des mers », on dit qu'il\nserait capable de trouver des idées qui pourraient\nchanger la face du monde pendant son sommeil,\nmais qu'il les oublie sitôt qu'il se réveille.
+Il adore faire peur aux gens et absorber leur\nfrayeur à l'aide des sphères rouges sur son cou,\nqui s'illuminent alors d'une lueur inquiétante.\nEt lorsque celles-ci brillent dans son sommeil,\npeut-être rêve-t-il aussi qu'il effraie quelqu'un ?
 Il cherche constamment à cacher sa queue noire par\ntous les moyens. S'il tente également de la dissimuler\npendant son sommeil, il arrive parfois qu'il dorme\nsi profondément qu'il se relâche et la laisse exposée.
 Même quand il pique du nez et semble prêt à\ns'effondrer, il parvient malgré tout à maintenir bien\ndroit son corps titanesque. Après une nuit entière\nd'observation, des scientifiques ont pu constater\nque son corps restait maintenu en parfait équilibre.
 Le fluide sécrété par ses pattes se mélange\naux Baies qu'il conserve dans sa coquille, créant\nainsi du Jus de Baies. Rentrer ses pattes dans\nsa coquille lui permet de remuer son corps\npour mélanger la mixture juste comme il faut\nafin de rendre le jus encore meilleur.
@@ -6442,7 +6756,7 @@ Il vit à l'intérieur de sa solide carapace et y dort\nà poings fermés, rêva
 Après avoir longtemps espéré voler, son rêve a été\nexaucé : en évoluant, il a obtenu des ailes splendides.\nEnthousiasmé par sa nouvelle aptitude, il ne touche\nque très rarement le sol. On peut souvent le voir\nbattre des ailes, même quand il dort.
 Le duvet qui recouvre son corps réfléchit la\nlumière et le rend invisible. Il se rend parfois\ninvisible pendant son sommeil. On pense que\ncela arrive quand il se sent en danger,\nou quand il joue dans ses rêves.
 Latios a le pouvoir de faire voir à une personne\nune image provenant de son subconscient. Il peut\nparfois être aperçu dans son sommeil entouré\nd'une lumière mystérieuse. Quand cela se produit,\nil se peut qu'il soit en train de faire voir ses\nrêves à ses amis.
-Sa carapace est composée de terre durcie. Quand\nelle est humide, cela montre que Tortipouss est en\nbonne santé. Il semble particulièrement heureux\nlorsque des gouttes de rosée du matin tombent\nsur son dos pendant qu'il dort.
+Sa carapace est composée de terre durcie. Quand\nelle est humide, cela montre que Tortipouss est en\nbonne santé. Il semble particulièrement heureux\nlorsque des gouttes de rosée du matin tombent\nde ses feuilles pendant qu'il dort.
 Boskara vit dans la forêt où il peut trouver des\nsources d'eau pure, et y transporte d'autres\nPokémon sur son dos. Il piétine parfois dans\nson sommeil, sans doute parce qu'il rêve qu'il\nest en train de transporter ses amis sur son dos.
 Il arrive que de petits Pokémon élisent domicile\nsur le dos robuste de Torterra. Parfois, pendant\nqu'il est endormi, Torterra semble chatouilleux.\nIl ressent peut-être quelque chose bouger sur\nson dos.
 La flamme de son postérieur brûle grâce à un gaz\nde son estomac. Il l'éteint normalement avant de\ns'endormir, mais elle se rallume parfois pendant\nson sommeil. Cela arrive peut-être quand il est\nplongé dans des rêves passionnants.
@@ -6456,6 +6770,7 @@ On l'aperçoit souvent endormi dans une certaine\nquiétude. Son mode de vie en 
 Il est capable de voir à travers les murs, même\nles plus épais. On suppose que quand un Luxray\ndort profondément, c'est pour récupérer l'énergie\nqu'il a dépensée pour voir à travers la matière.
 On le voit souvent s'approcher des enfants.\nPeut-être cherche-t-il de la compagnie ? En de rares\noccasions, on le voit dormir en tenant une peluche,\nqu'il a probablement confondue avec l'un d'entre eux.
 Grodrive a pour habitude de transporter des humains\net des Pokémon. Apparemment, certains seraient\nincapables de dormir paisiblement s'ils ne\nportent rien.
+Un Pokémon aux pouvoirs terrifiants : il sort de\nnulle part en maugréant des incantations et en\nlançant des malédictions. Alors, restez sur\nvos gardes si vous les entendez, même s'il dort,\ncar bien que cela arrive rarement, Magirêve\nest aussi connu pour en réciter dans son sommeil.
 Il est connu pour évoluer en grandes volées\nescortées par des Cornèbre. On le trouve parfois\nsereinement endormi, serrant de nombreuses\ngemmes contre lui, sans doute collectées\npar ses sbires Cornèbre.
 On dirait parfois qu'il pleure pendant son sommeil.\nPas d'inquiétude cependant, car il ne lui est arrivé\naucun malheur. Il expulse simplement l'eau contenue\ndans son corps par autorégulation.
 On le trouve parfois dormant sur un lit invisible.\nOn pense que c'est parce qu'il essaie sans relâche\nd'imiter les performances de M. Mime, capable\nde mimer toutes sortes d'objets.
@@ -6477,8 +6792,12 @@ Cresselia symboliserait le croissant de lune.\nEn de très rares occasions, on p
 Ce Pokémon a le pouvoir de plonger les gens\ndans un profond sommeil et leur faire avoir des\ncauchemars. Il a été aperçu en train d'essayer\nd'utiliser sa capacité Trou Noir en dormant,\nprobablement car il a du mal à contrôler\nson puissant pouvoir.
 Il se nourrit de songes des Pokémon et d'humains.\nSi le rêve est joyeux, il expire une fumée rose.\nQuand il se nourrit des rêves de gens ou de\nPokémon présents autour de lui lorsqu'il dort,\nles motifs de son corps luisent légèrement.
 Même lorsque ses yeux sont ouverts, ce Pokémon\nest en fait assoupi. Il a le pouvoir de transformer\nles rêves qu'il mange en fumée, qui à son tour\nprend la forme des rêves. Un fait qui a été\nattesté par certains scientifiques.
+Ils ont l'habitude de se coller les uns aux autres.\nLorsqu'ils dorment seuls, ils se couvrent parfois\ndu coton qu'ils produisent. On dit qu'ils font\ncela pour recréer la sensation de chaleur et\nde sécurité ressentie lorsqu'ils sont entourés\nd'autres membres de leur espèce.
+Farfaduvet adore s'amuser à répandre du coton\npartout. En de rares occasions, on le trouve\nendormi et le corps complètement recouvert\nde coton, un sourire satisfait sur le visage.\nPeut-être vient-il de réussir une farce ?
 Crabicoque creuse un trou dans un caillou\net s'en sert comme une maison. On l'a déjà vu\ndormir en serrant un caillou dans ses pattes.\nIl semble que cela arrive lorsqu'il trouve\nle caillou parfait et s'endort en l'admirant.
 Les Crabaraque sont très territoriaux\net se querellent violemment pour des rochers.\nOn dit que des Crabaraque dorment parfois\nsans défense sur leur rocher, ce qui signifie\nprobablement qu'ils considèrent avoir\ncomplètement sécurisé leur territoire.
+On dit que Trompignon leurre ses ennemis grâce\nà sa ressemblance avec une Poké Ball.\nLes Pokémon sont attirés vers lui même pendant\nson sommeil, alors il libère des spores pour\nse protéger de potentiels ennemis.
+Il danse en faisant tournoyer ses coupoles pour\nattirer ses proies, mais très peu de Pokémon\nse font avoir. On peut aussi l'apercevoir en\ntrain de danser dans son sommeil pour leurrer\nses proies, bien que son sommeil le rende\nencore moins efficace.
 Il s'attaque à tout ce qui bouge, sans discrimination.\nSes échecs ne font que le rendre plus fort.\nEn de rares occasions, Furaiglon peut être vu\nsur le point de pleurer dans son sommeil.\nPeut-être rêve-t-il qu'il est en plein affrontement\ncontre un puissant adversaire.
 Guerrier du ciel brave et intrépide, il combat pour\nles siens au mépris du danger, sans jamais fléchir.\nOn a pu l'apercevoir en train de se lisser les plumes\ndans son sommeil, potentiellement pour se préparer\nà combattre à tout moment.
 Ptyranidur est capricieux et veut toujours être\nle centre de l'attention. Quand il dort, il a l'air\nde vouloir mordre tout ce qui se trouve autour\nde lui avec son énorme mâchoire. Il rêve peut-être\nqu'il est en train de jouer avec quelqu'un.
@@ -6624,6 +6943,7 @@ Mentali
 Noctali
 Cornèbre
 Roigada
+Feuforêve
 Qulbutoké
 Steelix
 Caratroc
@@ -6694,6 +7014,7 @@ Luxio
 Luxray
 Baudrive
 Grodrive
+Magirêve
 Corboss
 Manzaï
 Mime Jr.
@@ -6715,8 +7036,12 @@ Cresselia
 Darkrai
 Munna
 Mushana
+Doudouvet
+Farfaduvet
 Crabicoque
 Crabaraque
+Trompignon
+Gaulet
 Furaiglon
 Gueriaigle
 Ptyranidur
@@ -7018,6 +7343,7 @@ Restaure l'énergie de deux Pokémon au hasard\ndans l'équipe de [Digit:Digit3 
 Octroie les Baies collectées par toute l'équipe.\nEffet renforcé sous certaines conditions.
 Permet d'obtenir [Digit:Digit7 separator="Default" ] Fragment[FR:Qty P="s" ] de Rêve.\nAugmente la puissance de Ronflex de [Digit:Digit4 idx="1" separator="Default" ].
 Augmente la puissance de Ronflex de [Digit:Digit7 separator="Default" ].\nActive également Baies en folie dans la zone\nde recherche.
+Augmente de [Digit:Digit7 separator="Default" ] les ingrédients utilisables\npour votre prochain plat. Augmente également\nde [Digit:Digit3 idx="1" ] % les chances que vos plats obtiennent\nla mention « Super bon ! ».
 Charge de Puissance S
 Charge de Puissance M
 Aimant à Fragment de Rêve S
@@ -7067,6 +7393,7 @@ Vibra Soin (Encouragement Énergique S)
 Draco-Météore (Baies à gogo)
 Aurasphère (Aimant à Fragment de Rêve S)
 Frappe Psy (Baies en folie)
+Feu Ensorcelé (Cordon-bleu S)
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7093,6 +7420,7 @@ Plus
 Moins
 Aide de Cuisine S
 Baies en folie
+Cordon-bleu S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7515,6 +7843,9 @@ Dodo\nRécolte-Gemmes
 Dodo Paresseux
 Dodo Grand Sage
 Dodo Eurêka
+Dodo\nCheveux au Vent
+Dodo Flottant
+Dodo Terrifiant
 Dodo Cache-Queue
 Dodo Patient
 Dodo Pose Emblématique
@@ -7726,6 +8057,9 @@ Dodo Apaisant
 Dodo Grande Rotation
 Dodo Flottant
 Dodo Apaisant
+Dodo Flotte\nPenché
+Dodo Flottant
+Dodo\nIncantations
 Dodo Lisse-Plumes
 Dodo Repose-Ailes
 Dodo\nGarde-Gemmes
@@ -7789,12 +8123,24 @@ Dodo Mangerêve
 Dodo Frotte-Pattes\nFlottant
 Dodo\nFrotte-Joues
 Dodo Brume\ndes Rêves
+Dodo Flap Flap
+Dodo Cabriole
+Dodo Cotonneux
+Dodo\nGros Bâilleur
+Dodo Lévitation
+Dodo\nTouffe de Coton
 Dodo Protégé
 Dodo Sans-Souci
 Dodo Caillou Chéri
 Dodo Protégé
 Dodo Sans-Souci
 Dodo sur Rocher
+Dodo Imitation
+Dodo\nChapeau Tombant
+Dodo\nSouffle-Spores
+Dodo Imitation
+Dodo Leurre
+Dodo\nExhale-Spores
 Dodo Repose-Ailes
 Dodo Voletant
 Dodo Pleurnichard
@@ -8542,6 +8888,7 @@ Tu peux obtenir ces graines\nen [System:Color r="255" g="107" b="55" a="255" ]te
 Tu peux accroître votre amitié en\nobservant son style de dodo et\nen lui donnant des Poké Biscuits.
 En outre, nous avons appris que\nDarkrai ne vient dormir que vers\nla journée de la nouvelle lune.
 En outre, nous avons appris\nqu'il ne vient dormir que vers\nla journée de la nouvelle lune.
+En outre, nous avons appris\nqu'il ne vient dormir que lors\nd'occasions spéciales.
 N'oublie pas ta recherche sur\nle sommeil durant cette période\npour que Darkrai vienne dormir !
 N'oublie pas ta recherche sur\nle sommeil durant cette période\npour voir [Name:PokemonName ] dormir !
 Je te rends cette [System:Color r="255" g="107" b="55" a="255" ]Graine Eurêka[System:Color a="255" ].\nTu devrais l'utiliser sur Darkrai\nplus tard !
@@ -8606,6 +8953,7 @@ Donnez des Poké Biscuits et autres\nfriandises aux Pokémon à l'heure\ndu goû
 Vous pouvez obtenir des bonbons grâce\naux recherches sur le sommeil,\nentre autres. Utilisez-les\npour renforcer vos Pokémon !
 Utilisez un encens via la fenêtre de\nnotification qui apparaît quand vous\ntouchez le bouton « Dormir », puis\nmesurez votre sommeil.
 Obtenez des clichés miraculeux\nen effectuant des recherches\nsur le sommeil.
+Cuisinez en utilisant beaucoup\nd'ingrédients indiqués.
 Ajoutez au moins un Pokémon de type\n[Name:PokemonType ] à votre équipe et mesurez\nvotre sommeil.\n(Un maximum de [Digit:Digit2 idx="1" ] [FR:Qty S="heure" P="heures" idx="1" ] peut être\ncompté par jour.)
 ~~~~~~~~~~~~~~~
 Text File : MD_weekly_report_comment
@@ -9014,6 +9362,7 @@ La capacité de la marmite peut être\naugmentée à l'aide de compétences\npri
 L'effet de la compétence principale\nchoisie est déterminé selon le niveau\nde la compétence principale\n[Name:MainSkill ].
 L'effet de la compétence principale choisie\nest déterminé selon le niveau de la compétence\nprincipale Polyvalent (Métronome) ainsi que le\nniveau max de la compétence principale choisie.
 La probabilité d'obtenir la mention\n« Super bon ! » peut être augmentée\nà l'aide de compétences principales\njusqu'à atteindre [Digit:Digit4 separator="Default" ] % au maximum,\naprès quoi elles ne s'activeront pas.
+
 Le nombre de Baies et d'ingrédients\nqu'un Pokémon peut porter en plus\ngrâce aux compétences principales est\nde [Digit:Digit4 separator="Default" ] Baies/ingrédients au maximum.
 Les effets ne pouvant restaurer l'énergie\nque d'un seul des Pokémon de votre équipe\nsont plus susceptibles de restaurer l'énergie\ndu Pokémon qui en a le moins.
 Note : vous ne pouvez pas posséder plus\nde [Digit:Digit3 idx="2" ] exemplaires de [Name:Item idx="1" ]\nà la fois dans la poche à objets de votre Sac.
@@ -9078,6 +9427,7 @@ Remarque : lorsque Baies en folie s'active,\nses effets dureront jusqu'à ce qu
 Remarque : même si vous retirez [Name:PokemonName ]\nde votre équipe de soutien, les effets de\nBaies en folie persisteront.
 Remarque : l'effet de Baies en folie atteint\nson maximum à [Digit:Digit4 separator="Default" ] %.\nChaque fois que cette compétence principale\nest activée, l'effet de Baies en folie continue\nà s'accumuler jusqu'à atteindre son maximum.
 Remarque : lorsque cette compétence principale\ns'active, toutes les Baies de la boîte à Baies\nseront immédiatement converties en puissance.
+Augmente de [Digit:Digit7 separator="Default" ] les ingrédients\nutilisables pour le prochain plat.\nAugmente aussi de [Digit:Digit3 idx="1" ] % les chances que\nvos préparations culinaires obtiennent\nla mention « Super bon ! » jusqu'à ce que\nvous y parveniez ou changiez de zone.
 À propos de la compétence Polyvalent
 Compétences principales disponibles
 Compétences principales disponibles
@@ -9172,7 +9522,7 @@ Favoris
 Évolution
 Vous n'avez pas de Pokémon qui remplit\nces conditions.
 Options
-Inclut uniquement les Pokémon ayant\ndébloqué la compétence ci-dessus.
+Inclut uniquement les Pokémon ayant\ndébloqué les éléments ci-dessus
 Inclut tous les ingrédients\n(recherche multicritères)
 Inclut toutes les compétences\nsecondaires (recherche multicritères)
 Envoyer ([Digit:Digit3 ])
@@ -9366,6 +9716,7 @@ Text File : PokemonHeight
 1,0 m
 0,5 m
 2,0 m
+0,7 m
 1,3 m
 9,2 m
 0,6 m
@@ -9436,6 +9787,7 @@ Text File : PokemonHeight
 1,4 m
 0,4 m
 1,2 m
+0,9 m
 0,9 m
 0,5 m
 0,6 m
@@ -9457,8 +9809,12 @@ Text File : PokemonHeight
 1,5 m
 0,6 m
 1,1 m
+0,3 m
+0,7 m
 0,3 m
 1,4 m
+0,2 m
+0,6 m
 0,5 m
 1,5 m
 0,8 m
@@ -9730,6 +10086,7 @@ Text File : PokemonWeight
 27,0 kg
 2,1 kg
 79,5 kg
+1,0 kg
 28,5 kg
 400,0 kg
 20,5 kg
@@ -9800,6 +10157,7 @@ Text File : PokemonWeight
 42,0 kg
 1,2 kg
 15,0 kg
+4,4 kg
 27,3 kg
 15,0 kg
 13,0 kg
@@ -9821,8 +10179,12 @@ Text File : PokemonWeight
 50,5 kg
 23,3 kg
 60,5 kg
+0,6 kg
+6,6 kg
 14,5 kg
 200,0 kg
+1,0 kg
+10,5 kg
 10,5 kg
 41,0 kg
 26,0 kg
@@ -9930,6 +10292,7 @@ Objet non reçu
 Bonus de recherche\nGarmin
 Cadeau de collaboration
 Cadeau de renforcement\nde Mew : jour [Digit:Digit2 ]
+Cadeau spécial\nde la Journée Évoli
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10020,6 +10383,7 @@ Text File : RecipeSortType
 Défaut
 Puissance
 Niveau de recette
+Ingrédients
 ~~~~~~~~~~~~~~~
 Text File : Remote_Title_SCENE
 ~~~~~~~~~~~~~~~
@@ -10202,6 +10566,36 @@ Dodopoints
 ~~~~~~~~~~~~~~~
 Text File : Signup_SCENE
 ~~~~~~~~~~~~~~~
+Avis sur la confidentialité
+Conditions d'utilisation
+Envoyer
+Annuler
+Suivant
+Renvoyer l'e-mail ou modifier l'adresse
+Renvoyer l'e-mail
+Le format de l'adresse e-mail n'est pas correct.
+Entrer l'adresse e-mail
+Il vous faut l'autorisation d'un parent,\nd'un tuteur ou d'une tutrice pour jouer\nà Pokémon Sleep.
+Veuillez entrer l'adresse e-mail\nde votre parent, tuteur ou tutrice.
+Veuillez demander à votre parent, tuteur\nou tutrice de vous accorder l'autorisation\nde jouer à Pokémon Sleep en utilisant\nl'e-mail qui lui a été envoyé.
+Une fois l'autorisation reçue, veuillez\ntoucher le bouton « Suivant » ci-dessous.
+En attendant, vous pouvez lire l'Avis sur la\nconfidentialité pour savoir comment sont\nutilisées les informations personnelles des\njoueurs, et lire les Conditions d'utilisation.
+Veuillez demander à votre parent, tuteur\nou tutrice de consulter les informations\nrelatives à l'autorisation figurant dans\nl'e-mail qui lui a été envoyé.
+Processus d'autorisation parentale
+Fermer
+Le processus d'autorisation parentale,\ndu tuteur ou de la tutrice n'est\npas terminé.
+Impossible de continuer car votre\nparent, tuteur ou tutrice vous a refusé\nl'autorisation de jouer à Pokémon Sleep.
+Vous avez obtenu la permission\nde jouer à Pokémon Sleep.
+La connexion a expiré.
+E-mail renvoyé.
+Confirmation
+Confirmation
+Confirmation
+Confirmation
+Confirmation
+OK
+Votre parent, tuteur ou tutrice a\nmodifié vos autorisations. Retour\nà l'écran titre pour les mettre à jour.
+Confirmation
 J'accepte.
 Les données de sauvegarde\nde ce compte ont été transférées\nvers un autre appareil.
 Veuillez jouer sur l'appareil vers lequel\nvotre sauvegarde a été transférée.
@@ -10322,6 +10716,7 @@ Données de sauvegarde
 Avant de jouer à Pokémon Sleep, vous devez\nlire et accepter les Conditions d'utilisation\net l'Avis sur la confidentialité.
 J'accepte les Conditions d'utilisation.
 J'accepte l'Avis sur la confidentialité.
+J'ai lu l'Avis sur la confidentialité.
 Votre sauvegarde et vos mesures de sommeil\nseront conservées sur notre serveur.
 J'accepte cette utilisation\nde mes données.
 Vous devez valider les Conditions\nd'utilisation et l'Avis sur la\nconfidentialité.
@@ -10955,11 +11350,18 @@ La dodoforce de tout le monde\ns'est combinée et l'enquête en\nterres inconnue
 Vous avez accumulé de la\ndodoforce et l'enquête en\nterres inconnues a progressé.
 La dodoforce de tout le monde\ns'est combinée et vous avez\ntrouvé un chemin reculé.
 Vous avez accumulé de la\ndodoforce et vous avez\ntrouvé un chemin reculé.
+La dodoforce de tout le monde\ns'est combinée et vous avez\natteint le coin le plus reculé !
+Vous avez accumulé de la\ndodoforce et vous avez\natteint le coin le plus reculé !
+La dodoforce de tout le monde\ns'est combinée et l'enquête a\nprogressé davantage.
+Vous avez accumulé de la\ndodoforce et l'enquête a\nprogressé davantage.
 Toute la dodoforce est accumulée !
 Votre dodoforce fait effet.
 Dodoforce d'évènement
 [Name:PokemonName ] et [Name:PokemonName idx="1" ]\ndorment encore profondément.
 [Name:PokemonName ] dort encore. [Name:PokemonName idx="1" ]\na l'air content d'avoir pu\nvoir ce style de dodo !
+Entrer
+Vous ressentez une présence\npuissante et inhabituelle.
+Grotte inconnue
 À propos des Graines Eurêka
 Vous ne pouvez vous lier d'amitié qu'avec un [Name:PokemonName ].
 Vous pouvez obtenir une [System:Color r="255" g="107" b="55" a="255" ]Graine Eurêka[System:Color a="255" ] en\nfaisant monter ses points d'amitié au maximum.
@@ -11359,6 +11761,11 @@ Text File : SnorlaxRank_Sub
 ~~~~~~~~~~~~~~~
 Text File : SocialResearch_SCENE
 ~~~~~~~~~~~~~~~
+—
+Retirer de la liste d'amis
+Supprimer la demande
+Impossible de consulter les détails\nde ce joueur ou de cette joueuse\npour le moment.
+Confirmation
 Scan de code-barres 2D en cours...
 Votre demande amicale a été envoyée.
 Demande envoyée
@@ -11542,6 +11949,7 @@ Modifier le nom
 Score de sommeil
 Dodoforce
 Type de dodo
+Type de dodo du Pokémon
 Temps de sommeil total
 Record de dodoforce
 Appareil de mesure
@@ -11632,6 +12040,7 @@ Les Bonbons [Name:PokemonName ] excédant la limite maximale n'ont pas été con
 [Digit:Digit5 separator="Default" ] Fragment[FR:Qty P="s" ] de Rêve obtenu[FR:Qty P="s" ] !\nRonflex gagne une puissance\nde [Digit:Digit4 idx="1" separator="Default" ]  !
 Ronflex gagne une puissance de [Digit:Digit5 separator="Default" ] ! De plus, Baies en folie est activé ! La puissance obtenue avec des Baies Mago augmente de [Digit:Digit3 idx="1" ] % !
 Ronflex gagne une puissance de [Digit:Digit5 separator="Default" ] ! Comme les effets de Baies en folie ont atteint leur maximum, Baies en folie ne peut pas être activé.
+La marmite peut contenir [Digit:Digit3 ] ingrédient[FR:Qty P="s" ] supplémentaire[FR:Qty P="s" ], et les chances que vos préparations culinaires obtiennent la mention « Super bon ! » ont augmenté de [Digit:Digit3 idx="1" ] % !
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~
@@ -11683,6 +12092,7 @@ Téléchargement des données
 Téléchargement ([Digit:Digit3 ] %)
 ©2023 Pokémon. ©1995-2023 Nintendo / Creatures Inc. / GAME FREAK inc.\nDéveloppé par SELECT BUTTON inc.
 ©Pokémon / Nintendo / Creatures / GAME FREAK\nDéveloppé par SELECT BUTTON inc.
+©Pokémon / Nintendo / Creatures / GAME FREAK
 Menu
 Afficher l'ID de clientèle
 Version [Digit:Digit2 ].[Digit:Digit3 idx="1" ].[Digit:Digit3 idx="2" ]
@@ -11861,8 +12271,10 @@ C'est bientôt l'heure de dormir !
 Veillez à ce que Ronflex soit endormi\navant d'aller vous coucher !
 Enregistrement/mesure des [System:Color r="29" g="162" b="255" a="255" ]bruits\ndu sommeil[System:Color a="255" ]
 [System:Color r="29" g="162" b="255" a="255" ]Mesure sans échec[System:Color a="255" ]
+[System:Color r="29" g="162" b="255" a="255" ]Mesurer le niveau des bruits\ndu sommeil[System:Color a="255" ]
 Fonctions permettant d'éviter les erreurs\npendant les mesures en arrière-plan.
 Remarque : les données audio enregistrées par\nl'application seront accessibles[System:Color r="23" g="202" b="78" a="255" ] par vous uniquement[System:Color a="255" ].\nElles ne seront pas stockées sur le serveur,\nni partagées avec nos partenaires tiers.
+Remarque : [System:Color r="23" g="202" b="78" a="255" ]le niveau des bruits du sommeil mesuré\npar l'application[System:Color a="255" ] ne seront pas stockés sur le serveur,\nni partagés avec nos partenaires tiers.
 Accès au micro pendant les mesures
 [System:Color r="255" g="107" b="55" a="255" ]La permission d'accéder au micro[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]de votre appareil[System:Color a="255" ] est nécessaire\npour pouvoir effectuer les actions\nsuivantes pendant les mesures.
 Mesurer le sommeil
@@ -11892,6 +12304,7 @@ Recherches sur [Name:PokemonName ]
 Recherches sur les Pokémon fabuleux
 Vous ne pouvez vous lier d'amitié qu'une seule\nfois avec [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ], car il s'agit\nd'un [System:Color r="255" g="107" b="55" a="255" ]Pokémon fabuleux[System:Color a="255" ]. Cependant, votre\n[Name:PokemonName ] viendra dormir et\naidera à la recherche sur le sommeil durant\n[System:Color r="255" g="107" b="55" a="255" ]les évènements « Journée de la nouvelle lune »[System:Color a="255" ].
 Vous ne pouvez vous lier d'amitié qu'avec\nun seul [System:Color r="255" g="107" b="55" a="255" ]Pokémon fabuleux[System:Color a="255" ] de chaque espèce.\nVotre Pokémon fabuleux ne pourra venir\ndormir et contribuer à vos recherches\nsur le sommeil que lors [System:Color r="255" g="107" b="55" a="255" ]des évènements\n« Journée de la nouvelle lune »[System:Color a="255" ].
+Vous ne pouvez vous lier d'amitié qu'avec\nun seul [System:Color r="255" g="107" b="55" a="255" ]Pokémon fabuleux[System:Color a="255" ] de chaque espèce.\nVotre Pokémon fabuleux ne pourra venir\ndormir et contribuer à vos recherches\nsur le sommeil que lors [System:Color r="255" g="107" b="55" a="255" ]d'occasions spéciales[System:Color a="255" ].
 Vous recevrez une [System:Color r="255" g="107" b="55" a="255" ][Name:Item type="Coin" idx="2" ][System:Color a="255" ]\nchaque fois que vous atteignez le maximum\nde points d'amitié avec [Name:PokemonName ].
 Vous recevrez la [System:Color r="255" g="107" b="55" a="255" ]Graine Eurêka\n[System:Color a="255" ]d'un [System:Color r="255" g="107" b="55" a="255" ]Pokémon fabuleux[System:Color a="255" ] chaque fois\nque vous[System:Color r="255" g="107" b="55" a="255" ] faites monter les points d'amitié\n[System:Color a="255" ]du Pokémon en question [System:Color r="255" g="107" b="55" a="255" ]au maximum[System:Color a="255" ].
 Il se peut que Mew revienne dormir \nà vos côtés à l'occasion de l'évènement\n[System:Color r="255" g="107" b="55" a="255" ]« Journée de la nouvelle lune nº 12 »[System:Color a="255" ].

@@ -27,6 +27,23 @@ PM
 ~~~~~~~~~~~~~~~
 Text File : AutoCooking_SCENE
 ~~~~~~~~~~~~~~~
+Rezept ansehen
+Kein Rezept erfüllt diese Bedingungen.
+[Name:CookingGenreName idx="1" ]\nmit [Digit:Digit3 ] [DE:Qty S="Zutat" P="Zutaten" ]
+[Name:CookingGenreName idx="1" ] mit [Digit:Digit3 ] [DE:Qty S="Zutat" P="Zutaten" ]
+Stärke
+Gesamt: [Digit:Digit3 ]
+Zutaten im Besitz
+Zurücksetzen
+Wähle, wonach du sortieren willst.
+Andere Bedingungen
+Optionen
+Zutaten
+Rezepte: [Digit:Digit3 ]/[Digit:Digit3 idx="1" ]
+Du besitzt alle\nbenötigten Zutaten.
+Du hast genügend\nPlatz im Topf.
+Rezepte, die alle Zutaten verwenden\n(Suche mit AND)
+Sortieren
 Du kannst bis zu [Digit:Digit2 ] [DE:Qty S="Zutat" P="Zutaten" ] ausschließen,\ndamit diese im „Auto-Koch“-Modus nicht\nin den Topf geworfen [DE:Qty S="wird" P="werden" ].
 Zutaten ausschließen (max. [Digit:Digit2 ])
 Zutatenoptionen
@@ -49,8 +66,11 @@ Level-Bonus +[Digit:Digit10 separator="Default" ] %
 Schlaftipp Nr. [Digit:Digit3 ]
 Wähle alle Zutaten selbst aus.
 Ohne Rezept
-Während des Events sind Gerichte auf\n[System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ] eingestellt.
-Durch Gerichte erhaltene [System:Color r="255" g="107" b="55" a="255" ]Stärke [System:Color a="255" ]wird\n[System:Color r="255" g="107" b="55" a="255" ]mit [Digit:Digit4 separator="Default" ] multipliziert[System:Color a="255" ].
+Durch Gerichte erhaltene Stärke:[System:Color r="255" g="107" b="55" a="255" ] ×[Digit:Digit3 ][System:Color a="255" ]
+Durch erforderliche Zutaten erhaltene Stärke, wenn ein Gericht zubereitet wird, dessen Rezept „[System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]“[System:Color r="255" g="107" b="55" a="255" ] [System:Color a="255" ]enthält: [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
+Durch jede zusätzliche Zugabe von „[System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]“[System:Color r="255" g="107" b="55" a="255" ] [System:Color a="255" ]neben den erforderlichen Zutaten[System:Color r="255" g="107" b="55" a="255" ] [System:Color a="255" ]erhaltene Stärke:[System:Color r="255" g="107" b="55" a="255" ] ×[Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
+Durch Gerichte erhaltene Stärke wird erhöht.
+Stärkeerhöhung des Gerichts
 Max. [Digit:Digit4 separator="Default" ]
 Zubereitung...
 Rezepte
@@ -84,6 +104,7 @@ Rezepte
 Zurücksetzen
 Zubereiten
 Zutaten auswählen
+Kochen
 [Name:RecipeSortType ]
 Auto-Kochen
 Wunsch der Woche: [Name:CookingGenreName ]
@@ -391,6 +412,8 @@ Zur Mitteilung
 Aufgrund der hohen Server-\nAuslastung ist die Nutzung der App\nvorübergehend eingeschränkt.\nBitte warte einen Moment und\nversuche es dann erneut.
 Aufgrund der hohen Server-\nAuslastung ist die Registrierung\nneuer Nutzer gerade nicht möglich.\nBitte warte einen Moment und\nversuche es dann erneut.
 Server überlastet
+Kontakt
+Prozess fehlgeschlagen.\nBitte wende dich für weitere\nInformationen an Kids Web Services.
 Die Datums- und Uhrzeiteinstellungen\ndeines Geräts sind möglicherweise\nnicht korrekt. Bitte überprüfe die\nDatums- und Uhrzeiteinstellungen\ndeines Geräts und versuche es später\nerneut.\nFehlercode: [Digit:Digit6 0fill="1" ]
 Dieser Spitzname enthält Zeichen,\ndie nicht verwendet werden können.\nBitte gib einen anderen Namen ein.
 Dieser Spitzname kann nicht\nverwendet werden. Bitte gib\neinen anderen Namen ein.
@@ -516,6 +539,10 @@ Text File : CookingGenre
 Currys/Eintöpfe
 Salate
 Desserts/Getränke
+Alles!
+Curry
+Salat
+Nachtisch
 Curry/Eintopf
 Salat
 Dessert/Getränk
@@ -701,6 +728,7 @@ Die [System:Color r="255" g="107" b="55" a="255" ]Anzahl der Items[System:Color 
 Die [System:Color r="255" g="107" b="55" a="255" ]Anzahl der Items[System:Color a="255" ], die vom Haupttalent Glückspilz (Zutaten-Tombola S) gesammelt werden, wird [System:Color r="255" g="107" b="55" a="255" ]mit [Digit:Digit3 ] multipliziert[System:Color a="255" ].
 Jedes Mal, wenn dir ein Helfer-Pokémon mit der Spezialität „Zutaten“ [System:Color r="255" g="107" b="55" a="255" ]wie gewohnt Zutaten bringt, wird es [Digit:Digit3 ] zusätzliche [DE:Qty S="Zutat" P="Zutaten" ] tragen[System:Color a="255" ].
 Jedes Mal, wenn dir ein Helfer-Pokémon mit der Spezialität „Talente“ [System:Color r="255" g="107" b="55" a="255" ]wie gewohnt Zutaten bringt, wird es [Digit:Digit3 ] zusätzliche tragen[System:Color a="255" ].
+Jedes Mal, wenn dir ein Helfer-Pokémon mit der Spezialität „Zutaten“ wie gewohnt Zutaten bringt, [System:Color r="255" g="107" b="55" a="255" ]wird es [Digit:Digit3 ] zusätzliche tragen und dir zudem auch [Name:Item type="Coin" idx="2" ] ×[Digit:Digit3 idx="3" ] mitbringen[System:Color a="255" ].
 Die [System:Color r="255" g="107" b="55" a="255" ]Anzahl der Beeren[System:Color a="255" ], die vom Haupttalent Beerenregen gesammelt werden, wird [System:Color r="255" g="107" b="55" a="255" ]mit [Digit:Digit3 ] multipliziert[System:Color a="255" ].
 Jedes Mal, wenn dir ein Helfer-Pokémon mit der Spezialität „Beeren“ [System:Color r="255" g="107" b="55" a="255" ]wie gewohnt Beeren bringt, wird es [Digit:Digit3 ] zusätzliche [DE:Qty S="Beere" P="Beeren" ] tragen[System:Color a="255" ].
 Jedes Mal, wenn dir ein Helfer-Pokémon mit der Spezialität „Beeren“ [System:Color r="255" g="107" b="55" a="255" ]wie gewohnt Beeren bringt, wird es [Digit:Digit3 ] zusätzliche tragen[System:Color a="255" ].
@@ -716,6 +744,7 @@ Die [System:Color r="255" g="107" b="55" a="255" ]Anzahl der Beeren[System:Color
 Deine Schlafkraft wird mit [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ] [System:Color a="255" ]multipliziert, wenn sich [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ] [System:Color a="255" ]oder [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] während deines Schlafs in deinem Team befindet.
 Deine Schlafkraft wird mit [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ] [System:Color a="255" ]multipliziert, wenn sich sowohl [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ] [System:Color a="255" ]als auch [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] während deines Schlafs in deinem Team befinden.
 Die [System:Color r="255" g="107" b="55" a="255" ]maximale Tragekapazität[System:Color a="255" ] von Helfer-Pokémon wird [System:Color r="255" g="107" b="55" a="255" ]um [Digit:Digit3 ] erhöht[System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Die maximale Anzahl der Beeren und Zutaten[System:Color a="255" ], die ein Helfer-Pokémon mit der Spezialität „Zutaten“ tragen kann, wird um [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] erhöht[System:Color a="255" ].
 Das [System:Color r="255" g="107" b="55" a="255" ]Haupttalent-Level[System:Color a="255" ] jedes Helfer-Pokémon vom Typ [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]wird um [Digit:Digit3 idx="1" ] erhöht, wenn es ausgelöst wird[System:Color a="255" ].
 Das [System:Color r="255" g="107" b="55" a="255" ]Haupttalent-Level[System:Color a="255" ] jedes Helfer-Pokémon vom Typ [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ] und [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]wird um [Digit:Digit3 idx="2" ] erhöht, wenn es ausgelöst wird[System:Color a="255" ].
 Das [System:Color r="255" g="107" b="55" a="255" ]Haupttalent-Level[System:Color a="255" ] jedes Helfer-Pokémon vom Typ [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ],[System:Color r="255" g="107" b="55" a="255" ] [Name:PokemonType idx="1" ][System:Color a="255" ] und [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]wird um [Digit:Digit3 idx="3" ] erhöht, wenn es ausgelöst wird[System:Color a="255" ].
@@ -725,7 +754,11 @@ Die Chance, mit der das [System:Color r="255" g="107" b="55" a="255" ]Haupttalen
 Von Helfer-Pokémon [System:Color r="255" g="107" b="55" a="255" ]erhaltene Schlaf-EP ×[Digit:Digit4 separator="Default" ][System:Color a="255" ].
 Durch Schlafforschung erhaltene [System:Color r="255" g="107" b="55" a="255" ]Forschungspunkte[System:Color a="255" ] werden [System:Color r="255" g="107" b="55" a="255" ]mit [Digit:Digit3 ] multipliziert[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Erhaltene Bonbons[System:Color a="255" ] für die erste Schlafaufzeichnung des Tages [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit4 separator="Default" ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Erhaltene Bonbons[System:Color a="255" ] für die Erforschung eines Pokémon mit der Spezialität „Zutaten“ [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit3 ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Erhaltene Bonbons[System:Color a="255" ] für die Erforschung eines Pokémon mit dem Haupttalent [System:Color r="255" g="107" b="55" a="255" ]Zutaten-Tombola S ×[Digit:Digit3 ][System:Color a="255" ].
 Durch Schlafforschung [System:Color r="255" g="107" b="55" a="255" ]erhaltene Traumsplitter ×[Digit:Digit4 separator="Default" ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Erhaltene Traumsplitter [System:Color a="255" ]für die Erforschung eines Pokémon mit der Spezialität „Zutaten“ [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit3 ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Erhaltene Traumsplitter [System:Color a="255" ]für die Erforschung eines Pokémon mit dem Haupttalent [System:Color r="255" g="107" b="55" a="255" ]Zutaten-Tombola S ×[Digit:Digit3 ][System:Color a="255" ].
 Du wirst eine größere Chance haben, [System:Color r="255" g="107" b="55" a="255" ]Schillernden Pokémon[System:Color a="255" ] zu begegnen.
 Du wirst eine größere Chance haben, [System:Color r="255" g="107" b="55" a="255" ]bestimmten Schillernden Pokémon[System:Color a="255" ] zu begegnen.
 Du wirst eine etwas größere Chance haben, [System:Color r="255" g="107" b="55" a="255" ]bestimmten Besonderen Pokémon[System:Color a="255" ] zu begegnen.
@@ -736,7 +769,8 @@ Es wird schwerer, bestimmte Pokémon in der ersten Snackzeit[System:Color r="255
 Pokémon, die in der ersten Snackzeit[System:Color r="255" g="107" b="55" a="255" ] schwerer ganz zu sättigen sind[System:Color a="255" ]:
 Während des Events sind Gerichte auf [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ] eingestellt.
 Durch Gerichte erhaltene [System:Color r="255" g="107" b="55" a="255" ]Stärke [System:Color a="255" ]wird [System:Color r="255" g="107" b="55" a="255" ]mit [Digit:Digit4 separator="Default" ] multipliziert[System:Color a="255" ].
-Die Energie deiner Pokémon wird durch Gerichte um [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] zusätzliche[System:Color a="255" ] Einheiten aufgefüllt.
+Die [System:Color r="255" g="107" b="55" a="255" ]Energie[System:Color a="255" ] deiner Pokémon wird durch Gerichte um [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] zusätzliche Einheiten aufgefüllt[System:Color a="255" ].
+Während des Events wird Relaxos Essenswunsch auf [System:Color r="255" g="107" b="55" a="255" ]„Alles!“[System:Color a="255" ] eingestellt, sodass [System:Color r="255" g="107" b="55" a="255" ]du jedes beliebige Gericht zubereiten kannst[System:Color a="255" ].
 Dein Kochtopf wird [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]-mal größer[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Du kannst Foto-Überraschungs-Schnappschüsse[System:Color a="255" ] nur während der ersten Schlafaufzeichnung des Tages [System:Color r="255" g="107" b="55" a="255" ]sammeln[System:Color a="255" ].
 Du [System:Color r="255" g="107" b="55" a="255" ]erhältst [System:Color a="255" ]für Foto-Überraschungs-Schnappschüsse[System:Color r="255" g="107" b="55" a="255" ] [Digit:Digit3 ] Mal so viele Bonbons wie üblich[System:Color a="255" ].
@@ -808,13 +842,11 @@ Gebietsliste
 Event
 Dieses Gebiet wird freigeschaltet,\nwenn du [Digit:Digit4 separator="Default" ] Schlafposen im\nSchlafdex registriert hast.
 Dieses Gebiet wird freigeschaltet,\nwenn Relaxos Rang „Meister [Digit:Digit3 idx="1" ]“ im\nfolgenden Gebiet erreicht hat:\n[Name:FieldIndirect ]
-Du musst zuerst Folgendes\nfreischalten:\n[Name:FieldIndirect ]
 Dieses Gebiet wird freigeschaltet,\nwenn Relaxos Rang „Meister [Digit:Digit3 idx="2" ]“ in\nden folgenden Gebieten erreicht hat:\n[Name:FieldIndirect ] und [Name:FieldIndirect idx="1" ].
 Nicht freigeschaltete Gebiete
 Details
 Experteneffekte
 Expertenbonus
-Dein derzeitiges Limit für den\nExpertenbonus ist [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ] %[System:Color a="255" ].
 Dein derzeitiges Limit für den\nExpertenbonus ist [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ] %[System:Color a="255" ].\n(Wenn du den maximalen Gebietsbonus\nerreicht hast, wird die Erhöhung auf\nandere Expertengebiete verteilt.)
 Wenn ein Expertenbonus sein Limit\nüberschreitet, wird der überschüssige\nBonus [System:Color r="255" g="107" b="55" a="255" ]nicht auf den regulären\nGebietsbonus übertragen [System:Color a="255" ](und\numgekehrt).
 Zu Beginn einer neuen Woche wird der\nExpertenbonus für das von dir erforschte\nGebiet [System:Color r="255" g="107" b="55" a="255" ]um[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ] % erhöht[System:Color a="255" ]. Zudem erhöht\nsich das Limit deiner Boni, wenn du mit\ndeinen Schlafdex-Zielen weiterkommst.
@@ -1527,6 +1559,18 @@ Text File : HomeMenu_SCENE
 Du erhältst eine Mitteilung, wenn\neinige Zeit vergangen ist, seit das\nPokémon einen siebentägigen\nAufenthalt auf der Nickerchen-Insel\nbeendet hat.
 7 Tage auf der Nickerchen-Insel
 7 Tage auf der Nickerchen-Insel
+E-Mail erneut senden
+Abbrechen
+Weiter
+Du benötigst die Zustimmung eines\nErziehungsberechtigten, um die\nForschungskreis-Funktion zu nutzen.
+Sobald du die Zustimmung erhalten\nhast, tippe unten bitte auf „Weiter“.
+Zustimmung eines Erziehungsberechtigten
+Schließen
+E-Mail erneut gesendet.
+Der Zustimmungsprozess des\nErziehungsberechtigten wurde nicht\nabgeschlossen.
+Du kannst die Forschungskreis-\nFunktion jetzt nutzen.
+Deine Verbindung wurde unterbrochen.
+Bestätigung
 [Digit:Digit3 ]
 Schlafdaten nachtragen
 Durchschnitt\ndieser Woche
@@ -1912,7 +1956,7 @@ Relaxos Rang ist gestiegen!
 Neuer Rang: [Name:SnorlaxRank sub="1" ]
 Relaxos Schlafkraft ist gestiegen.\nDadurch kannst du nun wohl in diesem\nGebiet mehr Schlafposen entdecken.
 [Name:SnorlaxRank sub="1" ]
-Rang-Nachricht wird nicht angezeigt.
+Für bereits erreichte Ränge nicht mehr\nanzeigen.
 (Kann in Allg. Einstellungen geändert werden)
 Relaxo-Rang: [Name:SnorlaxRank sub="1" ]
 [Digit:Digit4 separator="Default" ]
@@ -2074,6 +2118,7 @@ Nebentalent
  ×[Digit:Digit4 separator="Default" ]
 +[Digit:Digit4 separator="Default" ]
 Der Foto-Überraschungs-Bonus wird\nnur auf Schnappschüsse angewendet,\nauf denen [Name:PokemonName ] abgebildet ist.
+Dieser Bonus wird nur auf Pokémon\nmit der Spezialität „Zutaten“ sowie\nPokémon mit dem Haupttalent\n„Zutaten-Tombola S“ angewendet.
 Bestätigung
 Alle Pokémon in deiner Pokémon-Box\nregenerieren Energie in Höhe von 5 %\ndeines Schlafresultats.
 Dies gilt nicht für Pokémon, die sich gerade\nin deinem Team befinden.
@@ -2256,7 +2301,6 @@ Die [System:Color r="255" g="107" b="55" a="255" ]Anzahl[System:Color a="255" ] 
 Du kannst die Funktion „[System:Color r="255" g="107" b="55" a="255" ]Bonbon-Boost[System:Color a="255" ]“\nnutzen, um deine Helfer-Pokémon im Level\naufsteigen zu lassen.
 Du kannst ein Mal täglich Items aus dem [System:Color r="255" g="107" b="55" a="255" ]Traumgeschenk[System:Color a="255" ] neben Relaxo erhalten.
 Der [System:Color r="255" g="107" b="55" a="255" ]Event-Tausch[System:Color a="255" ] ist verfügbar.
-Der [System:Color r="255" g="107" b="55" a="255" ]Bonbon-Urglmator [System:Color a="255" ]ist verfügbar.
 Der [System:Color r="255" g="107" b="55" a="255" ]Haupttalent-Level [System:Color a="255" ]jedes Helfer-Pokémon\n[System:Color r="255" g="107" b="55" a="255" ]wird um[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit1 ] erhöht, wenn es ausgelöst\nwird[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Haupttalent-Level[System:Color a="255" ] von Helfer-Pokémon\nmit der Spezialität „Talente“ werden\n[System:Color r="255" g="107" b="55" a="255" ]um [Digit:Digit1 ] erhöht, wenn sie ausgelöst werden[System:Color a="255" ].
 Die [System:Color r="255" g="107" b="55" a="255" ]Haupttalent-Chance[System:Color a="255" ] von Helfer-\nPokémon mit der Spezialität „Talente“\nwird [System:Color r="255" g="107" b="55" a="255" ]mit [Digit:Digit3 ] multipliziert[System:Color a="255" ].
@@ -2666,12 +2710,15 @@ Lass die App offen, um deinen Schlaf\nkorrekt aufzuzeichnen!
 Schlafaufzeichnung läuft...
 Leg dich vor [Digit:Digit2 idx="1" 0fill="1" ]:[Digit:Digit2 idx="2" 0fill="1" ] Uhr schlafen.\n[Name:PokemonNickname ] sieht müde aus!
 Leg dich vor [Date:Date label="hhhmmm" idx="1" ] schlafen.\n[Name:PokemonNickname ] sieht müde aus!
+Leg dich vor [Date:Date label="hhhmmm" idx="1" ] schlafen.\n[Name:PokemonNickname ] sieht müde aus! 💤
 [Name:PokemonNickname ] ist bettfertig!\nWie sieht’s mit dir aus?
+[Name:PokemonNickname ] ist bettfertig! ✨ \nWas ist mit dir? 🛏
 [Name:PokemonNickname ] sieht aus, als würde es sich gerne mit dir zusammen schlafen legen, [Name:TrainerName 0x]. 💤 Versuche, spätestens um [Date:Date label="hhhmmm" idx="1" ] Uhr zu Bett zu gehen!
 Es ist Schlafenszeit! 🌙 Wenn du dich jetzt mit [Name:PokemonNickname ] zusammen schlafen legst, kannst du beim Aufwachen ein paar Pokémon-Schlafposen entdecken. 👀
 Es ist Schlafenszeit!
 Es ist bald Zeit fürs Bett! ✨
 Lege dich zusammen mit [Name:PokemonNickname ] schlafen 💤
+Es ist Schlafenszeit! 🛏
 Die Daten vom [Digit:Digit2 idx="1" ]. [Date:Month type="1" ] sind noch nicht\nausgewertet! Verlier sie nicht!
 Überprüfe deine Berichte!
 ~~~~~~~~~~~~~~~
@@ -2829,6 +2876,7 @@ Verteile [Digit:Digit2 ] [DE:Qty S="Pokékeks" P="Pokékekse" ].
 Setze [Digit:Digit2 ] [DE:Qty S="Bonbon" P="Bonbons" ] ein.
 Setze [Digit:Digit2 ] Mal Rauch ein
 Sammle [Digit:Digit2 ] Foto-Überraschungs-[DE:Qty S="Schnappschuss" P="Schnappschüsse" ].
+Nutze [Digit:Digit2 idx="2" ] Mal „[Name:Item idx="1" ]“ beim Kochen von Gerichten.
 Füge ein Pokémon vom Typ [Name:PokemonType ] zu hinzu und schlafe für [Digit:Digit2 idx="1" ] [DE:Qty S="Stunde" P="Stunden" idx="1" ].
 ~~~~~~~~~~~~~~~
 Text File : MD_achievements
@@ -3583,6 +3631,27 @@ Hinweis: Dies wurde seit dem letzten Event angepasst.
 • Bei der Schlafforschung werden <strong>einige Pokémon verschiedener Schlaftypen auftauchen</strong>, unabhängig vom Schlaftyp des Forschers an diesem Tag.
 • Die durch Gerichte erhaltene Stärke wird <strong>mit [News:Num_Count idx="1" ] multipliziert</strong> (<b>oder mit [News:Num_Count idx="2" ] bei köstlichen Gerichten bzw. mit [News:Num_Count idx="3" ] bei köstlichen Gerichten an Sonntagen</b>).
 Hinweis: Dies wurde seit dem letzten Event angepasst.
+Hier werden alle satt! Die große Kochwoche ist da!
+Während dieses einwöchigen Events <strong>stehen Helfer-Pokémon mit der Spezialität „Zutaten“ im Vordergrund</strong>.
+Während des Events erscheinen <strong>einige Pokémon mit der Spezialität „Zutaten“</strong> häufiger und dein Kochtopf wird um <strong>100 % größer</strong> (bzw. <b>300 %</b> an Sonntagen), also passen mehr Zutaten hinein!
+Wir hoffen, dass du dich darauf freust!
+Eventzeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Event-Gebiete:
+- Alle Gebiete
+Missionszeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Die folgenden Effekte werden in den relevanten Gebieten während des Events aktiviert.
+- Alle Tage
+• <strong>Bestimmte Pokémon werden</strong> bei der Schlafforschung <strong>häufiger erscheinen</strong>.
+• Dein Kochtopf wird <strong>[News:Num_Count ] Mal größer</strong> (bzw. <b>[News:Num_Count idx="1" ] Mal</b> an Sonntagen), also passen mehr Zutaten hinein!
+• Die <strong>Energie</strong> deiner Pokémon wird durch Gerichte um <strong>[News:Num_Count ] zusätzliche Einheiten</strong> aufgefüllt.
+• Jedes Mal, wenn dir ein Helfer-Pokémon mit der Spezialität „Zutaten“ wie gewohnt Zutaten bringt, wird es <strong>[News:Num_Count ] zusätzliche</strong> tragen.
+• Die zeitlich begrenzte Funktion <strong>Mini-Bonbon-Boost</strong> wird verfügbar sein.
+• Bei der Schlafforschung werden <strong>einige Pokémon verschiedener Schlaftypen auftauchen</strong>, unabhängig vom Schlaftyp des Forschers an diesem Tag.
+• Die durch Gerichte erhaltene Stärke wird <strong>mit [News:Num_Count ] multipliziert</strong> (<b>oder mit [News:Num_Count idx="1" ] bei köstlichen Gerichten bzw. mit [News:Num_Count idx="2" ] bei köstlichen Gerichten an Sonntagen</b>).
+• Die Anzahl der Zutaten, die durch Haupttalente gesammelt werden, wird <strong>mit [News:Num_Count ] multipliziert</strong>.
+Hinweis: Wenn ein Haupttalent mehrere Effekte hat, wird lediglich die Anzahl der Zutaten erhöht.
 Eine Unmenge an Traumsplittern erwartet dich in der Traumsplitter-Woche!
 Dieses einwöchige Event ist eine gute Gelegenheit, <strong>viele Traumsplitter</strong> zu erhalten.
 Während des Events wird <strong>die Menge an Traumsplittern, die du bei der Schlafforschung erhalten kannst, mit 1,5 multipliziert</strong>. 
@@ -3601,6 +3670,48 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • Die Anzahl der Traumsplitter, die durch Haupttalente gesammelt werden, wird <strong>mit [News:Num_Count ] multipliziert</strong>.
 • Die zeitlich begrenzte Funktion <strong>Mini-Bonbon-Boost</strong> wird verfügbar sein.
 Hinweis: Wenn ein Haupttalent mehrere Effekte hat, wird nur die Anzahl der erhaltenen Traumsplitter erhöht.
+Eine Unmenge an Traumsplittern erwartet dich in der Traumsplitter-Woche!
+Dieses einwöchige Event ist eine gute Gelegenheit, <strong>viele Traumsplitter</strong> zu erhalten.
+Während des Events wird <strong>die Menge an Traumsplittern, die du bei der Schlafforschung erhalten kannst, mit 1,5 multipliziert</strong>. 
+Außerdem wird auch die zeitlich begrenzte Funktion <strong>Mini-Bonbon-Boost</strong> während des Events verfügbar sein.
+Wir hoffen, dass du dich darauf freust!
+Eventzeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Event-Gebiete:
+- Alle Gebiete
+Missionszeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Die folgenden Effekte werden in den relevanten Gebieten während des Events aktiviert.
+- Alle Tage
+• <strong>Traumsplitter</strong> durch Schlafforschung ×[News:Num_Count ]
+• Die Anzahl der Traumsplitter, die durch Haupttalente gesammelt werden, wird <strong>mit [News:Num_Count ] multipliziert</strong>.
+• Die Wahrscheinlichkeit, mit der das <strong>Haupttalent</strong> eines Helfer-Pokémon <strong>ausgelöst</strong> wird, wird <strong>mit [News:Num_Count ] multipliziert</strong>.
+• Die zeitlich begrenzte Funktion <strong>Mini-Bonbon-Boost</strong> wird verfügbar sein.
+Hinweis: Wenn ein Haupttalent mehrere Effekte hat, wird nur die Anzahl der erhaltenen Traumsplitter erhöht.
+In der üppigen Festmahlwoche gibt es neue Gerichte zum Probieren!
+Dieses einwöchige Event bietet eine besondere Gelegenheit, ganz einfach <strong>neue Zutaten und Rezepte auszuprobieren</strong>!
+Sobald das Event am <b>[News:Date_mdahm ]</b> beginnt, werden die neue Zutat „Nussmischung“ sowie <strong>ein neues Curry/Eintopf-Rezept, ein neues Rezept für Salate und ein neues Rezept für ein Dessert/Getränk hinzugefügt</strong>.
+Während des Events werden die von Relaxo gewünschten Gerichte auf <strong>„Alles!“</strong> eingestellt, welches dir erlaubt, <b>ein beliebiges Gericht zuzubereiten</b>.
+Darunter werden allerdings Gerichte, welche die neue Zutat „Nussmischung“ enthalten, anscheinend bevorzugt.
+Während des Events werden dir Helfer-Pokémon mit der Spezialität „Zutaten“ auch zusätzliche Nussmischungen bringen. Versuch also, für Relaxo verschiedene Gerichte mit Nussmischungen zuzubereiten!
+Zudem werden Pokémon, welche Nussmischungen für neue Rezepte sammeln (<strong>[News:PokemonNamesList Type="And" ]</strong>), häufiger erscheinen.
+Wir hoffen, dass du dich darauf freust!
+Eventzeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Event-Gebiete:
+- Alle Gebiete
+Missionszeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Die folgenden Effekte werden in den relevanten Gebieten während des Events aktiviert.
+- Alle Tage
+• Während des Events werden die von Relaxo gewünschten Gerichte auf <strong>„Alles!“</strong> eingestellt, <strong>welches dir erlaubt, ein beliebiges Gericht zuzubereiten</strong>.
+• Jedes Mal, wenn dir ein Helfer-Pokémon mit der Spezialität „Zutaten“ wie gewohnt Zutaten bringt, <strong>wird es [News:Num_Count ] zusätzliche tragen und dir zudem auch [News:ItemName idx="1" ] ×[News:Num_Count idx="2" ] mitbringen</strong>.
+• <strong>Die maximale Anzahl der Beeren und Zutaten</strong>, die ein Helfer-Pokémon mit der <b>Spezialität „Zutaten“</b> tragen kann, wird <strong>um [News:Num_Count ] erhöht</strong>.
+• Durch erforderliche Zutaten erhaltene Stärke wird <strong>mit [News:Num_Count idx="1" ] multipliziert</strong>, wenn ein Gericht zubereitet wird, dessen Rezept „<strong>[News:ItemName ]</strong>“ enthält.
+• <strong>Jedes Mal, wenn „[News:ItemName ]“</strong> zusätzlich zu den erforderlichen Zutaten eines Gerichtes verwendet wird, <strong>wird die Menge der erhaltenen Stärke mit [News:Num_Count idx="1" ] multipliziert</strong>.
+• Es werden <strong>[News:Num_Count ] zusätzliche Zutaten</strong> in deinen Kochtopf passen.
+• <strong>Bestimmte Pokémon werden</strong> bei der Schlafforschung <strong>häufiger erscheinen</strong>.
+• Bei der Schlafforschung werden <strong>einige Pokémon verschiedener Schlaftypen auftauchen</strong>, unabhängig vom Schlaftyp des Forschers an diesem Tag.
 Ruh dich zur Vollmondnacht aus wie die Allerbesten!
 Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Vollmond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums kannst du außerdem mehr Schlafkraft erhalten als sonst!
 Versuche also, dich während des Events ausgiebig auszuruhen und viele Schlafposen zu entdecken!
@@ -3919,6 +4030,56 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • Schlafkraft <strong>×[News:Num_Count ]</strong>
 • Schlaf-EP für Helfer-Pokémon <strong>×[News:Num_Count ]</strong>
 • Bonus-Schlafpunkte <strong>+[News:Num_Count ]</strong>
+Ruh dich zur Vollmondnacht aus wie die Allerbesten!
+Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Vollmond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums kannst du außerdem mehr Schlafkraft erhalten als sonst!
+Versuche also, dich während des Events ausgiebig auszuruhen und viele Schlafposen zu entdecken!
+Im Rahmen des Events können zudem Bonus-Schlafpunkte und andere Boni für die Schlaf-EP deiner Pokémon erhalten werden.
+Außerdem wirst du ab diesem Schlummertag <strong>[News:PokemonName ]</strong> mit besonderer Erscheinungsrate begegnen können!
+Wir hoffen, dass du dich darauf freust!
+Eventzeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Hinweis: Vollmondnacht ist am <strong>[News:Date_mda ]</strong>.
+Event-Gebiete:
+- Alle Gebiete
+Die folgenden Effekte werden in den relevanten Gebieten während des Events aktiviert.
+- Alle Tage
+• <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
+• Bei der Schlafforschung <strong>sind Pokémon mit höherer Wahrscheinlichkeit in Schlafposen anzutreffen, die du bisher noch nicht entdeckt hast</strong>.
+• Es wird schwieriger sein, Pokémon mit einer besonderen Erscheinungsrate in der ersten Snackzeit des Tages <strong>vollständig zu sättigen</strong>.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+- Tag 2 (Vollmondnacht)
+• Schlafkraft <strong>×[News:Num_Count ]</strong>
+• Schlaf-EP für Helfer-Pokémon <strong>×[News:Num_Count ]</strong>
+• Bonus-Schlafpunkte <strong>+[News:Num_Count ]</strong>
+- Tag 1 und Tag 3
+• Schlafkraft <strong>×[News:Num_Count ]</strong>
+• Schlaf-EP für Helfer-Pokémon <strong>×[News:Num_Count ]</strong>
+• Bonus-Schlafpunkte <strong>+[News:Num_Count ]</strong>
+Ruh dich zur Vollmondnacht aus wie die Allerbesten!
+Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Vollmond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums kannst du außerdem mehr Schlafkraft erhalten als sonst!
+Versuche also, dich während des Events ausgiebig auszuruhen und viele Schlafposen zu entdecken!
+Im Rahmen des Events können zudem Bonus-Schlafpunkte und andere Boni für die Schlaf-EP deiner Pokémon erhalten werden.
+Zudem kann es sein, dass du eine besondere Begegnung mit <strong>[News:PokemonName ]</strong> hast!
+Wir hoffen, dass du dich darauf freust!
+Eventzeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Hinweis: Vollmondnacht ist am <strong>[News:Date_mda ]</strong>.
+Event-Gebiete:
+- Alle Gebiete
+Die folgenden Effekte werden in den relevanten Gebieten während des Events aktiviert.
+- Alle Tage
+• <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
+• Bei der Schlafforschung <strong>sind Pokémon mit höherer Wahrscheinlichkeit in Schlafposen anzutreffen, die du bisher noch nicht entdeckt hast</strong>.
+• Es wird schwieriger sein, Pokémon mit einer besonderen Erscheinungsrate in der ersten Snackzeit des Tages <strong>vollständig zu sättigen</strong>.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+- Tag 2 (Vollmondnacht)
+• Schlafkraft <strong>×[News:Num_Count ]</strong>
+• Schlaf-EP für Helfer-Pokémon <strong>×[News:Num_Count ]</strong>
+• Bonus-Schlafpunkte <strong>+[News:Num_Count ]</strong>
+- Tag 1 und Tag 3
+• Schlafkraft <strong>×[News:Num_Count ]</strong>
+• Schlaf-EP für Helfer-Pokémon <strong>×[News:Num_Count ]</strong>
+• Bonus-Schlafpunkte <strong>+[News:Num_Count ]</strong>
 Süßes oder Saures!
 Dieses einwöchige Event bietet eine besondere Gelegenheit, bei der <strong>Geister-Pokémon</strong> häufiger erscheinen.
 Vielleicht begegnest du während des Events sogar den neuen Pokémon <strong>[News:PokemonName idx="1" ], [News:PokemonName idx="2" ] und einem [News:PokemonName idx="3" ] mit Halloween-Hut.</strong>
@@ -3947,6 +4108,32 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • Für die erste Schlafaufzeichnung des Tages <strong>erhaltene Bonbons</strong> werden <strong>mit [News:Num_Count ] multipliziert</strong>.
 - Andere Tage ([News:Date_md idx="1" ] bis [News:Date_md idx="2" ] und [News:Date_md idx="3" ])
 • Für die erste Schlafaufzeichnung des Tages <strong>erhaltene Bonbons</strong> werden <strong>mit [News:Num_Count ] multipliziert</strong>.
+Süßes oder Saures!
+Dieses einwöchige Event bietet eine besondere Gelegenheit, mehr <strong>Pokémon vom Typ Geist</strong> zu begegnen!
+Vielleicht begegnest du während des Events sogar den neuen Pokémon <strong>[News:PokemonNamesList Type="And" ] und einem [News:PokemonName idx="1" ] mit Halloween-Hut</strong>.
+Du kannst auch mindestens <strong>zweimal so viele Pokémon-Bonbons wie üblich</strong> bei der Schlafforschung erhalten!
+Sammle also viele Bonbons bei diesem Event!
+Und während des Events können Geister-Pokémon wie <strong>[News:PokemonName ]</strong> auf der Grasgrün-Insel und Grasgrün-Insel (Experte) erscheinen!
+Es wird auch noch verschiedene weitere Boni geben.
+Wir hoffen, dass du dich darauf freust!
+Eventzeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Event-Gebiete:
+- [News:FieldNamesList ]
+Missionszeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Die folgenden Effekte werden in den relevanten Gebieten während des Events aktiviert.
+- Alle Tage
+• <strong>Bestimmte Pokémon werden</strong> bei der Schlafforschung <strong>häufiger erscheinen</strong>.
+• Jedes Mal, wenn dir ein Helfer-Pokémon vom Typ Geist wie gewohnt Zutaten bringt, wird es <strong>[News:Num_Count ] zusätzliche</strong> tragen.
+• Die Wahrscheinlichkeit, mit der das <strong>Haupttalent</strong> eines Helfer-Pokémon vom Typ Geist <strong>ausgelöst wird, wird mit [News:Num_Count ] multipliziert</strong>.
+• Die <strong>Haupttalent-Level</strong> von Helfer-Pokémon vom Typ Geist werden <strong>um [News:Num_Count ] erhöht</strong>, wenn sie ausgelöst werden.
+• Das Relaxo in Event-Gebieten wird <strong>Morbbeeren</strong> (Typ Geist) zu seinen Lieblingsbeeren zählen. Die anderen beiden Beerenarten werden zufällig ausgewählt.
+• Bei der Schlafforschung werden <strong>einige Pokémon verschiedener Schlaftypen auftauchen</strong>, unabhängig vom Schlaftyp des Forschers an diesem Tag.
+- Halloween ([News:Date_md ]) und letzter Tag des Events ([News:Date_md idx="1" ])
+- Erhaltene Bonbons für die erste Schlafaufzeichnung des Tages <strong>×[News:Num_Count ]</strong>
+- Andere Tage ([News:Date_md ] bis [News:Date_md idx="1" ])
+- Erhaltene Bonbons für die erste Schlafaufzeichnung des Tages <strong>×[News:Num_Count ]</strong>
 Frohe Festtage!
 Dieses einwöchige Event bietet eine besondere Gelegenheit, bei der <strong>Eis-Pokémon</strong> häufiger erscheinen.
 Um die Ankunft von <strong>[News:PokemonName ]</strong> zu feiern, wird es außerdem einen Bonus für <strong>Pokémon vom Typ Stahl</strong> geben, wodurch diese besonders aktiv sind!
@@ -4280,7 +4467,7 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
 • Es wird schwieriger sein, Pokémon in der <strong>ersten Snackzeit des Tages vollständig zu sättigen</strong>.
 • Vielleicht begegnest du sogar Schillernden Pokémon!
-• Jedes Mal, wenn du bei der Schlafforschung während des Neumondtag-Events Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
 Glanzvolle Möglichkeiten in der Nacht des Neumondtags!
 Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Neumond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums gelten besondere Erscheinungsraten für Pokémon und <strong>es wird schwieriger sein, sie vollständig zu sättigen</strong>.
 Vielleicht begegnest du sogar <strong>Schillernden Pokémon</strong>!
@@ -4295,7 +4482,7 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
 • Es wird schwieriger sein, Pokémon in der <strong>ersten Snackzeit des Tages vollständig zu sättigen</strong>.
 • Vielleicht begegnest du sogar Schillernden Pokémon!
-• Jedes Mal, wenn du bei der Schlafforschung während des Neumondtag-Events Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
 Glanzvolle Möglichkeiten in der Nacht des Neumondtags!
 Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Neumond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums gelten besondere Erscheinungsraten für Pokémon und <strong>es wird schwieriger sein, sie vollständig zu sättigen</strong>.
 Vielleicht begegnest du sogar <strong>Schillernden Pokémon</strong>!
@@ -4311,7 +4498,7 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
 • Es wird schwieriger sein, Pokémon in der <strong>ersten Snackzeit des Tages vollständig zu sättigen</strong>.
 • Vielleicht begegnest du sogar Schillernden Pokémon!
-• Jedes Mal, wenn du bei der Schlafforschung während des Neumondtag-Events Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
 Glanzvolle Möglichkeiten in der Nacht des Neumondtags!
 Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Neumond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums gelten besondere Erscheinungsraten für Pokémon und <strong>es wird schwieriger sein, sie vollständig zu sättigen</strong>.
 Vielleicht begegnest du sogar <strong>Schillernden Pokémon</strong>!
@@ -4326,7 +4513,7 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
 • Es wird schwieriger sein, Pokémon in der <strong>ersten Snackzeit des Tages vollständig zu sättigen</strong>.
 • Vielleicht begegnest du sogar Schillernden Pokémon!
-• Jedes Mal, wenn du bei der Schlafforschung während des Neumondtag-Events Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
 Glanzvolle Möglichkeiten in der Nacht des Neumondtags!
 Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Neumond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums gelten besondere Erscheinungsraten für Pokémon und <strong>es wird schwieriger sein, sie vollständig zu sättigen</strong>.
 Vielleicht begegnest du sogar <strong>Schillernden Pokémon</strong>!
@@ -4341,7 +4528,7 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
 • Es wird schwieriger sein, Pokémon in der <strong>ersten Snackzeit des Tages vollständig zu sättigen</strong>.
 • Vielleicht begegnest du sogar Schillernden Pokémon!
-• Jedes Mal, wenn du bei der Schlafforschung während des Neumondtag-Events Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
 Glanzvolle Möglichkeiten in der Nacht des Neumondtags!
 Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Neumond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums gelten besondere Erscheinungsraten für Pokémon und <strong>es wird schwieriger sein, sie vollständig zu sättigen</strong>.
 Vielleicht begegnest du sogar <strong>Schillernden Pokémon</strong>!
@@ -4356,7 +4543,7 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
 • Es wird schwieriger sein, Pokémon in der <strong>ersten Snackzeit des Tages vollständig zu sättigen</strong>.
 • Vielleicht begegnest du sogar Schillernden Pokémon!
-• Jedes Mal, wenn du bei der Schlafforschung während des Neumondtag-Events Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
 Glanzvolle Möglichkeiten in der Nacht des Neumondtags!
 Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Neumond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums gelten besondere Erscheinungsraten für Pokémon und <strong>es wird schwieriger sein, sie vollständig zu sättigen</strong>.
 Vielleicht begegnest du sogar <strong>Schillernden Pokémon</strong>!
@@ -4371,7 +4558,23 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
 • Es wird schwieriger sein, Pokémon in der <strong>ersten Snackzeit des Tages vollständig zu sättigen</strong>.
 • Vielleicht begegnest du sogar Schillernden Pokémon!
-• Jedes Mal, wenn du bei der Schlafforschung während des Neumondtag-Events Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
+In der Nacht des Neumondtags finden wundersame Treffen statt!
+Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Neumond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums <strong>wird es schwieriger sein, Pokémon vollständig zu sättigen</strong>.
+Vielleicht begegnest du sogar <strong>Schillernden Pokémon</strong>!
+Zudem kann es sein, dass du eine besondere Begegnung mit <strong>[News:PokemonName ]</strong> hast!
+Wir hoffen, dass du dich darauf freust!
+Eventzeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Hinweis: Neumondtag ist am [News:Date_mda ].
+Event-Gebiete:
+- Alle Gebiete
+Die folgenden Effekte werden in den relevanten Gebieten während des Events aktiviert.
+- Alle Tage
+• Es wird schwieriger sein, Pokémon in der <strong>ersten Snackzeit des Tages vollständig zu sättigen</strong>.
+• Vielleicht begegnest du sogar Schillernden Pokémon!
+• <strong>Besondere Erscheinungsrate</strong> für Mysteriöse Pokémon.
+• Jedes Mal, wenn du bei der Schlafforschung Pokémon mit besonderen Erscheinungsraten begegnest, werden deren Freundespunkte um <strong>[News:Num_Count ]</strong> erhöht.
 Glanzvolle Möglichkeiten in der Nacht des Neumondtags!
 Dieses Event findet ein Mal monatlich für insgesamt drei Tage statt: bei Neumond und an den jeweiligen Tagen davor und danach. Während dieses Zeitraums gelten besondere Erscheinungsraten für Pokémon und <strong>es wird schwieriger sein, sie vollständig zu sättigen</strong>.
 Vielleicht begegnest du sogar <strong>Schillernden Pokémon</strong>!
@@ -4516,6 +4719,29 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • Die durch Gerichte erhaltene Stärke wird <strong>mit [News:Num_Count idx="1" ] multipliziert</strong> (<b>oder mit [News:Num_Count idx="2" ] bei köstlichen Gerichten bzw. mit [News:Num_Count idx="3" ] bei köstlichen Gerichten an Sonntagen</b>).
 • Die <strong>Haupttalent-Level</strong> aller Helfer-Pokémon werden <strong>um [News:Num_Count ] erhöht</strong>.
 • Bei der Schlafforschung werden <strong>einige Pokémon verschiedener Schlaftypen auftauchen</strong>, unabhängig vom Schlaftyp des Forschers an diesem Tag.
+Bereite dich in der Portionswoche auf das Festmahl vor!
+Während dieses einwöchigen Events werden <strong>Helfer-Pokémon häufiger erscheinen, die ganz viele erforderliche Zutaten für die neuen Gerichte sammeln können, die bald hinzugefügt werden</strong>. <b>Dies gilt auch für ihre Entwicklungen</b>!
+Während des Events werden auch [News:PokemonName ] und [News:PokemonName idx="1" ] zusammen mit gewissen anderen Pokémon auf der Grasgrün-Insel und Grasgrün-Insel (Experte) erscheinen!
+Zusätzlich werden zu Beginn des Events <b>[News:Num_Count ] Posen</b> als neues Schlafdex-Ziel hinzugefügt.
+Wenn du dieses Ziel erreichst, kannst du <strong>die Kapazität deines Kochtopfs erweitern</strong>!
+Du kannst dich auf <strong>3 neue Rezepte</strong> gefasst machen! Diese werden während der üppigen Festmahlwoche, die am <b>[News:Date_mda ]</b> beginnt, hinzugefügt!
+Wir hoffen, dass du dich darauf freust!
+Eventzeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Event-Gebiete:
+- Alle Gebiete
+Die folgenden Effekte werden in den relevanten Gebieten während des Events aktiviert.
+- Alle Tage
+• <strong>Bestimmte Pokémon werden</strong> bei der Schlafforschung <strong>häufiger erscheinen</strong>.
+• Bei der Schlafforschung werden <strong>einige Pokémon verschiedener Schlaftypen auftauchen</strong>, unabhängig vom Schlaftyp des Forschers an diesem Tag.
+• Die zeitlich begrenzte Funktion <strong>Mini-Bonbon-Boost</strong> wird verfügbar sein.
+• Durch Gerichte erhaltene <strong>Stärke</strong> wird <strong>mit [News:Num_Count ] multipliziert</strong>.
+• Erhaltene Bonbons für die Erforschung von Pokémon mit der Spezialität „Zutaten“ werden <strong>mit [News:Num_Count ] multipliziert</strong>.
+• Erhaltene Traumsplitter für die Erforschung von Pokémon mit der Spezialität „Zutaten“ werden <strong>mit [News:Num_Count ] multipliziert</strong>.
+Hinweis: Wenn die Anzahl der erhaltenen Bonbons oder Traumsplitter durch mehr als einen Bonus beeinflusst wird, wird der Bonus mit dem größten Effekt angewendet.
+• Erhaltene Bonbons für die Erforschung von Pokémon mit dem Haupttalent „Zutaten-Tombola S“ werden <strong>mit [News:Num_Count ] multipliziert</strong>.
+• Erhaltene Traumsplitter für die Erforschung von Pokémon mit dem Haupttalent „Zutaten-Tombola S“ werden <strong>mit [News:Num_Count ] multipliziert</strong>.
+Hinweis: Dies gilt auch für Haupttalente, die „Zutaten-Tombola S“ im Namen enthalten, wie z. B. „Scherenmacht (Zutaten-Tombola S)“.
 Das 2. Jubiläum steht kurz bevor! Zeit, zu feiern!
 Am [News:Date_mda ] feiert Pokémon Sleep das 2. Jubiläum seiner weltweiten Veröffentlichung!
 Dieses Event bietet eine besondere Gelegenheit, um diesen Meilenstein zu feiern.
@@ -4585,6 +4811,17 @@ Die folgenden Effekte werden in den relevanten Gebieten während des Events akti
 • Gerichte werden auf <strong>„Salate“</strong> eingestellt.
 • Ein Mal pro Tag wird während der Schlafforschung <strong>ein Pokémon garantiert hungrig sein</strong>.
 • Bei der Schlafforschung werden <strong>einige Pokémon verschiedener Schlaftypen auftauchen</strong>, unabhängig vom Schlaftyp des Forschers an diesem Tag.
+Schlafe zur Wachstumswoche besonders gut!
+Dieses einwöchige Event ist eine gute Gelegenheit, mehr <strong>Schlaf-EP</strong> und <strong>Bonbons</strong> als üblich zu erhalten.
+Versuche, diese Zeit zu nutzen, um dich ausgiebig auszuruhen und so deine Lieblings-Helfer-Pokémon zu stärken!
+Eventzeitraum:
+- [News:Date_mdahm ] bis [News:Date_mdahm idx="1" ]
+Event-Gebiete:
+- Alle Gebiete
+Die folgenden Effekte werden in den relevanten Gebieten während des Events aktiviert.
+- Alle Tage
+• Schlaf-EP für Helfer-Pokémon <strong>×[News:Num_Count ]</strong>
+• Erhaltene Bonbons für die erste Schlafaufzeichnung des Tages <strong>×[News:Num_Count ]</strong>
 Es ist Hochsommer! Zeit, mit reichlich Essen neue Energie zu tanken! Das Sommerfestival ist da!
 Während des einwöchigen Events <strong>werden die von Relaxo gewünschten Gerichte auf „Currys/Eintöpfe“ eingestellt und die durch Gerichte erhaltene Stärke wird mit 1,5 multipliziert</strong>.
 Zur Feier dieses Events werden voraussichtlich ab dem <b>[News:Date_mdahm ]</b> <strong>zwei neue Rezepte für Currys/Eintöpfe</strong> hinzugefügt!
@@ -4704,6 +4941,7 @@ Diese erstaunlich süße Spezialität\nder Grasgrün-Insel kann roh gegessen\nwe
 Gönnst du dir zu viel davon, ist an\nSchlaf nicht mehr zu denken.\nDieses Getränk hilft dir, dich wach\nzu fühlen.
 Ein großer Kürbis mit jeder Menge\nFruchtfleisch.
 Anhand des frischen, grünen Glanzes\nerkennt man, dass sie gerade erst\ngepflückt wurde.
+Der Geschmack und die knackige\nTextur sind sehr angenehm. Du kannst\nsie so essen, wie sie sind, oder sie als\nGarnierung zu einem Gericht\nhinzufügen.
 Ein simples Curry, das die natürliche\nSüße des Apfels zur Geltung kommen\nlässt.
 Die schmackhafte Rute verfeinert den\nGeschmack der Currysoße enorm.
 Ein Curry mit Tomaten, die in der\nSonne knallrot herangereift sind.
@@ -4729,6 +4967,7 @@ Dieser Eintopf sieht entzückend aus\nund ist in Sachen Nährstoffe optimal\naus
 Die reichhaltige weiße Soße und die\ncremige Avocado ergänzen sich\nhervorragend.
 Ein Currybrötchen gefüllt mit den\nKöstlichkeiten der Grasgrün-Insel.\nAußen ist es knusprig und innen\nvoller herzhafter Stückchen.
 Die von den Gewürzen ausgelöste\nGeschmacksexplosion macht jeden\nBissen zum Erlebnis. Pass aber auf,\ndass du dich nicht mit Curry\nbekleckerst!
+Das mit Körnern bestreute Naan passt\nperfekt zum Kürbis-Mais-Curry.
 Der scharfe Pfeffer kribbelt im Mund\nund betont dadurch die Süße der Rute.
 Ein Salat reich an Mineralstoffen,\ndie für einen guten Schlaf sorgen.
 Dieser Salat mit Speck ist mit einem\nflockigen Mantel aus Käse bedeckt.
@@ -4755,6 +4994,7 @@ Die Säure des Apfelessigs und des\nJoghurts macht diesen Salat zu einem\nwahren
 Die weichen Zutaten zergehen\nförmlich auf der Zunge.
 Dieses Gericht vereint knusprige und\naromatische Tortilla-Chips mit einem\ncremigen Dip.
 Die schonend im Dampf gegarten, grob\ngeschnittenen Zutaten ergeben einen\nwarmen aber bissfesten Salat.
+Ein deftiger Wrap gefüllt mit\nknackigem Gemüse. In Kombination\nmit der Ingwersoße bleibt nichts\ndavon lange übrig.
 Diese Süßkartoffeln und ihr perfekter\nReifegrad liefern auch ohne die\nZugabe von Honig kräftige Süße.
 Diese Kekse geben genügend Kraft,\num alles zu meistern – ganz krümellos!
 Dieser vollmundige Saft wird nur aus\nden besten Äpfeln gepresst.
@@ -4783,6 +5023,7 @@ Die Süße des Gemüses ist vorzüglich,\naber der Anblick lässt dir einen kalt
 Die Süße des Gemüses ist vorzüglich,\naber der Anblick lässt dir einen kalten\nSchauer über den Rücken laufen.
 Dank der Kraft der Sonne ist dies ein\nsehr nahrhaftes Gericht. Es eignet\nsich auch perfekt als Frühstück.
 Ein süßes Gebäck, zubereitet aus\neinem herben, mit Kakao angerührten\nTeig und einem satten Klecks Honig.
+Dieser reichhaltige Kuchen mit\neleganter Süße erinnert an eine\nFlegmon-Rute. Genieße ihn, wenn du\nentspannt wie ein Flegmon bist.
 Dicker Lauch
 Schlemmerpilz
 Luxus-Ei
@@ -4826,6 +5067,7 @@ Irrbis-Eintopf „Rollenspiel“
 Herzhaftes Avocado-Gratin
 Grasgrün-Curry-Brötchen
 Curry-Udon „Sprungfeder“
+Naan mit Curry „Samenbomben“
 Gemischter Salat
 Pfeffriger Salat mit Flegmon-Rute
 Salat „Pilzspore“
@@ -4853,6 +5095,7 @@ Salat mit Joghurt-Dressing „Apfelsäure“
 Üppiger Avocado-Salat
 Tortilla-Chips mit Dip „Dampfwalze“
 Gemüsesalat „Siedewasser“
+Salat-Wrap „Strauchler“
 Saftmix
 Süßkartoffeln „Wollflaum“
 Ingwerkekse „Felsenfest“
@@ -4881,6 +5124,7 @@ Eclair à la Suelord
 Grusel-Pfannkuchen „Grimasse“
 Smoothie „Grasmixer“
 Schokowaffeln „Honigmaul“
+Biskuitrolle „Flegmon-Rute“
 Gemischtes Curry
 Luxusapfel-Curry
 Rutencurry
@@ -4907,6 +5151,7 @@ Irrbis-Eintopf\n„Rollenspiel“
 Herzhaftes\nAvocado-Gratin
 Grasgrün-Curry-Brötchen
 Curry-Udon\n„Sprungfeder“
+Naan mit Curry\n„Samenbomben“
 Gemischter Salat
 Pfeffriger Salat mit\nFlegmon-Rute
 Salat „Pilzspore“
@@ -4934,6 +5179,7 @@ Salat mit Joghurt-\nDressing „Apfelsäure“
 Üppiger Avocado-Salat
 Tortilla-Chips mit Dip\n„Dampfwalze“
 Gemüsesalat\n„Siedewasser“
+Salat-Wrap „Strauchler“
 Saftmix
 Süßkartoffeln\n„Wollflaum“
 Ingwerkekse\n„Felsenfest“
@@ -4962,6 +5208,7 @@ Eclair à la Suelord
 Grusel-Pfannkuchen\n„Grimasse“
 Smoothie „Grasmixer“
 Schokowaffeln\n„Honigmaul“
+Biskuitrolle\n„Flegmon-Rute“
 Dicker Lauch
 Schlemmerpilz
 Luxus-Ei
@@ -4981,6 +5228,7 @@ Grasgrün-Mais
 Munterkaffee
 Dicker Kürbis
 Glänzende Avocado
+Nussmischung
 ~~~~~~~~~~~~~~~
 Text File : MD_dia_products
 ~~~~~~~~~~~~~~~
@@ -5074,6 +5322,8 @@ Kollaborationswoche
 Mini-Foto-Überraschungs-Missionen
 Unerforschtes Gebiet! Die Suche nach Mewtu
 Die Suche nach Mewtu
+Portionswoche
+Üppige Festmahlwoche
 Evoli
 Neujahr 1
 Neujahr 2
@@ -5127,6 +5377,7 @@ Kollab.-Woche
 Mini-Foto
 Mewtu 1
 Mewtu 2
+Festmahlwoche
 ~~~~~~~~~~~~~~~
 Text File : MD_event_item_packs
 ~~~~~~~~~~~~~~~
@@ -5341,6 +5592,15 @@ Mewtu-Endspurt-Set Nr. [Digit:Digit2 ] L
 Set zur Feier von 30 Jahren Pokémon S
 Set zur Feier von 30 Jahren Pokémon M
 Set zur Feier von 30 Jahren Pokémon L
+Halloween-Set S (2026)
+Halloween-Set M (2026)
+Halloween-Set L (2026)
+Portionswochen-Set Nr. [Digit:Digit2 ] S
+Portionswochen-Set Nr. [Digit:Digit2 ] M
+Portionswochen-Set Nr. [Digit:Digit2 ] L
+Festmahlwochen-Set Nr. [Digit:Digit2 ] S
+Festmahlwochen-Set Nr. [Digit:Digit2 ] M
+Festmahlwochen-Set Nr. [Digit:Digit2 ] L
 ~~~~~~~~~~~~~~~
 Text File : MD_event_purchase_item_packs
 ~~~~~~~~~~~~~~~
@@ -5397,6 +5657,19 @@ Mit etwas mehr Entei-Mähne\nsollte ich dann auch [System:Color r="255" g="107" 
 Wenn du diesen einsetzt, wirst du\n[System:Color r="255" g="107" b="55" a="255" ]Entei [System:Color a="255" ]bei deiner Schlafforschung\nganz bestimmt [System:Color r="255" g="107" b="55" a="255" ]begegnen[System:Color a="255" ]!
 Lass uns also bei unserer\nEntei-Forschung alles geben!
 Vielleicht hat sich Enteis\nPräsenz in diesem Gebiet auch\nauf Relaxo ausgewirkt!
+Oh wow! Sieht so aus, als würde\ndieses Relaxo alle Arten von\nSpeisen [System:Color r="255" g="107" b="55" a="255" ]mit Freuden verputzen[System:Color a="255" ]!
+Oh wow! Sieh dir nur die Helfer-\nPokémon an, die fleißig [System:Color r="255" g="107" b="55" a="255" ]jede\nMenge Zutaten sammeln[System:Color a="255" ]!
+Am liebsten mag es offenbar die\n[System:Color r="255" g="107" b="55" a="255" ]Nussmischung[System:Color a="255" ].
+Sie sammeln neben ihren\nüblichen Zutaten auch\n[System:Color r="255" g="107" b="55" a="255" ]Nussmischungen[System:Color a="255" ]!
+Gewiss wird es richtig groß,\nwenn du [System:Color r="255" g="107" b="55" a="255" ]Gerichte [System:Color a="255" ]zubereitest,\n[System:Color r="255" g="107" b="55" a="255" ]die Nussmischungen enthalten[System:Color a="255" ]!
+Es scheint, als würde dieses\nRelaxo [System:Color r="255" g="107" b="55" a="255" ]Nussmischungen [System:Color a="255" ]wirklich\nlieben!
+Helfer-Pokémon, [System:Color r="255" g="107" b="55" a="255" ]die gut darin\nsind, Zutaten zu sammeln[System:Color a="255" ],\nwerden dir sicher dabei helfen!
+Vielleicht sammeln die Helfer-\nPokémon sie extra für Relaxo!
+Neben den üblichen Zutaten\nsammeln sie bestimmt auch\nNussmischungen für dich.
+Außerdem scheint dieses Relaxo\n[System:Color r="255" g="107" b="55" a="255" ]jedes Gericht gerne zu essen[System:Color a="255" ].
+Deine Schlafforschung\nentwickelt sich prächtig!\nWeiter so!
+Bestimmt wird es noch größer,\nwenn du [System:Color r="255" g="107" b="55" a="255" ]Gerichte mit\nNussmischungen[System:Color a="255" ] zubereitest.
+Deine Schlafforschung\nentwickelt sich prächtig!\nWeiter so!
 Na los, raus aus den Federn!\nHeute habe ich einen besonderen\nForschungsauftrag für dich!
 Auf der [System:Color r="255" g="107" b="55" a="255" ]Grasgrün-Insel[System:Color a="255" ] und in\n[System:Color r="255" g="107" b="55" a="255" ]anderen Gebieten[System:Color a="255" ] ereignen sich\nextreme Umweltveränderungen!
 Also habe ich dort, wo [System:Color r="255" g="107" b="55" a="255" ]Raikou[System:Color a="255" ],\n[System:Color r="255" g="107" b="55" a="255" ]Entei[System:Color a="255" ] und [System:Color r="255" g="107" b="55" a="255" ]Suicune[System:Color a="255" ] aktiv sind,\nNachforschungen angestellt...
@@ -5473,6 +5746,31 @@ Wenn wir so weitermachen,\nkönnen wir vielleicht [System:Color r="255" g="107" 
 Oho, das ist ja erstaunlich!
 Ich hätte nie gedacht, je zu\nsehen, wie Mewtu Mew, genervt\nvon seiner Neugier, verscheucht.
 Mew sah richtig glücklich aus,\nMewtus Schlafposen zu sehen,\nnicht wahr?
+Deine Schlafforschung\nentwickelt sich prächtig!\nWeiter so!
+Oh, da haben wir aber einen\nweit abgelegenen Ort erreicht!
+Wir haben dieses Gebiet nun\nfast vollständig erforscht. Lass\nuns noch einmal alles geben!
+Du hast tolle Forschungsarbeit\ngeleistet! Ich habe letzte Nacht\nschlechter als sonst geschlafen.
+Ich habe eine starke Präsenz\nwahrgenommen, eine seltsame\nArt von Druck...
+Diese Präsenz könnte Mewtu\ngewesen sein. Wie dem auch sei,\nforsche einfach weiter, okay?
+Wer hätte gedacht, dass wir\ntief in dem unerforschten\nGebiet diesen Ort entdecken...
+Vielleicht konnte selbst Mewtu\nmit seinem grausamen Herzen\nhier Frieden finden?
+Das hoffe ich sehr...
+Die Schlafposen von Pokémon\nsind super interessant, nicht\nwahr?
+Lass uns noch mehr schlafende\nPokémon entdecken, solange wir\nim unerforschten Gebiet sind!
+Gute Arbeit!
+Danke für all deine Hilfe bei der\nErkundung des unerforschten\nGebiets.
+Das reicht fürs Erste. Lass uns\nirgendwann mal wieder hierher\nkommen und weiterforschen!
+Oho, das ist ja erstaunlich!
+Ich hätte nie gedacht, je zu\nsehen, wie Mewtu Mew, genervt\nvon seiner Neugier, verscheucht.
+Mew sah richtig glücklich aus,\nMewtus Schlafposen zu sehen,\nnicht wahr?
+Deine Schlafforschung\nentwickelt sich prächtig!\nWeiter so!
+Das war wie immer gute Arbeit!
+Berichten zufolge wurde Mewtu\nauf dem Weg zu einem entlegenen\nTeil der Grasgrün-Insel gesichtet.
+Wir sollten uns in die Tiefen\ndieses unerforschten Gebiets\nwagen!
+Wer hätte gedacht, dass wir so\neinen Ort in einem unerforschten\nTeil der Grasgrün-Insel finden...
+Vielleicht konnte selbst Mewtu\nmit seinem grausamen Herzen\nhier Frieden finden?
+Das hoffe ich sehr...
+Die Schlafposen von Pokémon\nsind super interessant, nicht\nwahr?
 Deine Schlafforschung\nentwickelt sich prächtig!\nWeiter so!
 Oho, das ist ja erstaunlich!\nDieses Relaxo sieht... [System:Color r="255" g="107" b="55" a="255" ]größer [System:Color a="255" ]aus\nals die anderen.
 Möglicherweise liegt das an dem\nEinfluss der Magobeeren XL!
@@ -5761,6 +6059,7 @@ Pokémon auf der Nickerchen-Insel\nerhalten jeden Tag zusätzlich 450 EP.
 Die Effektdauer verringert sich nur,\nsolange deine Pokémon sich auf der\nNickerchen-Insel befinden.
 Ein mysteriöser Samen, mit dem\nder Level des Haupttalents eines\nbetroffenen Pokémon um 1 erhöht\nwird.
 Die betroffenen Pokémon sind:
+Dieser besondere Stein löst bei\nbestimmten Pokémon die Entwicklung\naus. Er ist rot wie die Abendsonne.
 Verdoppelt die bei Schlafforschung\nerhaltenen Forschungspunkte.
 Verdoppelt die bei Schlafforschung\nerhaltenen Traumsplitter.
 Verdoppelt die von Helfer-Pokémon\nbei Schlafforschung erhaltenen EP.
@@ -5816,6 +6115,7 @@ Ein spezieller Snack für Latias.\nVerleiht 6 Freundespunkte und\nstimmt es erhe
 Ein spezieller Snack für Latias und\nLatios. Verleiht 6 Freundespunkte\nund stimmt eines von beiden\nerheblich freundlicher.
 Lässt dich ein Ruhe-Set 7 Tage lang\nnutzen, um Pokémon-Wachstum auf\nder Nickerchen-Insel zu erleichtern.
 Ein mysteriöser Samen, mit dem\nder Level des Haupttalents eines\nPokémon um 1 erhöht wird.
+Dieser besondere Stein löst bei\nbestimmten Pokémon die Entwicklung\naus. Er ist rot wie die Abendsonne.
 Raikou-Mähne
 Entei-Mähne
 Suicune-Mähne
@@ -5935,6 +6235,7 @@ Experten-Ticket
 Beerensaft
 Ruhenickerchen-Ticket
 Haupttalentsamen ([Name:PokemonName ])
+Sonnenstein
 ~~~~~~~~~~~~~~~
 Text File : MD_item_packs
 ~~~~~~~~~~~~~~~
@@ -6052,6 +6353,12 @@ Du könntest dort Pokémon vom\n[System:Color r="255" g="107" b="55" a="255" ]Ty
 Schau dich dort mal um, wenn du\ndein nächstes Ziel ansteuerst:\n[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ] Schlafposen [System:Color a="255" ]im Schlafdex!
 Während du weiter erkundest,\nsuche ich nach [System:Color r="255" g="107" b="55" a="255" ]neuen Wegen[System:Color a="255" ],\ndeine Forschung zu unterstützen!
 Deine Schlafforschung entwickelt\nsich prächtig! Weiter so!
+Na, sieh einer an! Tolle Leistung!\nDu hast bereits [Digit:Digit4 separator="Default" ] Schlafposen\nin deinem Schlafdex registriert!
+Wer so fleißig ist wie du, hat\nsich eine Belohnung verdient.\nBitte schön, drei Hyperkekse!
+Hast du je einem Pokémon einen\nHyperkeks gegeben? Mit nur\neinem dieser Kekse...
+... [System:Color r="255" g="107" b="55" a="255" ]kannst du die Freundespunkte[System:Color a="255" ]\neines Pokémon [System:Color r="255" g="107" b="55" a="255" ]um 5 erhöhen[System:Color a="255" ].\nDas ist ein besonderer Keks!
+Also freunde dich mit allen\nmöglichen Pokémon an und lass\nRelaxo groß und stark werden!
+Deine Schlafforschung\nentwickelt sich prächtig!\nWeiter so!
 Hier, das wird dir beim Erreichen\nvon zukünftigen Schlafdex-Zielen\nsicher von Nutzen sein!
 ~~~~~~~~~~~~~~~
 Text File : MD_pokedex_data
@@ -6151,6 +6458,7 @@ Sonnen-Pokémon
 Mondschein-Pokémon
 Finsternis-Pokémon
 Monarchen-Pokémon
+Kreischer-Pokémon
 Gedulds-Pokémon
 Stahlboa-Pokémon
 Schimmel-Pokémon
@@ -6221,6 +6529,7 @@ Funken-Pokémon
 Glühaugen-Pokémon
 Ballon-Pokémon
 Luftschiff-Pokémon
+Magisch-Pokémon
 Anführer-Pokémon
 Bonsai-Pokémon
 Mimen-Pokémon
@@ -6242,8 +6551,12 @@ Lunar-Pokémon
 Dunkelnacht-Pokémon
 Traumfresser-Pokémon
 Halbschlaf-Pokémon
+Wattebausch-Pokémon
+Windschatten-Pokémon
 Steinhaus-Pokémon
 Felshaus-Pokémon
+Pilz-Pokémon
+Pilz-Pokémon
 Adlerküken-Pokémon
 Kühnheits-Pokémon
 Kronprinz-Pokémon
@@ -6386,6 +6699,7 @@ Es badet tagsüber im Sonnenlicht und speichert\nPsycho-Kraft in der Kugel an se
 Die Ringe auf seinem Körper fangen an zu leuchten,\nwenn es nachts der Aura des Mondes ausgesetzt ist.\nEs soll nachtaktiv sein, weshalb es schwierig sein\nkann, nachts ein schlafendes Nachtara aufzufinden.
 Es hat eine Schwäche für glitzernde Objekte und\nversteckt seine schimmernden Fundstücke an\neinem geheimen Ort. Manchmal schläft es vor\nErschöpfung ein, bevor es alle seine Juwelen\nverstecken kann.
 Man nennt dieses Pokémon auch den „Weisen des\nMeeres“. Es heißt, dass Laschokings Kopf immer\nrandvoll mit weltverändernden Ideen sei, selbst im\nSchlaf. Wenn es aufwacht, hat es sie jedoch alle\nwieder vergessen.
+Es macht ihm Spaß, Menschen zu erschrecken und\nihre Angst mit den roten Kugeln an seinem Hals\naufzusaugen, die daraufhin unheilvoll\naufleuchten. Wenn seine roten Kugeln im Schlaf\naufleuchten, träumt es vielleicht gerade freudig\ndavon, jemanden zu verängstigen.
 Es versucht verzweifelt, seinen schwarzen Schweif\nzu verstecken. Obwohl es sich auch im Schlaf darum\nbemüht, heißt es, dass man Woingenaus Schweif in\nall seiner Pracht sehen kann, wenn es tief schläft\nund dadurch seine Deckung fallen lässt.
 Selbst wenn Stahlos einnickt und umzukippen droht,\nhält es seinen riesigen Körper irgendwie aufrecht.\nForscher haben es eine ganze Nacht lang beobachtet,\naber seine hervorragende Balance bewahrte es\ndavor, auch nur ein einziges Mal umzukippen.
 Wird sein Zehensekret mit den Beeren gemischt,\ndie es in seiner Schale aufbewahrt, entsteht\nBeerensaft. Wenn es seine Beine in die Schale\nzurückzieht, kann es sich so schütteln, dass sich\ndie Flüssigkeiten perfekt mischen, wodurch der\nSaft noch leckerer wird.
@@ -6442,7 +6756,7 @@ Von seiner harten Schale umgeben schläft es tief\nund fest. Dabei sammelt Drasc
 Als Ergebnis seines lang gehegten Wunsches,\nfliegen zu können, entwickelte es schließlich einen\nKörper mit prächtigen Flügeln. Es freut sich so sehr\nüber seine Flugfertigkeiten, dass es kaum noch den\nBoden berührt. Selbst im Schlaf flattert es häufig\nmit seinen Flügeln.
 Sein gesamter Körper ist mit Daunen bedeckt, die\ndas Licht brechen, wodurch es unsichtbar werden\nkann. Manchmal macht es sich sogar im Schlaf\nunsichtbar. Man glaubt, dies geschieht, weil es\nGefahr spürt oder weil es im Traum spielt.
 Latios kann anderen ein Bild von etwas, das es\neinmal gesehen hat, in den Kopf projizieren.\nManchmal umgibt es im Schlaf ein mysteriöses\nLicht. Vielleicht zeigt es seinen Freunden dann\ngerade seine Träume.
-Der Panzer auf seinem Rücken besteht aus Lehm.\nBei gesunden Chelast sollte er sich leicht feucht\nanfühlen. Wenn morgendliche Tautropfen auf\nseinen Rücken fallen, während es schläft, strahlt\nes tiefste Zufriedenheit aus.
+Der Panzer auf seinem Rücken besteht aus Lehm.\nBei gesunden Chelast sollte er sich leicht feucht\nanfühlen. Wenn morgendliche Tautropfen von\nseinen Blättern fallen, während es schläft,\nstrahlt es tiefste Zufriedenheit aus.
 Chelcarain lebt in Wäldern, in denen klares\nQuellwasser entspringt, und es trägt Pokémon,\nmit denen es sich angefreundet hat, auf seinem\nRücken. Manchmal stampft es im Schlaf mit den\nFüßen, vielleicht weil es davon träumt, wie es mit\nseinen Freunden auf dem Rücken umherwandert.
 Kleine Pokémon leben manchmal auf dem großen,\nrobusten Rücken eines Chelterrar. Gelegentlich\nscheint es im Schlaf ein Kitzeln zu verspüren.\nVielleicht fühlt es dann, wie sich etwas auf\nseinem Rücken bewegt.
 An seinem Hinterteil verbrennt es Gase, die im\nBauch produziert werden. Normalerweise löscht\nes die Flamme vor dem Schlafen, doch in seltenen\nFällen lodert sie im Schlaf spontan wieder auf,\nvielleicht wenn es aufregende Träume hat.
@@ -6456,6 +6770,7 @@ Man sieht es oft sehr friedlich schlafen. Vielleicht\nverleiht ihm das Leben in 
 Es kann durch Wände sehen, selbst wenn diese dick\nsind. Schläft ein Luxtra tief und fest, hat es\nvielleicht durch seinen Röntgenblick viel Energie\nverbraucht und erholt sich, um diese wieder\naufzuladen.
 Es nähert sich oft Kindern, womöglich auf der Suche\nnach Freunden. In seltenen Fällen wurden Driftlon\ndabei beobachtet, wie sie im Schlaf Plüschpuppen\nfesthalten. Möglicherweise haben sie diese mit\nKindern verwechselt.
 Drifzepeli transportiert Menschen und Pokémon.\nAnscheinend können einige Drifzepeli nicht friedlich\nschlafen, ohne sich an etwas festzuklammern.
+Es erscheint aus dem Nichts, flüstert\nBeschwörungen und erzeugt furchteinflößende\nTrugbilder. Sei auf der Hut, wenn du seine Flüche\nhörst... selbst wenn es schläft. Zwar kommt es\nnur selten vor, doch Traunmagil murmelt mitunter\nselbst im Schlaf Beschwörungen.
 Es ist dafür bekannt, zahlreiche Kramurx um sich\nzu scharen und so große Schwärme zu bilden.\nEs wird gelegentlich dabei beobachtet, wie es im\nSchlaf zufrieden große Mengen an Juwelen\nfesthält, die vermutlich von untergebenen\nKramurx gesammelt wurden.
 Mobai wurde dabei beobachtet, wie es im Schlaf zu\nweinen scheint. Man könnte denken, dass ihm etwas\nzugestoßen sei, aber keine Sorge! Mobai scheidet nur\nWasser aus, um den Wasserhaushalt seines Körpers\nzu regulieren.
 In seltenen Fällen wird es auf einem unsichtbaren\nBett schlafend aufgefunden. Man sagt, dass\nPantimimi sogar im Schlaf sein Bestes gibt,\num Pantimos zu imitieren, das durch Mimen alles\nMögliche darstellen kann.
@@ -6477,8 +6792,12 @@ Man sagt, es verkörpere die Mondsichel. Ganz\nselten sieht man es, in Licht geh
 Es kann andere in tiefen Schlaf versetzen und\nAlpträume entstehen lassen. Es wurde dabei\nbeobachtet, wie es selbst im Schlaf Schlummerort\neinsetzt. Das könnte daran liegen, dass es seine\ngewaltigen Kräfte nicht im Zaum halten kann.
 Dieses Pokémon verschlingt die Träume von\nMenschen und Pokémon. Frisst es einen fröhlichen\nTraum, stößt es einen rosafarbenen Dunst aus.\nSogar im Schlaf kann es die Träume in seiner\nUmgebung fressen. Dabei schimmert das Muster\nauf seinem Körper vor Freude.
 Mit offenen Augen wirkt es vielleicht wach, doch\nes schlummert und träumt immerzu. Es hat die\nKraft, den Träumen, die es frisst, mit seinem\nDunst Gestalt zu geben. Dies wurde auch schon\nvon Forschern beobachtet.
+Wenn sich viele ihrer Art versammeln, hängen sie\ntypischerweise eng aufeinander. Schlafen sie\njedoch allein, verstreuen sie Watte, die sie von\nihren Körpern nehmen. Man sagt, dass sie dies\ntun, weil sie dieselbe Wärme und Geborgenheit\nspüren wollen, die sie in der Gruppe empfinden.
+Elfun hat Spaß daran, Leuten Streiche zu spielen,\nindem es Watte verstreut. Ganz selten findet man\nes mit Watte bedeckt schlafend vor, wobei sich\nein selbstgefälliges, glückliches Lächeln über sein\nGesicht zieht. Vielleicht ist ihm in solchen Fällen\ngerade ein erfolgreicher Streich gelungen.
 Lithomith höhlt sich einen brauchbaren Stein aus,\num darin zu wohnen. In äußerst seltenen Fällen\nwurde es dabei beobachtet, wie es im Schlaf einen\nStein umarmt. Vermutlich geschieht dies, wenn es\nden perfekten Stein gefunden hat und diesen so\nlange bewundert, dass es dabei einschläft.
 Castellith zeigen ein stark ausgeprägtes\nTerritorialverhalten und tragen heftige Kämpfe\num Felsen aus. Angeblich schlafen Castellith\nmanchmal gänzlich ungeschützt auf ihren Felsen.\nVielleicht tun sie dies, wenn sie davon überzeugt\nsind, ihr Revier ausreichend verteidigt zu haben.
+Man sagt, Tarnpignons Pokéball-Muster habe eine\nanziehende Wirkung auf andere Pokémon. Selbst\nim Schlaf lockt es damit noch Pokémon an. Um\nsich vor näherkommenden Feinden zu schützen,\nversprüht es Giftsporen.
+Es lockt seine Beute an, indem es seine Hüte\nrüttelt und einen Tanz aufführt, doch kaum ein\nPokémon fällt darauf herein. Sogar im Schlaf\nsieht man es noch tanzen, um Beute anzulocken.\nSchlafend hat es damit allerdings noch weniger\nErfolg als im wachen Zustand.
 Es zettelt willkürlich Kämpfe an und gewinnt mit\njeder Niederlage und Blessur an Stärke. Auch wenn\nes eher selten vorkommt, sieht man gelegentlich ein\nschlafendes Geronimatz, das aussieht, als würde es\ngleich weinen. Vielleicht kämpft es in seinem Traum\ngegen einen starken Gegner.
 Ein tapferer Krieger der Lüfte, der für seine\nKameraden ohne Rücksicht auf eigene Verletzungen\nimmer weiterkämpft. Es wurde dabei beobachtet,\nwie es sein Gefieder im Schlaf zurechtzupft.\nEventuell bereitet es sich so vor, damit sein Körper\nstets kampfbereit ist.
 Balgoras ist eigennützig und verzogen. Wenn es\nschläft, beißt es um sich, als würde es versuchen,\netwas in seiner Nähe mit seinem gewaltigen\nKiefer zu erhaschen. Vielleicht spielt es im Traum\nmit jemandem.
@@ -6624,6 +6943,7 @@ Psiana
 Nachtara
 Kramurx
 Laschoking
+Traunfugil
 Woingenau
 Stahlos
 Pottrott
@@ -6694,6 +7014,7 @@ Luxio
 Luxtra
 Driftlon
 Drifzepeli
+Traunmagil
 Kramshef
 Mobai
 Pantimimi
@@ -6715,8 +7036,12 @@ Cresselia
 Darkrai
 Somniam
 Somnivora
+Waumboll
+Elfun
 Lithomith
 Castellith
+Tarnpignon
+Hutsassa
 Geronimatz
 Washakwil
 Balgoras
@@ -7018,6 +7343,7 @@ Füllt die Energie zweier zufälliger Pokémon\ndeines Teams um [Digit:Digit3 ] 
 Du erhältst Beeren, die Pokémon in deinem\nTeam (inkl. es selbst) sammeln. Bestimmte\nBedingungen verstärken den Effekt.
 Du erhältst [Digit:Digit7 separator="Default" ] Traumsplitter. Erhöht\nzudem Relaxos Stärke um [Digit:Digit4 idx="1" separator="Default" ].
 Erhöht Relaxos Stärke um [Digit:Digit7 separator="Default" ].\nLöst außerdem einen Beeren-Eifer im Gebiet\naus.
+Der Topf enthält [Digit:Digit7 separator="Default" ] [DE:Qty S="Zutat" P="Zutaten" ] mehr beim\nnächsten Mal Kochen. Erhöht außerdem die\nHäufigkeit für köstliche Gerichte um [Digit:Digit3 idx="1" ] %.
 Stärkezufuhr S
 Stärkezufuhr M
 Traumsplitter-Magnet S
@@ -7067,6 +7393,7 @@ Heilwoge (Energisches Anfeuern S)
 Draco Meteor (Beerenregen)
 Aurasphäre (Traumsplitter-Magnet S)
 Psychostoß (Beeren-Eifer)
+Magieflamme (Kocheffizienz S)
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7093,6 +7420,7 @@ Plus
 Minus
 Kochhilfe S
 Beeren-Eifer
+Kocheffizienz S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7515,6 +7843,9 @@ Schatzstibitzpose
 Fläzpose
 Weisheitspose
 Geistesblitzpose
+Haarflatterpose
+Schwebepose
+Erschreckpose
 Schweifversteckpose
 Geduldspose
 Markenzeichenpose
@@ -7726,6 +8057,9 @@ Beruhigungspose
 Großkreiselpose
 Schwebepose
 Beruhigungspose
+Sinkflugpose
+Schwebepose
+Bannspruchpose
 Flügelzupfpose
 Ruhepose
 Schatzhüterpose
@@ -7789,12 +8123,24 @@ Traumfresserpose
 Schwebereibepose
 Gesichtrubbelpose
 Traumdunstpose
+Flatterpose
+Herumwirbelpose
+Wattekuschelpose
+Gähnpose
+Schwebeflugpose
+Wattestreupose
 Rückzugspose
 Schutzlospose
 Mein-Stein-Pose
 Rückzugspose
 Schutzlospose
 Mein-Fels-Pose
+Tarnpose
+Wackelballpose
+Sporenstreupose
+Tarnpose
+Anköderpose
+Sporenwurfpose
 Ruhepose
 Flatterpose
 Quengelpose
@@ -8542,6 +8888,7 @@ Du kannst Exemplare davon\nerhalten, indem du dich [System:Color r="255" g="107"
 Erforsche seine Schlafposen und\ngib ihm Pokékekse, damit ihr\nschon bald gute Freunde werdet.
 Außerdem haben wir gelernt,\ndass Darkrai nur an den Tagen\ndes Neumonds hier übernachtet.
 Außerdem wissen wir nun, dass\n[Name:PokemonName ] nur in der Zeit des\nNeumondtags hier übernachtet.
+Außerdem wissen wir nun, dass\n[Name:PokemonName ] nur zu besonderen\nAnlässen hier übernachtet.
 Widme dich am Neumondtag\ndaher deiner Schlafforschung,\num Darkrai anzulocken!
 Widme dich zum Neumondtag\ndaher deiner Schlafforschung,\num [Name:PokemonName ] anzulocken!
 Ich gebe dir den [System:Color r="255" g="107" b="55" a="255" ]Heurekasamen[System:Color a="255" ]\nzurück, damit du ihn später bei\nDarkrai einsetzen kannst!
@@ -8606,6 +8953,7 @@ Gib den Pokémon zur Snackzeit\nPokékekse und andere Leckereien.\nDu kannst tä
 Du kannst Bonbons unter anderem\ndurch Schlafforschung erhalten.\nSetze sie ein, um deine Pokémon\nzu stärken.
 Tippe auf „Schlafen“, setze im dann\nerscheinenden Fenster Rauch ein und\nzeichne schließlich deinen Schlaf auf.
 Sammle bei der Schlafforschung\nFoto-Überraschungs-Schnappschüsse.
+Bereite Gerichte mit jeder Menge der\nangegebenen Zutaten zu.
 Füge mindestens ein Pokémon vom\nTyp [Name:PokemonType ] zu deinem Team hinzu und\nzeichne Schlaf auf. (Pro Tag können bis\nzu [Digit:Digit2 idx="1" ] [DE:Qty S="Stunde" P="Stunden" idx="1" ] aufgezeichnet werden.)
 ~~~~~~~~~~~~~~~
 Text File : MD_weekly_report_comment
@@ -9014,6 +9362,7 @@ Hinweis: Die maximale Kapazitätserweiterung,\ndie dein Kochtopf durch Haupttale
 Hinweis: Der Level des Haupttalents\n[Name:MainSkill ] bestimmt\nden Effekt des eingesetzten Haupttalents.
 Hinweis: Der Level des Haupttalents Vielfalt\n(Metronom) und der maximale Level des\neingesetzten Haupttalents bestimmen den\nEffekt des eingesetzten Haupttalents.
 Hinweis: Die maximale Rate für köstliche\nGerichte beträgt mithilfe von Haupttalent-\nEffekten [Digit:Digit4 separator="Default" ] %. Wurde diese schon erreicht,\nwird das Haupttalent nicht aktiviert.
+
 Hinweis: Die Gesamtanzahl von Beeren und\nZutaten, die durch Haupttalent-Effekte über\ndie Tragekapazität eines Pokémon hinaus\ngetragen werden können, beträgt [Digit:Digit4 separator="Default" ].
 Hinweis: Effekte, die die Energie eines\nPokémon deines Teams auffüllen, werden mit\nhöherer Wahrscheinlichkeit auf Pokémon mit\nder geringsten Menge an Energie angewendet.
 Hinweis: Du kannst nur bis zu [Digit:Digit3 idx="2" ] Exemplare\nvon [Name:Item idx="1" ] in der\nItemtasche deines Beutels haben.
@@ -9078,6 +9427,7 @@ Hinweis: Nach der Auslösung hält der\nBeeren-Eifer an, bis du das Gebiet wechs
 Hinweis: Die Effekte von „Beeren-Eifer“ bleiben\nauch dann bestehen, wenn du [Name:PokemonName ]\naus deinem Helferteam entfernst.
 Hinweis: Die Effekte von „Beeren-Eifer“\nerreichen bei [Digit:Digit4 separator="Default" ] % ihr Maximum. Jedes Mal,\nwenn dieses Haupttalent ausgelöst wird,\naddieren sich die Effekte von „Beeren-Eifer“,\nbis das Limit erreicht wird.
 Hinweis: Wenn dieses Haupttalent aktiviert ist,\nwerden sämtliche Beeren in der für Beeren\nvorgesehenen Box in Stärke umgewandelt.
+Der Topf fasst [Digit:Digit7 separator="Default" ] [DE:Qty S="Zutat" P="Zutaten" ] mehr\nbeim nächsten Mal Kochen. Erhöht\naußerdem die Häufigkeit für köstliche\nGerichte um [Digit:Digit3 idx="1" ] %, bis eines gekocht\nwird oder ein Gebietswechsel erfolgt.
 Über das Talent „Vielfalt“
 Verfügbare Haupttalente
 Verfügbare Haupttalente
@@ -9172,7 +9522,7 @@ Favorit
 Kann sich\nentwickeln
 Keines deiner Pokémon erfüllt diese\nBedingungen.
 Optionen
-Nur Pokémon, die dieses Talent\nfreigeschaltet haben
+Nur Pokémon, die obige\nfreigeschaltet haben
 Alle Zutaten (Suche mit AND)
 Alle Nebentalente (Suche mit AND)
 Verschicken ([Digit:Digit3 ])
@@ -9366,6 +9716,7 @@ Text File : PokemonHeight
 1,0 m
 0,5 m
 2,0 m
+0,7 m
 1,3 m
 9,2 m
 0,6 m
@@ -9437,6 +9788,7 @@ Text File : PokemonHeight
 0,4 m
 1,2 m
 0,9 m
+0,9 m
 0,5 m
 0,6 m
 0,6 m
@@ -9458,7 +9810,11 @@ Text File : PokemonHeight
 0,6 m
 1,1 m
 0,3 m
+0,7 m
+0,3 m
 1,4 m
+0,2 m
+0,6 m
 0,5 m
 1,5 m
 0,8 m
@@ -9730,6 +10086,7 @@ Text File : PokemonWeight
 27,0 kg
 2,1 kg
 79,5 kg
+1,0 kg
 28,5 kg
 400,0 kg
 20,5 kg
@@ -9800,6 +10157,7 @@ Text File : PokemonWeight
 42,0 kg
 1,2 kg
 15,0 kg
+4,4 kg
 27,3 kg
 15,0 kg
 13,0 kg
@@ -9821,8 +10179,12 @@ Text File : PokemonWeight
 50,5 kg
 23,3 kg
 60,5 kg
+0,6 kg
+6,6 kg
 14,5 kg
 200,0 kg
+1,0 kg
+10,5 kg
 10,5 kg
 41,0 kg
 26,0 kg
@@ -9930,6 +10292,7 @@ Nicht erhaltenes Item
 Schlafforschungsbonus\nGarmin
 Kollaborations-Geschenk
 Mew-Stärkungs-Geschenk:\nTag [Digit:Digit2 ]
+Besonderes Geschenk zum\nEvoli-Tag
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10020,6 +10383,7 @@ Text File : RecipeSortType
 –
 Stärke
 Rezeptlevel
+Zutaten-Anzahl
 ~~~~~~~~~~~~~~~
 Text File : Remote_Title_SCENE
 ~~~~~~~~~~~~~~~
@@ -10202,6 +10566,36 @@ Schlafpunkte
 ~~~~~~~~~~~~~~~
 Text File : Signup_SCENE
 ~~~~~~~~~~~~~~~
+Datenschutzerklärung
+Nutzungsbedingungen
+Senden
+Abbrechen
+Weiter
+E-Mail erneut senden o. Adresse ändern
+E-Mail erneut senden
+Diese E-Mail-Adresse ist ungültig.
+E-Mail-Adresse eingeben
+Du benötigst die Zustimmung eines\nErziehungsberechtigten, um\nPokémon Sleep zu spielen.
+Bitte gib die E-Mail-Adresse deines\nErziehungsberechtigten ein.
+Bitte lass dir mithilfe der von uns\ngesendeten E-Mail von deinem\nErziehungsberechtigten die Zustimmung\ngeben, Pokémon Sleep zu spielen.
+Sobald sie ihre Zustimmung erteilt haben,\ntippe unten bitte auf „Weiter“.
+Während du wartest, kannst du in der\nDatenschutzerklärung nachlesen, wie\npersönliche Spieler-Daten genutzt werden.\nSchau dir auch die Nutzungsbedingungen an.
+Bitte lasse deinen Erziehungsberechtigten\ndie Zustimmungsinformationen in der ihm\nzugesandten E-Mail überprüfen.
+Zustimmung eines Erziehungsberechtigten
+Schließen
+Der Zustimmungsprozess des\nErziehungsberechtigten wurde nicht\nabgeschlossen.
+Du kannst nicht fortfahren, da dein\nErziehungsberechtigter dir nicht\nerlaubt hat, Pokémon Sleep zu spielen.
+Dir wurde die Zustimmung erteilt,\nPokémon Sleep zu spielen.
+Deine Verbindung wurde unterbrochen.
+E-Mail erneut gesendet.
+Bestätigung
+Bestätigung
+Bestätigung
+Bestätigung
+Bestätigung
+OK
+Befugnisse durch\nErziehungsberechtigten geändert.\nRückkehr zum Titelbildschirm,\num die App zu aktualisieren.
+Bestätigung
 Zustimmen
 Die Speicherdaten dieses Kontos\nwurden auf ein anderes Gerät\nübertragen.
 Bitte spiele auf dem Gerät, auf das die\nSpeicherdaten übertragen wurden.
@@ -10322,6 +10716,7 @@ Speicherdaten
 Bevor du Pokémon Sleep spielen kannst, musst\ndu die Nutzungsbedingungen und die Daten-\nschutzerklärung lesen und diesen zustimmen.
 Ich stimme den Nutzungsbedingungen zu.
 Ich stimme der Datenschutzerklärung zu.
+Ich erkenne die Datenschutzerklärung an.
 Die Speicherdaten und Schlafaufzeichnungen\nwerden auf unserem Server gespeichert.
 Ich stimme dieser Nutzung meiner\nDaten zu.
 Die Nutzungsbedingungen und/oder\ndie Datenschutzerklärung erfordern\ndeine Zustimmung.
@@ -10955,11 +11350,18 @@ Die vereinte Schlafkraft von\nallen hat die Erforschung des\nGebiets vorangebrac
 Deine gesammelte Schlafkraft\nhat die Erforschung des Gebiets\nvorangebracht.
 Durch die vereinte Schlafkraft\nvon allen hast du einen Pfad ins\nInnere des Gebiets entdeckt.
 Durch deine gesammelte\nSchlafkraft hast du einen Pfad\nins Innere des Gebiets entdeckt.
+Durch die vereinte Schlafkraft\nvon allen hast du den fernsten\nTeil des Gebiets erreicht!
+Du hast durch deine gesammelte\nSchlafkraft den fernsten Teil\ndes Gebiets erreicht!
+Durch die vereinte Schlafkraft\nvon allen bist du mit deiner\nForschung vorangekommen.
+Durch deine gesammelte\nSchlafkraft bist du mit deiner\nForschung vorangekommen.
 Schlafkraft von allen gesammelt!
 Deine Schlafkraft wirkt.
 Event-Schlafkraft
 Anscheinend schlafen [Name:PokemonName ] und\n[Name:PokemonName idx="1" ] noch tief und fest.
 Anscheinend schläft [Name:PokemonName ]\nnoch. [Name:PokemonName idx="1" ] freut sich sehr,\ndiese Schlafpose zu sehen!
+Betreten
+Du nimmst eine außergewöhnlich\nstarke Präsenz wahr.
+Namenlose Höhle
 Über Heurekasamen
 Du kannst dich nur mit einem [Name:PokemonName ] anfreunden.
 Du kannst einen [System:Color r="255" g="107" b="55" a="255" ]Heurekasamen[System:Color a="255" ] erhalten, wenn\ndie Freundespunkte den Maximalwert erreichen.
@@ -11359,6 +11761,11 @@ Text File : SnorlaxRank_Sub
 ~~~~~~~~~~~~~~~
 Text File : SocialResearch_SCENE
 ~~~~~~~~~~~~~~~
+--
+Freund entfernen
+Anfrage löschen
+Es ist aktuell nicht möglich, die\nDetails dieses Spielers einzusehen.
+Bestätigung
 2D-Code wird gescannt...
 Du hast eine Freundschaftsanfrage\ngesendet.
 Erfolg
@@ -11542,6 +11949,7 @@ Nutzername ändern
 Schlafresultat
 Schlafkraft
 Schlaftyp
+Pokémon-Schlaftyp
 Gesamte Schlafdauer
 Höchste Schlafkraft
 Gerät zur Aufzeichnung
@@ -11632,6 +12040,7 @@ Energie von [Name:PokemonNickname ] wurde um [Digit:Digit3 idx="1" ] aufgefüllt
 [Digit:Digit4 separator="Default" ] Traumsplitter erhalten!\nAußerdem wurde Relaxos Stärke um\n[Digit:Digit4 idx="1" separator="Default" ] erhöht!
 Relaxos Stärke wird um [Digit:Digit5 separator="Default" ]\nerhöht und ein Beeren-Eifer\nausgelöst! Durch Magobeeren\nerhaltene Stärke wird um [Digit:Digit3 idx="1" ] %\nerhöht!
 Relaxos Stärke wird um [Digit:Digit5 separator="Default" ]\nerhöht! Es wurde kein Beeren-Eifer\nausgelöst, da das Limit des\nBeeren-Eifereffekts erreicht wurde.
+Dein Kochtopf hat Platz für [Digit:Digit3 ] zusätzliche [DE:Qty S="Zutat" P="Zutaten" ]! Die Häufigkeit für köstliche Gerichte ist zudem um [Digit:Digit3 idx="1" ] % erhöht!
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~
@@ -11683,6 +12092,7 @@ Daten herunterladen
 Ladevorgang... ([Digit:Digit3 ] %)
 ©2023 Pokémon. ©1995-2023 Nintendo / Creatures Inc. / GAME FREAK inc.\nDeveloped by SELECT BUTTON inc.
 ©Pokémon / Nintendo / Creatures / GAME FREAK\nDeveloped by SELECT BUTTON inc.
+©Pokémon / Nintendo / Creatures / GAME FREAK
 Menü
 Spieler-ID anzeigen
 Version [Digit:Digit2 ].[Digit:Digit3 idx="1" ].[Digit:Digit3 idx="2" ]
@@ -11861,8 +12271,10 @@ Es ist bald Zeit fürs Bett!
 Vergiss nicht, dass Relaxo vor dir einschlafen muss!
 Aufzeichnung und Messung von\n[System:Color r="29" g="162" b="255" a="255" ]Schlafgeräuschen[System:Color a="255" ]
 [System:Color r="29" g="162" b="255" a="255" ]Gewährleistung korrekter Aufzeichnungen[System:Color a="255" ]
+[System:Color r="29" g="162" b="255" a="255" ]Aufzeichnung des\nSchlafgeräuschpegels[System:Color a="255" ]
 (Funktionen, die Aufzeichnungsfehler\ndurch Hintergrundprozesse verhindern)
 Hinweis: Audioaufnahmen in der App können nur [System:Color r="23" g="202" b="78" a="255" ]von\ndir[System:Color a="255" ] abgerufen werden. Sie werden nicht an unsere\nServer geschickt und weder sie noch andere deiner\nDaten werden an Dritte weitergegeben.
+Hinweis: [System:Color r="23" g="202" b="78" a="255" ]Über die App aufgezeichnete\nSchlafgeräuschpegel [System:Color a="255" ]werden weder an unsere Server\ngeschickt noch werden die Daten an Dritte\nweitergegeben.
 Mikrofonzugriff bei Schlafaufzeichnungen
 Die App benötigt die [System:Color r="255" g="107" b="55" a="255" ]Erlaubnis, auf\ndein Mikrofon zugreifen zu können[System:Color a="255" ],\num die folgenden Aktionen bei einer\nSchlafaufzeichnung durchzuführen:
 Schlaf aufzeichnen
@@ -11892,6 +12304,7 @@ Forschungsdaten zu [Name:PokemonName ]
 Forschungsdaten: Mysteriöse Pokémon
 Du kannst dich nur mit einem [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ]\n[System:Color a="255" ]anfreunden, da es ein [System:Color r="255" g="107" b="55" a="255" ]Mysteriöses Pokémon[System:Color a="255" ] ist.\nDein [Name:PokemonName ] wird [System:Color r="255" g="107" b="55" a="255" ]während der\nNeumondtags-Events[System:Color a="255" ] hier übernachten und dir\nbei deiner Schlafforschung helfen.
 Du kannst dich nur mit jeweils einem\n[System:Color r="255" g="107" b="55" a="255" ]Mysteriösen Pokémon[System:Color a="255" ] pro Art anfreunden.\nDein Mysteriöses Pokémon wird hier\nübernachten und dir bei deiner\nSchlafforschung helfen, allerdings\n[System:Color r="255" g="107" b="55" a="255" ]nur während der Neumondtags-Events[System:Color a="255" ].
+Du kannst dich nur mit jeweils einem\n[System:Color r="255" g="107" b="55" a="255" ]Mysteriösen Pokémon[System:Color a="255" ] pro Art anfreunden.\nDein Mysteriöses Pokémon wird hier\nübernachten und dir bei deiner\nSchlafforschung helfen, allerdings [System:Color r="255" g="107" b="55" a="255" ]nur zu\nbesonderen Anlässen[System:Color a="255" ].
 Jedes Mal, wenn du die [System:Color r="255" g="107" b="55" a="255" ]maximale Anzahl an\nFreundespunkten[System:Color a="255" ] mit [Name:PokemonName ]\nerreichst, erhältst du einen\n[System:Color r="255" g="107" b="55" a="255" ][Name:Item type="Coin" idx="2" ][System:Color a="255" ].
 Jedes Mal, wenn du die [System:Color r="255" g="107" b="55" a="255" ]maximale Anzahl\nan Freundespunkten[System:Color a="255" ] mit einem\nMysteriösen Pokémon erreichst, erhältst\ndu einen [System:Color r="255" g="107" b="55" a="255" ]Heurekasamen[System:Color a="255" ] für das jeweilige\nPokémon.
 Möglicherweise wird Mew [System:Color r="255" g="107" b="55" a="255" ]während des\nEvents „Der 12. Neumondtag“[System:Color a="255" ] wieder hier\nübernachten.

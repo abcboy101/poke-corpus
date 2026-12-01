@@ -27,6 +27,23 @@ PM
 ~~~~~~~~~~~~~~~
 Text File : AutoCooking_SCENE
 ~~~~~~~~~~~~~~~
+查看食譜
+沒有符合條件的食譜。
+需要[Digit:Digit3 ]個食材的[Name:CookingGenreName idx="1" ] 
+需要[Digit:Digit3 ]個食材的[Name:CookingGenreName idx="1" ] 
+能量
+總數量：[Digit:Digit3 ]
+目前持有的食材
+重置
+項目
+種類
+選項
+食材
+食譜：[Digit:Digit3 ]/[Digit:Digit3 idx="1" ]
+所需食材足夠
+鍋子容量足夠
+所有食材都使用到的料理（使用AND搜尋）
+排序
 可設定最多[Digit:Digit2 ]種在隨機料理時禁用的食材。
 隨機料理的禁用食材（最多[Digit:Digit2 ]種）
 食材選項
@@ -49,8 +66,11 @@ Lv.[Digit:Digit3 ]
 睡眠小知識[Digit:Digit3 ]
 自己挑選所有的食材。
 空白食譜
-活動期間的料理為[System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ]。
-透過料理可獲得的[System:Color r="255" g="107" b="55" a="255" ]能量會變成[Digit:Digit4 separator="Default" ]倍[System:Color a="255" ]。
+透過料理可獲得的能量：[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]倍[System:Color a="255" ]
+製作食譜裡含有[System:Color r="255" g="107" b="55" a="255" ]「[Name:Item idx="1" ]」[System:Color a="255" ]的料理時，從食譜指定的食材份量獲得的能量：[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 idx="2" separator="Default" ]倍[System:Color a="255" ]
+作為額外食材使用的每1個[System:Color r="255" g="107" b="55" a="255" ]「[Name:Item idx="1" ]」[System:Color a="255" ]可獲得的能量：[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 idx="2" separator="Default" ]倍[System:Color a="255" ]
+料理的能量會增加。
+料理的能量增加
 容量：[Digit:Digit4 separator="Default" ]個
 料理中……
 食譜一覽
@@ -84,6 +104,7 @@ Lv.[Digit:Digit4 separator="Default" ]
 一併重置
 開始做料理
 選擇要使用的食材吧
+開始料理
 [Name:RecipeSortType ]
 隨機料理
 這週想吃的料理：[Name:CookingGenreName ]
@@ -391,6 +412,8 @@ Text File : CommonError
 由於伺服器正在忙碌中，\n目前暫時限制遊戲的遊玩人數。\n請稍後再試一次。
 由於伺服器正在忙碌中，\n目前暫時不開放新用戶登錄。\n請稍後再試一次。
 伺服器忙碌中
+諮詢
+程序失敗。\n詳情請諮詢Kids Web Services支援團隊。
 裝置的日期、時間設定可能\n與應用程式不一致。\n請確認裝置的日期、時間設定，\n並於稍後再試一次。\n\n錯誤代碼：[Digit:Digit6 0fill="1" ]
 暱稱中包含無法使用的文字。\n請輸入其他暱稱。
 這個暱稱無法使用。\n請輸入其他暱稱。
@@ -516,6 +539,10 @@ Text File : CookingGenre
 咖哩、濃湯
 沙拉
 點心、飲料
+所有料理！
+咖哩
+沙拉
+點心
 [Digit:Digit3 ]種食材的咖哩
 [Digit:Digit3 ]種食材的沙拉
 [Digit:Digit3 ]種食材的點心
@@ -701,6 +728,7 @@ Text File : EventBonusList
 透過主技能「超幸運（食材精選S）」獲得的[System:Color r="255" g="107" b="55" a="255" ]道具數量變成[Digit:Digit3 ]倍[System:Color a="255" ]。
 專長為「食材」的幫手寶可夢[System:Color r="255" g="107" b="55" a="255" ]在幫忙時撿來的食材數量會增加[Digit:Digit3 ]個[System:Color a="255" ]。
 專長為技能的幫手寶可夢[System:Color r="255" g="107" b="55" a="255" ]在幫忙時撿來的食材數量會增加[Digit:Digit3 ]個[System:Color a="255" ]。
+專長為食材的幫手寶可夢在幫忙時撿來的食材數量[System:Color r="255" g="107" b="55" a="255" ]會增加[Digit:Digit3 ]個[System:Color a="255" ]。\n[System:Color r="255" g="107" b="55" a="255" ]並且會額外獲得[Digit:Digit3 idx="3" ]個「[Name:Item type="Coin" idx="2" ]」[System:Color a="255" ]。
 透過主技能「樹果遽增」獲得的[System:Color r="255" g="107" b="55" a="255" ]樹果數量變成[Digit:Digit3 ]倍[System:Color a="255" ]。
 專長為「樹果」的幫手寶可夢[System:Color r="255" g="107" b="55" a="255" ]在幫忙時撿來的樹果數量會增加[Digit:Digit3 ]個[System:Color a="255" ]。
 專長為樹果的幫手寶可夢[System:Color r="255" g="107" b="55" a="255" ]在幫忙時撿來的樹果數量會增加[Digit:Digit3 ]個[System:Color a="255" ]。
@@ -716,6 +744,7 @@ Text File : EventBonusList
 若將[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ]或[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ]編組在隊伍中一起睡覺，睡意之力就會變成[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ]倍[System:Color a="255" ]。
 若將[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ]和[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ]這2隻寶可夢編組在隊伍中一起睡覺，睡意之力就會變成[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ]倍[System:Color a="255" ]。
 幫手寶可夢的[System:Color r="255" g="107" b="55" a="255" ]持有上限+[Digit:Digit3 ]個[System:Color a="255" ]。
+專長為食材的幫手寶可夢，其[System:Color r="255" g="107" b="55" a="255" ]樹果、食材的持有上限會增加[Digit:Digit3 ]個[System:Color a="255" ]。
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]屬性幫手寶可夢[System:Color r="255" g="107" b="55" a="255" ]發動的主技能等級提升[Digit:Digit3 idx="1" ][System:Color a="255" ]。
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]、[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ]屬性幫手寶可夢[System:Color r="255" g="107" b="55" a="255" ]發動的主技能等級提升[Digit:Digit3 idx="2" ][System:Color a="255" ]。
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]、[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ]、[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ]屬性幫手寶可夢[System:Color r="255" g="107" b="55" a="255" ]發動的主技能等級提升[Digit:Digit3 idx="3" ][System:Color a="255" ]。
@@ -724,8 +753,12 @@ Text File : EventBonusList
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]、[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ]、[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ]屬性幫手寶可夢的[System:Color r="255" g="107" b="55" a="255" ]主技能發動機率會是[Digit:Digit3 idx="3" ]倍[System:Color a="255" ]。
 幫手寶可夢獲得的[System:Color r="255" g="107" b="55" a="255" ]睡眠EXP變成[Digit:Digit4 separator="Default" ]倍[System:Color a="255" ]。
 透過睡眠研究獲得的[System:Color r="255" g="107" b="55" a="255" ]研究EXP變成[Digit:Digit3 ]倍[System:Color a="255" ]。
-睡眠研究後的[System:Color r="255" g="107" b="55" a="255" ]糖果獲得量變成[Digit:Digit4 separator="Default" ]倍[System:Color a="255" ]。（1天僅限1次）
+當天第1次睡眠研究後的[System:Color r="255" g="107" b="55" a="255" ]糖果獲得量變成[Digit:Digit4 separator="Default" ]倍[System:Color a="255" ]。
+研究專長為食材的寶可夢時，寶可夢的[System:Color r="255" g="107" b="55" a="255" ]糖果獲得量變成[Digit:Digit3 ]倍[System:Color a="255" ]。
+研究主技能是[System:Color r="255" g="107" b="55" a="255" ]「食材精選S」[System:Color a="255" ]的寶可夢時，[System:Color r="255" g="107" b="55" a="255" ]糖果獲得量變成[Digit:Digit3 ]倍[System:Color a="255" ]。
 睡眠研究後的[System:Color r="255" g="107" b="55" a="255" ]夢之碎片獲得量變成[Digit:Digit4 separator="Default" ]倍[System:Color a="255" ]。
+研究專長為食材的寶可夢時，[System:Color r="255" g="107" b="55" a="255" ]夢之碎片獲得量變成[Digit:Digit3 ]倍[System:Color a="255" ]。
+研究主技能是[System:Color r="255" g="107" b="55" a="255" ]「食材精選S」[System:Color a="255" ]的寶可夢時，[System:Color r="255" g="107" b="55" a="255" ]夢之碎片獲得量變成[Digit:Digit3 ]倍[System:Color a="255" ]。
 容易遇見[System:Color r="255" g="107" b="55" a="255" ]異色的寶可夢[System:Color a="255" ]。
 容易遇見[System:Color r="255" g="107" b="55" a="255" ]特定的異色寶可夢[System:Color a="255" ]。
 稍微容易遇見[System:Color r="255" g="107" b="55" a="255" ]部分特別的寶可夢[System:Color a="255" ]。
@@ -736,7 +769,8 @@ Text File : EventBonusList
 【在當天第1次的點心時間時會變得[System:Color r="255" g="107" b="55" a="255" ]不容易吃飽[System:Color a="255" ]】
 活動期間的料理為[System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ]。
 透過料理可獲得的[System:Color r="255" g="107" b="55" a="255" ]能量會變成[Digit:Digit4 separator="Default" ]倍[System:Color a="255" ]。
-寶可夢透過料理回復的活力[System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit3 ][System:Color a="255" ]。
+料理為寶可夢帶來的[System:Color r="255" g="107" b="55" a="255" ]活力回復量+[Digit:Digit3 ][System:Color a="255" ]。
+企畫期間，卡比獸想吃的料理會是[System:Color r="255" g="107" b="55" a="255" ]「所有料理！」[System:Color a="255" ]，研究者[System:Color r="255" g="107" b="55" a="255" ]可製作所有的料理[System:Color a="255" ]。
 鍋子[System:Color r="255" g="107" b="55" a="255" ]容量變成[Digit:Digit3 ]倍[System:Color a="255" ]。
 在當天第1次的睡眠研究[System:Color r="255" g="107" b="55" a="255" ]可以拍攝奇跡快照[System:Color a="255" ]。
 奇跡快照的[System:Color r="255" g="107" b="55" a="255" ]糖果獲得量變成平常的[Digit:Digit3 ]倍[System:Color a="255" ]。
@@ -808,13 +842,11 @@ EX營地
 活動
 達成睡姿圖鑑的目標\n「登錄[Digit:Digit4 separator="Default" ]種睡姿」就會開放。
 在一般的[Name:FieldIndirect ]讓卡比獸級別\n達到大師[Digit:Digit3 idx="1" ]，就會開放。
-必須先開放[Name:FieldIndirect ]。
 在一般的[Name:FieldIndirect ]\n和[Name:FieldIndirect idx="1" ]\n讓卡比獸級別分別達到大師[Digit:Digit3 idx="2" ]，\n就會開放。
 未開放的營地
 詳情
 EX營地效果
 EX營地獎勵
-目前的EX營地獎勵上限為[System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ]。
 目前的EX營地獎勵上限為[System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ]。\n（達到上限時，EX營地獎勵\n會被分配至其他EX營地。）
 超過EX營地獎勵上限的獎勵，\n[System:Color r="255" g="107" b="55" a="255" ]不會被分配到一般的營地獎勵[System:Color a="255" ]。\n（相反時亦相同）
 在新的一週開始時，\n上一週的研究營地可獲得的\nEX營地獎勵會[System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ]。\n此外，營地獎勵的上限會隨\n達成的睡姿圖鑑目標而開放。
@@ -1527,6 +1559,18 @@ Text File : HomeMenu_SCENE
 寶可夢寄放在午睡島過了7天\n且被擱置一陣子時，\n會收到通知。
 在午睡島過了7天
 在午睡島過了7天
+重新傳送郵件
+取消
+繼續
+若要使用社群研究，\n必須獲得監護人的同意。
+獲得同意後請按「繼續」。
+監護人同意手續
+關閉
+已重新傳送郵件。
+監護人尚未完成同意手續。
+已可使用社群研究。
+連線已逾時。
+確認
 [Digit:Digit3 ]
 追加睡眠資料
 這週的\n平均睡眠時間
@@ -2074,6 +2118,7 @@ EXP獎勵
 ×[Digit:Digit4 separator="Default" ]
 +[Digit:Digit4 separator="Default" ]
 有[Name:PokemonName ]入鏡的睡姿照片\n才適用奇跡快照的獎勵。
+此獎勵僅適用於「專長為食材」或\n主技能是「食材精選S」的寶可夢。
 確認
 寶可夢盒裡所有的寶可夢都會\n回復睡眠分數的5%的活力量。
 不包含正在目前的隊伍中的寶可夢。
@@ -2256,7 +2301,6 @@ OPEN
 可在提升幫手寶可夢的等級時\n使用[System:Color r="255" g="107" b="55" a="255" ]糖果增強功能[System:Color a="255" ]。
 1天1次，可以從卡比獸身旁的\n[System:Color r="255" g="107" b="55" a="255" ]美夢好禮[System:Color a="255" ]獲得道具。
 可以使用[System:Color r="255" g="107" b="55" a="255" ]活動兌換處[System:Color a="255" ]。
-可以使用[System:Color r="255" g="107" b="55" a="255" ]古月鳥扭糖機[System:Color a="255" ]。
 所有幫手寶可夢\n[System:Color r="255" g="107" b="55" a="255" ]發動主技能時主技能等級會提升[Digit:Digit1 ][System:Color a="255" ]。
 專長為技能的幫手寶可夢\n[System:Color r="255" g="107" b="55" a="255" ]發動主技能時主技能等級會提升[Digit:Digit1 ][System:Color a="255" ]。
 專長為技能的幫手寶可夢\n[System:Color r="255" g="107" b="55" a="255" ]主技能發動機率會是[Digit:Digit3 ]倍[System:Color a="255" ]。
@@ -2666,12 +2710,15 @@ Text File : LocalNotification_GROUP
 測量睡眠中
 [Name:PokemonNickname ]看起來很睏……\n在[Digit:Digit2 idx="1" ]時[Digit:Digit2 idx="2" ]分前開始測量睡眠，達成約定吧！
 [Name:PokemonNickname ]看起來很睏……在[Date:Date label="hhhmmm" idx="1" ]前開始測量睡眠，達成約定吧！
+[Name:PokemonNickname ]看起來很睏……💤在[Date:Date label="hhhmmm" idx="1" ]前開始測量睡眠，達成約定吧！
 [Name:PokemonNickname ]好像很期待和[Name:TrainerName 0x]一起睡覺。\n差不多要睡了嗎？
+[Name:PokemonNickname ]好像很期待和[Name:TrainerName 0x]你一起睡覺✨差不多要睡了嗎？🛏
 [Name:PokemonNickname ]看起來很想和[Name:TrainerName 0x]你一起睡覺呢💤在[Date:Date label="hhhmmm" idx="1" ]前和牠一起去睡覺吧！
 約定的就寢時間到囉🌙現在就去和[Name:PokemonNickname ]一起睡覺，起床後就能遇見寶可夢們的睡姿喔👀
 約定的就寢時間到了！
 做好睡覺的準備吧✨
 和[Name:PokemonNickname ]一起睡覺吧💤
+約定的就寢時間到了🛏
 有尚未報告的研究結果：\n[[Digit:Digit2 ]月[Digit:Digit2 idx="1" ]日 睡眠時間共[Digit:Digit2 idx="2" ]小時[Digit:Digit2 idx="3" ]分]
 報告研究結果吧！
 ~~~~~~~~~~~~~~~
@@ -2829,6 +2876,7 @@ ID：[Digit:Digit3 ]
 使用[Digit:Digit2 ]個糖果
 使用[Digit:Digit2 ]個薰香
 透過睡眠研究收集[Digit:Digit2 ]張奇跡快照
+在料理使用[Digit:Digit2 idx="2" ]個「[Name:Item idx="1" ]」
 將[Name:PokemonType ]屬性的寶可夢編入隊伍並一起睡覺[Digit:Digit2 idx="1" ]小時
 ~~~~~~~~~~~~~~~
 Text File : MD_achievements
@@ -3583,6 +3631,27 @@ Text File : MD_BannerPopupText
 ・不論研究者當天的睡眠類型為何，<strong>都也能遇見其他睡眠類型的寶可夢</strong>。
 ・料理的最終能量為[News:Num_Count idx="1" ]倍（漂亮成功時為[News:Num_Count idx="2" ]倍，在週日漂亮成功時為[News:Num_Count idx="3" ]倍）。
 →數值已於上次活動、企畫時進行了調整。
+大胃王也超滿足！「分量加大！料理週」！
+本企畫為期一週，是<strong>專長為「食材」的幫手寶可夢們會有亮眼表現</strong>的特別期間。
+企畫期間能比平時更容易遇見<strong>部分專長為「食材」的寶可夢</strong>，且鍋子的容量會變成<strong>2倍</strong>（<b>週日則會變成4倍</b>）。
+敬請期待！
+【舉辦期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+【活動營地】
+・所有營地
+【任務期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+期間內在活動營地會發生下列效果。
+【所有日子】
+・睡眠研究時，<strong>特定寶可夢的出現機率提升</strong>。
+・鍋子容量（可放的食材數量上限）變成 <strong>[News:Num_Count ]倍</strong>（<b>週日為[News:Num_Count idx="1" ]倍</b>）。
+・料理為寶可夢帶來的<strong>活力回復量+[News:Num_Count ]</strong>。
+・專長為「食材」的幫手寶可夢在幫忙時撿來的<strong>食材數量會增加[News:Num_Count ]個</strong>。
+・可以使用期間限定的「<strong>迷你糖果增強</strong>」。
+・不論研究者當天的睡眠類型為何，<strong>都也能遇見其他睡眠類型的寶可夢</strong>。
+・料理的最終能量為<strong>[News:Num_Count ]倍</strong>（<b>漂亮成功時為[News:Num_Count idx="1" ]倍，在週日漂亮成功時為[News:Num_Count idx="2" ]倍</b>）。
+・透過主技能獲得的食材數量變成<strong>[News:Num_Count ]倍</strong>。
+※當主技能有多個效果時，只有食材數量會增加。
 夢之碎片大放送！夢之碎片增量週！
 本企畫為期一週，是<strong>可以獲得許多夢之碎片</strong>的特別期間。
 企畫期間<strong>透過睡眠研究等方式獲得的夢之碎片變成1.5倍</strong>。
@@ -3601,6 +3670,48 @@ Text File : MD_BannerPopupText
 ・透過主技能獲得的<strong>夢之碎片數量變成[News:Num_Count ]倍</strong>。
 ・可以使用期間限定的「<strong>迷你糖果增強</strong>」。
 ※當主技能有多個效果時，只有夢之碎片數量會增加。
+夢之碎片大放送！夢之碎片增量週！
+本企畫為期一週，是<strong>可以獲得許多夢之碎片</strong>的特別期間。
+企畫期間<strong>透過睡眠研究等方式獲得的夢之碎片變成1.5倍</strong>。
+不僅如此，還可以使用期間限定的「<strong>迷你糖果增強</strong>」。
+敬請期待！
+【舉辦期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+【活動營地】
+・所有營地
+【任務期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+期間內在活動營地會發生下列效果。
+【所有日子】
+・研究後獲得的<strong>夢之碎片變成[News:Num_Count ]倍</strong>。
+・透過主技能獲得的<strong>夢之碎片數量變成[News:Num_Count ]倍</strong>。
+・所有幫手寶可夢的<strong>主技能發動機率變成[News:Num_Count ]倍</strong>。
+・可以使用期間限定的「<strong>迷你糖果增強</strong>」。
+※當主技能有多個效果時，只有夢之碎片數量會增加。
+新料理也是來什麼都吃光光！大餐週！
+本企畫為期1週，是<strong>能輕鬆嘗試新登場的食材和食譜</strong>的特別期間。
+自<b>[News:Date_mdahm ]</b>企畫登場起，除了新食材<strong>「一口堅果」</strong>，還將追加<strong>「咖哩、濃湯」、「沙拉」、「點心、飲料」的新食譜各1種</strong>！
+企畫期間，卡比獸想吃的料理會是<strong>「所有料理！」</strong>，研究者<b>可製作所有的料理</b>。
+其中卡比獸似乎很喜歡會用到新食材「一口堅果」的料理。
+不僅如此，企畫期間專長為「食材」的幫手寶可夢還會在幫忙時<strong>額外撿來</strong>「一口堅果」。為了卡比獸，在各式各樣的料理中加進「一口堅果」吧！
+此外，還會更容易遇見會撿來製作新料理時所需的「一口堅果」的<strong>[News:PokemonNamesList ]</strong>！
+敬請期待！
+【舉辦期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+【活動營地】
+・所有營地
+【任務期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+期間內在活動營地會發生下列效果。
+【所有日子】
+・企畫期間，卡比獸想吃的料理會是<strong>「所有料理！」</strong>，研究者<strong>可製作所有的料理</strong>。
+・專長為食材的幫手寶可夢<strong>在幫忙時撿來的食材數量會增加[News:Num_Count ]個，並且會額外獲得[News:Num_Count idx="2" ]個「[News:ItemName idx="1" ]」</strong>。
+・專長為食材的幫手寶可夢，其<strong>樹果、食材的持有上限會增加[News:Num_Count ]個</strong>。
+・製作食譜裡含有<strong>「[News:ItemName ]」</strong>的料理時，從食譜指定的食材份量獲得的能量會變成<strong>[News:Num_Count idx="1" ]倍</strong>。
+・作為額外食材使用的每1個<strong>「[News:ItemName ]」可獲得的能量</strong>會變成<strong>[News:Num_Count idx="1" ]倍</strong>。
+・鍋子容量（可放的食材數量上限）<strong>增加[News:Num_Count ]</strong>。
+・睡眠研究時，<strong>特定寶可夢的出現機率提升</strong>。
+・不論研究者當天的睡眠類型為何，<strong>都也能遇見其他睡眠類型的寶可夢</strong>。
 在滿月高掛的夜晚，睡個香甜的好覺吧！
 本活動會在每個月的「滿月之日」以及其前後各1天舉辦，在這為期3天的特別期間內「睡意之力」將會增強！
 歡迎把握活動期間睡飽睡足，多多研究寶可夢的睡姿！
@@ -3919,6 +4030,56 @@ Text File : MD_BannerPopupText
 ・睡意之力：<strong>[News:Num_Count ]倍</strong>
 ・幫手寶可夢的睡眠EXP：<strong>[News:Num_Count ]倍</strong>
 ・紅利睡眠點數：<strong>+[News:Num_Count ]pt</strong>
+在滿月高掛的夜晚，睡個香甜的好覺吧！
+本活動會在每個月的「滿月之日」以及其前後各1天舉辦，在這為期3天的特別期間內「睡意之力」將會增強！
+歡迎把握活動期間睡飽睡足，多多研究寶可夢的睡姿！
+此外，本活動還會有紅利睡眠點數及寶可夢的睡眠EXP上升的獎勵。
+不僅如此，自本次的好眠日起，透過特別機率提升也能遇見<strong>[News:PokemonName ]</strong>了。
+敬請期待！
+【舉辦期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+※滿月之日：<strong>[News:Date_mda ]</strong>
+【活動營地】
+・所有營地
+期間內在活動營地會發生下列效果。
+【所有日子】
+・幻之寶可夢的<strong>特別機率提升</strong>。
+・睡眠研究時，<strong>尚未發現的寶可夢睡姿出現機率提升</strong>。
+・在當天第1次的點心時間時，特別機率提升的寶可夢會變得<strong>不容易吃飽</strong>。
+・每次在睡眠研究遇見特別機率提升的寶可夢時，該寶可夢的友情點數皆會提升<strong>[News:Num_Count ]</strong>。
+【第2天（滿月之日）】
+・睡意之力：<strong>[News:Num_Count ]倍</strong>
+・幫手寶可夢的睡眠EXP：<strong>[News:Num_Count ]倍</strong>
+・紅利睡眠點數：<strong>+[News:Num_Count ]pt</strong>
+【第1天、第3天】
+・睡意之力：<strong>[News:Num_Count ]倍</strong>
+・幫手寶可夢的睡眠EXP：<strong>[News:Num_Count ]倍</strong>
+・紅利睡眠點數：<strong>+[News:Num_Count ]pt</strong>
+在滿月高掛的夜晚，睡個香甜的好覺吧！
+本活動會在每個月的「滿月之日」以及其前後各1天舉辦，在這為期3天的特別期間內「睡意之力」將會增強！
+歡迎把握活動期間睡飽睡足，多多研究寶可夢的睡姿！
+此外，本活動還會有紅利睡眠點數及寶可夢的睡眠EXP上升的獎勵。
+不僅如此，也許還能透過特別機率提升遇見<strong>[News:PokemonName ]</strong>。
+敬請期待！
+【舉辦期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+※滿月之日：<strong>[News:Date_mda ]</strong>
+【活動營地】
+・所有營地
+期間內在活動營地會發生下列效果。
+【所有日子】
+・幻之寶可夢的<strong>特別機率提升</strong>。
+・睡眠研究時，<strong>尚未發現的寶可夢睡姿出現機率提升</strong>。
+・在當天第1次的點心時間時，特別機率提升的寶可夢會變得<strong>不容易吃飽</strong>。
+・每次在睡眠研究遇見特別機率提升的寶可夢時，該寶可夢的友情點數皆會提升<strong>[News:Num_Count ]</strong>。
+【第2天（滿月之日）】
+・睡意之力：<strong>[News:Num_Count ]倍</strong>
+・幫手寶可夢的睡眠EXP：<strong>[News:Num_Count ]倍</strong>
+・紅利睡眠點數：<strong>+[News:Num_Count ]pt</strong>
+【第1天、第3天】
+・睡意之力：<strong>[News:Num_Count ]倍</strong>
+・幫手寶可夢的睡眠EXP：<strong>[News:Num_Count ]倍</strong>
+・紅利睡眠點數：<strong>+[News:Num_Count ]pt</strong>
 不給糖就搗蛋！
 在為期1週的活動中，能比平時更常遇見<strong>幽靈屬性的寶可夢</strong>，是配合萬聖節推出的特別期間！
 活動期間，也許還能遇見新登場的<strong>[News:PokemonName idx="1" ]、[News:PokemonName idx="2" ]，或戴著萬聖節帽子的「[News:PokemonName idx="3" ]」</strong>。
@@ -3947,6 +4108,32 @@ Text File : MD_BannerPopupText
 ・第1次睡眠研究後的<strong>糖果獲得量變成[News:Num_Count ]倍</strong>。
 【其他日子（[News:Date_md idx="1" ]～[News:Date_md idx="2" ]、[News:Date_md idx="3" ]）】
 ・第1次睡眠研究後的<strong>糖果獲得量變成[News:Num_Count ]倍</strong>。
+不給糖就搗蛋！
+在為期1週的活動中，能比平時更常遇見<strong>幽靈屬性的寶可夢</strong>，是配合萬聖節推出的特別期間！
+活動期間，也許還能遇見新登場的<strong>[News:PokemonNamesList ]，或戴著萬聖節帽子的「[News:PokemonName idx="1" ]」</strong>。
+不僅如此，睡眠研究後<strong>可獲得的寶可夢的糖果會是平常的2倍以上</strong> 。
+歡迎把握機會，在活動期間獲得許多的糖果吧！
+此外，活動期間將能在萌綠之島、萌綠之島EX遇見<strong>[News:PokemonName ]</strong>等平時無法在這些營地遇見的幽靈屬性寶可夢！
+除此之外，還會有各種獎勵生效。
+敬請期待！
+【舉辦期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+【活動營地】
+・[News:FieldNamesList ]
+【任務期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+期間內在活動營地會發生下列效果。
+【所有日子】
+・睡眠研究時，<strong>特定寶可夢的出現機率提升</strong>。
+・幽靈屬性幫手寶可夢在幫忙時撿來的<strong>食材數量會增加[News:Num_Count ]個</strong>。
+・幽靈屬性幫手寶可夢的<strong>主技能發動機率會是[News:Num_Count ]倍</strong>。
+・幽靈屬性幫手寶可夢發動主技能時，<strong>主技能等級+[News:Num_Count ]</strong>。
+・活動營地的「這週的卡比獸喜歡的樹果」中，必定會有1種樹果是<strong>墨莓果</strong>（幽靈屬性），另外2種樹果會隨機決定。
+・不論研究者當天的睡眠類型為何，<strong>都也能遇見其他睡眠類型的寶可夢</strong>。
+【萬聖節（[News:Date_md ]）＆活動最後一天（[News:Date_md idx="1" ]）】
+・當天第1次睡眠研究後的<strong>糖果獲得量變成[News:Num_Count ]倍</strong>。
+【其他日子（[News:Date_md ]～[News:Date_md idx="1" ]）】
+・當天第1次睡眠研究後的<strong>糖果獲得量變成[News:Num_Count ]倍</strong>。
 佳節快樂！
 本活動為期1週，是<strong>冰屬性寶可夢</strong>會有亮眼表現的特別期間。
 同時，為慶祝與「<strong>[News:PokemonName ]</strong>」的新邂逅，我們還準備了能讓<strong>鋼屬性寶可夢</strong>也大展身手的獎勵！
@@ -4372,6 +4559,22 @@ Text File : MD_BannerPopupText
 ・在<strong>當天第1次</strong>的點心時間，寶可夢會變得<strong>不容易吃飽</strong>。
 ・幸運的話，也許還能遇見異色的寶可夢。
 ・每次在睡眠研究遇見特別機率提升的寶可夢時，該寶可夢的友情點數皆會提升<strong>[News:Num_Count ]</strong>。
+在新月的夜晚，來場美妙的邂逅吧！
+本活動會在每個月的「新月之日」以及其前後各1天舉辦，在這為期3天的特別期間寶可夢會變得<strong>不容易吃飽</strong>。
+幸運的話，也許還能遇見<strong>異色的寶可夢</strong>。
+此外，透過特別機率提升，將有機會遇見<strong>[News:PokemonName ]</strong>！
+敬請期待！
+【舉辦期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+※新月之日：[News:Date_mda ]
+【活動營地】
+・所有營地
+期間內在活動營地會發生下列效果。
+【所有日子】
+・在<strong>當天第1次</strong>的點心時間，寶可夢會變得<strong>不容易吃飽</strong>。
+・幸運的話，也許還能遇見異色的寶可夢。
+・幻之寶可夢的<strong>特別機率提升</strong>。
+・每次在睡眠研究遇見特別機率提升的寶可夢時，該寶可夢的友情點數皆會提升<strong>[News:Num_Count ]</strong>。
 在新月的夜晚，來場特別的邂逅吧！
 本活動會在每個月的「新月之日」以及其前後各1天舉辦，在這為期3天的期間會有特別機率提升，且寶可夢會變得<strong>不容易吃飽</strong>。
 不僅如此，幸運的話，也許還能遇見<strong>異色的寶可夢</strong>。
@@ -4516,6 +4719,29 @@ Text File : MD_BannerPopupText
 ・料理的最終能量為<strong>[News:Num_Count idx="1" ]倍</strong>（<b>漂亮成功時為[News:Num_Count idx="2" ]倍，在週日漂亮成功時為[News:Num_Count idx="3" ]倍</b>）。
 ・所有幫手寶可夢發動主技能時，<strong>主技能等級+[News:Num_Count ]</strong>。
 ・不論研究者當天的睡眠類型為何，<strong>都也能遇見其他睡眠類型的寶可夢</strong>。
+準備大餐！備料週！
+在為期1週的本企畫中，能比平時更容易遇見<strong>特定的幫手寶可夢</strong>（<b>包含其進化後的寶可夢</b>），這些幫手寶可夢<strong>會幫忙撿來許多將於今後追加的新料理所需的食材</strong>！
+此外，在本次企畫中將能特別在<strong>萌綠之島與萌綠之島EX</strong>遇見「[News:PokemonName ]」和「[News:PokemonName idx="1" ]」等部分平時無法在這些營地見到的寶可夢！
+另外，在企畫登場的同時，還將追加新的睡姿圖鑑目標「登錄<b>[News:Num_Count ]種</b>寶可夢的睡姿」。
+只要達成目標，就能<strong>進一步擴充料理用的鍋子容量</strong>！
+預定自<b>[News:Date_mda ]</b>起舉辦的「來什麼都吃光光！大餐週」期間將會追加<strong>3種新食譜</strong>，事先為這些新食譜做好準備吧！
+敬請期待！
+【舉辦期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+【活動營地】
+・所有營地
+期間內在活動營地會發生下列效果。
+【所有日子】
+・睡眠研究時，<strong>特定寶可夢的出現機率提升</strong>。
+・不論研究者當天的睡眠類型為何，<strong>都也能遇見其他睡眠類型的寶可夢</strong>。
+・可以使用期間限定的「<strong>迷你糖果增強</strong>」。
+・透過料理可獲得的<strong>能量會變成[News:Num_Count ]倍</strong>。
+・研究專長為食材的寶可夢時，<strong>糖果獲得量變成[News:Num_Count ]倍</strong>。
+・研究專長為食材的寶可夢時，<strong>夢之碎片獲得量變成[News:Num_Count ]倍</strong>。
+※糖果與夢之碎片獲得量的獎勵若遇到重複的情況，僅適用倍率最大的獎勵。
+・研究主技能是「食材精選S」的寶可夢時，<strong>糖果獲得量變成[News:Num_Count ]倍</strong>。
+・研究主技能是「食材精選S」的寶可夢時，<strong>夢之碎片獲得量變成[News:Num_Count ]倍</strong>。
+※「怪力鉗（食材精選S）」等名稱中包含「食材精選S」的主技能也同樣適用。
 邁向2週年！慶祝的季節來了！
 《Pokémon Sleep》將在[News:Date_mda ]迎來全球上線2週年！
 為此，我們將推出「2週年搶先慶企畫」，與各位玩家共度一段特別的慶祝時光。
@@ -4585,6 +4811,17 @@ Text File : MD_BannerPopupText
 ・料理必定會是「<strong>沙拉</strong>」。
 ・睡眠研究時，<strong>必定有1隻寶可夢會處於貪吃狀態</strong>。（1天僅限1次）
 ・睡眠研究時，不論研究者當天的睡眠類型為何，<strong>都也能遇見一些其他睡眠類型的寶可夢</strong>。
+睡得好的孩子長得快！快快長大週！
+本企畫為期1週，是<strong>睡眠EXP</strong>和<strong>糖果獲得量</strong>都會增加的特別期間。
+睡飽睡足，培育心愛的幫手寶可夢們吧！
+【舉辦期間】
+・[News:Date_mdahm ]～[News:Date_mdahm idx="1" ]
+【活動營地】
+・所有營地
+期間內在活動營地會發生下列效果。
+【所有日子】
+・幫手寶可夢的睡眠EXP：<strong>[News:Num_Count ]倍</strong>
+・當天第1次睡眠研究後的<strong>糖果獲得量變成[News:Num_Count ]倍</strong>。
 炎炎夏日更要大口開吃！吃飽飽讓能量全力衝刺吧！夏日嘉年華！
 本企畫為期一週，在這特別的期間，<strong>給卡比獸吃的料理必定會是「咖哩、濃湯」，且料理的最終能量會變成1.5倍</strong>！
 配合本企畫登場，將自<b>[News:Date_mdahm ]起</b>追加2種<strong>「咖哩、濃湯」的新食譜</strong>！
@@ -4704,6 +4941,7 @@ Text File : MD_cooking_foods
 喝太多的話，就會睡不著。\n在想要神清氣爽地醒來時很方便。
 飽滿紮實的大南瓜。
 嫩亮的鮮綠色澤\n是新鮮現摘的最佳證據。
+咬起來又香又脆，讓人心情愉快。\n直接吃的味道自然不在話下，\n用來幫料理提味也很適合。
 能感受到蘋果天然甜味的\n樸實咖哩。
 尾肉的鮮味讓咖哩醬\n的味道更上一層樓。
 使用了在陽光下長得通紅的番茄\n所做出的咖哩。
@@ -4729,6 +4967,7 @@ Text File : MD_cooking_foods
 濃郁醇厚的白醬和\n口感綿密的酪梨堪稱絕配。
 內餡紮實，外層酥脆，\n充滿萌綠恩惠的咖哩麵包。
 迸發的香料讓人心情雀躍。\n但可千萬別大意，\n彈濺而起的咖哩須多加小心。
+烤餅上灑滿了大顆粒堅果，\n與加了南瓜和玉米的咖哩堪稱絕配。
 略帶刺激的辛香料，\n讓尾巴的甜味更加突出。
 富含有助於睡眠的成分的沙拉。
 上面撒著細雪般的起司的培根沙拉。\n吃的時候就像是在撥雪。
@@ -4755,6 +4994,7 @@ Text File : MD_cooking_foods
 柔軟的食材\n在口中輕輕地化為碎塊。
 香脆的玉米片搭配搗碎的沾醬，\n是口感相當有趣的沙拉。
 把切成大塊的食材蒸得熟透，\n口感鬆軟，吃起來暖呼呼的溫沙拉。
+包裹著滿滿新鮮蔬菜，分量十足。\n如果搭配薑味醬汁，\n輕輕鬆鬆就能瞬間吃光。
 藉由讓洋芋熟成得恰恰好，\n來達到不需加蜜的甜度。
 吃下後會湧出繼續努力的力量，\n遇上困難也不會輕易灰心。
 濃厚香醇的果汁。\n只使用了嚴格挑選的蘋果製成。
@@ -4783,6 +5023,7 @@ Text File : MD_cooking_foods
 蔬菜帶來的甜味雖然令人開心，\n但對上眼還是會讓人不禁心顫一下。
 充滿太陽的恩惠且營養滿分。\n早餐喝也很合適。
 加了可可的微苦鬆餅上淋滿了蜜，\n是令人滿足的甜美享受。
+以美味尾巴為靈感製作的蛋糕，\n濃郁香醇的甜味是奢華的享受。\n用呆呆獸那樣的悠哉心情來品嚐吧。
 粗枝大蔥
 品鮮蘑菇
 特選蛋
@@ -4826,6 +5067,7 @@ Text File : MD_cooking_foods
 茂盛焗烤酪梨
 萌綠咖哩麵包
 彈跳咖哩烏龍麵
+種子炸彈烤餅咖哩
 拌拌沙拉
 呆呆獸尾巴的胡椒沙拉
 蘑菇孢子沙拉
@@ -4853,6 +5095,7 @@ Text File : MD_cooking_foods
 碎裂酪梨沙拉
 重踏酪梨醬脆片
 大塊滿滿熱水沙拉
+打草結沙拉捲
 拌拌果汁
 熟成甜薯燒
 不屈薑餅
@@ -4881,6 +5124,7 @@ Text File : MD_cooking_foods
 心跳加速鬼面鬆餅
 青草攪拌器冰沙
 採蜜巧克力格子鬆餅
+美味尾巴蛋糕捲
 拌拌咖哩
 特選蘋果咖哩
 炙燒尾肉咖哩
@@ -4907,6 +5151,7 @@ Text File : MD_cooking_foods
 茂盛焗烤酪梨
 萌綠咖哩麵包
 彈跳咖哩烏龍麵
+種子炸彈烤餅咖哩
 拌拌沙拉
 呆呆獸尾巴的胡椒沙拉
 蘑菇孢子沙拉
@@ -4934,6 +5179,7 @@ Text File : MD_cooking_foods
 碎裂酪梨沙拉
 重踏酪梨醬脆片
 大塊滿滿熱水沙拉
+打草結沙拉捲
 拌拌果汁
 熟成甜薯燒
 不屈薑餅
@@ -4962,6 +5208,7 @@ Text File : MD_cooking_foods
 心跳加速鬼面鬆餅
 青草攪拌器冰沙
 採蜜巧克力格子鬆餅
+美味尾巴蛋糕捲
 粗枝大蔥
 品鮮蘑菇
 特選蛋
@@ -4981,6 +5228,7 @@ Text File : MD_cooking_foods
 醒腦咖啡豆
 沉甸甸南瓜
 嫩亮酪梨
+一口堅果
 ~~~~~~~~~~~~~~~
 Text File : MD_dia_products
 ~~~~~~~~~~~~~~~
@@ -5074,6 +5322,8 @@ Pokémon Day紀念企畫
 奇跡快照任務（迷你）
 秘境研究！追尋超夢吧
 追尋超夢吧
+備料週
+來什麼都吃光光！大餐週
 伊布
 新年1
 新年2
@@ -5127,6 +5377,7 @@ Pokémon Day紀念
 奇跡快照（迷你）
 超夢1
 超夢2
+大餐週
 ~~~~~~~~~~~~~~~
 Text File : MD_event_item_packs
 ~~~~~~~~~~~~~~~
@@ -5341,6 +5592,15 @@ Pokémon Day紀念企畫歡慶包（豐緣＆帕底亞）vol.[Digit:Digit2 ]
 寶可夢30週年紀念包S
 寶可夢30週年紀念包M
 寶可夢30週年紀念包L
+萬聖節2026歡慶包S
+萬聖節2026歡慶包M
+萬聖節2026歡慶包L
+備料週滿足包S vol.[Digit:Digit2 ]
+備料週滿足包M vol.[Digit:Digit2 ]
+備料週滿足包L vol.[Digit:Digit2 ]
+大餐週滿足包S vol.[Digit:Digit2 ]
+大餐週滿足包M vol.[Digit:Digit2 ]
+大餐週滿足包L vol.[Digit:Digit2 ]
 ~~~~~~~~~~~~~~~
 Text File : MD_event_purchase_item_packs
 ~~~~~~~~~~~~~~~
@@ -5397,6 +5657,19 @@ Text File : MD_event_story
 只要使用「炎帝的薰香」，\n我相信你一定也能在研究時\n[System:Color r="255" g="107" b="55" a="255" ]遇見炎帝[System:Color a="255" ]喔！
 那麼，讓我們努力\n進行炎帝研究吧！
 說不定是炎帝的活動\n對卡比獸也造成了影響呢。
+哎呀，看來這隻卡比獸\n喜歡所有類型的料理，\n[System:Color r="255" g="107" b="55" a="255" ]不管是什麼都會開心地吃下肚[System:Color a="255" ]呢！
+咦？\n總是[System:Color r="255" g="107" b="55" a="255" ]幫忙收集許多食材[System:Color a="255" ]的\n幫手寶可夢……
+而且牠似乎特別喜歡\n[System:Color r="255" g="107" b="55" a="255" ]一口堅果[System:Color a="255" ]。
+把[System:Color r="255" g="107" b="55" a="255" ]一口堅果[System:Color a="255" ]連同\n其他食材一起收集起來了。
+如果要把牠培育得又大又壯，\n製作[System:Color r="255" g="107" b="55" a="255" ]會用到一口堅果的料理[System:Color a="255" ]\n給牠吃說不定是個好方法！
+看來這裡的卡比獸\n好像特別喜歡[System:Color r="255" g="107" b="55" a="255" ]一口堅果[System:Color a="255" ]。
+既然知道了這隻卡比獸喜歡的食材，\n我想[System:Color r="255" g="107" b="55" a="255" ]擅長收集食材[System:Color a="255" ]的幫手寶可夢……
+幫手寶可夢們\n說不定是為了卡比獸\n才特地撿來了一口堅果呢。
+一定會把一口堅果\n連同平常會收集的食材一起撿來的。
+而且這隻卡比獸\n好像[System:Color r="255" g="107" b="55" a="255" ]不管是什麼料理\n都會開心地吃下肚[System:Color a="255" ]。
+那麼，讓我們繼續\n努力進行睡眠研究吧！
+只要製作[System:Color r="255" g="107" b="55" a="255" ]會用到一口堅果的料理[System:Color a="255" ]，\n牠應該就會長得更大更壯吧！
+那麼，讓我們繼續\n努力進行睡眠研究吧！
 早安！\n今天我有個特別的研究想拜託你！
 最近在[System:Color r="255" g="107" b="55" a="255" ]萌綠之島等等的地方[System:Color a="255" ]，\n可以看到環境有很大的變化。
 我進行了一些調查之後，\n發現在[System:Color r="255" g="107" b="55" a="255" ]雷公[System:Color a="255" ]、[System:Color r="255" g="107" b="55" a="255" ]炎帝[System:Color a="255" ]和[System:Color r="255" g="107" b="55" a="255" ]水君[System:Color a="255" ]的活動區域，
@@ -5473,6 +5746,31 @@ Text File : MD_event_story
 真讓人吃驚！
 沒想到居然能看見超夢不耐煩地趕開\n對自己的睡姿深感興趣的夢幻！
 成功看到了超夢睡姿的夢幻\n好像也很高興呢。
+就讓我們照著這個步調，\n繼續努力進行睡眠研究吧！
+我們抵達\n很深處的位置了呢！
+秘境探索終於也來到了尾聲！\n讓我們繼續進行調查吧！
+謝謝你的研究！\n其實我今天反常地沒有睡好……
+總覺得能感受到\n一股強力的氣息，\n又或者該說是獨特的壓迫感……
+這麼強烈的氣息\n或許是超夢散發出來的。\n就拜託你繼續研究了！
+在秘境的最深處\n居然有著這樣的地方……
+如果是在這個地方，\n說不定就連有著凶暴心靈的超夢\n也曾度過一段平靜的時光？
+如果是這樣就好了呢。
+寶可夢的睡姿真是讓人\n不禁一直很感興趣呢！
+機會難得，\n就讓我們繼續多多研究\n在秘境睡覺的寶可夢吧！
+謝謝你的研究！
+感謝你的協助，\n秘境調查很有進展，\n實在幫大忙了。
+這次就先告一段落，\n讓我們改天再前來調查吧！
+真讓人吃驚！
+沒想到居然能看見超夢不耐煩地趕開\n對自己的睡姿深感興趣的夢幻！
+成功看到了超夢睡姿的夢幻\n好像也很高興呢。
+就讓我們照著這個步調，\n繼續努力進行睡眠研究吧！
+辛苦了！
+有目擊報告指出\n超夢往萌綠之島的秘境深處去了。
+我們也試著去\n秘境深處看看吧！
+在萌綠之島的秘境最深處\n居然有著這樣的地方……
+如果是在這個地方，\n說不定就連有著凶暴心靈的超夢\n也曾度過一段平靜的時光？
+如果是這樣就好了呢。
+寶可夢的睡姿真是讓人\n不禁一直很感興趣呢！
 就讓我們照著這個步調，\n繼續努力進行睡眠研究吧！
 真讓人吃驚！\n這隻卡比獸似乎\n比一般的卡比獸還要[System:Color r="255" g="107" b="55" a="255" ]大隻[System:Color a="255" ]！
 會不會是能在這附近發現的\n超大芒芒果所帶來的影響呢？
@@ -5761,6 +6059,7 @@ Text File : MD_item_name_data
 有寄放寶可夢的期間\n才會消耗效果時間。
 能讓對象寶可夢的主技能等級\n提升1級的神奇種子。
 對象寶可夢如下。
+能讓特定寶可夢進化的神奇石頭。\n像太陽一樣赤紅。
 睡眠研究後能得到\n2倍的研究EXP。
 睡眠研究後能得到\n2倍的夢之碎片。
 睡眠研究後幫手寶可夢\n能得到2倍的經驗值。
@@ -5816,6 +6115,7 @@ Text File : MD_item_name_data
 拉帝亞斯和拉帝歐斯專用的特別點心，\n能和拉帝亞斯和拉帝歐斯變得非常友好。\n友情點數會提升6。
 能租用放鬆組合7天\n來幫助寄放在午睡島的寶可夢成長。
 能讓對象寶可夢的主技能等級\n提升1級的神奇種子。
+能讓特定寶可夢進化的神奇石頭。\n像太陽一樣赤紅。
 雷公的鬃毛
 炎帝的鬃毛
 水君的鬃毛
@@ -5935,6 +6235,7 @@ EX券
 樹果汁
 午睡放鬆券
 主技能種子（[Name:PokemonName ]）
+日之石
 ~~~~~~~~~~~~~~~
 Text File : MD_item_packs
 ~~~~~~~~~~~~~~~
@@ -6052,6 +6353,12 @@ Text File : MD_main_mission_story
 為了達成你的下一個圖鑑目標，\n登錄[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ]種[System:Color a="255" ]寶可夢的睡姿，\n請你務必去那裡看看。
 我也會利用這段期間找一找\n[System:Color r="255" g="107" b="55" a="255" ]能幫助睡眠研究的東西[System:Color a="255" ]的！
 那麼，讓我們繼續\n努力進行睡眠研究吧！
+恭喜！\n你登錄到睡姿圖鑑的寶可夢睡姿\n已經達到[Digit:Digit4 separator="Default" ]種了呢！
+作為你努力研究的獎勵，\n我把3個「高級沙布蕾」送給你吧！
+你有給寶可夢吃過高級沙布蕾嗎？\n只要給寶可夢1個這種寶可沙布蕾……
+不管是什麼樣的寶可夢，\n都能[System:Color r="255" g="107" b="55" a="255" ]讓牠的友情點數提升5[System:Color a="255" ]，\n是一種有點豪華的寶可沙布蕾。
+讓各式各樣的寶可夢成為夥伴，\n把卡比獸培育得又大又壯吧。
+那麼，讓我們繼續\n努力進行睡眠研究吧！
 為了達成你的下一個圖鑑目標，\n請你務必使用看看。
 ~~~~~~~~~~~~~~~
 Text File : MD_pokedex_data
@@ -6151,6 +6458,7 @@ Text File : MD_pokedex_data
 月光寶可夢
 黑暗寶可夢
 王者寶可夢
+夜啼寶可夢
 忍耐寶可夢
 鐵蛇寶可夢
 發酵寶可夢
@@ -6221,6 +6529,7 @@ Text File : MD_pokedex_data
 目光寶可夢
 氣球寶可夢
 熱氣球寶可夢
+魔法寶可夢
 大頭目寶可夢
 盆栽寶可夢
 默劇寶可夢
@@ -6242,8 +6551,12 @@ Text File : MD_pokedex_data
 暗黑寶可夢
 食夢寶可夢
 半夢半醒寶可夢
+棉球寶可夢
+風隱寶可夢
 石居寶可夢
 岩居寶可夢
+蘑菇寶可夢
+蘑菇寶可夢
 雛鷹寶可夢
 勇猛寶可夢
 幼君寶可夢
@@ -6386,6 +6699,7 @@ Text File : MD_pokedex_data
 夜晚會沐浴月亮波動，讓身上的圓形\n花紋發光。據說牠是夜行性的寶可夢，\n所以要在晚上找到正在睡覺的月亮伊布\n說不定相當困難呢。
 最愛閃亮的東西，每撿到閃閃發光的\n東西就會把它藏到秘密的地方去。\n不知是否因為已經筋疲力盡，\n有時似乎會在藏好寶石前就睡著。
 這種寶可夢被稱為大海的賢者。\n據說即使是在睡覺時，牠的腦海中也會\n不停湧現各種足以改變世界的點子，\n但一醒來馬上就會全部忘光光。
+非常喜歡嚇唬別人，一吸收恐懼之心，\n脖子上的紅珠子就會發出妖異的光輝。\n若夢妖睡著時紅珠子仍散發著光輝，\n那或許是牠在夢中為嚇到了誰而感到開心呢。
 牠會拼命地把黑黑的尾巴藏起來。\n就連睡覺時也會試圖這麼做，\n但據說當牠因熟睡而鬆懈下來時，\n尾巴就會整個露出來。
 大鋼蛇就算是打盹打得那巨大的身軀\n一副快倒了的樣子，牠也不會真的倒下。\n曾經有研究者觀察牠一整晚，結果牠始終以\n巧妙的平衡感撐住身體，一次也沒有倒下呢。
 腳的前端分泌的體液和儲存在甲殼裡的樹果\n混合後會變成樹果汁。一般認為牠睡覺時\n若將腳縮進甲殼裡，身體會產生搖晃，\n讓樹果汁充分混合而變得更加美味。
@@ -6456,6 +6770,7 @@ Text File : MD_pokedex_data
 擁有能夠看透厚厚牆壁另一側的能力。\n如果遇上睡得很熟的倫琴貓，\n也許是因為牠過度使用了透視能力，\n正在讓疲憊的身體休息呢。
 也許是因為渴望擁有夥伴，\n有人發現牠會去接近小孩子。\n偶爾能看見抱著玩偶睡覺的飄飄球，\n或許那是牠把玩偶誤以為是小孩子了。
 隨風球有著搬運人和寶可夢的習性。\n似乎也有些隨風球若是在睡覺時\n沒有抱著東西，就無法安心入睡呢。
+不知從何處出現，並用咒語製造恐怖的幻象。\n如果聽見夢妖魔開始發出怪異的叫聲，\n即使牠正在睡夢中，也應多加小心。\n目前已知牠偶爾也會在說夢話時詠唱咒語。
 以帶領著成群的黑暗鴉而聞名。\n或許是手下的黑暗鴉四處收集來的成果，\n有人發現過牠抱著許多的寶石，\n心滿意足地在睡覺的樣子呢。
 有人觀察到牠像是一邊在哭，一邊在睡覺。\n雖然這會令人擔心究竟發生了什麼事，\n但其實可以放心，牠只是在排出水分，\n以調節體內的水分平衡。
 有人發現過牠睡在默劇床上的罕見睡姿。\n據說牠就連睡覺時，都很努力地在模仿\n能展現多種默劇的魔牆人偶。
@@ -6477,8 +6792,12 @@ Text File : MD_pokedex_data
 有著引誘人們進入睡眠，並使其做惡夢的能力。\n有人目擊到牠在睡覺時也試圖要使出\n暗黑洞的樣子，但那說不定是因為\n連牠自己也無法抑制滿溢而出的力量。
 會吃掉人類或寶可夢作的夢。\n吃下快樂的夢時，就會吐出粉紅色的煙霧。\n有人發現過牠在睡得迷迷糊糊時\n仍然吃下了周圍的人與寶可夢的夢，\n並似乎很開心地讓身上的花紋發光的樣子。
 雖然眼睛睜著看似是醒的，但其實是在睡覺。\n擁有能將吃下的夢化為實體煙霧的能力，\n甚至有研究者說自己見過夢夢蝕的煙霧\n逐漸變化成了夢的形狀。
+有著夥伴之間會互相黏在一起的習性。\n據說木棉球有時會埋在自己吐出的棉花裡睡覺，\n是因為那能感受到像是被夥伴們包圍著的溫暖，\n進而感到安心的緣故喔。
+風妖精最喜歡到處撒棉花搗蛋。\n偶爾能看見牠在棉花堆裡睡覺，\n或許是因為才剛剛成功搗蛋了一番，\n牠的睡臉看起來總有種得意中帶著滿足的感覺。
 石居蟹會在喜歡的石頭上開洞居住。\n在極罕見的情況下，會發現牠抱著石頭睡覺的樣子，\n那說不定是牠在找到了喜愛的石頭後，\n心滿意足地就這麼睡著了。
 有著很強的地盤意識，為了搶奪岩石地，\n岩殿居蟹之間會展開激烈的爭鬥。\n或許是對自己確保了地盤感到滿足，\n有時似乎會毫無防備地在岩石上睡著。
+據說哎呀球菇那像是精靈球的花紋\n具有引誘寶可夢的效果。\n由於在睡覺時也會有寶可夢靠近自己，\n牠會噴吐孢子來抵禦外敵，保護自身安全。
+敗露球菇會晃動菌傘，跳起引誘獵物的舞蹈，\n可是會上當的寶可夢非常少。\n雖然也能看到牠一邊睡覺一邊跳舞引誘獵物靠近，\n但成功次數比牠醒著的時候更加地少。
 會不由分說挑起戰鬥。隨著每次被打倒，\n會成長得更強更壯。在極罕見的情況下，\n可以看到在睡夢中就快要哭出來的毛頭小鷹，\n或許在夢裡牠也在挑戰強大的對手呢。
 只要是為了夥伴，即使身受重傷也不會停止\n戰鬥。是勇敢的天空戰士。也許是為了以備\n隨時能戰鬥，可以見到牠即使在睡覺時\n也在整理羽毛保養身體的樣子。
 任性又愛撒嬌的寶寶暴龍\n會一邊睡覺一邊活動大大的下顎，\n看起來就像是在試圖咬住附近的東西，\n但那或許是牠正在夢中和誰撒嬌鬧著玩呢。
@@ -6624,6 +6943,7 @@ Text File : MD_pokemons
 月亮伊布
 黑暗鴉
 呆呆王
+夢妖
 果然翁
 大鋼蛇
 壺壺
@@ -6694,6 +7014,7 @@ Text File : MD_pokemons
 倫琴貓
 飄飄球
 隨風球
+夢妖魔
 烏鴉頭頭
 盆才怪
 魔尼尼
@@ -6715,8 +7036,12 @@ Text File : MD_pokemons
 達克萊伊
 食夢夢
 夢夢蝕
+木棉球
+風妖精
 石居蟹
 岩殿居蟹
+哎呀球菇
+敗露球菇
 毛頭小鷹
 勇士雄鷹
 寶寶暴龍
@@ -7018,6 +7343,7 @@ Text File : MD_pokemon_main_skills
 獲得自己以及隊伍中的寶可夢會撿來的樹果。\n滿足特定條件時，效果會進一步提升。
 獲得[Digit:Digit7 separator="Default" ]個夢之碎片。\n不僅如此，卡比獸的能量還會增加[Digit:Digit4 idx="1" separator="Default" ]。
 卡比獸的能量增加[Digit:Digit7 separator="Default" ]。\n不僅如此，還會在營地展開樹果領域。
+增加下一次料理時的鍋子容量，\n讓鍋子能多放[Digit:Digit7 separator="Default" ]個食材。\n不僅如此，料理漂亮成功的機率還會提升[Digit:Digit3 idx="1" ]%。
 能量填充S
 能量填充M
 夢之碎片獲取S
@@ -7067,6 +7393,7 @@ Text File : MD_pokemon_main_skills
 流星群（樹果遽增）
 波導彈（夢之碎片獲取S）
 精神擊破（樹果領域）
+魔法火焰（料理躍進S）
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7093,6 +7420,7 @@ Text File : MD_pokemon_main_skill_filters
 負電
 料理輔助S
 樹果領域
+料理躍進S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7515,6 +7843,9 @@ Text File : MD_sleeping_faces
 懶散睡
 賢者睡
 靈光一閃睡
+飄髮睡
+飄浮睡
+唬唬睡
 藏尾巴睡
 忍耐睡
 招牌姿勢睡
@@ -7726,6 +8057,9 @@ Text File : MD_sleeping_faces
 大旋轉睡
 飄浮睡
 連哄帶睡
+斜著飄飄睡
+飄浮睡
+詠唱咒語睡
 理理羽毛睡
 羽棲睡
 保護寶石睡
@@ -7789,12 +8123,24 @@ Text File : MD_sleeping_faces
 飄飄蹭蹭睡
 搓搓臉睡
 夢之煙霧睡
+拍拍睡
+翻個圈睡
+埋在棉花裡睡
+大哈欠睡
+輕飄飄睡
+亂撒棉花睡
 縮入殼中睡
 不縮殼中睡
 寶貝殼睡
 縮入殼中睡
 不縮殼中睡
 殼上睡
+擬態睡
+晃菌傘睡
+噴吐孢子睡
+擬態睡
+引誘睡
+噴出孢子睡
 羽棲睡
 振翅睡
 驚哭睡
@@ -8542,6 +8888,7 @@ Text File : MD_tutorial_stories
 你只要像平常那樣研究睡姿、\n給牠寶可沙布蕾，\n就能和達克萊伊變得友好的。
 還有，達克萊伊似乎只會在\n新月的期間來一起睡覺。
 還有，[Name:PokemonName ]似乎只會在\n新月的期間來一起睡覺。
+還有，[Name:PokemonName ]似乎只會在\n特別的期間來一起睡覺。
 在每個月新月高掛的期間\n可別忘了做睡眠研究，\n讓達克萊伊也能來一起睡覺吧。
 在每個月新月高掛的期間\n可別忘了做睡眠研究，\n讓[Name:PokemonName ]也能來一起睡覺吧。
 這個[System:Color r="255" g="107" b="55" a="255" ]靈感種子[System:Color a="255" ]還給你。\n等一下就對達克萊伊使用看看吧！
@@ -8606,6 +8953,7 @@ Text File : MD_weekly_mission_types
 您可以透過睡眠研究等方式\n獲得寶可夢的糖果。\n用糖果來強化寶可夢吧！
 在點擊「睡覺」按鈕後\n顯示的視窗中設置薰香後，\n再進行睡眠研究吧。
 透過睡眠研究\n收集奇跡快照吧！
+多多使用指定食材\n來製作料理吧！
 讓隊伍中有1隻以上的[Name:PokemonType ]屬性寶可夢，\n並且與該隊伍一起睡覺，測量睡眠吧。\n(1天能被列入計算的睡眠時間上限是[Digit:Digit2 idx="1" ]小時。)
 ~~~~~~~~~~~~~~~
 Text File : MD_weekly_report_comment
@@ -9014,6 +9362,7 @@ Lv. [Digit:Digit3 ]
 ※選出主技能後，該技能的效果量\n會根據[Name:MainSkill ]的\n主技能等級而定。
 ※選出主技能後，該技能的效果量\n會根據十項全能（揮指）的主技能等級\n以及對象主技能的等級上限而定。
 ※透過主技能的效果可提升的\n漂亮成功機率，上限為[Digit:Digit4 separator="Default" ]%。\n達到上限後，就無法發動這項主技能。
+※透過主技能的效果可提升的\n漂亮成功機率，上限為[Digit:Digit4 separator="Default" ]%。
 ※透過主技能的效果可超過持有上限而攜帶的\n樹果和食材的總數為[Digit:Digit4 separator="Default" ]個。
 ※讓隊伍的1隻寶可夢回復活力的效果，\n容易以最沒有活力的寶可夢成為對象。
 ※道具包包裡最多可有[Digit:Digit3 idx="2" ]個[Name:Item idx="1" ]。
@@ -9078,6 +9427,7 @@ Lv. [Digit:Digit3 ]
 ※即使將[Name:PokemonName ]從幫手隊伍移除，\n「樹果領域」的效果也不會消失。
 ※「樹果領域」的效果上限為[Digit:Digit4 separator="Default" ]%。\n每次主技能發動時，「樹果領域」的效果都會疊加，\n直到達到上限為止。
 ※發動主技能時，\n放在樹果箱子裡的所有樹果\n會立刻作為能量消耗使用。
+增加下一次料理時的鍋子容量，\n讓鍋子能多放[Digit:Digit7 separator="Default" ]個食材。\n不僅如此，料理漂亮成功的機率還會提升[Digit:Digit3 idx="1" ]%。\n效果會持續到料理漂亮成功或移動營地為止。
 關於十項全能
 可學會的主技能一覽
 可設置的主技能一覽
@@ -9366,6 +9716,7 @@ Text File : PokemonHeight
 1.0m
 0.5m
 2.0m
+0.7m
 1.3m
 9.2m
 0.6m
@@ -9437,6 +9788,7 @@ Text File : PokemonHeight
 0.4m
 1.2m
 0.9m
+0.9m
 0.5m
 0.6m
 0.6m
@@ -9458,7 +9810,11 @@ Text File : PokemonHeight
 0.6m
 1.1m
 0.3m
+0.7m
+0.3m
 1.4m
+0.2m
+0.6m
 0.5m
 1.5m
 0.8m
@@ -9730,6 +10086,7 @@ Text File : PokemonWeight
 27.0kg
 2.1kg
 79.5kg
+1.0kg
 28.5kg
 400.0kg
 20.5kg
@@ -9800,6 +10157,7 @@ Text File : PokemonWeight
 42.0kg
 1.2kg
 15.0kg
+4.4kg
 27.3kg
 15.0kg
 13.0kg
@@ -9821,8 +10179,12 @@ Text File : PokemonWeight
 50.5kg
 23.3kg
 60.5kg
+0.6kg
+6.6kg
 14.5kg
 200.0kg
+1.0kg
+10.5kg
 10.5kg
 41.0kg
 26.0kg
@@ -9930,6 +10292,7 @@ Galaxy Watch\n睡眠研究特典
 Garmin\n睡眠研究特典
 合作紀念禮物
 夢幻培育禮物\n第[Digit:Digit2 ]天
+伊布日\n特別禮物
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10020,6 +10383,7 @@ Text File : RecipeSortType
 ID
 能量
 食譜等級
+食材數量
 ~~~~~~~~~~~~~~~
 Text File : Remote_Title_SCENE
 ~~~~~~~~~~~~~~~
@@ -10202,6 +10566,36 @@ Text File : Shop_SCENE
 ~~~~~~~~~~~~~~~
 Text File : Signup_SCENE
 ~~~~~~~~~~~~~~~
+隱私權政策
+使用條款
+傳送
+取消
+繼續
+重新傳送郵件／變更信箱地址
+重新傳送郵件
+電子郵件信箱的格式不正確。
+輸入電子郵件信箱
+若要遊玩《Pokémon Sleep》，\n必須獲得監護人的同意。
+請輸入監護人的\n電子郵件信箱。
+請透過監護人收到的郵件\n完成《Pokémon Sleep》的遊玩同意手續。
+獲得同意後請按「繼續」。
+在等待期間，您可以從隱私權政策\n確認玩家資訊的用途。\n此外，您也可以確認使用條款。
+請透過監護人收到的郵件\n確認同意內容。
+監護人同意手續
+關閉
+監護人尚未完成同意手續。
+監護人不同意您遊玩《Pokémon Sleep》，\n手續無法繼續進行。
+已可遊玩《Pokémon Sleep》。
+連線已逾時。
+已重新傳送郵件。
+確認
+確認
+確認
+確認
+確認
+OK
+已由監護人變更同意狀態。\n即將返回標題畫面進行更新。
+確認
 同意
 這個帳號的資料\n已經繼承到別的裝置。
 請在繼承了資料的裝置遊玩。
@@ -10321,6 +10715,7 @@ MENU
 關於儲存資料
 若要遊玩《Pokémon Sleep》\n必須確認使用條款與隱私權政策，\n並且同意其內容。
 我同意使用條款
+我已確認隱私權政策
 我已確認隱私權政策
 包含睡眠測量的資料在內的儲存資料\n會被儲存在伺服器。
 我同意資料的使用方式
@@ -10955,11 +11350,18 @@ December
 睡意之力匯聚後，\n秘境調查有了進展。
 大家的睡意之力讓調查有所進展，\n找到了通往秘境深處的路！
 睡意之力讓調查有所進展，\n找到了通往秘境深處的路！
+大家的睡意之力讓調查有所進展，\n抵達了秘境的最深處！
+睡意之力讓調查有所進展，\n抵達了秘境的最深處！
+大家的睡意之力匯聚後，\n秘境調查有了更進一步的進展。
+睡意之力匯聚後，\n秘境調查有了更進一步的進展。
 大家的睡意之力也匯聚過來了！
 睡意之力帶來了影響……
 活動睡意之力
 [Name:PokemonName ]和[Name:PokemonName idx="1" ]\n看起來睡得很安穩。
 [Name:PokemonName ]還在睡覺。\n成功看到了睡姿的[Name:PokemonName idx="1" ]\n看起來很高興。
+進入
+能感受到非比尋常的氣息。
+秘境洞窟
 關於靈感種子
 只能讓1隻[Name:PokemonName ]成為夥伴。
 當友情點數達到MAX時，\n就能獲得[System:Color r="255" g="107" b="55" a="255" ]靈感種子[System:Color a="255" ]。
@@ -11359,6 +11761,11 @@ Text File : SnorlaxRank_Sub
 ~~~~~~~~~~~~~~~
 Text File : SocialResearch_SCENE
 ~~~~~~~~~~~~~~~
+--
+從好友刪除
+刪除申請
+目前無法確認此玩家的狀態。
+確認
 讀取二維條碼
 已送出好友申請。
 傳送成功
@@ -11542,6 +11949,7 @@ OK
 當天的睡眠分數
 當天的睡意之力
 當天的睡眠類型
+當天的寶可夢睡眠類型
 總睡眠時間
 睡意之力的最高紀錄
 測量裝置種類
@@ -11632,6 +12040,7 @@ Text File : SupportPokemonSkill_GROUP
 獲得夢之碎片×[Digit:Digit4 separator="Default" ]！\n不僅如此，還獲得了能量[Digit:Digit4 idx="1" separator="Default" ]！
 獲得能量[Digit:Digit5 separator="Default" ]！\n不僅如此，還展開了樹果領域！\n芒芒果的能量提升[Digit:Digit3 idx="1" ]％！
 獲得能量[Digit:Digit5 separator="Default" ]！\n由於樹果領域的效果已達上限，\n樹果領域並未展開！
+鍋子能多放[Digit:Digit3 ]個食材了！\n不僅如此，料理漂亮成功的機率還提升了[Digit:Digit3 idx="1" ]％！
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~
@@ -11683,6 +12092,7 @@ Text File : Title_SCENE
 Now Loading… [[Digit:Digit3 ]%]
 © 2023 Pokémon. © 1995-2023 Nintendo/Creatures Inc. /GAME FREAK inc.\nDeveloped by SELECT BUTTON inc.
 ©Pokémon/Nintendo/Creatures/GAME FREAK\nPokémon Sleep is developed by SELECT BUTTON inc.
+©Pokémon/Nintendo/Creatures/GAME FREAK
 MENU
 服務ID：點擊來顯示
 Ver. [Digit:Digit2 ].[Digit:Digit3 idx="1" ].[Digit:Digit3 idx="2" ]
@@ -11861,8 +12271,10 @@ Text File : Tutorial_GROUP
 準備好要就寢時，就開啟應用程式，\n讓卡比獸睡覺吧。
 確認、分析[System:Color r="29" g="162" b="255" a="255" ]睡眠時的噪音[System:Color a="255" ]
 確保[System:Color r="29" g="162" b="255" a="255" ]睡眠測量不失敗[System:Color a="255" ]
+[System:Color r="29" g="162" b="255" a="255" ]睡眠時的噪音等級測量功能[System:Color a="255" ]
 （此功能可避免在背景執行\n　應用程式而導致的測量錯誤）
 ※錄下的聲音資料[System:Color r="23" g="202" b="78" a="255" ]僅供您本人[System:Color a="255" ]確認，\n並不會被傳送到伺服器。\n聲音以外的資料也不會提供給第三方。
+※[System:Color r="23" g="202" b="78" a="255" ]測量到的噪音等級[System:Color a="255" ]並不會被傳送到伺服器，\n也不會提供給第三方。
 關於測量睡眠時存取麥克風
 進行睡眠測量前，\n您必須[System:Color r="255" g="107" b="55" a="255" ]允許應用程式存取麥克風[System:Color a="255" ]，\n以啟用下列功能。
 測量睡眠的方法
@@ -11892,6 +12304,7 @@ Text File : Tutorial_GROUP
 幻之寶可夢的研究
 研究者只能讓1隻[System:Color r="255" g="107" b="55" a="255" ]幻之寶可夢[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ]成為夥伴，\n並且只有在新月高掛的[System:Color r="255" g="107" b="55" a="255" ]「新月日」期間[System:Color a="255" ]\n研究者的[Name:PokemonName ]會再次前來睡覺。\n把握機會讓牠協助您的研究吧！
 每種[System:Color r="255" g="107" b="55" a="255" ]幻之寶可夢[System:Color a="255" ]只能各讓1隻成為夥伴，\n並且只有在[System:Color r="255" g="107" b="55" a="255" ]新月高掛的「新月日」期間[System:Color a="255" ]\n研究者的幻之寶可夢會再次前來睡覺。\n把握機會讓牠協助您的研究吧。
+每種[System:Color r="255" g="107" b="55" a="255" ]幻之寶可夢[System:Color a="255" ]只能各讓1隻成為夥伴，\n並且只有在[System:Color r="255" g="107" b="55" a="255" ]特別的期間[System:Color a="255" ]\n研究者的幻之寶可夢會前來睡覺。\n把握機會讓牠協助您的研究吧！
 每當[Name:PokemonName ]的\n[System:Color r="255" g="107" b="55" a="255" ]友情點數[System:Color a="255" ]達到[System:Color r="255" g="107" b="55" a="255" ]Max[System:Color a="255" ]時，\n就能獲得[System:Color r="255" g="107" b="55" a="255" ][Name:Item type="Coin" idx="2" ][System:Color a="255" ]。
 每當幻之寶可夢的[System:Color r="255" g="107" b="55" a="255" ]友情點數達到MAX[System:Color a="255" ]時，\n就能獲得那隻寶可夢的[System:Color r="255" g="107" b="55" a="255" ]靈感種子[System:Color a="255" ]。
 自「[System:Color r="255" g="107" b="55" a="255" ]第12次新月日[System:Color a="255" ]」起，\n夢幻也許會再次前來睡覺。

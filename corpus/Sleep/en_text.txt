@@ -27,6 +27,23 @@ PM
 ~~~~~~~~~~~~~~~
 Text File : AutoCooking_SCENE
 ~~~~~~~~~~~~~~~
+See recipe
+No recipes fit these conditions.
+[Name:CookingGenreName idx="1" ] with [Digit:Digit3 ] [EN:Qty S="ingredient" P="ingredients" ]
+[Name:CookingGenreName idx="1" ] with [Digit:Digit3 ] [EN:Qty S="ingredient" P="ingredients" ]
+Strength
+Total: [Digit:Digit3 ]
+Ingredients you have
+Reset
+Choose a parameter to sort by
+Other Criteria
+Options
+Ingredients
+Recipes: [Digit:Digit3 ]/[Digit:Digit3 idx="1" ]
+You have the\nneeded ingredients
+Your cooking pot\nhas enough room
+Dishes that use all ingredients\n(search using AND)
+Sort
 You can select up to [Digit:Digit2 ] [EN:Qty S="ingredient" P="ingredients" ] you want\nto keep so they won’t be tossed in the pot\nwhen you choose to use Auto Cook.
 Exclude Favorite Ingredients (Max [Digit:Digit2 ])
 Ingredient Options
@@ -49,8 +66,11 @@ Level Bonus +[Digit:Digit10 separator="Default" ]%
 Sleep Tip #[Digit:Digit3 ]
 Choose all ingredients on your own.
 No recipe
-Dishes during the event are set to the\n[System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ] category.
-[System:Color r="255" g="107" b="55" a="255" ]Strength[System:Color a="255" ] gains from dishes will be\n[System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit4 separator="Default" ][System:Color a="255" ].
+Strength gains from dishes: [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit3 ][System:Color a="255" ]
+Strength gains from required ingredients when a dish whose recipe includes [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ] is made: [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
+Strength for each [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ] used outside of required ingredients: [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
+Strength gains from dishes will be increased.
+Dish Strength Increase
 Max: [Digit:Digit4 separator="Default" ]
 Cooking...
 Recipe List
@@ -84,6 +104,7 @@ Recipes
 Reset All
 Start Cooking
 Choose Ingredients
+To Cooking
 [Name:RecipeSortType ]
 Auto Cook
 This week’s request: [Name:CookingGenreName ]
@@ -391,6 +412,8 @@ Read Notice
 Due to heavy server traffic,\nusage of the app is being\ntemporarily limited.\nPlease wait a while, then try again.
 Due to heavy server traffic,\nregistration for new users\nhas been temporarily suspended.\nPlease wait a while, then try again.
 Server Overloaded
+Contact
+Process failed.\nPlease contact Kids Web Services\nfor details.
 Your device’ s time and date settings\nmay not be correct. Please check the\ntime and date settings on your device\nand then try again later.\nError Code: [Digit:Digit6 0fill="1" ]
 The nickname you entered includes\ncharacters that can’t be used.\nPlease try another name.
 The nickname you entered can’t be\nused. Please try another name.
@@ -516,6 +539,10 @@ Text File : CookingGenre
 Curries/Stews
 Salads
 Desserts/Drinks
+Anything!
+Curry
+Salad
+Dessert
 Curry/stew recipe
 Salad recipe
 Dessert/drink recipe
@@ -701,6 +728,7 @@ Every helper Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]main ski
 [System:Color r="255" g="107" b="55" a="255" ]Number of items [System:Color a="255" ]gathered by main skill Super Luck (Ingredient Draw S) will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit3 ][System:Color a="255" ].
 Each time a helper Pokémon with the Ingredients specialty [System:Color r="255" g="107" b="55" a="255" ]brings you ingredients as it regularly would, it will have [Digit:Digit3 ] extra[System:Color a="255" ].
 Each time a helper Pokémon with the Skills specialty [System:Color r="255" g="107" b="55" a="255" ]brings you ingredients as it regularly would, it will have [Digit:Digit3 ] extra[System:Color a="255" ].
+Each time a helper Pokémon with the Ingredients specialty brings you ingredients as it regularly would, [System:Color r="255" g="107" b="55" a="255" ]it will have [Digit:Digit3 ] extra, and it will also bring an additional [Name:Item type="Coin" idx="2" ] ×[Digit:Digit3 idx="3" ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Number of Berries[System:Color a="255" ] gathered by main skill Berry Burst will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit3 ][System:Color a="255" ].
 Each time a helper Pokémon with the Berries specialty [System:Color r="255" g="107" b="55" a="255" ]brings you Berries as it regularly would, it will have [Digit:Digit3 ] extra[System:Color a="255" ].
 Each time a helper Pokémon with the Berries specialty [System:Color r="255" g="107" b="55" a="255" ]brings you Berries as it regularly would, it will have [Digit:Digit3 ] extra[System:Color a="255" ].
@@ -716,6 +744,7 @@ The [System:Color r="255" g="107" b="55" a="255" ]number of Dream Shards obtaine
 Your Drowsy Power will be multiplied by [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ][System:Color a="255" ] if you have [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ] or [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] on your team when you sleep.
 Your Drowsy Power will be multiplied by [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ][System:Color a="255" ] if you have both [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ] and [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] on your team when you sleep.
 The [System:Color r="255" g="107" b="55" a="255" ]carry limit[System:Color a="255" ] of helper Pokémon is [System:Color r="255" g="107" b="55" a="255" ]increased by [Digit:Digit3 ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]The max number of Berries and ingredients[System:Color a="255" ] that helper Pokémon with the Ingredients specialty can have will be [System:Color r="255" g="107" b="55" a="255" ]increased by [Digit:Digit3 ][System:Color a="255" ].
 Every [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]-type helper Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]main skill level will be boosted by [Digit:Digit3 idx="1" ] when it triggers[System:Color a="255" ].
 Every [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]- and [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ]-type helper Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]main skill level will be boosted by [Digit:Digit3 idx="2" ] when it triggers[System:Color a="255" ].
 Every [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]-,[System:Color r="255" g="107" b="55" a="255" ] [Name:PokemonType idx="1" ][System:Color a="255" ]-, and [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ]-type helper Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]main skill level will be boosted by [Digit:Digit3 idx="3" ] when it triggers[System:Color a="255" ].
@@ -725,7 +754,11 @@ The chance of any [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonTyp
 Helper Pokémon [System:Color r="255" g="107" b="55" a="255" ]Sleep EXP ×[Digit:Digit4 separator="Default" ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Research EXP[System:Color a="255" ] from sleep research will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit3 ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Candies gained[System:Color a="255" ] from the first sleep research of the day [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit4 separator="Default" ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Candies gained[System:Color a="255" ] for researching a Pokémon with the Ingredients specialty [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit3 ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Candies gained[System:Color a="255" ] for researching a Pokémon with the main skill [System:Color r="255" g="107" b="55" a="255" ]Ingredient Draw S ×[Digit:Digit3 ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Dream Shards gained[System:Color a="255" ] through sleep research [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit4 separator="Default" ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Dream Shards gained[System:Color a="255" ] for researching a Pokémon with the Ingredients specialty [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit3 ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Dream Shards gained[System:Color a="255" ] for researching a Pokémon with the main skill [System:Color r="255" g="107" b="55" a="255" ]Ingredient Draw S ×[Digit:Digit3 ][System:Color a="255" ].
 You’ll have an increased chance to encounter [System:Color r="255" g="107" b="55" a="255" ]Shiny Pokémon[System:Color a="255" ].
 You’ll have an increased chance to encounter [System:Color r="255" g="107" b="55" a="255" ]certain Shiny Pokémon[System:Color a="255" ].
 You’ll have a slightly increased chance to encounter [System:Color r="255" g="107" b="55" a="255" ]certain Special Pokémon[System:Color a="255" ].
@@ -736,7 +769,8 @@ Certain species of Pokémon [System:Color r="255" g="107" b="55" a="255" ]won’
 [System:Color r="255" g="107" b="55" a="255" ]Won’t get full easily[System:Color a="255" ] during the first snack time of the day:
 Dishes during the event are set to the [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ] category.
 [System:Color r="255" g="107" b="55" a="255" ]Strength[System:Color a="255" ] gains from dishes will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit4 separator="Default" ][System:Color a="255" ].
-Pokémon will recover [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] additional[System:Color a="255" ] Energy from dishes.
+Pokémon will [System:Color r="255" g="107" b="55" a="255" ]recover [Digit:Digit3 ] additional Energy[System:Color a="255" ] from dishes.
+During the event, Snorlax’s requested dishes are set to [System:Color r="255" g="107" b="55" a="255" ]“Anything!”[System:Color a="255" ] and [System:Color r="255" g="107" b="55" a="255" ]you can make any dish[System:Color a="255" ].
 Your cooking pot will be [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] times larger[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]You will be able to take Snapshot Surprise photos[System:Color a="255" ] only during the first sleep research of the day.
 [System:Color r="255" g="107" b="55" a="255" ]Candies gained[System:Color a="255" ] from Snapshot Surprise photos [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit3 ] the usual amount[System:Color a="255" ].
@@ -808,13 +842,11 @@ Area List
 Event
 This area will unlock when you’ve\nregistered [Digit:Digit4 separator="Default" ] sleep styles in your\nSleep Style Dex.
 This area will unlock when Snorlax’s\nrating reaches Master [Digit:Digit3 idx="1" ] on\n[Name:FieldIndirect ].
-You have to unlock [Name:FieldIndirect ]\nfirst.
 This area will unlock when Snorlax’s\nrating reaches Master [Digit:Digit3 idx="2" ] on\nboth [Name:FieldIndirect ] and\n[Name:FieldIndirect idx="1" ].
 Areas That Haven’t Been Unlocked
 Details
 Expert effects
 Expert bonus
-Your current expert bonus limit\nis [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ].
 Your current expert bonus limit\nis [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ].\n(If you’ve reached the max area bonus,\nthe increase will be distributed across\nother expert areas.)
 If an expert bonus accumulates over its\nlimit, the excess [System:Color r="255" g="107" b="55" a="255" ]will not transfer over\n[System:Color a="255" ]to the regular area bonus, and vice versa.
 At the start of a new week, your expert\nbonus for the area you did research in\nwill [System:Color r="255" g="107" b="55" a="255" ]increase by [Digit:Digit4 separator="Default" ]%[System:Color a="255" ]. Also, the limit on\nyour bonuses will increase if you make\nprogress on your Sleep Style Dex goals.
@@ -1527,6 +1559,18 @@ Text File : HomeMenu_SCENE
 A notification will be sent when a\nwhile has passed since the Pokémon\nhas completed a seven-day stay on\nNap Island.
 Seven Days Passed on Nap Island
 Seven Days Passed on Nap Island
+Resend Email
+Cancel
+Next
+To use the research community\nfeature, you need permission from a\nparent or guardian.
+Once they’ve granted you permission,\nplease tap the Next button below.
+Parent or Guardian Approval Process
+Close
+Email resent.
+The parent or guardian approval\nprocess has not been completed.
+You can now use the research\ncommunity feature.
+Your connection timed out.
+Confirmation
 [Digit:Digit3 ]
 Add Sleep Data
 Average Sleep\nTime This Week
@@ -1912,7 +1956,7 @@ Snorlax’s rating went up!
 New Rating: [Name:SnorlaxRank sub="1" ]
 Snorlax’s Drowsy Power has increased!\nYou may now see a wider variety\nof sleep styles here.
 [Name:SnorlaxRank sub="1" ]
-The rating pop-up will not appear.
+Don’t show this again for ratings\nyou’ve already reached.
 (You can change this in General Settings.)
 Snorlax’s Rating: [Name:SnorlaxRank sub="1" ]
 [Digit:Digit4 separator="Default" ]
@@ -2074,6 +2118,7 @@ Pokémon Sub Skill
  ×[Digit:Digit4 separator="Default" ]
 +[Digit:Digit4 separator="Default" ]
 The Snapshot Surprise bonus will be\napplied to photos of sleep styles\nthat have [Name:PokemonName ] in the frame.
+This bonus only applies to Pokémon\nwith the Ingredients specialty and\nPokémon with the main skill\nIngredient Draw S.
 Confirmation
 All Pokémon in your Pokémon Box will\nrecover Energy equal to 5% of your\nsleep score.
 This does not apply to Pokémon currently\non your team.
@@ -2256,7 +2301,6 @@ The [System:Color r="255" g="107" b="55" a="255" ]number of Dream Shards obtaine
 You can use the [System:Color r="255" g="107" b="55" a="255" ]Candy Boost function[System:Color a="255" ] to\nlevel up your helper Pokémon.
 You can get items once per day from the [System:Color r="255" g="107" b="55" a="255" ]Dream Gift[System:Color a="255" ] next to Snorlax.
 The [System:Color r="255" g="107" b="55" a="255" ]Event Exchange[System:Color a="255" ] is available.
-The [System:Color r="255" g="107" b="55" a="255" ]Candy Cram-o-matic[System:Color a="255" ] is available.
 Every helper Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]main skill level\nwill be boosted by [Digit:Digit1 ] when it triggers[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Main skill levels[System:Color a="255" ] of helper Pokémon with\nthe Skills specialty will be [System:Color r="255" g="107" b="55" a="255" ]boosted by [Digit:Digit1 ]\nwhen they trigger[System:Color a="255" ].
 The [System:Color r="255" g="107" b="55" a="255" ]chance of triggering[System:Color a="255" ] the main\nskill of helper Pokémon with the Skills\nspecialty will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit3 ][System:Color a="255" ].
@@ -2666,12 +2710,15 @@ Keep the app open for proper sleep tracking!
 Now Tracking Sleep...
 Hit the hay by [Digit:Digit2 idx="1" ]:[Digit:Digit2 idx="2" 0fill="1" ]. [Name:PokemonNickname ] looks sleepy!
 Hit the hay by [Date:Date label="hhhmmm" idx="1" ]. [Name:PokemonNickname ] looks sleepy!
+Hit the hay by [Date:Date label="hhhmmm" idx="1" ]. [Name:PokemonNickname ] looks sleepy! 💤
 [Name:PokemonNickname ] is ready for a good night’s sleep. Are you?
+[Name:PokemonNickname ] is ready for a good night’s sleep. ✨ Are you? 🛏
 [Name:PokemonNickname ] looks like it wants to sleep alongside [Name:TrainerName 0x] 💤 Try to go to bed by [Date:Date label="hhhmmm" idx="1" ]!
 It’s your bedtime 🌙 If you sleep alongside [Name:PokemonNickname ] now, you can see some Pokémon sleep styles when you wake up 👀
 It’s Bedtime!
 It’s almost time for bed ✨
 Sleep alongside [Name:PokemonNickname ] 💤
+It’s Bedtime! 🛏
 There’s unreviewed data from [Date:Month type="1" ] [Digit:Digit2 idx="1" ]—don’t lose it!
 Review Those Reports!
 ~~~~~~~~~~~~~~~
@@ -2829,6 +2876,7 @@ Give out [Digit:Digit2 ] [EN:Qty S="biscuit" P="biscuits" ]
 Use [Digit:Digit2 ] [EN:Qty S="candy" P="candies" ]
 Use [Digit:Digit2 ] [EN:Qty S="incense" P="incenses" ]
 Collect [Digit:Digit2 ] Snapshot Surprise [EN:Qty S="photo" P="photos" ] from sleep research
+Use [Name:Item idx="1" ] ×[Digit:Digit2 idx="2" ] when cooking dishes
 Add a [Name:PokemonType ]-type Pokémon and sleep [Digit:Digit2 idx="1" ] [EN:Qty S="hour" P="hours" idx="1" ]
 ~~~~~~~~~~~~~~~
 Text File : MD_achievements
@@ -3583,6 +3631,27 @@ Note: This has been adjusted from the last event.
 • <strong>A few Pokémon of different sleep types will appear</strong> during sleep research regardless of your sleep type for that day.
 • Final Strength gains from dishes will be <strong>multiplied by [News:Num_Count idx="1" ]</strong> (<b>or [News:Num_Count idx="2" ] for Extra Tasty dishes or [News:Num_Count idx="3" ] for Extra Tasty dishes on Sunday only</b>).
 Note: This has been adjusted from the last event.
+There’s plenty to go around—it’s time for Packed Portions Cooking Week!
+This week-long event is a special opportunity where <strong>helper Pokémon with the Ingredients specialty will shine</strong>.
+During this event, <strong>some Pokémon with the Ingredients specialty</strong> will be more likely to appear, and your cooking pot will be <strong>100% larger</strong> (or <b>300% larger</b> on Sunday only). That means more room for ingredients!
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Event Areas:
+• All areas
+Mission Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• <strong>Certain Pokémon will be more likely to appear</strong> during sleep research.
+• Your cooking pot will be <strong>[News:Num_Count ] times</strong> larger (or <b>[News:Num_Count idx="1" ] times larger</b> on Sunday only). That means more room for ingredients!
+• Pokémon will <strong>recover [News:Num_Count ] additional Energy</strong> from dishes.
+• Each time a helper Pokémon with the Ingredients specialty brings you ingredients as it regularly would, it will have <strong>[News:Num_Count ] extra</strong>.
+• The limited-time <strong>Mini Candy Boost</strong> feature will be available.
+• <strong>A few Pokémon of different sleep types will appear</strong> during sleep research regardless of your sleep type for that day.
+• Final Strength gains from dishes will be <strong>multiplied by [News:Num_Count ]</strong> (<b>or [News:Num_Count idx="1" ] for Extra Tasty dishes or [News:Num_Count idx="2" ] for Extra Tasty dishes on Sunday only</b>).
+• Number of ingredients gathered by main skills will be <strong>multiplied by [News:Num_Count ]</strong>.
+Note: If a main skill has multiple effects, only the number of ingredients will be increased.
 A plethora of Dream Shards awaits you during Dream Shard Week!
 This week-long event is a special opportunity to <strong>get lots of Dream Shards</strong>.
 During this event, <strong>the amount of Dream Shards you can get from sleep research will be multiplied by 1.5</strong>.
@@ -3601,6 +3670,48 @@ The following effects will trigger in the applicable areas during this event.
 • The number of Dream Shards obtained through main skills will be <strong>multiplied by [News:Num_Count ]</strong>.
 • The limited-time <strong>Mini Candy Boost</strong> function will be available.
 Note: If a main skill has multiple effects, only the number of Dream Shards obtained will be increased.
+A plethora of Dream Shards awaits you during Dream Shard Week!
+This week-long event is a special opportunity to <strong>get lots of Dream Shards</strong>.
+During this event, <strong>the amount of Dream Shards you can get from sleep research will be multiplied by 1.5</strong>.
+Plus, the limited-time <strong>Mini Candy Boost</strong> function will be available.
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Event Areas:
+• All areas
+Mission Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• <strong>Dream Shards</strong> from sleep research ×[News:Num_Count ].
+• The number of Dream Shards obtained through main skills will be <strong>multiplied by [News:Num_Count ]</strong>.
+• The chance of each helper Pokémon’s <strong>main skill triggering</strong> will be <strong>multiplied by [News:Num_Count ]</strong>.
+• The limited-time <strong>Mini Candy Boost</strong> function will be available.
+Note: If a main skill has multiple effects, only the number of Dream Shards obtained will be increased.
+There’ll be new dishes to gobble up during Bountiful Banquet Week!
+This week-long event is a special opportunity to<strong> easily try out new ingredients and recipes</strong>.
+The new ingredient <strong>Snackable Nuts</strong> will be added when the event begins on <b>[News:Date_mdahm ]</b>, along with <strong>one new Curry/Stew recipe, one new Salad recipe, and one new Desserts/Drinks recipe</strong>!
+During the event, Snorlax’s requested dishes will be set to <strong>“Anything!”</strong>, and <b>you will be able to make any dish</b>.
+Amongst them, it seems that dishes containing the new ingredient Snackable Nuts are preferred.
+Also during the event, helper Pokémon with the Ingredients specialty will <strong>bring you additional</strong> Snackable Nuts, so try adding Snackable Nuts to various dishes for Snorlax!
+In addition, the Pokémon that collect Snackable Nuts required for new recipes (<strong>[News:PokemonNamesList Type="And" ]</strong>) will have greater appearance rates.
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Event Areas:
+• All areas
+Mission Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• During the event, Snorlax’s requested dishes will be set to <strong>“Anything!”</strong>,<strong> allowing you to make any dish</strong>.
+• Each time a helper Pokémon with the Ingredients specialty <strong>brings you ingredients as it usually would, it will have [News:Num_Count ] extra, and it will also bring an additional [News:ItemName idx="1" ] ×[News:Num_Count idx="2" ]</strong>.
+• <strong>The maximum number of Berries and ingredients</strong> that helper Pokémon with the Ingredients specialty can carry will be </strong>increased by [News:Num_Count ]</strong>.
+• Strength gains from the required ingredients will be <strong>multiplied by [News:Num_Count idx="1" ]</strong> when a dish whose recipe includes <strong>[News:ItemName ]</strong> is made.
+• <strong>Strength gains will be multiplied by [News:Num_Count idx="1" ] for each [News:ItemName ]</strong> used outside of a dish’s required ingredients.
+• Your cooking pot will be able to fit <strong>[News:Num_Count ] extra</strong> ingredients.
+• <strong>Certain Pokémon will be more likely to appear</strong> during sleep research.
+• <strong>A few Pokémon of different sleep types will appear</strong> during sleep research regardless of your sleep type for that day.
 Rest your very best on the night of the full moon!
 This event is held once a month for a total of three days—on the day of the full moon and the days before and after it—and provides a boost to Drowsy Power!
 Let’s try to get lots of good sleep during this time and research loads of Pokémon sleep styles!
@@ -3919,6 +4030,56 @@ The following effects will trigger in the applicable areas during this event.
 • Drowsy Power <strong>×[News:Num_Count ]</strong>
 • Helper Pokémon Sleep EXP <strong>×[News:Num_Count ]</strong>
 • Bonus sleep points <strong>+[News:Num_Count ]</strong>
+Rest your very best on the night of the full moon!
+This event is held once a month for a total of three days—on the day of the full moon and the days before and after it—and provides a boost to Drowsy Power!
+Let’s try to get lots of good sleep during this time and research loads of Pokémon sleep styles!
+The event also includes bonus sleep points and bonuses to Pokémon’s Sleep EXP gains.
+Additionally, from this Good Sleep Day onward, you’ll be able to encounter <strong>[News:PokemonName ]</strong> as a special appearance!
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Note: The day of the full moon is <strong>[News:Date_mda ]</strong>.
+Event Areas:
+• All areas
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• Mythical Pokémon will have a <strong>special appearance rate</strong>.
+• <strong>Pokémon sleep styles you haven’t discovered yet are more likely to appear</strong> during sleep research.
+• Pokémon with a special appearance rate <strong>won’t get full easily</strong> during the first snack time of the day.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+— Day 2 (Night of the Full Moon) —
+• Drowsy Power <strong>×[News:Num_Count ]</strong>
+• Helper Pokémon Sleep EXP <strong>×[News:Num_Count ]</strong>
+• Bonus sleep points <strong>+[News:Num_Count ]</strong>
+— Day 1 and Day 3 —
+• Drowsy Power <strong>×[News:Num_Count ]</strong>
+• Helper Pokémon Sleep EXP <strong>×[News:Num_Count ]</strong>
+• Bonus sleep points <strong>+[News:Num_Count ]</strong>
+Rest your very best on the night of the full moon!
+This event is held once a month for a total of three days—on the day of the full moon and the days before and after it—and provides a boost to Drowsy Power!
+Let’s try to get lots of good sleep during this time and research loads of Pokémon sleep styles!
+The event also includes bonus sleep points and bonuses to Pokémon’s Sleep EXP gains.
+Additionally, you might be able to encounter <strong>[News:PokemonName ]</strong> as a special appearance!
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Note: The day of the full moon is <strong>[News:Date_mda ]</strong>.
+Event Areas:
+• All areas
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• Mythical Pokémon will have a <strong>special appearance rate</strong>.
+• <strong>Pokémon sleep styles you haven’t discovered yet are more likely to appear</strong> during sleep research.
+• Pokémon with a special appearance rate <strong>won’t get full easily</strong> during the first snack time of the day.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+— Day 2 (Night of the Full Moon) —
+• Drowsy Power <strong>×[News:Num_Count ]</strong>
+• Helper Pokémon Sleep EXP <strong>×[News:Num_Count ]</strong>
+• Bonus sleep points <strong>+[News:Num_Count ]</strong>
+— Day 1 and Day 3 —
+• Drowsy Power <strong>×[News:Num_Count ]</strong>
+• Helper Pokémon Sleep EXP <strong>×[News:Num_Count ]</strong>
+• Bonus sleep points <strong>+[News:Num_Count ]</strong>
 Trick or treat!
 This week-long event is a special time when <strong>Ghost-type Pokémon</strong> are more likely to appear!
 During this event, you may even meet the new arrivals, <strong>[News:PokemonName idx="1" ] and [News:PokemonName idx="2" ], and an [News:PokemonName idx="3" ] wearing a Halloween hat</strong>.
@@ -3947,6 +4108,32 @@ The following effects will trigger in the applicable areas during this event.
 • <strong>Candies gained</strong> from the first sleep research of the day will be <strong>multiplied by [News:Num_Count ]</strong>.
 — Other Days ([News:Date_md idx="1" ] to [News:Date_md idx="2" ] and [News:Date_md idx="3" ]) —
 • <strong>Candies gained</strong> from the first sleep research of the day will be <strong>multiplied by [News:Num_Count ]</strong>.
+Trick or treat!
+This week-long event is a special opportunity to encounter more <strong>Ghost-type Pokémon</strong>!
+During this event, you may even meet the new arrivals, <strong>[News:PokemonNamesList Type="And" ], and an [News:PokemonName idx="1" ] wearing a Halloween hat</strong>.
+You can also get <strong>at least 2 times the usual number of candies</strong> from sleep research.
+Try getting lots of candies during this event!
+And during this event, Ghost-type Pokémon such as <strong>[News:PokemonName ]</strong> can appear on Greengrass Isle and Greengrass Isle (Expert)!
+There will also be other bonuses.
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Event Areas:
+• [News:FieldNamesList Type="And" ]
+Mission Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• <strong>Certain Pokémon will be more likely to appear</strong> during sleep research.
+• Each time a Ghost-type helper Pokémon brings you ingredients as it regularly would, it will have <strong>[News:Num_Count ] extra</strong>.
+• The chance of any Ghost-type helper Pokémon’s <strong>main skill being triggered will be multiplied by [News:Num_Count ]</strong>.
+• <strong>Main skill levels</strong> of Ghost-type helper Pokémon will be <strong>boosted by [News:Num_Count ]</strong> when they trigger.
+• The Snorlax in the event areas will have <strong>Bluk Berries</strong> (Ghost type) set as one of its favorite Berries. The other two kinds of Berries will be chosen at random.
+• <strong>A few Pokémon of different sleep types will appear</strong> during sleep research regardless of your sleep type for that day.
+— Halloween ([News:Date_md ]) and the Last Day of the Event ([News:Date_md idx="1" ]) —
+• <strong>Candies gained</strong> from the first sleep research of the day <strong>×[News:Num_Count ]</strong>
+— Other Days ([News:Date_md ] to [News:Date_md idx="1" ]) —
+• <strong>Candies gained</strong> from the first sleep research of the day <strong>×[News:Num_Count ]</strong>
 Happy holidays!
 This week-long event is a special time when <strong>Ice-type Pokémon</strong> are particularly active!
 And to commemorate <strong>[News:PokemonName ]</strong>’s debut, <strong>Steel-type Pokémon</strong> will be particularly active, too!
@@ -4093,7 +4280,7 @@ The following effects will trigger in the applicable areas during this event.
 Note: If more than one bonus on Drowsy Power is triggered, the larger bonus will be applied.
 This two-week event is a special opportunity to <strong>conduct a survey of the unexplored realm within Greengrass Isle and trace the rare sleep styles of [News:PokemonName ]</strong>!
 During the event, the average Drowsy Power of researchers worldwide will be combined with your own Drowsy Power to accumulate <strong>Event Drowsy Power</strong>.
-It seems that Event Drowsy Power will accumulate as you research the unexplored realm, allowing you to advance deep into the heart of the unexplored realm.
+It seems that Event Drowsy Power will accumulate as you research the unexplored realm, allowing you to advance deep into the heart of the realm.
 We encourage you to collaborate with researchers worldwide to progress the investigation!
 Also during the event, Legendary Pokémon <strong>[News:PokemonName ]</strong> will be more likely to appear, and a <b>bonus</b> will be applied to <b>Drowsy Power</b> if you have [News:PokemonNamesList idx="1" Type="Or" ] on your team while you sleep.
 You’ll also only be able to get <strong>[News:PokemonName ] DNA</strong> from sleep research while the event is in progress.
@@ -4311,7 +4498,7 @@ The following effects will trigger in the applicable areas during this event.
 • Mythical Pokémon will have a <strong>special appearance rate</strong>.
 • Pokémon <strong>won’t get full easily</strong> during the <strong>first snack time of the day</strong>.
 • You may even meet Shiny Pokémon!
-• Every time you encounter a Pokémon with a special appearance rate during your New Moon Day sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
 Possibilities shine on the night of the new moon!
 This event is held once a month for a total of three days—on the day of the new moon and the days before and after it. This event will have special appearance rates and it will <strong>be harder for Pokémon to become full</strong>.
 You may even meet <strong>Shiny Pokémon</strong>!
@@ -4326,7 +4513,7 @@ The following effects will trigger in the applicable areas during this event.
 • Mythical Pokémon will have a <strong>special appearance rate</strong>.
 • Pokémon <strong>won’t get full easily</strong> during the <strong>first snack time of the day</strong>.
 • You may even meet Shiny Pokémon!
-• Every time you encounter a Pokémon with a special appearance rate during your New Moon Day sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
 Possibilities shine on the night of the new moon!
 This event is held once a month for a total of three days—on the day of the new moon and the days before and after it. This event will have special appearance rates and it will <strong>be harder for Pokémon to become full</strong>.
 You may even meet <strong>Shiny Pokémon</strong>!
@@ -4341,7 +4528,7 @@ The following effects will trigger in the applicable areas during this event.
 • Mythical Pokémon will have a <strong>special appearance rate</strong>.
 • Pokémon <strong>won’t get full easily</strong> during the <strong>first snack time of the day</strong>.
 • You may even meet Shiny Pokémon!
-• Every time you encounter a Pokémon with a special appearance rate during your New Moon Day sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
 Possibilities shine on the night of the new moon!
 This event is held once a month for a total of three days—on the day of the new moon and the days before and after it. This event will have special appearance rates and it will <strong>be harder for Pokémon to become full</strong>.
 You may even meet <strong>Shiny Pokémon</strong>!
@@ -4356,7 +4543,7 @@ The following effects will trigger in the applicable areas during this event.
 • Mythical Pokémon will have a <strong>special appearance rate</strong>.
 • Pokémon <strong>won’t get full easily</strong> during the <strong>first snack time of the day</strong>.
 • You may even meet Shiny Pokémon!
-• Every time you encounter a Pokémon with a special appearance rate during your New Moon Day sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
 Possibilities shine on the night of the new moon!
 This event is held once a month for a total of three days—on the day of the new moon and the days before and after it. This event will have special appearance rates and it will <strong>be harder for Pokémon to become full</strong>.
 You may even meet <strong>Shiny Pokémon</strong>!
@@ -4371,7 +4558,23 @@ The following effects will trigger in the applicable areas during this event.
 • Mythical Pokémon will have a <strong>special appearance rate</strong>.
 • Pokémon <strong>won’t get full easily</strong> during the <strong>first snack time of the day</strong>.
 • You may even meet Shiny Pokémon!
-• Every time you encounter a Pokémon with a special appearance rate during your New Moon Day sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+Delightful encounters take place on the night of a new moon!
+This event is held once a month for a total of three days—on the day of the new moon and the days before and after it. During this event it will <strong>be harder for Pokémon to become full</strong>.
+You may even meet <strong>Shiny Pokémon</strong>!
+Additionally, you might be able to encounter <strong>[News:PokemonName ]</strong> as a special appearance!
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Note: The day of the new moon is [News:Date_mda ].
+Event Areas:
+• All areas
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• Pokémon <strong>won’t get full easily</strong> during the <strong>first snack time of the day</strong>.
+• You may even meet Shiny Pokémon!
+• Mythical Pokémon will have a <strong>special appearance rate</strong>.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
 Possibilities shine on the night of the new moon!
 This event is held once a month for a total of three days—on the day of the new moon and the days before and after it. This event will have special appearance rates and it will <strong>be harder for Pokémon to become full</strong>.
 You may even meet <strong>Shiny Pokémon</strong>!
@@ -4516,6 +4719,29 @@ The following effects will trigger in the applicable areas during this event.
 • Final Strength gains from dishes will be <strong>multiplied by [News:Num_Count idx="1" ]</strong> (<b>or [News:Num_Count idx="2" ] for Extra Tasty dishes or [News:Num_Count idx="3" ] for Extra Tasty dishes on Sunday only</b>).
 • <strong>Main skill levels</strong> of all helper Pokémon will be <strong>boosted by [News:Num_Count ]</strong>.
 • <strong>A few Pokémon of different sleep types will appear</strong> during sleep research regardless of your sleep type for that day.
+Prepare for the feast during Meal Prep Week!
+This week-long event will feature greater appearance rates for <strong>helper Pokémon that can gather lots of ingredients required for the new dishes</strong> to be added soon, <b>including their Evolutions</b>!
+Also, [News:PokemonName ] and [News:PokemonName idx="1" ] will appear on Greengrass Isle and Greengrass Isle (Expert) along with certain other Pokémon for the duration of this event!
+In addition, <b>[News:Num_Count ] Styles</b> will be added to the Sleep Style Dex at the start of the event as a new goal.
+Achieving this goal will allow you to <strong>further expand the capacity of your cooking pot</strong>!
+You can prepare for <strong>3 new recipes</strong> that will be added during Bountiful Banquet Week, which begins on <b>[News:Date_mda ]</b>!
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Event Areas:
+• All areas
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• <strong>Certain Pokémon will be more likely to appear</strong> during sleep research.
+• <strong>A few Pokémon of different sleep types will appear</strong> during sleep research regardless of your sleep type for that day.
+• The limited-time <strong>Mini Candy Boost</strong> function will be available.
+• <strong>Strength</strong> gains from dishes will be <strong>multiplied by [News:Num_Count ]</strong>
+• When researching Pokémon with the Ingredients specialty, <strong>the number of candies gained will be multiplied by [News:Num_Count ]</strong>.
+• When researching Pokémon with the Ingredients specialty, <strong>the amount of Dream Shards gained will be multiplied by [News:Num_Count ]</strong>.
+Note: If more than one bonus on the amount of candies and Dream Shards gained is triggered, the larger bonus will be applied.
+• When researching Pokémon with the main skill Ingredient Draw S, the <strong>number of candies gained will be multiplied by [News:Num_Count ]</strong>.
+• When researching Pokémon with the main skill Ingredient Draw S, <strong>the amount of Dream Shards gained will be multiplied by [News:Num_Count ]</strong>.
+Note: This also applies to main skills that include Ingredient Draw S in their name, such as Hyper Cutter (Ingredient Draw S).
 It’s almost the second anniversary! The season to celebrate has arrived!
 [News:Date_mda ] marks the second anniversary of Pokémon Sleep’s global release!
 This event is a special time to commemorate this milestone.
@@ -4585,6 +4811,17 @@ The following effects will trigger in the applicable areas during this event.
 • Dishes will be set to <strong>“Salads”</strong>.
 • During sleep research, <strong>one Pokémon will for sure arrive hungry</strong> (once per day).
 • <strong>A few Pokémon of different sleep types will appear</strong> during sleep research regardless of your sleep type for that day.
+Sleep well for Pokémon Growth Week!
+This week-long event is a special opportunity to get more <strong>Sleep EXP</strong> and <strong>candies</strong> than usual.
+Let’s all try to get plenty of sleep to help raise our favorite helper Pokémon!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Event Areas:
+• All areas
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• Helper Pokémon Sleep EXP <strong>×[News:Num_Count ]</strong>
+• <strong>Candies gained</strong> from the first sleep research of the day <strong>×[News:Num_Count ]</strong>
 It’s the height of summer! Time to energize with plenty of food! Summer Festival is here!
 This week-long event is a special time when <strong>Snorlax’s requested dishes will be set to “Curries/Stews” and the final Strength value for dishes will be multiplied by 1.5</strong>.
 To commemorate this event, <strong>two new Curry/Stew recipes</strong> will be added from <b>[News:Date_mdahm ]</b>!
@@ -4704,6 +4941,7 @@ This Greengrass Isle specialty can be\neaten raw. It’s remarkably sweet.
 You may have trouble sleeping if you\nindulge in too much of this. It may\nhelp make you feel more alert.
 A big pumpkin packed full of pulp.
 The glossy green shine is a sign it’s\nfreshly picked.
+The aroma and the crunchy texture is\nvery pleasant. You can eat them as-is,\nor add them to a dish as a garnish.
 A simple curry that lets the natural\nsweetness of its apples shine.
 The tasty tail elevates the flavor of\nthe curry roux to the next level.
 A curry made using tomatoes that\nhave turned bright red in the sun.
@@ -4729,6 +4967,7 @@ Not only does this stew look adorable,\nbut its nutritional balance is perfect.
 The rich white sauce and creamy\navocado melt together perfectly.
 A curry bun packed full of Greengrass\nIsle’s goodness. It’s crispy on the\noutside, and chunky on the inside.
 The burst of flavor from the spices\nbring excitement, but be careful not\nto splash curry on yourself.
+The naan covered in nuts works\nperfectly with the pumpkin and\ncorn curry.
 The mouth-tinglingly spicy pepper\nhighlights the sweetness of the tail.
 A salad rich in minerals that improve\nthe quality of sleep.
 A bacon salad topped with a generous\nsnowy sprinkling of cheese.
@@ -4755,6 +4994,7 @@ The acidity of the apple vinegar and\nthe yogurt make this salad temptingly\ntas
 The soft ingredients gently crumble\nin your mouth.
 You can enjoy the crunchy,\naromatic corn chips with the\ndip’s smooth texture.
 Slowly steamed, thick‑cut ingredients\nform a warm salad with a\nfluffy texture.
+A hefty wrap filled with fresh\nvegetables. Together with the ginger\nsauce, they go down in no time.
 These perfectly ripe potatoes don’t\nrely on honey to deliver a sweet kick.
 These cookies give you the power to\ntackle hardships without crumbling.
 A rich juice containing only the very\nbest apples.
@@ -4783,6 +5023,7 @@ The sweetness from the vegetables is\nnice, but making eye contact with this\ndi
 The sweetness from the vegetables is\nnice—but making eye contact with\nthis dish will give you a fright.
 This dish is full of nutrients thanks\nto the sun. It’s perfect for\nbreakfast too!
 A sweet treat made with bitter \nbatter mixed with cacao, covered in\nheaps of honey.
+This cake with a luxuriously rich\nsweetness looks like a Slowpoke Tail.\nEnjoy this in a relaxed mood, just like\nSlowpoke.
 Large Leek
 Tasty Mushroom
 Fancy Egg
@@ -4826,6 +5067,7 @@ Melty Omelette Curry
 “Overgrow” Avocado Gratin
 Greengrass Curry Bun
 “Bounce” Curry Udon
+“Seed Bomb” Naan and Curry
 Mixed Salad
 Slowpoke Tail Pepper Salad
 “Spore” Mushroom Salad
@@ -4853,6 +5095,7 @@ Greengrass Salad
 Luscious Avocado Salad
 “Bulldoze” Guacamole and Chips
 “Scald” Chunky Salad
+“Grass Knot” Salad Wrap
 Mixed Juice
 “Fluffy” Sweet Potatoes
 “Steadfast” Ginger Cookies
@@ -4881,6 +5124,7 @@ Clodsire Éclair
 “Scary Face” Pancakes
 “Leaf Tornado” Smoothie
 “Honey Gather” Chocolate Waffles
+Slowpoke Tail Roll Cake
 Mixed Curry
 Fancy Apple Curry
 Grilled Tail Curry
@@ -4907,6 +5151,7 @@ Melty Omelette Curry
 “Overgrow” Avocado\nGratin
 Greengrass Curry Bun
 “Bounce” Curry Udon
+“Seed Bomb” Naan and\nCurry
 Mixed Salad
 Slowpoke Tail\nPepper Salad
 “Spore” Mushroom Salad
@@ -4934,6 +5179,7 @@ Greengrass Salad
 Luscious Avocado Salad
 “Bulldoze” Guacamole\nand Chips
 “Scald” Chunky Salad
+“Grass Knot” Salad Wrap
 Mixed Juice
 “Fluffy” Sweet Potatoes
 “Steadfast” Ginger Cookies
@@ -4962,6 +5208,7 @@ Clodsire Éclair
 “Scary Face” Pancakes
 “Leaf Tornado” Smoothie
 “Honey Gather”\nChocolate Waffles
+Slowpoke Tail Roll Cake
 Large Leek
 Tasty Mushroom
 Fancy Egg
@@ -4981,6 +5228,7 @@ Greengrass Corn
 Rousing Coffee
 Plump Pumpkin
 Glossy Avocado
+Snackable Nuts
 ~~~~~~~~~~~~~~~
 Text File : MD_dia_products
 ~~~~~~~~~~~~~~~
@@ -5074,6 +5322,8 @@ Collaboration Week
 Mini Snapshot Surprise Missions
 Unexplored Realm Research! Pursue Mewtwo
 Pursue Mewtwo
+Meal Prep Week
+Bountiful Banquet Week
 Eevee
 New Year 1
 New Year 2
@@ -5127,6 +5377,7 @@ Collab Week
 Mini Snapshot
 Mewtwo 1
 Mewtwo 2
+Banquet Week
 ~~~~~~~~~~~~~~~
 Text File : MD_event_item_packs
 ~~~~~~~~~~~~~~~
@@ -5341,6 +5592,15 @@ Mewtwo Last Chance Bundle Vol. [Digit:Digit2 ] L
 Pokémon 30-Year Celebration Bundle S
 Pokémon 30-Year Celebration Bundle M
 Pokémon 30-Year Celebration Bundle L
+Halloween 2026 Bundle S
+Halloween 2026 Bundle M
+Halloween 2026 Bundle L
+Meal Prep Week Bundle Vol. [Digit:Digit2 ] S
+Meal Prep Week Bundle Vol. [Digit:Digit2 ] M
+Meal Prep Week Bundle Vol. [Digit:Digit2 ] L
+Banquet Week Bundle Vol. [Digit:Digit2 ] S
+Banquet Week Bundle Vol. [Digit:Digit2 ] M
+Banquet Week Bundle Vol. [Digit:Digit2 ] L
 ~~~~~~~~~~~~~~~
 Text File : MD_event_purchase_item_packs
 ~~~~~~~~~~~~~~~
@@ -5397,6 +5657,19 @@ If I get a bit more Entei Mane,\nI should be able to create some\n[System:Color 
 If you use that, I’m sure you’ll be\nable to [System:Color r="255" g="107" b="55" a="255" ]encounter Entei[System:Color a="255" ] during\nyour sleep research!
 So let’s work hard on our\nEntei research together!
 Maybe Entei’s activity in the\narea has influenced Snorlax too!
+Oh my! Looks like this Snorlax\nloves all kinds of dishes, [System:Color r="255" g="107" b="55" a="255" ]and\nwill happily eat anything[System:Color a="255" ]!
+Oh my! Look at the helper\nPokémon who are always\n[System:Color r="255" g="107" b="55" a="255" ]gathering lots of ingredients[System:Color a="255" ]!
+More than anything, it seems to\nreally like [System:Color r="255" g="107" b="55" a="255" ]Snackable Nuts[System:Color a="255" ].
+They’re gathering [System:Color r="255" g="107" b="55" a="255" ]Snackable\nNuts[System:Color a="255" ] along with their usual\ningredients!
+I think it’ll grow really big if\nyou make it [System:Color r="255" g="107" b="55" a="255" ]dishes that use\nSnackable Nuts[System:Color a="255" ]!
+Seems like the Snorlax here\nreally loves [System:Color r="255" g="107" b="55" a="255" ]Snackable Nuts[System:Color a="255" ]!
+I have a feeling that helper\nPokémon who’re [System:Color r="255" g="107" b="55" a="255" ]good at getting\ningredients[System:Color a="255" ] will lend a hand.
+Maybe the helper Pokémon are\ngathering them especially for\nSnorlax!
+Along with their usual stuff,\nI’m sure they’ll gather some\nSnackable Nuts for you too.
+It also seems this Snorlax [System:Color r="255" g="107" b="55" a="255" ]will\nhappily eat any dish[System:Color a="255" ].
+Keep up the good work on that\nsleep research!
+I bet if you make [System:Color r="255" g="107" b="55" a="255" ]dishes that\nuse Snackable Nuts[System:Color a="255" ], it’ll grow\neven bigger!
+Keep up the good work on that\nsleep research!
 Rise and shine! I’ve got a special\nresearch request for you today!
 The environments on [System:Color r="255" g="107" b="55" a="255" ]Greengrass\nIsle and other locations [System:Color a="255" ]have\nundergone massive shifts.
 I did some follow-up research in\nareas where [System:Color r="255" g="107" b="55" a="255" ]Raikou[System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ]Entei[System:Color a="255" ], and\n[System:Color r="255" g="107" b="55" a="255" ]Suicune[System:Color a="255" ] are active...
@@ -5473,6 +5746,31 @@ We might be able to research\n[System:Color r="255" g="107" b="55" a="255" ]Mewt
 Wow, this is certainly\nsurprising!
 Never thought I’d see a curious\nMew being swatted away by\nan annoyed Mewtwo!
 Mew also looked really happy to\nbe able to see Mewtwo’s sleep\nstyle, didn’t it?
+Keep up the good work on that\nsleep research!
+Wow, we managed to reach a\nreally remote spot!
+I think we’re almost at the end\nof our exploration of this area.\nLet’s keep up the good work!
+Good job with your research!\nI didn’t sleep well last night,\nwhich is pretty rare for me...
+I felt some kind of strong\npresence—a very peculiar sort\nof pressure...
+That strong presence might\nhave been Mewtwo. Anyway,\nkeep at that research, OK?
+To think that we’d find a place\nlike this in the deepest part of\nthis unexplored territory...
+Perhaps even Mewtwo, with its\nsavage heart, was able to find\npeace in this place?
+I hope so...
+Wow, Pokémon sleep styles are\njust so interesting, aren’t they?
+While we’re still here, let’s keep\nresearching sleeping Pokémon in\nthis unexplored territory!
+Great job with your research!
+Thanks for all your effort. You\nreally helped me out with the\nsurvey of this unexplored area.
+I think I’ll wrap things up here.\nLet’s come back and do more\nsurveying sometime, though!
+Wow, this is certainly\nsurprising!
+Never thought I’d see a curious\nMew being swatted away by\nan annoyed Mewtwo!
+Mew also looked really happy to\nbe able to see Mewtwo’s sleep\nstyle, didn’t it?
+Keep up the good work on that\nsleep research!
+Great work, as always!
+I got reports that Mewtwo was\nspotted heading to a remote\npart of Greengrass Isle.
+We should head out into the\ndepths of that unexplored\nterritory!
+To think that we’d find a place\nlike this in a remote, unexplored\npart of Greengrass Isle...
+Perhaps even Mewtwo, with its\nsavage heart, was able to find\npeace in this place?
+I hope so...
+Wow, Pokémon sleep styles are\njust so interesting, aren’t they?
 Keep up the good work on that\nsleep research!
 Wow, this is certainly surprising!\nThis Snorlax looks [System:Color r="255" g="107" b="55" a="255" ]bigger [System:Color a="255" ]than the\nusual ones.
 Maybe it’s due to the influence\nof the Very Big Mago Berries!
@@ -5761,6 +6059,7 @@ Pokémon on Nap Island will gain an\nadditional 450 EXP each day.
 The effect duration only decreases\nwhen Pokémon are on Nap Island.
 A mysterious seed that can raise the\nlevel of an applicable Pokémon’s main\nskill by one.
 Applicable Pokémon are as follows:
+A peculiar stone that can make\ncertain species of Pokémon evolve.\nIt burns as red as the evening sun.
 Doubles the research EXP gained\nafter sleep research.
 Doubles the Dream Shards received\nafter sleep research.
 Doubles the EXP that helpers gain\nafter sleep research.
@@ -5816,6 +6115,7 @@ A special treat only for Latias.\nIt gives 6 friendship points to\nmake Latias a
 A special treat only for Latias and\nLatios. It gives 6 friendship points\nto make Latias or Latios a lot more\nfriendly.
 Lets you borrow a Relaxing Set for\nseven days to aid the growth of\nyour Pokémon on Nap Island.
 A mysterious seed that can raise\nthe level of an applicable\nPokémon’s main skill by one.
+A peculiar stone that can make\ncertain species of Pokémon evolve.\nIt burns as red as the evening sun.
 Raikou Mane
 Entei Mane
 Suicune Mane
@@ -5935,6 +6235,7 @@ Expert Ticket
 Berry Juice
 Relaxing Nap Ticket
 Main Skill Seed ([Name:PokemonName ])
+Sun Stone
 ~~~~~~~~~~~~~~~
 Text File : MD_item_packs
 ~~~~~~~~~~~~~~~
@@ -6052,6 +6353,12 @@ You may find some [System:Color r="255" g="107" b="55" a="255" ]Dragon [System:C
 Go check it out as you continue\ntoward your next goal: [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ] [System:Color a="255" ]total\nsleep styles in that Dex of yours!
 While you explore, I’ll get right\nback to looking for [System:Color r="255" g="107" b="55" a="255" ]new ways[System:Color a="255" ]\nto help your studies progress!
 Keep up the good work on that\nsleep research!
+Well, look at this! Great job!\nYou’ve registered [Digit:Digit4 separator="Default" ] sleep\nstyles in your Sleep Style Dex!
+A researcher as diligent as you\ndeserves a fine reward. So here!\nThree Ultra Biscuits!
+Have you ever given a Pokémon\nan Ultra Biscuit? With just one\nof these biscuits...
+[System:Color r="255" g="107" b="55" a="255" ]you can increase [System:Color a="255" ]any Pokémon’s[System:Color r="255" g="107" b="55" a="255" ]\nfriendship points by 5[System:Color a="255" ]. It’s a bit\nof a fancy biscuit!
+So be sure to befriend all kinds\nof Pokémon, and raise Snorlax\nup bigger and bigger!
+Keep up the good work on that\nsleep research!
 Here—something to help\nas you work toward future\nSleep Style Dex goals!
 ~~~~~~~~~~~~~~~
 Text File : MD_pokedex_data
@@ -6151,6 +6458,7 @@ Sun Pokémon
 Moonlight Pokémon
 Darkness Pokémon
 Royal Pokémon
+Screech Pokémon
 Patient Pokémon
 Iron Snake Pokémon
 Mold Pokémon
@@ -6221,6 +6529,7 @@ Spark Pokémon
 Gleam Eyes Pokémon
 Balloon Pokémon
 Blimp Pokémon
+Magical Pokémon
 Big Boss Pokémon
 Bonsai Pokémon
 Mime Pokémon
@@ -6242,8 +6551,12 @@ Lunar Pokémon
 Pitch-Black Pokémon
 Dream Eater Pokémon
 Drowsing Pokémon
+Cotton Puff Pokémon
+Windveiled Pokémon
 Rock Inn Pokémon
 Stone Home Pokémon
+Mushroom Pokémon
+Mushroom Pokémon
 Eaglet Pokémon
 Valiant Pokémon
 Royal Heir Pokémon
@@ -6386,6 +6699,7 @@ It bathes in the sunshine during the day and builds\nup psychic power in the orb
 When exposed to the moon’s aura at night, the rings\non its body glow. It’s said to be nocturnal, so it\nmight be very difficult to find an Umbreon sleeping\nat night.
 It has a weakness for shiny things and hides any\nsparkling object it finds in a secret location.\nSometimes it falls asleep before it can hide all its\njewels—perhaps because it’s worn out.
 This Pokémon is called the Sage of the Sea. It’s said\nthat a Slowking’s head is always brimming with\nworld-changing ideas, even as it sleeps, but then\nit forgets them all upon waking.
+It loves to frighten people and absorb their fear\ninto the red orbs on its neck, which then let off\nan eerie light. When its red orbs light up while it\nsleeps, perhaps it’s having happy dreams of\nfrightening someone.
 It desperately tries to keep its black tail hidden.\nThough it keeps up the effort even while asleep,\nit’s said that when Wobbuffet sleeps deeply and\ndrops its guard, its tail can be seen on full display.
 Even when Steelix is nodding off and looks ready to\ntopple over, it somehow keeps its huge body upright.\nResearchers observed it for an entire night, but it\nheld out with superb balance and didn’t topple over\neven once.
 Fluid secreted by its toes mixes with Berries\nstored in its shell to become Berry Juice.\nBy putting its legs back in its shell, it can shake\nits body and mix the liquid just right,\nmaking the juice even tastier.
@@ -6442,7 +6756,7 @@ It stays shut up in its hard shell, sleeping soundly\nand storing up energy for 
 As a result of its long-held dream of flying, it finally\nevolved a body with magnificent wings. Overjoyed at\nbeing able to fly, it hardly ever lands on the ground.\nEven after falling asleep, it often flutters its wings.
 Its body is covered in a special down that\nrefracts light to make it invisible. It sometimes\nturns itself invisible while sleeping. It’s thought\nthat this happens because it senses danger,\nor because it is playing in its dreams.
 Latios can use telepathy to make others see an\nimage of what it has seen. Sometimes, when it\nsleeps, it can be seen surrounded by a mysterious\nlight. During those times, perhaps it is showing\nits dreams to its friends.
-The shell on its back is made of soil and when the\nshell is moist to the touch, Turtwig is healthy.\nWhen morning dew drops on its back while it\nsleeps, it seems to be in a state of bliss.
+The shell on its back is made of soil and when the\nshell is moist to the touch, Turtwig is healthy.\nWhen morning dew drops from its leaves while it\nsleeps, it seems to be in a state of bliss.
 Grotle lives in the forest where pure water wells\nup, and it carries fellow Pokémon on its back. It\nsometimes sleeps while stomping its feet, maybe\nbecause it’s dreaming of walking and carrying\nits friends around.
 Small Pokémon sometimes live on Torterra’s\nlarge, sturdy back. At times, while sleeping,\nTorterra seems to have a ticklish sensation.\nMaybe it feels something moving on its back.
 The gas made in its belly burns from its rear end.\nNormally it extinguishes those flames before\ngoing to sleep, but on rare occasions the fires\nlight up as it sleeps. Maybe it’s having some\nexciting dreams.
@@ -6456,6 +6770,7 @@ It’s often seen sleeping quite peacefully—perhaps\nliving in small groups gi
 It’s able to see through walls, even if the walls are\nthick. If a Luxray is slumbering deeply, it may have\nused up a lot of energy seeing through things and is\nnow resting to recover.
 Perhaps seeking company, it’s often seen\napproaching children. In rare cases, Drifloon have\nbeen spotted holding plush toys while they sleep.\nMaybe they’ve mistaken the toys for children.
 Drifblim has a habit of carrying people and Pokémon.\nApparently some Drifblim can’t sleep peacefully\nwithout holding on to something.
+It appears as if from nowhere—muttering\nincantations and giving people terrifying visions.\nIf you hear its incantations, beware—even if it’s\nasleep. Though it happens only rarely, Mismagius\nis known to chant incantations when talking in\nits sleep.
 It is known to form flocks with numerous\nMurkrow in tow. It’s sometimes found\ncontentedly asleep holding a large number of\njewels, perhaps gathered by its Murkrow\nfollowers.
 People have observed Bonsly appearing to cry in its\nsleep. You may worry that something has happened\nto it, but there’s no need! Bonsly is just expelling\nwater to adjust its body’s fluid level.
 On rare occasions, it’s been found sleeping atop a\npantomimed bed. It’s said that even in its sleep,\nMime Jr. is putting its heart and soul into mimicking\nMr. Mime, who can pantomime all sorts of things.
@@ -6477,8 +6792,12 @@ Cresselia is said to represent the crescent moon.\nOn very rare occasions, it ca
 It can lull people to sleep and make them have\nnightmares. It has been observed trying to use\nDark Void even while it sleeps, but that may be\nbecause it can’t contain its own overflowing\npower.
 Munna eats the dreams of people and Pokémon.\nWhen it’s eating a good dream, it releases pink\nmist. It has been seen eating surrounding\nPokémon’s and people’s dreams in its sleep,\nmaking the patterns on its body glow\nwith happiness.
 It may seem like it’s awake when its eyes are\nopen but it’s actually asleep. It has the power to\nmake the dreams it eats into mist, and some\nscientists say they have seen that mist transform\ninto the shape of the dreams it ate.
+They have a habit of sticking to others of their\nkind. When sleeping on their own, they sometimes\ncover themselves in cotton they exhale. It’s said\nthat they do this in order to feel the same sort of\nwarmth and safety they have when surrounded by\nother members of their species.
+Whimsicott loves to scatter cotton all over the\nplace as a prank. On rare occasions, it can be\nfound sleeping with cotton all over its body and\nwith a smug, satisfied expression on its face.\nPerhaps, on these occasions, it has just finished\npulling off a successful prank.
 Dwebble makes a hole in a rock it likes and lives\nwithin. On very rare occasions, it’s been\ndiscovered hugging a rock while sleeping. Perhaps\nthis occurs when it discovers a perfect rock and\nfalls asleep admiring it.
 Crustle are highly territorial and fight viciously\nover boulders. It’s said Crustle sometimes\nsleep atop their boulders completely defenseless,\nperhaps when they feel satisfied they’ve\nsecured their territory.
+Foongus’s Poké Ball pattern is said to have a\nluring effect on Pokémon. Pokémon are drawn in\neven while it sleeps, so it releases spores to\nprotect itself from approaching enemies.
+It lures prey by moving its caps and dancing,\nbut very few Pokémon are fooled. It can also be\nseen dancing in its sleep to lure prey, though it is\neven less likely to succeed while asleep than when\nit’s awake.
 It picks fights indiscriminately and grows\nstronger and more powerful each time it faints.\nAlthough quite rare, you may see a sleeping Rufflet\nthat looks like it’s about to cry. It could be\nchallenging a strong opponent in its dreams.
 For the sake of its friends, this brave warrior of the\nsky will not stop battling, even if injured. It has\nbeen seen preening its feathers in its sleep. Maybe\nthis is to keep its body ready for a fight at any time.
 Tyrunt is selfish and likes to be pampered. When\nit sleeps, it seems to be trying to bite down on\nanything nearby with its massive jaw. Perhaps\nit’s dreaming of playing around with someone.
@@ -6624,6 +6943,7 @@ Espeon
 Umbreon
 Murkrow
 Slowking
+Misdreavus
 Wobbuffet
 Steelix
 Shuckle
@@ -6694,6 +7014,7 @@ Luxio
 Luxray
 Drifloon
 Drifblim
+Mismagius
 Honchkrow
 Bonsly
 Mime Jr.
@@ -6715,8 +7036,12 @@ Cresselia
 Darkrai
 Munna
 Musharna
+Cottonee
+Whimsicott
 Dwebble
 Crustle
+Foongus
+Amoonguss
 Rufflet
 Braviary
 Tyrunt
@@ -7018,6 +7343,7 @@ Restores [Digit:Digit3 ] Energy to two random Pokémon\non your team and instant
 Gets the Berries the Pokémon on your team\n(including itself) collect. Meet certain\nconditions to boost effect.
 Obtain [Digit:Digit7 separator="Default" ] Dream [EN:Qty S="Shard" P="Shards" ]. Also increases\nSnorlax’s Strength by [Digit:Digit4 idx="1" separator="Default" ].
 Increases Snorlax’s Strength by [Digit:Digit7 separator="Default" ].\nAlso creates a Berry Zone in the research site.
+Gives your pot room for [Digit:Digit7 separator="Default" ]\nmore ingredients the next time you cook.\nAlso raises your Extra Tasty rate by [Digit:Digit3 idx="1" ]%.
 Charge Strength S
 Charge Strength M
 Dream Shard Magnet S
@@ -7067,6 +7393,7 @@ Heal Pulse (Energizing Cheer S)
 Draco Meteor (Berry Burst)
 Aura Sphere (Dream Shard Magnet S)
 Psystrike (Berry Zone)
+Mystical Fire (Cooking Advance S)
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7093,6 +7420,7 @@ Plus
 Minus
 Cooking Assist S
 Berry Zone
+Cooking Advance S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7515,6 +7843,9 @@ Gem-Gathering Sleep
 Loafing Sleep
 Sage Sleep
 Eureka Sleep
+Hair-Fluttering Sleep
+Floating Sleep
+Give-a-Fright Sleep
 Tail-Hiding Sleep
 Biding Sleep
 Signature-Pose Sleep
@@ -7726,6 +8057,9 @@ Pacifying Sleep
 Big Loop Sleep
 Floating Sleep
 Pacifying Sleep
+Droopy-Float Sleep
+Floating Sleep
+Incantation-Chanting Sleep
 Preening Sleep
 Roosting Sleep
 Gem-Guarding Sleep
@@ -7789,12 +8123,24 @@ Dream Eater Sleep
 Floaty-Rubbing Sleep
 Face-Rubbing Sleep
 Dream Mist Sleep
+Flapping Sleep
+Twirling Sleep
+Cotton-Covered Sleep
+Big-Yawn Sleep
+Floaty Sleep
+Cotton-Scattered Sleep
 Sheltered Sleep
 Unsheltered Sleep
 Appreciating Sleep
 Sheltered Sleep
 Unsheltered Sleep
 On-Top Sleep
+Mimic Sleep
+Cap-Bobbing Sleep
+Spore-Blowing Sleep
+Mimic Sleep
+Luring Sleep
+Spore-Releasing Sleep
 Roosting Sleep
 Flutter Sleep
 Fussy Sleep
@@ -8542,6 +8888,7 @@ You can obtain these seeds by\n[System:Color r="255" g="107" b="55" a="255" ]bec
 You’ll get closer by studying its\nsleep style and giving it Poké\nBiscuits as you usually would.
 We’ve also learned that Darkrai\nwill only come to sleep around\nthe day of the new moon.
 We’ve also learned that [Name:PokemonName ]\nwill only come to sleep around\nthe day of the new moon.
+We’ve also learned that [Name:PokemonName ]\nwill only come to sleep on\nspecial occasions.
 Don’t neglect your sleep\nresearch around the new moon\nso Darkrai comes to sleep! 
 Don’t neglect your sleep\nresearch around the new moon\nso [Name:PokemonName ] comes to sleep!
 I’ll give you back this\n[System:Color r="255" g="107" b="55" a="255" ]Eureka Seed[System:Color a="255" ]. Try using it on\nDarkrai later!
@@ -8606,6 +8953,7 @@ Give Poké Biscuits and other treats to\nPokémon during snack time. Each day,\n
 You can get candies for Pokémon by\nconducting sleep research, among other\nways. Use them to raise your Pokémon!
 Set incense through the pop-up that\nappears when you tap the Sleep button,\nand then track your sleep.
 Collect Snapshot Surprise photos\nduring sleep research.
+Cook dishes using lots of the\nspecified ingredients.
 Add at least one [Name:PokemonType ]-type Pokémon\nto your team and track sleep.\n(Up to a maximum of [Digit:Digit2 idx="1" ] [EN:Qty S="hour" P="hours" idx="1" ] can be\ncounted per day.)
 ~~~~~~~~~~~~~~~
 Text File : MD_weekly_report_comment
@@ -9014,6 +9362,7 @@ Note: The max capacity increase your\ncooking pot can get from main skills is\n[
 Note: The main skill level of\n[Name:MainSkill ]\nwill determine the effect of the\nchosen main skill.
 Note: The main skill level of\nVersatile (Metronome), and the max level of the\nchosen main skill, will determine the effect of\nthe chosen main skill.
 Note: Main skill effects can increase the\nlimit of your Extra Tasty rate to [Digit:Digit4 separator="Default" ]%.\nIf that limit has already been reached, this\nmain skill won’t activate.
+Note: Main skill effects can increase the\nlimit of your Extra Tasty rate to [Digit:Digit4 separator="Default" ]%.
 Note: The maximum total number of Berries\nand ingredients that can be held beyond a\nPokémon’s carry limit due to main skill\neffects is [Digit:Digit4 separator="Default" ].
 Note: Effects that restore Energy to one\nPokémon on your team are more likely to\ntarget the Pokémon with the least Energy.
 Note: [Name:Item idx="1" ]\ncannot exceed [Digit:Digit3 idx="2" ] in your bag’s items pocket.
@@ -9078,6 +9427,7 @@ Note: Once created, Berry Zones last until you\nchange sites.
 Note: Berry Zone effects will remain even if\nyou remove [Name:PokemonName ] from your helper team.
 Note: The Berry Zone effect maxes out at\n[Digit:Digit4 separator="Default" ]%. Each time this main skill triggers, the\nBerry Zone effect continues to stack until the\nlimit is reached.
 Note: When this main skill activates, any\nBerries inside the box for Berries will be\nconverted into Strength immediately.
+Gives your cooking pot room for [Digit:Digit7 separator="Default" ]\nmore [EN:Qty S="ingredient" P="ingredients" ] next time you cook.\nAlso raises your Extra Tasty rate by\n[Digit:Digit3 idx="1" ]%. The effect lasts until you cook an\nExtra Tasty dish or change sites.
 About Versatile
 Available Main Skills
 Available Main Skills
@@ -9366,6 +9716,7 @@ Text File : PokemonHeight
 3'3"
 1'8"
 6'7"
+2'4"
 4'3"
 30'2"
 2'
@@ -9437,6 +9788,7 @@ Text File : PokemonHeight
 1'4"
 3'11"
 2'11"
+2'11"
 1'8"
 2'
 2'
@@ -9458,7 +9810,11 @@ Text File : PokemonHeight
 2'
 3'7"
 1'
+2'4"
+1'
 4'7"
+8"
+2'
 1'8"
 4'11"
 2'7"
@@ -9730,6 +10086,7 @@ Text File : PokemonWeight
 59.5 lbs.
 4.6 lbs.
 175.3 lbs.
+2.2 lbs.
 62.8 lbs.
 881.8 lbs.
 45.2 lbs.
@@ -9800,6 +10157,7 @@ Text File : PokemonWeight
 92.6 lbs.
 2.6 lbs.
 33.1 lbs.
+9.7 lbs.
 60.2 lbs.
 33.1 lbs.
 28.7 lbs.
@@ -9821,8 +10179,12 @@ Text File : PokemonWeight
 111.3 lbs.
 51.4 lbs.
 133.4 lbs.
+1.3 lbs.
+14.6 lbs.
 32 lbs.
 440.9 lbs.
+2.2 lbs.
+23.1 lbs.
 23.1 lbs.
 90.4 lbs.
 57.3 lbs.
@@ -9930,6 +10292,7 @@ Unreceived item
 Garmin\nSleep Research Bonus
 Collab Gift
 Mew Raising Gift – Day [Digit:Digit2 ]
+Eevee Day Special Gift
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10020,6 +10383,7 @@ Text File : RecipeSortType
 Default
 Strength
 Recipe level
+No. of ingredients
 ~~~~~~~~~~~~~~~
 Text File : Remote_Title_SCENE
 ~~~~~~~~~~~~~~~
@@ -10202,6 +10566,36 @@ Sleep Points
 ~~~~~~~~~~~~~~~
 Text File : Signup_SCENE
 ~~~~~~~~~~~~~~~
+Privacy Notice
+Terms of Use
+Send
+Cancel
+Next
+Resend Email or Edit Address
+Resend Email
+The email address is not in the correct format.
+Enter email address
+You need permission from a parent or\nguardian to play Pokémon Sleep.
+Please enter your parent or guardian’s\nemail address.
+Please have your parent or guardian grant\npermission to play Pokémon Sleep using the\nemail that was sent to them.
+Once they’ve granted you permission, please\ntap the Next button below.
+While you wait for permission, you can read\nthe Privacy Notice to see how players’\npersonal information is used.\nYou can also read the Terms of Use.
+Please have your parent or guardian look at\nthe permissions information in the email\nthat was sent to them.
+Parent or Guardian Approval Process
+Close
+The parent or guardian approval\nprocess has not been completed.
+Unable to proceed because your parent\nor guardian denied you permission to\nplay Pokémon Sleep.
+You have been granted access to\nplay Pokémon Sleep.
+Your connection timed out.
+Email resent.
+Confirmation
+Confirmation
+Confirmation
+Confirmation
+Confirmation
+OK
+Your permissions were changed by\nyour parent or guardian. Returning to\nthe title screen to update.
+Confirmation
 I Agree
 This account’s save data has been\ntransferred to another device.
 Please play on the device your\nsave data was transferred to.
@@ -10322,6 +10716,7 @@ Save Data
 Before you can play Pokémon Sleep, you must\nread and agree to the Terms of Use and\nPrivacy Notice.
 I agree to the Terms of Use
 I agree to the Privacy Notice
+I acknowledge the Privacy Notice
 Your save data, including your tracked\nsleep sessions, will be saved to our server.
 I agree to this use of my data
 The Terms of Use and/or Privacy\nNotice require your confirmation.
@@ -10955,11 +11350,18 @@ Everyone’s Drowsy Power has\ncombined. The unexplored\nterritory survey progre
 You accumulated Drowsy Power.\nThe unexplored territory survey\nprogressed.
 Everyone’s Drowsy Power has\ncombined. You found a path to\ndeeper within the territory.
 You accumulated Drowsy Power.\nYou found a path to deeper\nwithin the territory.
+Everyone’s Drowsy Power has\ncombined. You reached the most\nremote part of the territory!
+You accumulated Drowsy Power.\nYou reached the most remote\npart of the territory!
+Everyone’s Drowsy Power has\ncombined. You continued to\nmake progress in your survey.
+You accumulated Drowsy Power.\nYou continued to make progress\nin your survey.
 Everyone’s Drowsy Power accumulated!
 Your Drowsy Power has an impact.
 Event Drowsy Power
 It seems [Name:PokemonName ] and [Name:PokemonName idx="1" ] are\nstill comfortably asleep.
 It seems [Name:PokemonName ] is still asleep.\n[Name:PokemonName idx="1" ] looks like it’s happy it got\nto see this sleep style!
+Enter
+You feel a uniquely\nstrong presence.
+Unexplored Cave
 About Eureka Seeds
 You can only befriend one [Name:PokemonName ].
 You can get a [System:Color r="255" g="107" b="55" a="255" ]Eureka Seed[System:Color a="255" ] if you max out its\nfriendship points.
@@ -11359,6 +11761,11 @@ Text File : SnorlaxRank_Sub
 ~~~~~~~~~~~~~~~
 Text File : SocialResearch_SCENE
 ~~~~~~~~~~~~~~~
+—
+Remove Friend
+Delete Request
+Unable to check this player’s details\nat this time.
+Confirmation
 Scanning for 2D code...
 You sent a friend request.
 Sent Successfully
@@ -11542,6 +11949,7 @@ Change Username
 Sleep Score
 Drowsy Power
 Sleep Type
+Pokémon Sleep Type
 Total Time Slept
 Highest-Ever Drowsy Power
 Tracking Device
@@ -11632,6 +12040,7 @@ You didn’t obtain the [Name:PokemonName ] Candies that exceeded your carry lim
 Obtained [Digit:Digit4 separator="Default" ] Dream [EN:Qty S="Shard" P="Shards" ]! Also, Snorlax got [Digit:Digit4 idx="1" separator="Default" ] Strength!
 Snorlax got [Digit:Digit5 separator="Default" ] Strength! Also, a Berry Zone was created! Strength gained from Mago Berries raised by [Digit:Digit3 idx="1" ]%!
 Snorlax got [Digit:Digit5 separator="Default" ] Strength! A Berry Zone was not created, because the Berry Zone effect was at its limit.
+The pot can hold [Digit:Digit3 ] more [EN:Qty S="ingredient" P="ingredients" ]! Also, Extra Tasty rate raised by [Digit:Digit3 idx="1" ]%!
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~
@@ -11683,6 +12092,7 @@ Download Data
 Downloading... ([Digit:Digit3 ]%)
 ©2023 Pokémon. ©1995–2023 Nintendo / Creatures Inc. / GAME FREAK inc.\nDeveloped by SELECT BUTTON inc.
 ©Pokémon / Nintendo / Creatures / GAME FREAK\nDeveloped by SELECT BUTTON inc.
+©Pokémon / Nintendo / Creatures / GAME FREAK
 MENU
 Tap to display Support ID
 Version [Digit:Digit2 ].[Digit:Digit3 idx="1" ].[Digit:Digit3 idx="2" ]
@@ -11861,8 +12271,10 @@ Time for Bed Soon!
 Remember to get Snorlax snoozing before you nod off!
 Track and measure [System:Color r="29" g="162" b="255" a="255" ]sleeping noises[System:Color a="255" ]
 Help [System:Color r="29" g="162" b="255" a="255" ]ensure successful tracking[System:Color a="255" ]
+[System:Color r="29" g="162" b="255" a="255" ]Track sleep noise levels[System:Color a="255" ]
 (Features that help prevent tracking\nerrors through background processes.)
 Note: Audio recorded by the app will only be\naccessible [System:Color r="23" g="202" b="78" a="255" ]by you[System:Color a="255" ]. It will not be sent to our\nserver, nor will we ever share this or any of\nyour data with any third parties.
+Note: [System:Color r="23" g="202" b="78" a="255" ]Noise levels tracked by the app[System:Color a="255" ] will not be sent\nto our server, nor will we ever share this data with\nany third parties.
 Mic Access When Tracking Sleep
 This app requires [System:Color r="255" g="107" b="55" a="255" ]permission to[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]access your microphone[System:Color a="255" ] in order\nto perform the below actions\nwhile tracking your sleep.
 How to Track Sleep
@@ -11892,6 +12304,7 @@ Researched on [Name:PokemonName ]
 Research on Mythical Pokémon
 You can only befriend one [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ]\nbecause it’s a [System:Color r="255" g="107" b="55" a="255" ]Mythical Pokémon[System:Color a="255" ].\nYour [Name:PokemonName ] will come sleep\nand help with your research[System:Color r="255" g="107" b="55" a="255" ] during New Moon\nDay events[System:Color a="255" ].
 You can only befriend one of each [System:Color r="255" g="107" b="55" a="255" ]Mythical\nPokémon[System:Color a="255" ]. Your Mythical Pokémon will come\nsleep and help with your research, but [System:Color r="255" g="107" b="55" a="255" ]only\nduring New Moon Day events[System:Color a="255" ].
+You can only befriend one of each [System:Color r="255" g="107" b="55" a="255" ]Mythical\nPokémon[System:Color a="255" ]. Your Mythical Pokémon will come\nsleep and help with your research, but [System:Color r="255" g="107" b="55" a="255" ]only\non special occasions[System:Color a="255" ].
 Every time you [System:Color r="255" g="107" b="55" a="255" ]max out your friendship points[System:Color a="255" ]\nwith [Name:PokemonName ], you’ll get a\n[System:Color r="255" g="107" b="55" a="255" ][Name:Item type="Coin" idx="2" ][System:Color a="255" ].
 Every time you [System:Color r="255" g="107" b="55" a="255" ]max out your friendship\npoints [System:Color a="255" ]with Mythical Pokémon, you’ll get a\n[System:Color r="255" g="107" b="55" a="255" ]Eureka Seed[System:Color a="255" ] for that Pokémon.
 Mew might come to sleep again during the\n[System:Color r="255" g="107" b="55" a="255" ]New Moon Day #12[System:Color a="255" ] event.

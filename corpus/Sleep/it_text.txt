@@ -27,6 +27,23 @@ PM
 ~~~~~~~~~~~~~~~
 Text File : AutoCooking_SCENE
 ~~~~~~~~~~~~~~~
+Vedi ricette
+Non hai ricette corrispondenti a questi criteri.
+[Name:CookingGenreName idx="1" ] con [Digit:Digit3 ] [IT:Qty S="ingrediente" P="ingredienti" ]
+[Name:CookingGenreName idx="1" ] con [Digit:Digit3 ] [IT:Qty S="ingrediente" P="ingredienti" ]
+Potenza
+Totale: [Digit:Digit3 ]
+Ingredienti posseduti
+Reimposta
+Seleziona criterio
+Altri criteri
+Impostazioni
+Ingredienti
+Ricette: [Digit:Digit3 ]/[Digit:Digit3 idx="1" ]
+Hai gli ingredienti\nnecessari
+C'è ancora spazio\nnella pentola
+Piatti che usano tutti gli ingredienti\n(cerca usando AND)
+Ordina ricette
 Puoi scegliere fino a [Digit:Digit2 ] ingredient[IT:Qty S="e" P="i" ] da conservare,\nche non verr[IT:Qty S="à" P="anno" ] mess[IT:Qty S="o" P="i" ] nella pentola quando\nscegli la preparazione automatica.
 Escludi ingredienti preferiti (max [Digit:Digit2 ] tip[IT:Qty S="o" P="i" ])
 Opzioni ingredienti
@@ -49,8 +66,11 @@ Bonus livello +[Digit:Digit10 separator="Default" ]%
 Consiglio sul sonno n° [Digit:Digit3 ]
 Scegli tu tutti gli ingredienti.
 Senza ricetta
-Piatti richiesti durante l'evento:\n[System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName toUpper="OFF" ][System:Color a="255" ]
-La [System:Color r="255" g="107" b="55" a="255" ]potenza[System:Color a="255" ] ottenuta dai piatti sarà\n[System:Color r="255" g="107" b="55" a="255" ]moltiplicata per [Digit:Digit4 separator="Default" ][System:Color a="255" ].
+Potenza ottenuta dai piatti: [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit3 ][System:Color a="255" ]
+Potenza ottenuta dagli ingredienti richiesti quando prepari un piatto la cui ricetta include [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]: [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
+Potenza ottenuta per ciascuna unità di [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ] [System:Color a="255" ]usata in aggiunta agli ingredienti richiesti:[System:Color r="255" g="107" b="55" a="255" ] ×[Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
+La potenza ottenuta dai piatti sarà aumentata.
+Aumento potenza del piatto
 Max [Digit:Digit4 separator="Default" ]
 In corso...
 Ricettario
@@ -84,6 +104,7 @@ Ricette
 Reimposta tutto
 Inizia
 Scegli gli ingredienti
+Cucina
 [Name:RecipeSortType ]
 Preparazione\nautomatica
 Richiesta della settimana: [Name:CookingGenreName toUpper="OFF" ]
@@ -391,6 +412,8 @@ Leggi avviso
 A causa dell'ingente traffico sul\nserver, l'uso dell'app è stato\ntemporaneamente limitato.\nRiprova più tardi.
 A causa dell'ingente traffico sul\nserver, la registrazione di nuovi\nutenti è stata temporaneamente\nsospesa. Riprova più tardi.
 Server sovraccarico
+Contatta
+Processo di autorizzazione fallito.\nPer maggiori informazioni, si prega\ndi contattare Kids Web Services.
 Le impostazioni di data e ora del tuo\ndispositivo potrebbero non essere\ncorrette. Verifica le impostazioni\ndi data e ora del tuo dispostivo\ne riprova.\nCodice errore: [Digit:Digit6 0fill="1" ]
 Il soprannome contiene caratteri\nnon utilizzabili. Scegline un altro.
 Non puoi usare questo soprannome.\nScegline un altro.
@@ -516,6 +539,10 @@ Text File : CookingGenre
 Curry/zuppe
 Insalate
 Dessert/bevande
+Qualsiasi!
+Curry
+Insalata
+Dessert
 Ricetta curry/zuppa
 Ricetta insalata
 Ricetta dessert/bevanda
@@ -701,6 +728,7 @@ Il [System:Color r="255" g="107" b="55" a="255" ]numero di strumenti[System:Colo
 Il [System:Color r="255" g="107" b="55" a="255" ]numero di strumenti[System:Color a="255" ] raccolti dall'abilità principale Supersorte (Calamita per ingredienti scelti S) sarà [System:Color r="255" g="107" b="55" a="255" ]moltiplicato per [Digit:Digit3 ][System:Color a="255" ].
 Ogni volta che un Pokémon aiutante con la specialità "Ingredienti" [System:Color r="255" g="107" b="55" a="255" ]raccoglie degli ingredienti, ne avrà [Digit:Digit3 ] in più[System:Color a="255" ].
 Ogni volta che un Pokémon aiutante con la specialità "Abilità" [System:Color r="255" g="107" b="55" a="255" ]raccoglie degli ingredienti, ne avrà [Digit:Digit3 ] in più[System:Color a="255" ].
+Ogni volta che un Pokémon aiutante con la specialità "Ingredienti" raccoglie degli ingredienti, [System:Color r="255" g="107" b="55" a="255" ]ne avrà [Digit:Digit3 ] in più e avrà [Digit:Digit3 idx="3" ] unità aggiuntiv[IT:Qty S="a" P="e" idx="3" ] di [Name:Item type="Coin" idx="2" ].[System:Color a="255" ]
 Il [System:Color r="255" g="107" b="55" a="255" ]numero di bacche[System:Color a="255" ] raccolte dall'abilità principale Bacche a iosa sarà [System:Color r="255" g="107" b="55" a="255" ]moltiplicato per [Digit:Digit3 ][System:Color a="255" ].
 Ogni volta che un Pokémon aiutante con la specialità "Bacche" [System:Color r="255" g="107" b="55" a="255" ]raccoglie delle bacche, ne avrà [Digit:Digit3 ] in più[System:Color a="255" ].
 Ogni volta che un Pokémon aiutante con la specialità "Bacche" [System:Color r="255" g="107" b="55" a="255" ]raccoglie delle bacche, ne avrà [Digit:Digit3 ] in più[System:Color a="255" ].
@@ -716,6 +744,7 @@ Il [System:Color r="255" g="107" b="55" a="255" ]numero massimo di bacche e ingr
 Se quando vai a dormire hai un [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ] o un [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] in squadra, il potere sonno sarà moltiplicato per [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ][System:Color a="255" ].
 Se quando vai a dormire hai un [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ] e un [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] in squadra, il potere sonno sarà moltiplicato per [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ][System:Color a="255" ].
 Il [System:Color r="255" g="107" b="55" a="255" ]massimo trasportabile[System:Color a="255" ] dei Pokémon aiutanti sarà [System:Color r="255" g="107" b="55" a="255" ]aumentato di[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ][System:Color a="255" ].
+[System:Color r="255" g="107" b="55" a="255" ]Il numero massimo di bacche e ingredienti[System:Color a="255" ] che i Pokémon aiutanti con la specialità "Ingredienti" possono avere sarà [System:Color r="255" g="107" b="55" a="255" ]aumentato di [Digit:Digit3 ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Quando l'abilità principale[System:Color a="255" ] dei Pokémon aiutanti di tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ] si attiva[System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ]il suo livello viene aumentato di [Digit:Digit3 idx="1" ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Quando l'abilità principale[System:Color a="255" ] dei Pokémon aiutanti di tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ] e [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ] si attiva[System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ]il suo livello viene aumentato di [Digit:Digit3 idx="2" ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Quando l'abilità principale[System:Color a="255" ] dei Pokémon aiutanti di tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] e [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ] si attiva[System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ]il suo livello viene aumentato di [Digit:Digit3 idx="3" ][System:Color a="255" ].
@@ -724,8 +753,12 @@ La probabilità di [System:Color r="255" g="107" b="55" a="255" ]attivazione del
 La probabilità di [System:Color r="255" g="107" b="55" a="255" ]attivazione dell'abilità principale[System:Color a="255" ] dei Pokémon aiutanti di tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] e [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ] è moltiplicata per [Digit:Digit3 idx="3" ][System:Color a="255" ].
 I [System:Color r="255" g="107" b="55" a="255" ]PE sonno [System:Color a="255" ]ottenuti dai Pokémon aiutanti saranno [System:Color r="255" g="107" b="55" a="255" ]moltiplicati per[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ][System:Color a="255" ].
 I [System:Color r="255" g="107" b="55" a="255" ]PE ricerca[System:Color a="255" ] ottenuti dalla ricerca sul sonno saranno [System:Color r="255" g="107" b="55" a="255" ]moltiplicati per [Digit:Digit3 ][System:Color a="255" ].
-Il [System:Color r="255" g="107" b="55" a="255" ]numero di caramelle ottenute[System:Color a="255" ] per la prima ricerca sul sonno sarà [System:Color r="255" g="107" b="55" a="255" ]moltiplicato per [Digit:Digit4 separator="Default" ][System:Color a="255" ] (una volta al giorno).
+Il [System:Color r="255" g="107" b="55" a="255" ]numero di caramelle ottenute[System:Color a="255" ] per la prima ricerca sul sonno sarà [System:Color r="255" g="107" b="55" a="255" ]moltiplicato per[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ] [System:Color a="255" ](una volta al giorno).
+Il [System:Color r="255" g="107" b="55" a="255" ]numero di caramelle ottenute[System:Color a="255" ] per la ricerca su un Pokémon con la specialità "Ingredienti" [System:Color r="255" g="107" b="55" a="255" ]sarà moltiplicato per [Digit:Digit3 ][System:Color a="255" ].
+Il [System:Color r="255" g="107" b="55" a="255" ]numero di caramelle ottenute[System:Color a="255" ] per la ricerca su un Pokémon con l'abilità principale [System:Color r="255" g="107" b="55" a="255" ]Calamita per ingredienti scelti S sarà moltiplicato per [Digit:Digit3 ][System:Color a="255" ].
 I [System:Color r="255" g="107" b="55" a="255" ]frammenti di sogno[System:Color a="255" ] ottenuti con la ricerca sul sonno saranno [System:Color r="255" g="107" b="55" a="255" ]moltiplicati per [Digit:Digit4 separator="Default" ][System:Color a="255" ].
+Il [System:Color r="255" g="107" b="55" a="255" ]numero di frammenti di sogno ottenuti[System:Color a="255" ] per la ricerca su un Pokémon con la specialità "Ingredienti"[System:Color r="255" g="107" b="55" a="255" ] sarà moltiplicato per [Digit:Digit3 ][System:Color a="255" ].
+Il [System:Color r="255" g="107" b="55" a="255" ]numero di frammenti di sogno ottenuti[System:Color a="255" ] per la ricerca su un Pokémon con l'abilità principale [System:Color r="255" g="107" b="55" a="255" ]Calamita per ingredienti scelti S sarà moltiplicato per [Digit:Digit3 ][System:Color a="255" ].
 Avrai più probabilità di incontrare [System:Color r="255" g="107" b="55" a="255" ]Pokémon cromatici[System:Color a="255" ].
 Avrai più probabilità di incontrare [System:Color r="255" g="107" b="55" a="255" ]alcuni Pokémon cromatici[System:Color a="255" ].
 Avrai una probabilità un po' più alta di incontrare [System:Color r="255" g="107" b="55" a="255" ]certi Pokémon speciali[System:Color a="255" ].
@@ -736,7 +769,8 @@ Determinate specie di Pokémon [System:Color r="255" g="107" b="55" a="255" ]non
 Pokémon che [System:Color r="255" g="107" b="55" a="255" ]non si sazieranno facilmente [System:Color a="255" ]durante il primo spuntino della giornata:
 Piatti richiesti durante l'evento: [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ].
 La [System:Color r="255" g="107" b="55" a="255" ]potenza[System:Color a="255" ] ottenuta dai piatti sarà [System:Color r="255" g="107" b="55" a="255" ]moltiplicata per [Digit:Digit4 separator="Default" ][System:Color a="255" ].
-I Pokémon recuperano [System:Color r="255" g="107" b="55" a="255" ]energia aggiuntiva[System:Color a="255" ] mangiando ([System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit3 ][System:Color a="255" ]).
+I Pokémon [System:Color r="255" g="107" b="55" a="255" ]recupereranno energia aggiuntiva[System:Color a="255" ] mangiando ([System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit3 ][System:Color a="255" ]).
+Durante l'evento, Snorlax richiederà un piatto appartenente alla categoria [System:Color r="255" g="107" b="55" a="255" ]"Qualsiasi!" [System:Color a="255" ]e [System:Color r="255" g="107" b="55" a="255" ]sarà possibile preparare qualunque piatto[System:Color a="255" ].
 La pentola sarà [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] volte più grande[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Potrai fare Scatti fortunati[System:Color a="255" ] solo durante la tua prima ricerca sul sonno del giorno.
 Il [System:Color r="255" g="107" b="55" a="255" ]numero di caramelle ottenute[System:Color a="255" ] con gli Scatti fortunati sarà [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] volte la quantità normale[System:Color a="255" ].
@@ -808,13 +842,11 @@ Lista aree
 Evento
 Quest'area si sbloccherà quando\navrai registrato [Digit:Digit4 separator="Default" ] stili di sonno\nnel Sonnodex.
 Quest'area si sbloccherà quando\navrai portato Snorlax al rango\nMaster [Digit:Digit3 idx="1" ] nell'area normale\n"[Name:FieldIndirect ]".
-Prima devi sbloccare l'area\n"[Name:FieldIndirect ]".
 Quest'area si sbloccherà quando\navrai portato Snorlax al rango\nMaster [Digit:Digit3 idx="2" ] nelle seguenti aree\nnormali:\n"[Name:FieldIndirect ]" e "[Name:FieldIndirect idx="1" ]".
 Aree non ancora sbloccate
 Info
 Effetti pro
 Bonus area pro
-Il limite del bonus area pro attuale\nè [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ].
 Il limite del bonus area pro attuale\nè [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ].\n(Se un'area raggiunge il bonus massimo,\nl'aumento verrà suddiviso e distribuito\nautomaticamente tra altre aree.)
 Se un bonus area pro si accumula oltre\nil limite, il bonus in eccesso [System:Color r="255" g="107" b="55" a="255" ]non verrà[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]trasferito[System:Color a="255" ] al bonus area normale\n(e viceversa).
 All'inizio della settimana, il bonus area\npro [System:Color r="255" g="107" b="55" a="255" ]aumenterà del [Digit:Digit4 separator="Default" ]%[System:Color a="255" ] per l'area\nin cui hai effettuato la ricerca.\nInoltre, il limite dei bonus aumenterà\ncompletando gli obiettivi del Sonnodex.
@@ -1527,6 +1559,18 @@ Text File : HomeMenu_SCENE
 Riceverai una notifica dopo un po'\nche il Pokémon ha completato la sua\npermanenza di sette giorni sull'Isola\nPisola.
 Sette giorni sull'Isola Pisola
 Sette giorni sull'Isola Pisola
+Reinvia e-mail
+Annulla
+Avanti
+Per usare la funzione "Gruppo\ndi ricerca", ti servirà l'autorizzazione\ndi un genitore o di chi ne fa le veci.
+Una volta ottenuta l'autorizzazione,\ntocca l'icona Avanti qui sotto.
+Approvazione genitore/chi ne fa le veci
+Chiudi
+E-mail inviata.
+Il processo di approvazione da parte\ndi un genitore o di chi ne fa le veci\nnon è stato completato.
+Ora puoi utilizzare la funzione\n"Gruppo di ricerca".
+La connessione si è interrotta.
+Conferma
 [Digit:Digit3 ]
 Aggiungi dati sonno
 Media della\nsettimana
@@ -1912,7 +1956,7 @@ Snorlax è salito di rango!
 Rango [Name:SnorlaxRank sub="1" ]
 Il potere sonno di Snorlax è aumentato!\nSembra che ora qui potrai vedere più\nstili di sonno diversi.
 [Name:SnorlaxRank sub="1" ]
-La finestra sul rango non apparirà più.
+Non mostrare più questa finestra\nper i ranghi già raggiunti.
 (Potrai cambiare da "Impostazioni generali".)
 Rango Snorlax: [Name:SnorlaxRank sub="1" ]
 [Digit:Digit4 separator="Default" ]
@@ -2074,6 +2118,7 @@ Abilità secondaria
  ×[Digit:Digit4 separator="Default" ]
  +[Digit:Digit4 separator="Default" ]
 Il bonus dello Scatto fortunato sarà\napplicato alle foto di stili di sonno\nche includono [Name:PokemonName ].
+Il bonus vale solo per i Pokémon\ncon la specialità "Ingredienti"\ne i Pokémon con l'abilità principale\nCalamita per ingredienti scelti S.
 Conferma
 Tutti i Pokémon nel box recupereranno\nuna quantità di energia pari al 5%\ndel tuo punteggio sonno.
 Sono esclusi i Pokémon attualmente\nin squadra.
@@ -2256,7 +2301,6 @@ Ricerca su Entei
 Puoi usare la funzione [System:Color r="255" g="107" b="55" a="255" ]Caramelle ↑[System:Color a="255" ] per far \nsalire di livello i Pokémon aiutanti.
 Una volta al giorno, puoi ottenere\ndegli strumenti con il [System:Color r="255" g="107" b="55" a="255" ]Regalo onirico[System:Color a="255" ]\nche si trova accanto a Snorlax.
 È possibile usare lo [System:Color r="255" g="107" b="55" a="255" ]scambio evento[System:Color a="255" ].
-È possibile usare la funzione\n[System:Color r="255" g="107" b="55" a="255" ]CramoBot caramelle[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Quando l'abilità principale[System:Color a="255" ] dei Pokémon\naiutanti [System:Color r="255" g="107" b="55" a="255" ]si attiva[System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ]il suo livello viene[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]aumentato di [Digit:Digit1 ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Quando l'abilità principale[System:Color a="255" ] dei Pokémon\naiutanti con la specialità "Abilità" [System:Color r="255" g="107" b="55" a="255" ]si[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]attiva[System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ]il suo livello viene aumentato di [Digit:Digit1 ][System:Color a="255" ].
 La [System:Color r="255" g="107" b="55" a="255" ]probabilità di attivazione dell'abilità[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]principale[System:Color a="255" ] dei Pokémon aiutanti con la\nspecialità "Abilità" [System:Color r="255" g="107" b="55" a="255" ]è moltiplicata per [Digit:Digit3 ][System:Color a="255" ].
@@ -2666,12 +2710,15 @@ Tieni l'app aperta per una misurazione corretta!
 Misurazione sonno in corso...
 Vai a letto entro le [Digit:Digit2 idx="1" 0fill="1" ]:[Digit:Digit2 idx="2" 0fill="1" ]. [Name:PokemonNickname ] ha sonno!
 Vai a letto entro le [Date:Date label="hhhmmm" idx="1" ]. [Name:PokemonNickname ] ha sonno!
+Vai a letto entro le [Date:Date label="hhhmmm" idx="1" ]. [Name:PokemonNickname ] ha sonno! 💤
 [Name:PokemonNickname ] è pronto per dormire. E tu?
+[Name:PokemonNickname ] è pronto per dormire. ✨ E tu? 🛏
 Sembra che [Name:PokemonNickname ] voglia dormire accanto a [Name:TrainerName 0x]! 💤 Prova ad andare a dormire per le ore [Date:Date label="hhhmmm" idx="1" ]!
 È ora di dormire! 🌙 Se dormi accanto a [Name:PokemonNickname ], potrai vedere gli stili di sonno di alcuni Pokémon quando ti svegli! 👀
 È ora di dormire!
 È quasi ora di dormire! ✨
 Dormi accanto a [Name:PokemonNickname ]! 💤
+È ora di dormire! 🛏
 Ci sono dati non esaminati per il giorno [Digit:Digit2 idx="1" 0fill="1" ] [Date:Month type="1" ]!
 Esaminiamo i rapporti sul sonno!
 ~~~~~~~~~~~~~~~
@@ -2829,6 +2876,7 @@ Dai [Digit:Digit2 ] Pokébiscott[IT:Qty S="o" P="i" ]
 Usa [Digit:Digit2 ] caramell[IT:Qty S="a" P="e" ]
 Usa [Digit:Digit2 ] arom[IT:Qty S="a" P="i" ]
 Colleziona [Digit:Digit2 ] [IT:Qty S="Scatto fortunato" P="Scatti fortunati" ] con la ricerca sul sonno
+Quantità di [Name:Item idx="1" ] da usare quando cucini: [Digit:Digit2 idx="2" ]
 Dormi [Digit:Digit2 idx="1" ] or[IT:Qty S="a" P="e" idx="1" ] con in squadra un Pokémon di tipo [Name:PokemonType ]
 ~~~~~~~~~~~~~~~
 Text File : MD_achievements
@@ -3583,6 +3631,27 @@ Nelle aree in cui si svolge l'evento si attiveranno gli effetti indicati di segu
 • Durante la ricerca sul sonno <strong>appariranno alcuni Pokémon con vari tipi di sonno</strong> indipendentemente dal proprio tipo di sonno di quel giorno.
 • La potenza ottenuta con i piatti verrà <strong>moltiplicata per [News:Num_Count idx="1" ]</strong> (<b>[News:Num_Count idx="2" ] in caso di vera bontà, che diventerà [News:Num_Count idx="3" ] la domenica</b>).
   • I valori sono stati modificati rispetto all'ultimo evento.
+Cibo a non finire per tutti! È arrivata la settimana culinaria!
+Durante la settimana di questo evento avrai la speciale possibilità di <strong>tirare fuori il meglio dai Pokémon aiutanti con specialità "Ingredienti"</strong>.
+Durante l'evento, <strong>alcuni Pokémon con la specialità "Ingredienti"</strong> avranno più probabilità di apparire e la pentola sarà <strong>più grande del 100%</strong> (che diventerà <b>300%</b> la domenica) e avrà quindi spazio per più ingredienti!
+Buon divertimento!
+Periodo dell'evento:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Aree dell'evento:
+• Tutte le aree
+Periodo delle missioni:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di seguito.
+— Tutti i giorni —
+• <strong>Alcuni Pokémon avranno più probabilità di apparire</strong> durante la ricerca sul sonno.
+• La pentola sarà <strong>[News:Num_Count ] volte</strong> più grande (che diventerà <b>[News:Num_Count idx="1" ] volte più grande</b> la domenica) e avrà spazio per più ingredienti.
+• I Pokémon recuperano <strong>energia aggiuntiva</strong> mangiando (<strong>[News:Num_Count ]</strong>).
+• Ogni volta che un Pokémon aiutante con la specialità "Ingredienti" raccoglie degli ingredienti, ne avrà <strong>[News:Num_Count ] in più</strong>.
+• Sarà disponibile la funzione a tempo limitato <strong>Caramelle&nbsp;↑&nbsp;mini</strong>.
+• Durante la ricerca sul sonno <strong>appariranno alcuni Pokémon con vari tipi di sonno</strong> indipendentemente dal proprio tipo di sonno di quel giorno.
+• La potenza ottenuta con i piatti verrà <strong>moltiplicata per [News:Num_Count ]</strong> (<b>[News:Num_Count idx="1" ] in caso di vera bontà, che diventerà [News:Num_Count idx="2" ] la domenica</b>).
+• Il numero di ingredienti raccolti dalle abilità principali sarà <strong>moltiplicato per [News:Num_Count ]</strong>.
+Nota: se un'abilità principale ha effetti multipli, aumenterà solo il numero di ingredienti.
 Frammenti di sogno a non finire nella settimana dei frammenti di sogno!
 Durante la settimana di questo evento avrai la speciale opportunità di <strong>ottenere molti frammenti di sogno</strong>.
 Durante questo evento <strong>la quantità di frammenti di sogno ottenibili con la ricerca sul sonno sarà moltiplicata per 1,5</strong>.
@@ -3601,6 +3670,48 @@ Nelle aree in cui si svolge l'evento si attiveranno gli effetti indicati di segu
 •  La quantità di frammenti di sogno ottenibili con le abilità principali sarà <strong>moltiplicata per 1,5</strong>.
 • Sarà disponibile la funzione a tempo limitato <strong>Caramelle ↑ mini</strong>.
 Nota: se un'abilità principale ha effetti multipli, aumenterà solo la quantità di frammenti di sogno ottenuti.
+Frammenti di sogno a non finire nella settimana dei frammenti di sogno!
+Durante la settimana di questo evento avrai la speciale opportunità di <strong>ottenere molti frammenti di sogno</strong>.
+Durante questo evento <strong>la quantità di frammenti di sogno ottenibili con la ricerca sul sonno sarà moltiplicata per 1,5</strong>.
+Inoltre, potrai usare la funzione a tempo limitato <strong>Caramelle&nbsp;↑&nbsp;mini</strong>.
+Buon divertimento!
+Periodo dell'evento:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Aree dell'evento:
+• Tutte le aree
+Periodo delle missioni:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di seguito.
+— Tutti i giorni —
+• <strong>Frammenti di sogno</strong> ottenuti dalla ricerca sul sonno ×[News:Num_Count ]
+•  La quantità di frammenti di sogno ottenibili con le abilità principali sarà <strong>moltiplicata per [News:Num_Count ]</strong>.
+• La <strong>probabilità di attivazione dell'abilità principale</strong> dei Pokémon aiutanti sarà <strong>moltiplicata per [News:Num_Count ]</strong>.
+• Sarà disponibile la funzione a tempo limitato <strong>Caramelle&nbsp;↑&nbsp;mini</strong>.
+Nota: se un'abilità principale ha effetti multipli, aumenterà solo la quantità di frammenti di sogno ottenuti.
+Ci saranno nuovi piatti da gustare durante la settimana dell'abbuffata!
+Durante la settimana di questo evento avrai la speciale possibilità di <strong>provare facilmente nuove ricette e ingredienti</strong>.
+Il nuovo ingrediente <strong>Mix di noci</strong> sarà aggiunto insieme a <strong>una nuova ricetta per curry/zuppe, una nuova ricetta per insalate e una nuova ricetta per dessert/bevande</strong> all'inizio dell'evento, a partire dalla seguente data/ora: <b>[News:Date_mdahm ]</b>.
+Durante l'evento, Snorlax richiederà <strong>qualsiasi</strong> piatto, <b>permettendoti di preparare piatti di ogni tipo</b>.
+Sembra che, tra questi, preferisca i piatti contenenti il nuovo ingrediente Mix di noci.
+Inoltre, durante l'evento, i Pokémon aiutanti con la specialità "Ingredienti" <strong>raccoglieranno</strong> Mix di noci <strong>aggiuntivi</strong>, quindi prova ad aggiungere Mix di noci a vari piatti per Snorlax!
+In più, i Pokémon che raccolgono Mix di noci come richiesto dalle nuove ricette (<strong>[News:PokemonNamesList Type="And" ]</strong>) avranno una probabilità di incontro più alta.
+Buon divertimento!
+Periodo dell'evento:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Aree dell'evento:
+• Tutte le aree
+Periodo delle missioni:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di seguito.
+— Tutti i giorni —
+• Durante l'evento, Snorlax richiederà <strong>qualsiasi</strong> piatto, permettendoti di <strong>preparare piatti di ogni tipo</strong>.
+• Ogni volta che un Pokémon aiutante con la specialità "Ingredienti" <strong>raccoglie degli ingredienti, ne avrà [News:Num_Count ] in più, e avrà anche una certa quantità di [News:ItemName idx="1" ] in più (+[News:Num_Count idx="2" ])</strong>.
+• Il <strong>numero massimo di bacche e ingredienti</strong> che i Pokémon aiutanti con la specialità "Ingredienti" possono trasportare <strong>aumenterà di [News:Num_Count ]</strong>.
+• La potenza ottenuta dagli ingredienti richiesti sarà <strong>moltiplicata per [News:Num_Count idx="1" ]</strong> quando prepari un piatto la cui ricetta include <strong>[News:ItemName ]</strong>.
+• La <strong>potenza ottenuta sarà moltiplicata per [News:Num_Count idx="1" ] per ogni [News:ItemName ]</strong> che usi in aggiunta agli ingredienti richiesti dal piatto.
+• La pentola potrà contenere <strong>[News:Num_Count ]</strong> ingredienti <strong>in più</strong>.
+• <strong>Alcuni Pokémon avranno più probabilità di apparire</strong> durante la ricerca sul sonno.
+• Durante la ricerca sul sonno <strong>appariranno alcuni Pokémon con vari tipi di sonno</strong> indipendentemente dal proprio tipo di sonno di quel giorno.
 Dormite da Campioni con la luna piena!
 Questo evento si tiene una volta al mese per tre giorni (la notte di luna piena, il giorno precedente e quello successivo) e porta a un'impennata di potere sonno!
 Approfittatene per dormire molto e scoprire tanti stili di sonno dei Pokémon!
@@ -3919,6 +4030,56 @@ Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di segui
 • Potere sonno <strong>×[News:Num_Count ]</strong>
 • PE sonno Pokémon aiutanti <strong>×[News:Num_Count ]</strong>
 • Punti sonno bonus <strong>+[News:Num_Count ]</strong>
+Dormite da Campioni con la luna piena!
+Questo evento si tiene una volta al mese per tre giorni (la notte di luna piena, il giorno precedente e quello successivo) e porta a un'impennata di potere sonno!
+Approfittatene per dormire molto e scoprire tanti stili di sonno dei Pokémon!
+L'evento prevede anche punti sonno bonus e PE sonno extra per i Pokémon.
+Inoltre, a partire da questo giorno sogni d'oro, potrai avvistare <strong>[News:PokemonName ]</strong> con una probabilità di incontro speciale!
+Buon divertimento!
+Periodo dell'evento:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Notte di luna piena: <strong>[News:Date_mda ]</strong>.
+Aree dell'evento:
+• Tutte le aree
+Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di seguito.
+— Tutti i giorni —
+• <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
+• <strong>Gli stili di sonno dei Pokémon non ancora scoperti hanno più probabilità di apparire</strong> durante la ricerca sul sonno.
+• Sarà <strong>più difficile che i Pokémon con una probabilità di incontro speciale si sentano sazi</strong> durante il primo spuntino del giorno.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+— Secondo giorno (luna piena) —
+• Potere sonno <strong>×[News:Num_Count ]</strong>
+• PE sonno Pokémon aiutanti <strong>×[News:Num_Count ]</strong>
+• Punti sonno bonus <strong>+[News:Num_Count ]</strong>
+— Primo e terzo giorno —
+• Potere sonno <strong>×[News:Num_Count ]</strong>
+• PE sonno Pokémon aiutanti <strong>×[News:Num_Count ]</strong>
+• Punti sonno bonus <strong>+[News:Num_Count ]</strong>
+Dormite da Campioni con la luna piena!
+Questo evento si tiene una volta al mese per tre giorni (la notte di luna piena, il giorno precedente e quello successivo) e porta a un'impennata di potere sonno!
+Approfittatene per dormire molto e scoprire tanti stili di sonno dei Pokémon!
+L'evento prevede anche punti sonno bonus e PE sonno extra per i Pokémon.
+Inoltre, potresti avvistare <strong>[News:PokemonName ]</strong> con una probabilità di incontro speciale!
+Buon divertimento!
+Periodo dell'evento:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Notte di luna piena: <strong>[News:Date_mda ]</strong>.
+Aree dell'evento:
+• Tutte le aree
+Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di seguito.
+— Tutti i giorni —
+• <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
+• <strong>Gli stili di sonno dei Pokémon non ancora scoperti hanno più probabilità di apparire</strong> durante la ricerca sul sonno.
+• Sarà <strong>più difficile che i Pokémon con una probabilità di incontro speciale si sentano sazi</strong> durante il primo spuntino del giorno.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+— Secondo giorno (luna piena) —
+• Potere sonno <strong>×[News:Num_Count ]</strong>
+• PE sonno Pokémon aiutanti <strong>×[News:Num_Count ]</strong>
+• Punti sonno bonus <strong>+[News:Num_Count ]</strong>
+— Primo e terzo giorno —
+• Potere sonno <strong>×[News:Num_Count ]</strong>
+• PE sonno Pokémon aiutanti <strong>×[News:Num_Count ]</strong>
+• Punti sonno bonus <strong>+[News:Num_Count ]</strong>
 Dolcetto o scherzetto?
 Durante la settimana di questo evento ci saranno più probabilità che appaiano <strong>Pokémon di tipo Spettro</strong>!
 Durante l'evento potresti perfino incontrare i nuovi arrivati, <strong>[News:PokemonName idx="1" ] e [News:PokemonName idx="2" ], e un [News:PokemonName idx="3" ] con un cappello di Halloween</strong>.
@@ -3947,6 +4108,32 @@ Nelle aree in cui si svolge l'evento si attiveranno gli effetti indicati di segu
 • Il <strong>numero di caramelle ottenute</strong> con la prima ricerca sul sonno sarà <strong>moltiplicato per [News:Num_Count ]</strong>.
 — Altri giorni ([News:Date_md idx="1" ] - [News:Date_md idx="2" ] e [News:Date_md idx="3" ]) —
 • Il <strong>numero di caramelle ottenute</strong> con la prima ricerca sul sonno sarà <strong>moltiplicato per [News:Num_Count ]</strong>.
+Dolcetto o scherzetto?
+Durante la settimana di questo evento avrai la speciale possibilità di incontrare più <strong>Pokémon di tipo Spettro</strong>!
+Durante l'evento potresti perfino incontrare i nuovi arrivati, <strong>[News:PokemonNamesList Type="And" ] e un [News:PokemonName idx="1" ] con un cappello di Halloween</strong>.
+Inoltre, potrai ottenere <strong>un minimo di 2 volte la normale quantità di caramelle</strong> con la ricerca sul sonno.
+Cerca di fare scorta di caramelle durante questo evento!
+In più, solo durante l'evento, possono apparire sull'Isola Erbaverde e sull'Isola Erbaverde (pro) Pokémon di tipo Spettro che normalmente non incontreresti, come <strong>[News:PokemonName ]</strong>!
+E ci saranno vari altri bonus!
+Buon divertimento!
+Periodo dell'evento:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Aree dell'evento:
+• [News:FieldNamesList Type="And" ]
+Periodo delle missioni:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di seguito.
+— Tutti i giorni —
+• <strong>Alcuni Pokémon avranno più probabilità di apparire</strong> durante la ricerca sul sonno.
+• Ogni volta che un Pokémon aiutante di tipo Spettro raccoglie degli ingredienti, ne avrà <strong>[News:Num_Count ] in più</strong>.
+• La <strong>probabilità di attivazione dell'abilità principale</strong> dei Pokémon aiutanti di tipo Spettro sarà <strong>moltiplicata per [News:Num_Count ]</strong>.
+• Il <strong>livello dell'abilità principale</strong> dei Pokémon aiutanti di tipo Spettro <strong>aumenta temporaneamente di [News:Num_Count ]</strong> quando si attiva.
+• Lo Snorlax nelle aree dell'evento avrà le <strong>Baccamora</strong> (tipo Spettro) tra le bacche preferite. Le altre due bacche saranno selezionate a caso.
+• Durante la ricerca sul sonno <strong>appariranno alcuni Pokémon con vari tipi di sonno</strong> indipendentemente dal proprio tipo di sonno di quel giorno.
+— Halloween ([News:Date_md ]) e ultimo giorno ([News:Date_md idx="1" ]) —
+• Il numero di <strong>caramelle ottenute</strong> per la prima ricerca sul sonno sarà moltiplicato <strong>per [News:Num_Count ]</strong>
+— Altri giorni ([News:Date_md ] - [News:Date_md idx="1" ]) —
+• Il numero di <strong>caramelle ottenute</strong> per la prima ricerca sul sonno sarà moltiplicato <strong>per [News:Num_Count ]</strong>
 Buone feste!
 Durante la settimana di questo evento i <strong>Pokémon di tipo Ghiaccio</strong> saranno particolarmente attivi!
 Inoltre, per festeggiare l'arrivo di <strong>[News:PokemonName ]</strong>, ci sarà un bonus che renderà i <strong>Pokémon di tipo Acciaio</strong> particolarmente attivi!
@@ -4280,7 +4467,7 @@ Nelle aree in cui si svolge l'evento si attiveranno gli effetti indicati di segu
 • <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
 • Sarà <strong>più difficile che i Pokémon si sentano sazi</strong> durante il <strong>primo spuntino del giorno</strong>.
 • Potresti incontrare alcuni Pokémon cromatici.
-• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno nel giorno del novilunio, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
 Incontri speciali nella notte di luna nuova!
 Durante questo evento, che si tiene una volta al mese per tre giorni (la notte di luna nuova, il giorno precedente e quello successivo), ci saranno probabilità di incontro speciali e <strong>sarà più difficile che i Pokémon si sentano sazi</strong>.
 Potresti persino incontrare <strong>Pokémon cromatici</strong>!
@@ -4295,7 +4482,7 @@ Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di segui
 • <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
 • Sarà <strong>più difficile che i Pokémon si sentano sazi</strong> durante il <strong>primo spuntino del giorno</strong>.
 • Potresti incontrare alcuni Pokémon cromatici.
-• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno nel giorno del novilunio, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
 Incontri speciali nella notte di luna nuova!
 Durante questo evento, che si tiene una volta al mese per tre giorni (la notte di luna nuova, il giorno precedente e quello successivo), ci saranno probabilità di incontro speciali e <strong>sarà più difficile che i Pokémon si sentano sazi</strong>.
 Potresti persino incontrare <strong>Pokémon cromatici</strong>!
@@ -4311,7 +4498,7 @@ Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di segui
 • <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
 • Sarà <strong>più difficile che i Pokémon si sentano sazi</strong> durante il <strong>primo spuntino del giorno</strong>.
 • Potresti incontrare alcuni Pokémon cromatici.
-• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno nel giorno del novilunio, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
 Incontri speciali nella notte di luna nuova!
 Durante questo evento, che si tiene una volta al mese per tre giorni (la notte di luna nuova, il giorno precedente e quello successivo), ci saranno probabilità di incontro speciali e <strong>sarà più difficile che i Pokémon si sentano sazi</strong>.
 Potresti persino incontrare <strong>Pokémon cromatici</strong>!
@@ -4326,7 +4513,7 @@ Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di segui
 • <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
 • Sarà <strong>più difficile che i Pokémon si sentano sazi</strong> durante il <strong>primo spuntino del giorno</strong>.
 • Potresti incontrare alcuni Pokémon cromatici.
-• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno nel giorno del novilunio, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
 Incontri speciali nella notte di luna nuova!
 Durante questo evento, che si tiene una volta al mese per tre giorni (la notte di luna nuova, il giorno precedente e quello successivo), ci saranno probabilità di incontro speciali e <strong>sarà più difficile che i Pokémon si sentano sazi</strong>.
 Potresti persino incontrare <strong>Pokémon cromatici</strong>!
@@ -4341,7 +4528,7 @@ Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di segui
 • <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
 • Sarà <strong>più difficile che i Pokémon si sentano sazi</strong> durante il <strong>primo spuntino del giorno</strong>.
 • Potresti incontrare alcuni Pokémon cromatici.
-• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno nel giorno del novilunio, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
 Incontri speciali nella notte di luna nuova!
 Durante questo evento, che si tiene una volta al mese per tre giorni (la notte di luna nuova, il giorno precedente e quello successivo), ci saranno probabilità di incontro speciali e <strong>sarà più difficile che i Pokémon si sentano sazi</strong>.
 Potresti persino incontrare <strong>Pokémon cromatici</strong>!
@@ -4356,7 +4543,7 @@ Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di segui
 • <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
 • Sarà <strong>più difficile che i Pokémon si sentano sazi</strong> durante il <strong>primo spuntino del giorno</strong>.
 • Potresti incontrare alcuni Pokémon cromatici.
-• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno nel giorno del novilunio, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
 Incontri speciali nella notte di luna nuova!
 Durante questo evento, che si tiene una volta al mese per tre giorni (la notte di luna nuova, il giorno precedente e quello successivo), ci saranno probabilità di incontro speciali e <strong>sarà più difficile che i Pokémon si sentano sazi</strong>.
 Potresti persino incontrare <strong>Pokémon cromatici</strong>!
@@ -4371,7 +4558,23 @@ Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di segui
 • <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
 • Sarà <strong>più difficile che i Pokémon si sentano sazi</strong> durante il <strong>primo spuntino del giorno</strong>.
 • Potresti incontrare alcuni Pokémon cromatici.
-• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno nel giorno del novilunio, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
+Incontri da sogno nella notte di luna nuova!
+Durante questo evento, che si tiene una volta al mese per tre giorni (la notte di luna nuova, il giorno precedente e quello successivo), <strong>sarà più difficile che i Pokémon si sentano sazi</strong>.
+Potresti persino incontrare <strong>Pokémon cromatici</strong>!
+Inoltre, potresti avvistare <strong>[News:PokemonName ]</strong> con una probabilità di incontro speciale!
+Buon divertimento!
+Periodo dell'evento:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Notte di luna nuova: [News:Date_mda ]
+Aree dell'evento:
+• Tutte le aree
+Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di seguito.
+— Tutti i giorni —
+• Sarà <strong>più difficile che i Pokémon si sentano sazi</strong> durante il <strong>primo spuntino del giorno</strong>.
+• Potresti incontrare alcuni Pokémon cromatici.
+• <strong>Probabilità di incontro speciale</strong> per i Pokémon misteriosi.
+• Ogni volta che incontri un Pokémon con una probabilità di incontro speciale durante la ricerca sul sonno, i suoi punti amicizia aumenteranno di <strong>[News:Num_Count ]</strong>.
 Incontri speciali nella notte di luna nuova!
 Durante questo evento, che si tiene una volta al mese per tre giorni (la notte di luna nuova, il giorno precedente e quello successivo), ci saranno probabilità di incontro speciali e <strong>sarà più difficile che i Pokémon si sentano sazi</strong>.
 Potresti persino incontrare <strong>Pokémon cromatici</strong>!
@@ -4516,6 +4719,29 @@ Nelle aree in cui si svolge l'evento si attiveranno gli effetti indicati di segu
 • La potenza ottenuta con i piatti verrà <strong>moltiplicata per [News:Num_Count idx="1" ]</strong> (<b>[News:Num_Count idx="2" ] in caso di vera bontà, che diventerà [News:Num_Count idx="3" ] la domenica</b>).
 • Il <strong>livello dell'abilità principale</strong> di tutti i Pokémon aiutanti <strong>aumenta temporaneamente di [News:Num_Count ]</strong>.
 • Durante la ricerca sul sonno <strong>appariranno alcuni Pokémon con vari tipi di sonno</strong> indipendentemente dal proprio tipo di sonno di quel giorno.
+Preparati al banchetto durante la settimana dei prepappativi!
+Durante la settimana di questo evento avrai più probabilità di incontrare <strong>Pokémon aiutanti, evoluzioni incluse, in grado di raccogliere molti ingredienti richiesti dai nuovi piatti</strong> in arrivo a breve!
+Inoltre, durante l'evento, [News:PokemonName ] e [News:PokemonName idx="1" ] appariranno sull'Isola Erbaverde e sull'Isola Erbaverde (pro), insieme ad altri Pokémon!
+In più, <b>[News:Num_Count ] stili</b> saranno aggiunti come nuovo obiettivo Sonnodex all'inizio dell'evento.
+Raggiungere questo obiettivo ti permetterà di <strong>ingrandire ulteriormente la pentola</strong>!
+Puoi prepararti alle <strong>tre nuove ricette</strong> che saranno aggiunte durante la settimana dell'abbuffata, il cui inizio è previsto per il giorno <b>[News:Date_mda ]</b>!
+Buon divertimento!
+Periodo dell'evento:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Aree dell'evento:
+• Tutte le aree
+Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di seguito.
+— Tutti i giorni —
+• <strong>Alcuni Pokémon avranno più probabilità di apparire</strong> durante la ricerca sul sonno.
+• Durante la ricerca sul sonno <strong>appariranno alcuni Pokémon con vari tipi di sonno</strong> indipendentemente dal proprio tipo di sonno di quel giorno.
+• Sarà disponibile la funzione a tempo limitato <strong>Caramelle&nbsp;↑&nbsp;mini</strong>.
+• La <strong>potenza</strong> ottenuta dai piatti sarà <strong>moltiplicata per [News:Num_Count ]</strong>.
+• Il <strong>numero di caramelle ottenute</strong> studiando Pokémon con la specialità "Ingredienti" <strong>sarà moltiplicato per [News:Num_Count ]</strong>.
+• Il <strong>numero di frammenti di sogno ottenuti</strong> studiando Pokémon con la specialità "Ingredienti" <strong>sarà moltiplicato per [News:Num_Count ]</strong>.
+Note: se sono disponibili più bonus sul numero di caramelle o frammenti di sogno ottenuti, si attiverà solo il maggiore.
+• Il <strong>numero di caramelle ottenute</strong> studiando Pokémon con l'abilità principale Calamita per ingredienti scelti S <strong>sarà moltiplicato per [News:Num_Count ]</strong>.
+• Il <strong>numero di frammenti di sogno ottenuti</strong> studiando Pokémon con l'abilità principale Calamita per ingredienti scelti S <strong>sarà moltiplicato per [News:Num_Count ]</strong>.
+Vale anche per le abilità principali con Calamita per ingredienti scelti S nel nome, come Ipertaglio (Calamita per ingredienti scelti S).
 Il secondo anniversario è vicino! È ora di festeggiare!
 Il giorno [News:Date_mda ] è il secondo anniversario dell'uscita mondiale di Pokémon Sleep!
 Questo evento sarà un'occasione per festeggiare questo traguardo.
@@ -4585,6 +4811,17 @@ Nelle aree in cui si svolge l'evento si attiveranno gli effetti indicati di segu
 • I piatti richiesti apparterranno alla categoria <strong>"Insalate"</strong>.
 • Durante la ricerca sul sonno, <strong>un Pokémon avrà sicuramente fame</strong> (una volta al giorno).
 • Durante la ricerca sul sonno <strong>appariranno alcuni Pokémon con vari tipi di sonno</strong> indipendentemente dal proprio tipo di sonno di quel giorno.
+Buon riposo! È arrivata la settimana della crescita!
+Durante la settimana di questo evento avrai la speciale possibilità di ottenere più <strong>PE sonno</strong> e <strong>caramelle</strong> del solito.
+Approfittane per dormire molto e far crescere i tuoi Pokémon aiutanti preferiti!
+Periodo dell'evento:
+• [News:Date_mdahm ] - [News:Date_mdahm idx="1" ]
+Aree dell'evento:
+• Tutte le aree
+Nell'area in cui si svolge l'evento si attiveranno gli effetti indicati di seguito.
+— Tutti i giorni —
+• PE sonno Pokémon aiutanti <strong>×[News:Num_Count ]</strong>
+• <strong>Caramelle ottenute</strong> per la prima ricerca sul sonno del giorno <strong>×[News:Num_Count ]</strong>
 È piena estate! Bisogna darsi la carica mangiando molto! È arrivata la festa d'estate!
 Durante la settimana di questo evento <strong>Snorlax richiederà curry e zuppe e la potenza ottenuta con questi piatti sarà moltiplicata per 1,5</strong>.
 Per l'occasione verranno aggiunte <strong>due nuove ricette per curry e zuppe</strong> a partire dalla seguente data/ora: <b>[News:Date_mdahm ]</b>!
@@ -4704,6 +4941,7 @@ Questa specialità dell'Isola\nErbaverde, particolarmente dolce,\nsi mangia anch
 Concedendosene troppo si rischia\ndi avere difficoltà ad addormentarsi.\nPuò aiutare a sentirsi più svegli.
 Una zucca bella grossa e polposa.
 La lucentezza della buccia indica\nche è stato appena colto.
+Noci fragranti dalla piacevole\ncroccantezza. Si possono mangiare\ncosì come sono, oppure si possono\nusare per condire un piatto.
 Un curry semplice che valorizza\nla naturale dolcezza delle mele.
 Il gusto della coda trasforma questo\ncurry in un piatto sopraffino.
 Un curry preparato con pomodori dal\ncolore rosso acceso maturati al sole.
@@ -4729,6 +4967,7 @@ Questa zuppa non solo ha un aspetto\nadorabile, ma anche un apporto\nnutrizional
 La corposa salsa bianca e l'avocado\ncremoso sono un connubio perfetto.
 Pane al curry ripieno di bontà\ndell'Isola Erbaverde, dalla crosta\ncroccante e dal cuore ripieno\ndi prelibatezze sminuzzate.
 L'esplosione di sapori sprigionata\ndalle spezie rende ogni morso\nemozionante. Cerca di non macchiarti\ndi curry, però.
+Il naan ricoperto di noci si sposa\nperfettamente con il curry di zucca\ne mais.
 La piccantezza del pepe solletica\nil palato e mette in risalto la\ndolcezza della coda.
 Insalata ricca di sali minerali che\nmigliora la qualità del sonno.
 Insalata con insaccati coperta da\nuna valanga di formaggio.
@@ -4755,6 +4994,7 @@ L'acidità dell'aceto di mele e\ndello yogurt rendono questa\ninsalata una vera 
 I teneri ingredienti di questa insalata\nsi sciolgono in bocca.
 La fragrante croccantezza delle\ntortilla di mais è l'abbinamento\nperfetto per la consistenza vellutata\ndella salsa di questo piatto.
 Un'insalata calda dalla consistenza\ntenera, composta da ingredienti cotti\nlentamente al vapore e tagliati a\npezzettoni.
+Un wrap bello ricco di verdure\nfresche, rese ancora più appetitose\ngrazie alla salsa di zenzero.
 Le patate, perfettamente mature,\nnon necessitano di miele per\nuna sferzata di dolcezza.
 Biscotti che danno la forza\ndi non crollare sotto il peso\ndelle avversità.
 Un succo corposo prodotto solo\ncon mele accuratamente selezionate.
@@ -4783,6 +5023,7 @@ Le verdure in questo piatto sono dolci\ne piacevoli al gusto, ma guardarlo\nnegl
 Le verdure in questo piatto sono dolci\ne piacevoli al gusto, ma guardarlo\nnegli occhi fa venire i brividi.
 Grazie al sole assorbito dagli\ningredienti, questo piatto è molto\nnutriente. È ottimo anche a colazione!
 Dolci prelibatezze create a partire\nda una pastella a base di cacao amaro\ne guarnite con abbondante miele.
+Questa torta dal sapore molto dolce\nricorda la coda di uno Slowpoke.\nVa gustata con calma, proprio come\nfarebbe l'omonimo Pokémon.
 Grosso porro
 Fungo saporito
 Uovo prelibato
@@ -4826,6 +5067,7 @@ Zuppa Pumpkaboo "Giocodiruolo"
 Avocado al gratin "Erbaiuto"
 Pane al curry Erbaverde
 Udon al curry "Rimbalzo"
+Curry e naan "Semebomba"
 Insalata mista
 Insalata pepata alla Coda Slowpoke
 Insalata di funghi "Spora"
@@ -4853,6 +5095,7 @@ Insalata con yogurt "Acido Malico"
 Insalata di avocado sfiziosa
 Nachos e guacamole "Battiterra"
 Insalata a pezzettoni "Idrovampata"
+Wrap di insalata "Laccioerboso"
 Succo di frutta mista
 Patate dolci "Morbidone"
 Biscotti allo zenzero "Cuordeciso"
@@ -4881,6 +5124,7 @@ Tiramisù al mais "Rompiforma"
 Pancake "Visotruce"
 Frullato "Vorticerba"
 Waffle al cacao "Mielincetta"
+Dolce rotolo alla Coda Slowpoke
 Curry misto
 Curry alle Mele prelibate
 Curry alla coda grigliata
@@ -4907,6 +5151,7 @@ Zuppa Pumpkaboo\n"Giocodiruolo"
 Avocado al gratin\n"Erbaiuto"
 Pane al curry Erbaverde
 Udon al curry "Rimbalzo"
+Curry e naan\n"Semebomba"
 Insalata mista
 Insalata pepata alla Coda Slowpoke
 Insalata di funghi "Spora"
@@ -4934,6 +5179,7 @@ Insalata con yogurt\n"Acido Malico"
 Insalata di avocado\nsfiziosa
 Nachos e guacamole\n"Battiterra"
 Insalata a pezzettoni\n"Idrovampata"
+Wrap di insalata\n"Laccioerboso"
 Succo di frutta mista
 Patate dolci "Morbidone"
 Biscotti allo zenzero "Cuordeciso"
@@ -4962,6 +5208,7 @@ Tiramisù al mais "Rompiforma"
 Pancake "Visotruce"
 Frullato "Vorticerba"
 Waffle al cacao "Mielincetta"
+Dolce rotolo\nalla Coda Slowpoke
 Grosso porro
 Fungo saporito
 Uovo prelibato
@@ -4981,6 +5228,7 @@ Mais Erbaverde
 Caffè svegliatutti
 Zucca pienotta
 Avocado lucido
+Mix di noci
 ~~~~~~~~~~~~~~~
 Text File : MD_dia_products
 ~~~~~~~~~~~~~~~
@@ -5074,6 +5322,8 @@ Settimana della collaborazione
 Missioni Scatto fortunato mini
 Ricerche in terre inesplorate! Insegui Mewtwo
 Insegui Mewtwo
+Settimana dei prepappativi
+Settimana dell'abbuffata
 Eevee
 Capodanno 1
 Capodanno 2
@@ -5127,6 +5377,7 @@ Collaborazione
 Scatto \nfortunato mini
 Mewtwo 1
 Mewtwo 2
+Settimana\ndell'abbuffata
 ~~~~~~~~~~~~~~~
 Text File : MD_event_item_packs
 ~~~~~~~~~~~~~~~
@@ -5341,6 +5592,15 @@ Pacchetto rush finale Mewtwo n° [Digit:Digit2 ] L
 Pacchetto per i 30 anni di Pokémon S
 Pacchetto per i 30 anni di Pokémon M
 Pacchetto per i 30 anni di Pokémon L
+Pacchetto Halloween 2026 S
+Pacchetto Halloween 2026 M
+Pacchetto Halloween 2026 L
+Pacchetto settimana dei prepappativi n° [Digit:Digit2 ] S
+Pacchetto settimana dei prepappativi n° [Digit:Digit2 ] M
+Pacchetto settimana dei prepappativi n° [Digit:Digit2 ] L
+Pacchetto settimana dell'abbuffata n° [Digit:Digit2 ] S
+Pacchetto settimana dell'abbuffata n° [Digit:Digit2 ] M
+Pacchetto settimana dell'abbuffata n° [Digit:Digit2 ] L
 ~~~~~~~~~~~~~~~
 Text File : MD_event_purchase_item_packs
 ~~~~~~~~~~~~~~~
@@ -5397,6 +5657,19 @@ Con altri crini a disposizione\ndovrei riuscire a realizzare\nun [System:Color r
 Se lo userai sono certo che\nriuscirai a [System:Color r="255" g="107" b="55" a="255" ]incontrare Entei[System:Color a="255" ]\ndurante la ricerca sul sonno!
 Bene! Mettiamoci d'impegno tutti\ne due con la ricerca su Entei!
 Forse è dovuto all'influenza di\nEntei sull'area!
+Sembrerebbe che questo Snorlax\ngradisca qualunque tipo di piatto\ne che [System:Color r="255" g="107" b="55" a="255" ]mangi qualsiasi cosa[System:Color a="255" ]!
+Perbacco! Guarda quei Pokémon\naiutanti [System:Color r="255" g="107" b="55" a="255" ]che raccolgono sempre\ntanti ingredienti[System:Color a="255" ]!
+Ho l'impressione che gli piaccia\nsoprattutto il [System:Color r="255" g="107" b="55" a="255" ]Mix di noci[System:Color a="255" ].
+Stanno raccogliendo anche\nil [System:Color r="255" g="107" b="55" a="255" ]Mix di noci[System:Color a="255" ], in aggiunta\nai soliti ingredienti!
+Penso proprio che diventerà\ngrandissimo se gli prepari\ndei [System:Color r="255" g="107" b="55" a="255" ]piatti con il Mix di noci[System:Color a="255" ]!
+Sembra che a questo Snorlax\npiaccia moltissimo il [System:Color r="255" g="107" b="55" a="255" ]Mix di noci[System:Color a="255" ]!
+Ho la sensazione che i Pokémon\naiutanti [System:Color r="255" g="107" b="55" a="255" ]bravi a raccogliere\ningredienti[System:Color a="255" ] ti daranno una mano.
+Forse i Pokémon aiutanti stanno\nraccogliendo tutte queste noci\nper lui nello specifico!
+Sono certo che, oltre alle solite\ncose, raccoglieranno anche\nil Mix di noci.
+Pare che questo Snorlax\nsia felice di [System:Color r="255" g="107" b="55" a="255" ]mangiare\nqualsiasi tipo di piatto[System:Color a="255" ].
+Buona fortuna con la ricerca\nsul sonno!
+Scommetto che se gli prepari[System:Color r="255" g="107" b="55" a="255" ]\ndei piatti con il Mix di noci[System:Color a="255" ],\ndiventerà ancora più grande!
+Buona fortuna con la ricerca\nsul sonno!
 Dormito bene? Oggi vorrei\nchiederti di condurre una\nricerca speciale!
 Di recente, sono stati rilevati\ngrandi cambiamenti ambientali\n[System:Color r="255" g="107" b="55" a="255" ]sull'Isola Erbaverde e altrove[System:Color a="255" ].
 Ho fatto qualche altra indagine\nnelle zone dove[System:Color r="255" g="107" b="55" a="255" ] Raikou[System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ]Entei[System:Color a="255" ] e\n[System:Color r="255" g="107" b="55" a="255" ]Suicune[System:Color a="255" ] sono attivi...
@@ -5473,6 +5746,31 @@ Forse riusciremo a fare ricerche\nsui [System:Color r="255" g="107" b="55" a="25
 Oh, interessante!
 Non avrei mai pensato che\nla curiosità di Mew potesse\nimportunare Mewtwo a tal modo!
 Sbaglio, o Mew sembrava\nmolto contento di vedere\nlo stile di sonno di Mewtwo?
+Buona fortuna con la ricerca\nsul sonno!
+Incredibile, abbiamo raggiunto\nun luogo davvero lontano!
+Credo che abbiamo quasi finito\ncon l'esplorazione di quest'area.\nSu, ancora uno sforzo!
+Ottimo lavoro con la ricerca!\nLa scorsa notte non ho dormito\nbene, il che è insolito per me...
+Mi è parso di percepire una strana\npresenza... e una forte pressione...
+Forse si trattava di Mewtwo?\nComunque sia, prosegui\ncon la ricerca, ok? 
+Stento a credere che abbiamo\ntrovato un posto simile nel cuore\ndi queste terre inesplorate.
+Nonostante il suo animo crudele,\nforse anche Mewtwo ha trovato\npace qui...
+Spero che sia così...
+Wow, non pensi anche tu che\ngli stili di sonno dei Pokémon\nsiano proprio interessanti?
+Già che ci siamo, continuiamo\na fare ricerche sul sonno\ndei Pokémon anche qui!
+Ottimo lavoro!
+Il tuo aiuto è stato prezioso\nper la spedizione condotta\nin queste terre. Grazie mille!
+Penso che per oggi basti così.\nTorniamo nuovamente in futuro\nper farne altre, però!
+Oh, interessante!
+Non avrei mai pensato che\nla curiosità di Mew potesse\nimportunare Mewtwo a tal modo!
+Sbaglio, o Mew sembrava\nmolto contento di vedere\nlo stile di sonno di Mewtwo?
+Buona fortuna con la ricerca\nsul sonno!
+Ottimo lavoro come sempre!
+Mi è giunta voce che Mewtwo\nsia stato avvistato in un'area\ninterna dell'Isola Erbaverde.
+Dovremmo metterci in marcia\nverso il cuore di quelle\nterre inesplorate!
+Non pensavo di trovare un luogo\nsimile nelle terre inesplorate\ndell'Isola Erbaverde...
+Nonostante il suo animo crudele,\nforse anche Mewtwo ha trovato\npace qui...
+Spero che sia così...
+Wow, non pensi anche tu che\ngli stili di sonno dei Pokémon\nsiano proprio interessanti?
 Buona fortuna con la ricerca\nsul sonno!
 Oh, interessante! Questo Snorlax\nsembra [System:Color r="255" g="107" b="55" a="255" ]più grande[System:Color a="255" ] degli altri.
 Forse è dovuto all'influenza\ndelle Baccamango XL!
@@ -5761,6 +6059,7 @@ I Pokémon sull'Isola Pisola otterranno\n450 PE extra ogni giorno.
 La durata dell'effetto diminuisce\nsolo quando i Pokémon si trovano\nsull'Isola Pisola.
 Seme misterioso che fa salire\ndi 1 livello l'abilità principale\ndi un Pokémon interessato.
 Ecco i Pokémon interessati.
+Pietra particolare che fa evolvere\ndeterminate specie di Pokémon.\nÈ rossa come il sole.
 Raddoppia i PE ricerca ottenuti\ndopo la ricerca sul sonno.
 Raddoppia i frammenti di sogno\nricevuti dopo la ricerca sul sonno.
 Raddoppia i PE ottenuti dagli\naiutanti dopo la ricerca sul sonno.
@@ -5816,6 +6115,7 @@ Dolcetto speciale che rende\nmolto più amico Latias.\nAumenta i punti amicizia 
 Dolcetto speciale che rende\nmolto più amico Latias o Latios.\nAumenta i punti amicizia di 6.
 Fa prendere in prestito per 7 giorni\nun Set rigenerante, utile per i tuoi\nPokémon sull'Isola Pisola.
 Seme misterioso che fa salire\ndi 1 livello l'abilità principale\ndi un Pokémon interessato.
+Pietra particolare che fa evolvere\ndeterminate specie di Pokémon.\nÈ rossa come il sole.
 Crini di Raikou
 Crini di Entei
 Crini di Suicune
@@ -5935,6 +6235,7 @@ Biglietto pro
 Succodibacca
 Biglietto pisolino rigenerante
 Seme abilità principale ([Name:PokemonName ])
+Pietrasolare
 ~~~~~~~~~~~~~~~
 Text File : MD_item_packs
 ~~~~~~~~~~~~~~~
@@ -6052,6 +6353,12 @@ Potresti trovarci dei Pokémon di\n[System:Color r="255" g="107" b="55" a="255" 
 Facci un salto mentre cerchi di\nraggiungere il prossimo obiettivo:\n[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ] [System:Color a="255" ]stili di sonno nel Sonnodex!
 Mentre esplori, tornerò al lavoro\nper scoprire [System:Color r="255" g="107" b="55" a="255" ]altri modi[System:Color a="255" ] di aiutarti\nnegli studi!
 Continua così con la ricerca\nsul sonno!
+Ma guarda un po'! Ottimo lavoro!\nHai già registrato [Digit:Digit4 separator="Default" ] stili\ndi sonno nel Sonnodex!
+Eccoti una ricompensa degna\ndei ricercatori più diligenti:\ntre Ultrabiscotti!
+Hai mai provato a dare\nun Ultrabiscotto a un Pokémon?\nNe basta solo uno...
+... per [System:Color r="255" g="107" b="55" a="255" ]far aumentare di 5 i punti\namicizia[System:Color a="255" ] di qualunque Pokémon.\nÈ un biscotto fenomenale!
+Prova a fare amicizia con tutti\ni tipi di Pokémon e far diventare\nSnorlax sempre più grande!
+Buona fortuna con la ricerca\nsul sonno!
 Ecco qualcosa che ti aiuterà\na completare i tuoi futuri\nobiettivi del Sonnodex!
 ~~~~~~~~~~~~~~~
 Text File : MD_pokedex_data
@@ -6151,6 +6458,7 @@ Pokémon Sole
 Pokémon Lucelunare
 Pokémon Oscurità
 Pokémon Reale
+Pokémon Strido
 Pokémon Pazienza
 Pokémon Ferroserpe
 Pokémon Muffa
@@ -6221,6 +6529,7 @@ Pokémon Favilla
 Pokémon Occhiluce
 Pokémon Pallone
 Pokémon Dirigibile
+Pokémon Stregone
 Pokémon Grancapo
 Pokémon Bonsai
 Pokémon Mimo
@@ -6242,8 +6551,12 @@ Pokémon Falcato
 Pokémon Neropesto
 Pokémon Divorasogni
 Pokémon Dormiveglia
+Pokémon Cotonpalla
+Pokémon Spiffero
 Pokémon Pietracasa
 Pokémon Scogliocasa
+Pokémon Fungo
+Pokémon Fungo
 Pokémon Aquilotto
 Pokémon Baldanza
 Pokémon Principino
@@ -6386,6 +6699,7 @@ Espone alla luce solare la sfera che ha\nsulla fronte e vi accumula poteri psich
 Quando è esposto alla luce lunare, i cerchi\nsul suo corpo brillano. Si dice che sia un\nPokémon notturno, perciò potrebbe\nessere molto difficile trovarne uno\nche dorme di notte.
 Adora gli oggetti luccicanti, che ruba e poi cela\nin luoghi segreti. A volte, forse per la troppa\nfatica, crolla dal sonno prima di riuscire\na nascondere tutte le sue pietre preziose.
 Questo Pokémon è soprannominato "Saggio\ndel mare". Si dice che abbia la testa stracolma\ndi idee rivoluzionarie anche mentre dorme,\nma che se le dimentichi non appena si sveglia.
+Gli piace terrorizzare le persone e assorbirne\nla paura con le rosse sfere del collo, da cui poi\nscaturisce una luce sinistra. Se le sfere brillano\nnel sonno, questo potrebbe stare a indicare\nche sta sognando beatamente di spaventare\nqualcuno.
 Cerca di tenere nascosta la sua coda nera\na ogni costo. Per quanto tenti di farlo anche\nmentre dorme, si dice che la coda si possa\nvedere chiaramente quando Wobbuffet è\ndel tutto addormentato e abbassa la guardia.
 Quando questo Pokémon enorme si assopisce e\nsembra stia per cadere, riesce in qualche modo\na mantenersi diritto. Osservato per una notte\nintera da alcuni studiosi, ha mantenuto un\nequilibrio impeccabile e non è mai caduto.
 Il liquido che secerne si mischia alle bacche\nconservate nel guscio e diventa Succodibacca.\nRitirando le zampe, agita il proprio corpo, e così\nfacendo la miscela si amalgama al punto giusto,\nin modo da produrre un succo ancor più gustoso.
@@ -6456,6 +6770,7 @@ Lo si vede spesso dormire molto tranquillo: forse\nvivere in piccoli branchi lo 
 È in grado di vedere oltre spesse pareti. Se lo si\nvede profondamente addormentato, forse\nsi sta riposando per recuperare la grande quantità\ndi energia spesa guardando attraverso gli oggetti.
 Si avvicina ai bambini cercando compagnia.\nIn alcuni casi è stato visto dormire abbracciando\ndei peluche, che forse scambia per dei bambini.
 Ha l'abitudine di trasportare Pokémon e persone.\nPare che alcuni Drifblim non riescano a dormire\ntranquilli se non stanno tenendo qualcosa.
+Appare dal nulla recitando formule magiche e\nprovocando spaventose visioni. Se ti dovesse\ncapitare di sentire i suoi incantesimi, attenzione!\nSì, anche se sta dormendo. Capita solo di rado, ma\nè risaputo che Mismagius reciti formule magiche\nmentre parla nel sonno.
 È famoso per la sua tendenza a radunare attorno\na sé numerosi Murkrow, di cui diventa il capo.\nA volte lo si può vedere dormire mentre stringe\na sé un gran quantitativo di gemme e pietre\npreziose, forse raccolte dai suoi seguaci.
 È stato osservato che Bonsly sembra piangere\nmentre dorme. Ci si potrebbe preoccupare\nche gli sia successo qualcosa, ma niente\npaura! Sta solo espellendo acqua\nper regolare i suoi fluidi corporei.
 Di rado lo si trova addormentato su un\nletto mimato. Si dice che anche nel sonno\nsi impegni anima e corpo per imitare\nMr. Mime, che sa mimare di tutto.
@@ -6477,8 +6792,12 @@ Viene considerato l'incarnazione della luna\ncrescente. Molto di rado lo si vede
 Ha l'abilità di indurre un sonno profondo\nnelle persone e di provocare loro incubi.\nÈ stato avvistato mentre cercava di usare\nVuototetro nel sonno, forse perché non è\nin grado di contenere il suo potere straripante.
 Si nutre dei sogni di persone e Pokémon,\nesalando un fumo rosa se sono sogni piacevoli.\nÈ stato visto divorare i sogni di Pokémon e\npersone nelle sue vicinanze mentre dormiva,\nfacendo illuminare dalla felicità i motivi\nche ha sul corpo.
 Quando ha gli occhi aperti sembra sveglio,\nma in realtà sta sonnecchiando. Riesce a\nmaterializzare i sogni mangiati sotto forma\ndi fumo e alcuni ricercatori dicono di aver\nvisto il fumo assumere le sembianze di ciò che\nappare in quei sogni.
+I Cottonee hanno l'abitudine di attaccarsi\nai loro simili. A volte, quando dormono da soli,\nsi coprono con una nuvola del cotone prodotto\nespirando. Si dice che lo facciano per sentire\nlo stesso calore e la stessa sicurezza che provano\nquando sono circondati dai loro simili.
+Si diverte a spargere cotone ovunque per scherzo.\nIn rare occasioni, lo si può trovare a dormire\ncon batuffoli di cotone sparso su tutto il corpo\ne un'espressione compiaciuta e soddisfatta\nsul muso. È possibile che, in queste occasioni,\nabbia appena finito di fare uno scherzo.
 Scava un buco in una piccola pietra di suo\ngradimento per farne la sua dimora. In rari casi,\nè stato visto dormire abbracciandone una. Forse\naccade quando finisce per addormentarsi dopo\naver ammirato una pietra che considera perfetta.
 Molto territoriale, lotta ferocemente con i suoi\nsimili per disputarsi le rocce. Si dice che a volte\ndorma in cima a una roccia, totalmente indifeso,\nforse quando è sicuro di aver preso per sé\nun territorio.
+Si dice che il motivo simile a una Poké Ball\ndi Foongus adeschi i Pokémon anche nel sonno.\nPer questa ragione, sparge delle spore per\nproteggersi dai nemici che gli si avvicinano.
+Attira le prede con danze e facendo roteare\ni suoi dischi, ma i Pokémon che si fanno trarre\nin inganno sono pochi. Lo si può vedere danzare\nanche nel sonno per attirare le prede, tuttavia\nle probabilità di successo sono ancora più basse\nrispetto a quando è sveglio.
 Si scaglia indiscriminatamente contro\nqualsiasi avversario e diventa più forte\nogni volta che viene sconfitto. Di rado,\nse ne può vedere uno che sembra stare\nper piangere mentre dorme. Forse sogna\ndi sfidare un avversario forte.
 Per difendere i suoi simili, questo intrepido\nguerriero del cielo lotta fino all’ultimo senza\nbadare alle ferite. È stato visto lisciarsi le penne\nnel sonno, forse per tenersi sempre pronto a lottare.
 È capriccioso e ama farsi coccolare.\nQuando dorme, sembra che provi a mordere\nqualsiasi cosa si trovi nelle sue vicinanze\ncon la sua enorme mandibola. Forse sta sognando\ndi giocare con qualcuno.
@@ -6624,6 +6943,7 @@ Espeon
 Umbreon
 Murkrow
 Slowking
+Misdreavus
 Wobbuffet
 Steelix
 Shuckle
@@ -6694,6 +7014,7 @@ Luxio
 Luxray
 Drifloon
 Drifblim
+Mismagius
 Honchkrow
 Bonsly
 Mime Jr.
@@ -6715,8 +7036,12 @@ Cresselia
 Darkrai
 Munna
 Musharna
+Cottonee
+Whimsicott
 Dwebble
 Crustle
+Foongus
+Amoonguss
 Rufflet
 Braviary
 Tyrunt
@@ -7018,6 +7343,7 @@ Fa recuperare energie a due Pokémon a\ncaso della squadra (+[Digit:Digit3 ]) e 
 Fa raccogliere le bacche ottenibili dai\nPokémon della squadra (se stesso compreso).\nL'effetto aumenta a certe condizioni.
 Permette di ottenere [Digit:Digit7 separator="Default" ] framment[IT:Qty S="o" P="i" ]\ndi sogno. Inoltre, fa aumentare la potenza\ndi Snorlax di [Digit:Digit4 idx="1" separator="Default" ].
 Fa aumentare la potenza di Snorlax\ndi [Digit:Digit7 separator="Default" ]. Inoltre, crea una Zona bacche\nnel punto di ricerca.
+Fa contenere alla pentola [Digit:Digit7 separator="Default" ] ingredient[IT:Qty S="e" P="i" ]\nin più la prossima volta che cucini.\nVera bontà [Digit:Digit3 idx="1" ]% più probabile.
 Carica potenza S
 Carica potenza M
 Calamita per sogni S
@@ -7067,6 +7393,7 @@ Curapulsar (Tifo energizzante S)
 Dragobolide (Bacche a iosa)
 Sferapulsar (Calamita per sogni S)
 Psicobotta (Zona bacche)
+Magifiamma (Cucina avanzata S)
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7093,6 +7420,7 @@ Più
 Meno
 Aiuto in cucina S
 Zona bacche
+Cucina avanzata S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7515,6 +7843,9 @@ Stile arraffagemme
 Stile rilassato
 Stile saggio
 Stile eureka
+Stile chioma fluttuante
+Stile fluttuante
+Stile improvvispavento
 Stile coda nascosta
 Stile tenace
 Stile posa classica
@@ -7726,6 +8057,9 @@ Stile rassicurante
 Stile gran volteggio
 Stile fluttuante
 Stile rassicurante
+Stile volo inclinato
+Stile fluttuante
+Stile sogni stregati
 Stile lisciapenne
 Stile appollaiato
 Stile proteggemme
@@ -7789,12 +8123,24 @@ Stile mangiasogni
 Stile sfrega sfrega
 Stile sfregamuso
 Stile fumonirico
+Stile sbattiali
+Stile rotolino
+Stile bambagia
+Stile gran sbadiglio
+Stile sospeso
+Stile spargibatuffoli
 Stile riparato
 Stile esposto
 Stile dolcecasa
 Stile riparato
 Stile esposto
 Stile scogliogiaciglio
+Stile mimetismo
+Stile oscillacappello
+Stile soffiaspore
+Stile mimetismo
+Stile adescante
+Stile spororifero
 Stile appollaiato
 Stile battito d'ali
 Stile piagnisteo
@@ -7821,7 +8167,7 @@ Stile battiali sospeso
 Stile emanaluce
 Stile intrappolabbraccio
 Stile spalancartigli
-Stile terrorizzucca
+Stile improvvispavento
 Stile appollaiato
 Stile gran sbadiglio
 Stile ecolocalizzazione
@@ -8542,6 +8888,7 @@ Puoi ottenerlo in regalo [System:Color r="255" g="107" b="55" a="255" ]facendo[S
 Come sempre, puoi fare amicizia\ncon lui studiandone gli stili di\nsonno e dandogli Pokébiscotti.
 Ho anche scoperto che Darkrai\ncomparirà solamente nel periodo\ndel novilunio.
 Ho anche scoperto che [Name:PokemonName ]\ncomparirà solamente nel periodo\ndel novilunio.
+Ho anche scoperto che [Name:PokemonName ]\ncomparirà solamente\nin occasioni speciali.
 Non scordarti di fare le ricerche\nsul sonno nel periodo della luna\nnuova affinché Darkrai appaia!
 Non scordarti di fare le ricerche\nsul sonno nel periodo della luna\nnuova affinché appaia [Name:PokemonName ]!
 Puoi riprenderti questo[System:Color r="255" g="107" b="55" a="255" ] Seme[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]eureka[System:Color a="255" ]. Più tardi, prova a usarlo\nsu Darkrai!
@@ -8606,6 +8953,7 @@ Dai ai Pokémon dei Pokébiscotti o altri\ndolcetti durante lo spuntino. Puoi\no
 Puoi ottenere delle caramelle per\ni Pokémon in vari modi, ad esempio\ntramite la ricerca sul sonno.\nUsale per far crescere i tuoi Pokémon!
 Seleziona un aroma nel messaggio\nche appare quando tocchi l'icona\n"Dormi" e poi misura il sonno.
 Colleziona Scatti fortunati durante\nla ricerca sul sonno.
+Prepara dei piatti usando in abbondanza\ngli ingredienti indicati.
 Misura il sonno dopo aver inserito\nin squadra almeno un Pokémon di\ntipo [Name:PokemonType ].\n(Fino a un massimo di [Digit:Digit2 idx="1" ] [IT:Qty S="ora" P="ore" idx="1" ] al giorno.)
 ~~~~~~~~~~~~~~~
 Text File : MD_weekly_report_comment
@@ -9014,6 +9362,7 @@ Nota: l'aumento massimo della capienza\ndella pentola raggiungibile grazie agli 
 Nota: l'effetto dell'abilità principale scelta\nè determinato dal livello dell'abilità\nprincipale [Name:MainSkill ].
 Nota: l'effetto dell'abilità principale scelta\nè determinato dal suo livello massimo\ne dal livello dell'abilità principale\nVersatile (Metronomo).
 Nota: la probabilità massima di ottenere\nuna vera bontà grazie agli effetti dell'abilità\nprincipale è [Digit:Digit4 separator="Default" ]%. Se l'hai già raggiunta,\nl'abilità principale non si attiverà.
+Nota: la probabilità massima di ottenere\nuna vera bontà grazie agli effetti dell'abilità\nprincipale è [Digit:Digit4 separator="Default" ]%.
 Nota: il totale di bacche e ingredienti che\nun Pokémon può avere oltre al massimo\ntrasportabile grazie agli effetti dell'abilità\nprincipale è [Digit:Digit4 separator="Default" ].
 Nota: è più probabile che gli effetti che\nfanno recuperare energia a un Pokémon\ndella tua squadra si attivino su quello\ncon l'energia più bassa.
 Nota: la tasca strumenti della Borsa\npuò contenere fino a [Digit:Digit3 idx="2" ] [Name:Item idx="1" ].
@@ -9078,6 +9427,7 @@ Note: una volta creata, la Zona bacche avrà\neffetto finché non si cambia punt
 Gli effetti della Zona bacche rimarranno attivi\nanche se rimuovi dalla squadra aiutanti\n[Name:PokemonName ].
 L'effetto massimo raggiungibile dalla Zona\nbacche è [Digit:Digit4 separator="Default" ]%. Ogni volta che questa abilità\nprincipale viene attivata, l'effetto della\nZona bacche continua ad accumularsi\nfino a raggiungere il limite.
 Nota: quando questa abilità principale si attiva,\ntutte le bacche raccolte saranno convertite\nin potenza.
+Fa contenere alla pentola [Digit:Digit7 separator="Default" ]\ningredient[IT:Qty S="e" P="i" ] in più la prossima volta.\nVera bontà [Digit:Digit3 idx="1" ]% più probabile finché\nnon ne prepari una o cambi punto.
 Versatile
 Abilità principali disponibili
 Abilità principali disponibili
@@ -9366,6 +9716,7 @@ Text File : PokemonHeight
 1,0 m
 0,5 m
 2,0 m
+0,7 m
 1,3 m
 9,2 m
 0,6 m
@@ -9437,6 +9788,7 @@ Text File : PokemonHeight
 0,4 m
 1,2 m
 0,9 m
+0,9 m
 0,5 m
 0,6 m
 0,6 m
@@ -9458,7 +9810,11 @@ Text File : PokemonHeight
 0,6 m
 1,1 m
 0,3 m
+0,7 m
+0,3 m
 1,4 m
+0,2 m
+0,6 m
 0,5 m
 1,5 m
 0,8 m
@@ -9730,6 +10086,7 @@ Text File : PokemonWeight
 27,0 kg
 2,1 kg
 79,5 kg
+1,0 kg
 28,5 kg
 400,0 kg
 20,5 kg
@@ -9800,6 +10157,7 @@ Text File : PokemonWeight
 42,0 kg
 1,2 kg
 15,0 kg
+4,4 kg
 27,3 kg
 15,0 kg
 13,0 kg
@@ -9821,8 +10179,12 @@ Text File : PokemonWeight
 50,5 kg
 23,3 kg
 60,5 kg
+0,6 kg
+6,6 kg
 14,5 kg
 200,0 kg
+1,0 kg
+10,5 kg
 10,5 kg
 41,0 kg
 26,0 kg
@@ -9930,6 +10292,7 @@ Strumento non ricevuto
 Bonus ricerca sul sonno\nGarmin
 Regalo per la\ncollaborazione
 Regalo per la crescita\ndi Mew: [Digit:Digit2 ]° giorno
+Regalo speciale\nper la festa di Eevee
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10020,6 +10383,7 @@ Text File : RecipeSortType
 Predefinito
 Potenza
 L. ricetta
+N° ingredienti
 ~~~~~~~~~~~~~~~
 Text File : Remote_Title_SCENE
 ~~~~~~~~~~~~~~~
@@ -10202,6 +10566,36 @@ Punti sonno
 ~~~~~~~~~~~~~~~
 Text File : Signup_SCENE
 ~~~~~~~~~~~~~~~
+Informativa sulla privacy
+Termini di utilizzo
+Invia
+Annulla
+Avanti
+Reinvia e-mail o modifica l'indirizzo
+Reinvia e-mail
+L'indirizzo e-mail non è nel formato corretto.
+Inserisci indirizzo e-mail
+Ti serve il permesso di un genitore o\ndi chi ne fa le veci per giocare\na Pokémon Sleep.
+Inserisci l'indirizzo e-mail\ndel tuo genitore o di chi ne fa le veci.
+Ottieni il permesso da parte del tuo\ngenitore o di chi ne fa le veci per giocare\na Pokémon Sleep usando l'e-mail\nche gli abbiamo inviato.
+Una volta ottenuto il permesso,\ntocca l'icona Avanti qui sotto.
+In attesa del permesso, puoi leggere\nl'Informativa sulla privacy, per vedere\ncome vengono usati i dati personali\ndel giocatore, e i Termini di utilizzo.
+Assicurati di far leggere a un genitore o chi\nne fa le veci le informazioni sui permessi\ncontenute nell'e-mail che gli abbiamo\ninviato. 
+Approvazione genitore/chi ne fa le veci
+Chiudi
+Il processo di approvazione da parte\ndi un genitore o di chi ne fa le veci\nnon è stato completato.
+Impossibile proseguire perché il tuo\ngenitore o chi ne fa le veci ti ha negato\nil permesso di giocare a Pokémon Sleep.
+Ti è stato concesso il permesso\ndi giocare a Pokémon Sleep.
+La connessione si è interrotta.
+E-mail inviata.
+Conferma
+Conferma
+Conferma
+Conferma
+Conferma
+Ok
+Permessi modificati dal genitore o chi\nne fa le veci. Tornerai alla schermata\ndel titolo per aggiornare.
+Conferma
 Accetto
 I dati di salvataggio di questo account\nsono stati trasferiti in un altro\ndispositivo.
 Puoi giocare sul dispositivo in cui sono stati\ntrasferiti i dati.
@@ -10322,6 +10716,7 @@ Dati di salvataggio
 Prima di poter giocare a Pokémon Sleep,\ndevi leggere e accettare i termini di utilizzo\ne l'informativa sulla privacy.
 Accetto i termini di utilizzo
 Accetto l'informativa sulla privacy
+Ho letto l'Informativa sulla privacy
 I tuoi dati di salvataggio, compreso il sonno\nmisurato, saranno salvati nel nostro server.
 Accetto questo uso dei miei dati
 I termini di utilizzo e/o l'informativa\nsulla privacy richiedono una tua\nconferma.
@@ -10955,11 +11350,18 @@ Si è accumulato potere sonno\nglobale. Hai fatto progressi\ncon la spedizione.
 Hai accumulato potere sonno.\nHai fatto progressi\ncon la spedizione.
 Si è accumulato potere sonno\nglobale. Hai trovato un sentiero\nche porta nel profondo dell'isola.
 Hai accumulato potere sonno.\nHai trovato un sentiero che\nporta nel profondo dell'isola.
+Si è accumulato potere sonno\nglobale. Hai raggiunto la parte\npiù recondita dell'isola!
+Hai accumulato potere sonno.\nHai raggiunto la parte\npiù recondita dell'isola!
+Si è accumulato potere sonno\nglobale. Hai fatto ulteriori\nprogressi con la spedizione.
+Hai accumulato potere sonno.\nHai fatto ulteriori progressi\ncon la spedizione.
 Potere sonno globale accumulato!
 Il tuo potere sonno ha avuto effetto!
 Potere sonno evento
 Sembra che [Name:PokemonName ] e [Name:PokemonName idx="1" ]\nstiano ancora dormendo.
 Sembra che [Name:PokemonName ] stia ancora\ndormendo. [Name:PokemonName idx="1" ] pare felice di\naver visto questo stile di sonno!
+Entra
+Percepisci una presenza\ninsolitamente forte.
+Grotta inesplorata
 Semi eureka
 Puoi fare amicizia con un solo [Name:PokemonName ].
 Se porti al massimo i suoi punti amicizia,\npuoi ottenere un [System:Color r="255" g="107" b="55" a="255" ]Seme eureka[System:Color a="255" ].
@@ -11359,6 +11761,11 @@ Text File : SnorlaxRank_Sub
 ~~~~~~~~~~~~~~~
 Text File : SocialResearch_SCENE
 ~~~~~~~~~~~~~~~
+--
+Rimuovi amico
+Annulla richiesta
+Impossibile verificare lo status\ndell'utente in questo momento.
+Conferma
 Lettura codice 2D in corso...
 Richiesta di amicizia inviata.
 Invio riuscito
@@ -11542,6 +11949,7 @@ Cambia nome utente
 Punteggio sonno
 Potere sonno
 Tipo di sonno
+Tipo di sonno del Pokémon
 Tempo totale sonno
 Record potere sonno
 Dispositivo di misurazione
@@ -11632,6 +12040,7 @@ Ottenut[IT:Qty S="a" P="e" ] [Digit:Digit4 separator="Default" ] bacc[IT:Qty S="
 Ottenut[IT:Qty S="o" P="i" ] [Digit:Digit4 separator="Default" ] framment[IT:Qty S="o" P="i" ] di sogno!\nInoltre, la potenza di Snorlax\naumenta di [Digit:Digit4 idx="1" separator="Default" ]!
 Snorlax ottiene una potenza di\n[Digit:Digit5 separator="Default" ]! Inoltre, è stata creata\nuna Zona bacche! La potenza\nottenuta dalle Baccamango\nè aumentata! ([Digit:Digit3 idx="1" ]%)
 Snorlax ottiene una potenza di\n[Digit:Digit5 separator="Default" ]! Non è stata creata una\nZona bacche, perché gli effetti\ndella Zona bacche avevano\nraggiunto il limite!
+[Digit:Digit3 ] ingredient[IT:Qty S="e" P="i" ] in più nella pentola! Inoltre, Vera bontà più probabile! ([Digit:Digit3 idx="1" ]%)
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~
@@ -11683,6 +12092,7 @@ Download dati
 Download... ([Digit:Digit3 ]%)
 ©2023 Pokémon. ©1995–2023 Nintendo / Creatures Inc. / GAME FREAK inc.\nDeveloped by SELECT BUTTON inc.
 ©Pokémon / Nintendo / Creatures / GAME FREAK\nDeveloped by SELECT BUTTON inc.
+©Pokémon / Nintendo / Creatures / GAME FREAK
 Menu
 Tocca per vedere l'ID
 Versione [Digit:Digit2 ].[Digit:Digit3 idx="1" ].[Digit:Digit3 idx="2" ]
@@ -11861,8 +12271,10 @@ Tutorial
 Fai dormire Snorlax prima di andare a letto!
 Registrare e misurare i [System:Color r="29" g="162" b="255" a="255" ]rumori[System:Color a="255" ]\n[System:Color r="29" g="162" b="255" a="255" ]prodotti durante il sonno[System:Color a="255" ]
 Favorire una [System:Color r="29" g="162" b="255" a="255" ]misurazione corretta[System:Color a="255" ]
+[System:Color r="29" g="162" b="255" a="255" ]Registrare il livello dei rumori\nprodotti durante il sonno[System:Color a="255" ]
 (Funzioni che aiutano a evitare errori di\nmisurazione con processi in background.)
 Attenzione: l'audio registrato dall'app sarà\naccessibile [System:Color r="23" g="202" b="78" a="255" ]solo a te[System:Color a="255" ]. Non verrà inviato al nostro\nserver e né questi né altri tuoi dati verranno\ncondivisi con terze parti.
+Attenzione: [System:Color r="23" g="202" b="78" a="255" ]il livello dei rumori registrati dall'app[System:Color a="255" ]\nnon verrà inviato al nostro server e né questi\nné altri tuoi dati verranno condivisi con terze parti.
 Accesso al microfono durante la misurazione
 L'app necessita dell'[System:Color r="255" g="107" b="55" a="255" ]autorizzazione[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]ad accedere al microfono[System:Color a="255" ] per poter\neseguire le azioni indicate di seguito\nmentre misura il sonno.
 Misurare il sonno
@@ -11892,6 +12304,7 @@ Ricerca su [Name:PokemonName ]
 Ricerca sui Pokémon misteriosi
 Puoi fare amicizia con un solo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ],\nperché è un [System:Color r="255" g="107" b="55" a="255" ]Pokémon misterioso[System:Color a="255" ].\nIl tuo [Name:PokemonName ] verrà a dormire\ne ad aiutarti con la ricerca sul sonno, ma [System:Color r="255" g="107" b="55" a="255" ]solo[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]durante gli eventi "Giorno del novilunio"[System:Color a="255" ].
 Puoi fare amicizia con un solo [System:Color r="255" g="107" b="55" a="255" ]Pokémon[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]misterioso[System:Color a="255" ] di ciascuna specie. Questo\nPokémon verrà a dormire e ad aiutarti\ncon la ricerca sul sonno, ma [System:Color r="255" g="107" b="55" a="255" ]solo durante[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]gli eventi "Giorno del novilunio"[System:Color a="255" ].
+Puoi fare amicizia con un solo [System:Color r="255" g="107" b="55" a="255" ]Pokémon\nmisterioso[System:Color a="255" ] di ciascuna specie. Questo\nPokémon verrà a dormire e ad aiutarti\ncon la ricerca sul sonno, ma [System:Color r="255" g="107" b="55" a="255" ]solo\nin occasioni speciali[System:Color a="255" ].
 Ogni volta che [System:Color r="255" g="107" b="55" a="255" ]fai arrivare al massimo[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]i punti amicizia [System:Color a="255" ]con [Name:PokemonName ],\notterrai un [System:Color r="255" g="107" b="55" a="255" ][Name:Item type="Coin" idx="2" ][System:Color a="255" ].
 Ogni volta che [System:Color r="255" g="107" b="55" a="255" ]fai arrivare al massimo[System:Color a="255" ]\n[System:Color r="255" g="107" b="55" a="255" ]i punti amicizia [System:Color a="255" ]con un Pokémon misterioso,\notterrai un [System:Color r="255" g="107" b="55" a="255" ]Seme eureka[System:Color a="255" ] per quel Pokémon.
 Mew potrebbe venire a dormire di nuovo\ndurante il [System:Color r="255" g="107" b="55" a="255" ]12° evento "Giorno del novilunio"[System:Color a="255" ].

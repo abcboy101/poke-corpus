@@ -27,6 +27,23 @@ PM
 ~~~~~~~~~~~~~~~
 Text File : AutoCooking_SCENE
 ~~~~~~~~~~~~~~~
+레시피 확인
+조건에 맞는 레시피가 없습니다
+식재료 수가 [Digit:Digit3 ]개인 [Name:CookingGenreName idx="1" ]
+식재료 수가 [Digit:Digit3 ]개인 [Name:CookingGenreName idx="1" ]
+에너지
+총 개수: [Digit:Digit3 ]
+가지고 있는 식재료
+리셋
+항목
+종류
+옵션
+식재료
+레시피: [Digit:Digit3 ]/[Digit:Digit3 idx="1" ]
+필요 식재료를 갖춤
+냄비의 용량이 충분함
+모든 식재료를 사용하는 요리(AND 검색)
+정렬
 자동으로 요리할 때 사용하지 않을 식재료를\n최대 [Digit:Digit2 ]종류까지 설정할 수 있습니다
 자동 요리 금지 식재료 (최대 [Digit:Digit2 ]종류)
 식재료 옵션
@@ -49,8 +66,11 @@ Lv.[Digit:Digit3 ]
 수면 Tips [Digit:Digit3 ]
 모든 식재료를 직접 선택한다
 빈 레시피
-이벤트 기간 중 요리는 [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ][Kor:Particle type="3" ] 된다
-요리로 획득할 수 있는 [System:Color r="255" g="107" b="55" a="255" ]에너지가 [Digit:Digit4 separator="Default" ]배[System:Color a="255" ]가 된다
+요리로 획득하는 에너지: [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]배[System:Color a="255" ]
+요리 레시피에 [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ][Kor:Particle type="3" ] 포함된 요리를 만들 때, 요구 식재료에서 획득하는 에너지: [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 idx="2" separator="Default" ]배[System:Color a="255" ]
+요구 식재료 이외에 사용한 [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]의 개당 에너지: [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 idx="2" separator="Default" ]배[System:Color a="255" ]
+요리 에너지가 증가합니다
+요리 에너지 업
 용량 [Digit:Digit4 separator="Default" ]개
 조리 중...
 레시피 일람
@@ -84,6 +104,7 @@ Lv.[Digit:Digit4 separator="Default" ]
 모두 리셋
 요리를 시작한다
 요리에 사용할 식재료를 선택하자
+요리로
 [Name:RecipeSortType ]
 자동으로 만든다
 이번 주의 리퀘스트 요리: [Name:CookingGenreName ]
@@ -391,6 +412,8 @@ Text File : CommonError
 현재 서버가 혼잡하여\n일시적으로 게임 플레이가 제한되었습니다\n잠시 후 다시 시도해 주십시오
 현재 서버가 혼잡하여\n일시적으로 신규 유저 등록이 중단되었습니다\n잠시 후 다시 시도해 주십시오
 혼잡합니다
+고객 문의
+처리에 실패했습니다\n자세한 내용은 Kids Web Services 서포트로\n문의해 주십시오
 단말기의 날짜와 시간 설정이\n맞지 않을 가능성이 있습니다\n단말기의 날짜와 시간 설정을 확인하고\n잠시 후에 다시 확인해 주십시오\n에러 코드: [Digit:Digit6 0fill="1" ]
 사용할 수 없는 글자가 포함되어 있습니다\n다른 닉네임을 입력해 주십시오
 사용할 수 없는 닉네임입니다\n다른 이름을 입력해 주십시오
@@ -516,6 +539,10 @@ Text File : CookingGenre
 카레/스튜
 샐러드
 디저트/드링크
+아무거나!
+카레
+샐러드
+디저트
 카레/스튜의 레시피
 샐러드의 레시피
 디저트/드링크의 레시피
@@ -701,6 +728,7 @@ Text File : EventBonusList
 메인 스킬 [대운(식재료 셀렉트S)]으로 획득하는\n[System:Color r="255" g="107" b="55" a="255" ]아이템의 수가 [Digit:Digit3 ]배[System:Color a="255" ]
 특기: 식재료인 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]일반적으로 도와주면서 식재료를 주워 올 때, 식재료 +[Digit:Digit3 ]개[System:Color a="255" ]
 특기: 스킬인 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]일반적으로 도와주면서 식재료를 주워 올 때, 식재료 +[Digit:Digit3 ]개[System:Color a="255" ]
+특기: 식재료인 도우미 포켓몬이 일반적으로 도와주면서 식재료를 주워 올 때, [System:Color r="255" g="107" b="55" a="255" ]식재료 +[Digit:Digit3 ]개\n추가로 [[Name:Item type="Coin" idx="2" ]] +[Digit:Digit3 idx="3" ]개[System:Color a="255" ]
 메인 스킬 [나무열매 버스트]로 획득하는 [System:Color r="255" g="107" b="55" a="255" ]나무열매의 수 [Digit:Digit3 ]배[System:Color a="255" ]
 특기: 나무열매인 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]일반적으로 도와주면서 주워 오는 나무열매 +[Digit:Digit3 ]개[System:Color a="255" ]
 특기: 나무열매인 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]일반적으로 도와주면서 나무열매를 주워 올 때, 나무열매 +[Digit:Digit3 ]개[System:Color a="255" ]
@@ -716,6 +744,7 @@ Text File : EventBonusList
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ] 또는 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ][Kor:Particle type="2" ] 팀에 편성하고 함께 잠을 자면 졸음 파워 [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ]배[System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ][Kor:Particle type="4" ] [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] 2마리를 팀에 편성하고 함께 잠을 자면 졸음 파워 [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ]배[System:Color a="255" ]
 도우미 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]최대 소지 수 +[Digit:Digit3 ]배[System:Color a="255" ]
+특기: 식재료인 도우미 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]나무열매와 식재료의 최대 소지 수 +[Digit:Digit3 ]개[System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]타입 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동 시, 메인 스킬 레벨 +[Digit:Digit3 idx="1" ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ]타입 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동 시, 메인 스킬 레벨 +[Digit:Digit3 idx="2" ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ]타입 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동 시, 메인 스킬 레벨 +[Digit:Digit3 idx="3" ][System:Color a="255" ]
@@ -724,8 +753,12 @@ Text File : EventBonusList
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ]타입 도우미 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동률 [Digit:Digit3 idx="3" ]배[System:Color a="255" ]
 도우미 포켓몬이 획득하는 [System:Color r="255" g="107" b="55" a="255" ]수면 EXP [Digit:Digit4 separator="Default" ]배[System:Color a="255" ]
 수면 리서치에서 획득하는 [System:Color r="255" g="107" b="55" a="255" ]리서치 EXP [Digit:Digit3 ]배[System:Color a="255" ]
-수면 리서치의 [System:Color r="255" g="107" b="55" a="255" ]사탕 획득량 [Digit:Digit4 separator="Default" ]배[System:Color a="255" ](1일 1회)
+하루의 첫 번째 수면 리서치에서 [System:Color r="255" g="107" b="55" a="255" ]사탕 획득량 [Digit:Digit4 separator="Default" ]배[System:Color a="255" ]
+특기: 식재료인 포켓몬을 리서치했을 때 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]사탕 획득량 [Digit:Digit3 ]배[System:Color a="255" ]
+메인 스킬이 [System:Color r="255" g="107" b="55" a="255" ][식재료 셀렉트S][System:Color a="255" ]인 포켓몬을 리서치했을 때 [System:Color r="255" g="107" b="55" a="255" ]사탕 획득량 [Digit:Digit3 ]배[System:Color a="255" ]
 수면 리서치에서 [System:Color r="255" g="107" b="55" a="255" ]꿈의조각 획득량 [Digit:Digit4 separator="Default" ]배[System:Color a="255" ]
+특기: 식재료인 포켓몬을 리서치했을 때 [System:Color r="255" g="107" b="55" a="255" ]꿈의조각 획득량 [Digit:Digit3 ]배[System:Color a="255" ]
+메인 스킬이 [System:Color r="255" g="107" b="55" a="255" ][식재료 셀렉트S][System:Color a="255" ]인 포켓몬을 리서치했을 때 [System:Color r="255" g="107" b="55" a="255" ]꿈의조각 획득량 [Digit:Digit3 ]배[System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ]색이 다른 포켓몬[System:Color a="255" ]과 만나기 쉬워진다
 [System:Color r="255" g="107" b="55" a="255" ]색이 다른 특정 포켓몬[System:Color a="255" ]과 만나기 쉬워진다
 [System:Color r="255" g="107" b="55" a="255" ]일부 특별한 포켓몬[System:Color a="255" ]과 조금 만나기 쉬워진다
@@ -736,7 +769,8 @@ Text File : EventBonusList
 【하루의 첫 번째 간식 타임에서 [System:Color r="255" g="107" b="55" a="255" ]쉽게 배불러하지 않게[System:Color a="255" ] 된다】
 이벤트 기간 중 요리는 [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ][Kor:Particle type="3" ] 된다
 요리로 획득할 수 있는 [System:Color r="255" g="107" b="55" a="255" ]에너지가 [Digit:Digit4 separator="Default" ]배[System:Color a="255" ]가 된다
-요리로 회복하는 포켓몬의 기력이 [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit3 ][System:Color a="255" ] 증가한다
+요리로 인한 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]기력 회복량 +[Digit:Digit3 ][System:Color a="255" ]
+이벤트 기간에 잠만보의 리퀘스트 요리가 [System:Color r="255" g="107" b="55" a="255" ][아무거나!][System:Color a="255" ]가 되며 [System:Color r="255" g="107" b="55" a="255" ]모든 요리 제작 가능[System:Color a="255" ]
 냄비의 [System:Color r="255" g="107" b="55" a="255" ]용량이 [Digit:Digit3 ]배[System:Color a="255" ]가 된다
 하루의 첫 번째 수면 리서치에서 [System:Color r="255" g="107" b="55" a="255" ]미라클 스냅 촬영 가능[System:Color a="255" ]
 미라클 스냅의 [System:Color r="255" g="107" b="55" a="255" ]사탕 획득량이 평소의 [Digit:Digit3 ]배[System:Color a="255" ]
@@ -808,13 +842,11 @@ EX 필드
 이벤트
 잠자는 모습 도감 목표\n[리서치한 잠자는 모습 [Digit:Digit4 separator="Default" ]종류]를\n달성하면 개방됩니다
 일반 [Name:FieldIndirect ]의\n잠만보 평가를 마스터 [Digit:Digit3 idx="1" ]까지\n달성하면 개방됩니다
-[Name:FieldIndirect ][Kor:Particle type="2" ]\n먼저 개방해야 합니다
 일반 [Name:FieldIndirect ][Kor:Particle type="4" ]\n[Name:FieldIndirect idx="1" ] 각각의 잠만보 평가를\n마스터 [Digit:Digit3 idx="1" ]까지 달성하면 개방됩니다
 미개방 필드
 상세
 EX 필드 효과
 EX 필드 보너스
-현재 EX 필드 보너스의 상한은\n[System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ]입니다
 현재 EX 필드 보너스의 상한은\n[System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ]입니다\n(상한에 도달한 경우에는\n다른 EX 필드에 분배됩니다)
 EX 필드 보너스의 상한을 초과한 보너스는\n일반 필드 보너스에 분배되지 않습니다\n(반대의 상황도 마찬가지입니다)
 새로운 한 주가 시작될 때, 리서치한 필드에\n필드 보너스가 [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ][System:Color a="255" ] 가산됩니다\n또한 잠자는 모습 도감의 목표 달성 상황에 따라\n상한이 개방됩니다
@@ -1527,6 +1559,18 @@ Text File : HomeMenu_SCENE
 낮잠섬에 포켓몬을 맡기고\n7일이 경과하면\n얼마 후 알림을 받습니다
 낮잠섬에서 7일 경과
 낮잠섬에서 7일 경과
+메일 재발송
+취소
+다음으로
+소셜 리서치를 이용하기 위해서는\n보호자의 허가가 필요합니다
+허가를 받았을 경우\n[다음으로]를 눌러 주십시오
+보호자 동의 절차
+닫는다
+메일을 재발송했습니다
+보호자 동의 절차가\n완료되지 않았습니다
+소셜 리서치를\n이용할 수 있게 되었습니다
+연결 시간이 초과되었습니다
+확인
 [Digit:Digit3 ]
 수면 데이터 추가
 이번 주의\n평균 수면 시간
@@ -2074,6 +2118,7 @@ EXP 보너스
 x[Digit:Digit4 separator="Default" ]
 +[Digit:Digit4 separator="Default" ]
 미라클 스냅의 보너스는\n[Name:PokemonName ][Kor:Particle type="3" ] 찍힌 잠자는 모습에\n부여됩니다
+이 보너스는 [특기: 식재료]이거나\n메인 스킬이 [식재료 셀렉트S]인\n포켓몬만 대상입니다
 확인
 포켓몬 박스 내의 모든 포켓몬은\n수면 스코어의 5%만큼 기력을 회복합니다
 현재 팀에 편성된 포켓몬은 포함되지 않습니다
@@ -2256,7 +2301,6 @@ OPEN
 도우미 포켓몬의 레벨을 올릴 때\n[System:Color r="255" g="107" b="55" a="255" ]사탕 부스트 기능[System:Color a="255" ]을 사용할 수 있다
 잠만보 옆의 [System:Color r="255" g="107" b="55" a="255" ]드림 기프트[System:Color a="255" ]에서\n하루에 1번 아이템을 받을 수 있다
 [System:Color r="255" g="107" b="55" a="255" ]이벤트 교환소[System:Color a="255" ] 사용 가능
-[System:Color r="255" g="107" b="55" a="255" ]사탕 윽우지로봇[System:Color a="255" ] 사용 가능
 모든 도우미 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬이 발동 시,\n메인 스킬의 레벨이 +[Digit:Digit1 ][Kor:Particle type="3" ] 된다[System:Color a="255" ]
 특기가 스킬인 도우미 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬이 발동 시,\n메인 스킬의 레벨이 +[Digit:Digit1 ][Kor:Particle type="3" ] 된다[System:Color a="255" ]
 특기가 스킬인 도우미 포켓몬의[System:Color r="255" g="107" b="55" a="255" ]\n메인 스킬 발동률이 [Digit:Digit3 ]배가 된다[System:Color a="255" ]
@@ -2666,12 +2710,15 @@ Text File : LocalNotification_GROUP
 수면 계측 중입니다
 [Name:PokemonNickname ][Kor:Particle type="1" ] 졸린 것 같다...\n[Digit:Digit2 idx="1" ]시 [Digit:Digit2 idx="2" ]분까지 수면을 계측해서 약속을 달성하자!
 [Name:PokemonNickname ][Kor:Particle type="3" ] 졸린 것 같다... \n[Date:Date label="hhhmmm" idx="1" ]까지 수면 계측을 해서 약속을 달성하자!
+[Name:PokemonNickname ][Kor:Particle type="3" ] 졸린 것 같다...💤 [Date:Date label="hhhmmm" idx="1" ]까지 수면 계측을 해서 약속을 달성하자!
 [Name:PokemonNickname ][Kor:Particle type="1" ] [Name:TrainerName 0x][Kor:Particle type="4" ] 함께 잠드는 것이 기대되는 모양입니다.\n슬슬 잠자리에 들겠습니까?
+[Name:PokemonNickname ][Kor:Particle type="1" ] [Name:TrainerName 0x][Kor:Particle type="4" ] 함께 잠드는 것이 기대되는 모양입니다✨ 슬슬 잠자리에 들겠습니까?🛏
 [Name:PokemonNickname ][Kor:Particle type="1" ] [Name:TrainerName 0x][Kor:Particle type="4" ] 함께 잠들고 싶은 것 같다💤[Date:Date label="hhhmmm" idx="1" ]까지 함께 잠에 들자!
 잠자기 약속의 시간이다🌙 지금 [Name:PokemonNickname ][Kor:Particle type="4" ] 함께 잠들면, 일어났을 때 포켓몬들의 잠자는 모습을 만날 수 있다👀
 잠자기 약속의 시간입니다
 잘 준비를 하자✨
 [Name:PokemonNickname ][Kor:Particle type="4" ] 함께 자자💤
+잠자기 약속의 시간입니다🛏
 [[Digit:Digit2 ]월 [Digit:Digit2 idx="1" ]일 수면 시간 [Digit:Digit2 idx="2" ]시간 [Digit:Digit2 idx="3" ]분]\n보고하지 않은 리서치 결과가 있습니다
 리서치 결과를 보고합시다
 ~~~~~~~~~~~~~~~
@@ -2829,6 +2876,7 @@ ID: [Digit:Digit3 ]
 사탕을 [Digit:Digit2 ]개 사용하자
 향로를 [Digit:Digit2 ]개 사용하자
 수면 리서치에서 미라클 스냅을 [Digit:Digit2 ]장 모으자
+요리에 [Name:Item idx="1" ][Kor:Particle type="2" ] [Digit:Digit2 idx="2" ]개 사용하자
 [Name:PokemonType ]타입 포켓몬을 편성해서 [Digit:Digit2 idx="1" ]시간 자자
 ~~~~~~~~~~~~~~~
 Text File : MD_achievements
@@ -3583,6 +3631,27 @@ Text File : MD_BannerPopupText
 ・수면 리서치에서 그날 리서처의 수면 타입에 상관없이 <strong>다른 수면 타입의 포켓몬도 출현</strong>
 ・요리의 최종 에너지 <strong>[News:Num_Count idx="1" ]배</strong>(<b>대성공: [News:Num_Count idx="2" ]배, 일요일 한정 [News:Num_Count idx="3" ]배</b>)
 →지난 이벤트/캠페인에서 수치가 조정되었습니다.
+먹보도 대만족! 특곱빼기! 요리 위크!
+일주일간 진행되는 이 캠페인에서는 <strong>「특기: 식재료」인 도우미 포켓몬이 대활약</strong>합니다.
+개최 기간 동안 <strong>일부 「특기: 식재료」인 포켓몬</strong>이 픽업되며, 냄비 용량이 <strong>2배</strong>(<b>일요일 한정 4배</b>)가 됩니다.
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+【개최 필드】
+・모든 필드
+【미션 실시 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・수면 리서치에서 <strong>특정 포켓몬의 출현 확률 UP</strong>
+・냄비 용량(식재료 투입 상한) <strong>[News:Num_Count ]배</strong> (<b>일요일 한정 [News:Num_Count idx="1" ]배</b>)
+・요리로 인한 포켓몬의 <strong>기력 회복량 +[News:Num_Count ]</strong>
+・「특기: 식재료」인 도우미 포켓몬이 일반적으로 도와주면서 식재료를 주워 올 때 <strong>식재료 +[News:Num_Count ]개</strong>
+・기간 한정 「<strong>미니 사탕 부스트</strong>」 사용 가능
+・수면 리서치에서 그날 리서처의 수면 타입에 상관없이 <strong>다른 수면 타입의 포켓몬도 출현</strong>
+・요리의 최종 에너지 <strong>[News:Num_Count ]배</strong>(<b>대성공: [News:Num_Count idx="1" ]배, 일요일 한정 [News:Num_Count idx="2" ]배</b>)
+・메인 스킬로 획득하는 식재료의 수 <strong>[News:Num_Count ]배</strong>
+※메인 스킬에 복수의 효과가 있는 경우, 식재료의 수만 증가합니다.
 꿈의조각이 가득! 꿈의조각 GET 위크!
 일주일간 진행되는 이 캠페인은 개최 기간 동안 <strong>꿈의조각을 잔뜩 GET</strong>할 수 있는 특별한 캠페인입니다.
 기간 동안에는 <strong>수면 리서치로 획득하는 꿈의조각 획득량이 1.5배</strong>가 됩니다.
@@ -3601,6 +3670,48 @@ Text File : MD_BannerPopupText
 ・메인 스킬로 획득하는 꿈의조각의 양 <strong>[News:Num_Count ]배</strong>
 ・기간 한정 「<strong>미니 사탕 부스트</strong>」 사용 가능
 ※메인 스킬에 복수의 효과가 있는 경우, 꿈의조각의 양만 증가합니다.
+꿈의조각이 가득! 꿈의조각 GET 위크!
+일주일간 진행되는 이 캠페인은 개최 기간 동안 <strong>꿈의조각을 잔뜩 GET</strong>할 수 있는 특별한 캠페인입니다.
+기간 동안에는 <strong>수면 리서치로 획득하는 꿈의조각 획득량이 1.5배</strong>가 됩니다.
+또한 기간 한정 「<strong>미니 사탕 부스트</strong>」를 사용할 수 있습니다.
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+【개최 필드】
+・모든 필드
+【미션 실시 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・리서치로 획득하는 <strong>꿈의조각 획득량 [News:Num_Count ]배</strong>
+・메인 스킬로 획득하는 꿈의조각의 양 <strong>[News:Num_Count ]배</strong>
+・모든 도우미 포켓몬의 <strong>메인 스킬 발동률 [News:Num_Count ]배</strong>
+・기간 한정 「<strong>미니 사탕 부스트</strong>」 사용 가능
+※메인 스킬에 복수의 효과가 있는 경우, 꿈의조각의 양만 증가합니다.
+새로운 요리도 꿀꺽! 뭐든지 꿀꺽! 진수성찬 위크!
+일주일간 진행되는 이 캠페인은 <strong>새로 등장하는 식재료와 요리 레시피를 가볍게 시도해 볼 수 있는</strong> 특별한 캠페인입니다.
+캠페인 시작과 동시에, <b>[News:Date_mdahm ]</b>부터 새로운 식재료 <strong>「한 입 너츠」</strong> 및 <strong>「카레/스튜」, 「샐러드」, 「디저트/드링크」의 새로운 요리 레시피가 1종류씩</strong> 추가됩니다!
+이벤트 기간에는 잠만보의 리퀘스트 요리가 <strong>「아무거나!」</strong>가 되며, <b>모든 요리를 만들 수 있습니다</b>.
+그중에서도 잠만보는 새로운 식재료인 「한 입 너츠」를 사용한 요리를 좋아하는 것 같습니다.
+캠페인 기간 동안 「특기: 식재료」인 도우미 포켓몬이 「한 입 너츠」를 <strong>추가로 주워</strong> 오니, 잠만보를 위해 다양한 요리에 「한 입 너츠」를 넣어 줍시다!
+또한 새로운 요리를 만들기 위해 필요한 「한 입 너츠」를 주워 오는 <strong>[News:PokemonNamesList ]</strong>(이)가 픽업됩니다!
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+【개최 필드】
+・모든 필드
+【미션 실시 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・이벤트 기간에 잠만보의 리퀘스트 요리가 <strong>「아무거나!」</strong>가 되며 <strong>모든 요리 제작 가능</strong>
+・특기: 식재료인 도우미 포켓몬이 <strong>일반적으로 도와주면서 식재료를 주워 올 때, 식재료 +[News:Num_Count ]개, 추가로 「[News:ItemName idx="1" ]」+[News:Num_Count idx="2" ]개</strong>
+・특기: 식재료인 도우미 포켓몬의 <strong>나무열매와 식재료의 최대 소지 수 +[News:Num_Count ]개</strong>
+・요리 레시피에 <strong>「[News:ItemName ]」</strong>가 포함된 요리를 만들 때, 요구 식재료에서 획득하는 에너지 <strong>[News:Num_Count idx="1" ]배</strong>
+・요구 식재료 이외에 사용한 <strong>「[News:ItemName ]」의 개당 에너지 [News:Num_Count idx="1" ]배</strong>
+・냄비 용량(식재료 투입 상한) <strong>+[News:Num_Count ]</strong>
+・수면 리서치에서 <strong>특정 포켓몬의 출현 확률 UP</strong>
+・수면 리서치에서 그날 리서처의 수면 타입에 상관없이 <strong>다른 수면 타입의 포켓몬도 출현</strong>
 보름달이 뜨는 밤에 더 좋은 수면을!
 매월 개최되는 본 이벤트는 「보름달의 날」과 그 전후, 총 3일간 「졸음 파워」가 커지는 특별한 이벤트입니다!
 이벤트 기간 동안 많이 자고 포켓몬의 잠자는 모습을 잔뜩 리서치해 봅시다!
@@ -3919,6 +4030,56 @@ Text File : MD_BannerPopupText
 ・졸음 파워 <strong>[News:Num_Count ]배</strong>
 ・도우미 포켓몬의 수면 EXP <strong>[News:Num_Count ]배</strong>
 ・보너스 슬립 포인트 <strong>+[News:Num_Count ]pt</strong>
+보름달이 뜨는 밤에 더 좋은 수면을!
+매월 개최되는 본 이벤트는 「보름달의 날」과 그 전후, 총 3일간 「졸음 파워」가 커지는 특별한 이벤트입니다!
+이벤트 기간 동안 많이 자고 포켓몬의 잠자는 모습을 잔뜩 리서치해 봅시다!
+또한 보너스 슬립 포인트와 포켓몬의 수면 EXP 상승 보너스도 적용됩니다.
+또한 이번 굿 슬립 데이부터 특별 픽업에서 <strong>[News:PokemonName ]</strong>(와)과도 만날 수 있게 됩니다.
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+※보름달의 날: <strong>[News:Date_mda ]</strong>
+【개최 필드】
+・모든 필드
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・환상의 포켓몬의 <strong>특별 픽업</strong>
+・수면 리서치에서 <strong>아직 발견되지 않은 포켓몬의 잠자는 모습 출현 확률 UP</strong>
+・하루의 첫 번째 간식 타임에서 특별 픽업 포켓몬이 <strong>쉽게 배불러하지 않게 된다</strong>
+・특별 픽업 포켓몬과 수면 리서치에서 만날 때마다 프렌드 포인트 <strong>[News:Num_Count ]</strong> 상승
+【2일 차(보름달의 날)】
+・졸음 파워 <strong>[News:Num_Count ]배</strong>
+・도우미 포켓몬의 수면 EXP <strong>[News:Num_Count ]배</strong>
+・보너스 슬립 포인트 <strong>+[News:Num_Count ]pt</strong>
+【1일 차, 3일 차】
+・졸음 파워 <strong>[News:Num_Count ]배</strong>
+・도우미 포켓몬의 수면 EXP <strong>[News:Num_Count ]배</strong>
+・보너스 슬립 포인트 <strong>+[News:Num_Count ]pt</strong>
+보름달이 뜨는 밤에 더 좋은 수면을!
+매월 개최되는 본 이벤트는 「보름달의 날」과 그 전후, 총 3일간 「졸음 파워」가 커지는 특별한 이벤트입니다!
+이벤트 기간 동안 많이 자고 포켓몬의 잠자는 모습을 잔뜩 리서치해 봅시다!
+또한 보너스 슬립 포인트와 포켓몬의 수면 EXP 상승 보너스도 적용됩니다.
+그리고 특별 픽업에서 <strong>[News:PokemonName ]</strong>(와)과도 만날 수 있을지도 모릅니다.
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+※보름달의 날: <strong>[News:Date_mda ]</strong>
+【개최 필드】
+・모든 필드
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・환상의 포켓몬의 <strong>특별 픽업</strong>
+・수면 리서치에서 <strong>아직 발견되지 않은 포켓몬의 잠자는 모습 출현 확률 UP</strong>
+・하루의 첫 번째 간식 타임에서 특별 픽업 포켓몬이 <strong>쉽게 배불러하지 않게 된다</strong>
+・특별 픽업 포켓몬과 수면 리서치에서 만날 때마다 프렌드 포인트 <strong>[News:Num_Count ]</strong> 상승
+【2일 차(보름달의 날)】
+・졸음 파워 <strong>[News:Num_Count ]배</strong>
+・도우미 포켓몬의 수면 EXP <strong>[News:Num_Count ]배</strong>
+・보너스 슬립 포인트 <strong>+[News:Num_Count ]pt</strong>
+【1일 차, 3일 차】
+・졸음 파워 <strong>[News:Num_Count ]배</strong>
+・도우미 포켓몬의 수면 EXP <strong>[News:Num_Count ]배</strong>
+・보너스 슬립 포인트 <strong>+[News:Num_Count ]pt</strong>
 트릭 오어 트릿!
 일주일간 진행되는 이 이벤트는 <strong>고스트타입 포켓몬</strong>이 픽업되는 핼러윈만의 특별한 이벤트입니다!
 기간 중에는 새로 등장하는 <strong>[News:PokemonName idx="1" ], [News:PokemonName idx="2" ], 핼러윈 모자를 쓴 「[News:PokemonName idx="3" ]」</strong>(와)과도 만날 수 있을지도 모릅니다.
@@ -3947,6 +4108,32 @@ Text File : MD_BannerPopupText
 ・첫 번째 수면 리서치에서 <strong>사탕 획득량 [News:Num_Count ]배</strong>
 【그 밖의 날([News:Date_md idx="1" ]~[News:Date_md idx="2" ], [News:Date_md idx="3" ])】
 ・첫 번째 수면 리서치에서 <strong>사탕 획득량 [News:Num_Count ]배</strong>
+트릭 오어 트릿!
+일주일간 진행되는 이 이벤트는 <strong>고스트타입 포켓몬</strong>이 픽업되는 핼러윈만의 특별한 이벤트입니다!
+기간 중에는 새로 등장하는 <strong>[News:PokemonNamesList ](와)과 핼러윈 모자를 쓴 「[News:PokemonName idx="1" ]」</strong>(와)과도 만날 수 있을지도 모릅니다.
+또한 수면 리서치에서는 <strong>사탕 획득량이 평소의 2배 이상</strong>이 됩니다.
+이벤트 기간에 사탕을 많이 모아 봅시다!
+그리고 이벤트 기간에 연둣빛 본섬, 연둣빛 본섬 EX에서 「<strong>[News:PokemonName ]</strong>」 등, 평소에는 만날 수 없는 고스트타입 포켓몬을 만날 수 있게 됩니다!
+그 밖에도 다양한 보너스가 적용됩니다.
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+【개최 필드】
+・[News:FieldNamesList ]
+【미션 실시 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・수면 리서치에서 <strong>특정 포켓몬의 출현 확률 UP</strong>
+・고스트타입 도우미 포켓몬이 일반적으로 도와주면서 식재료를 주워 올 때 <strong>식재료 +[News:Num_Count ]개</strong>
+・고스트타입 도우미 포켓몬의 <strong>메인 스킬 발동률 [News:Num_Count ]배</strong>
+・고스트타입 도우미 포켓몬이 메인 스킬 발동 시 <strong>메인 스킬 레벨 +[News:Num_Count ]</strong>
+・개최 필드의 「이번 주의 잠만보가 좋아하는 나무열매」 중 1종류가 <strong>블리열매</strong>(고스트타입)로 고정되며, 나머지 2종류는 랜덤
+・수면 리서치에서 그날 리서처의 수면 타입에 상관없이 <strong>다른 수면 타입의 포켓몬도 출현</strong>
+【핼러윈의 날([News:Date_md ]), 이벤트 마지막 날([News:Date_md idx="1" ])】
+・하루의 첫 번째 수면 리서치에서 <strong>사탕 획득량 [News:Num_Count ]배</strong>
+【그 밖의 날([News:Date_md ]~[News:Date_md idx="1" ])】
+・하루의 첫 번째 수면 리서치에서 <strong>사탕 획득량 [News:Num_Count ]배</strong>
 해피 홀리데이!
 이 이벤트는 일주일간 진행되며, <strong>얼음타입 포켓몬</strong>이 활약합니다.
 또한 「<strong>[News:PokemonName ]</strong>」(와)과의 새로운 만남을 기념하여 <strong>강철타입 포켓몬</strong>도 활약할 수 있는 보너스가 있습니다!
@@ -4372,6 +4559,22 @@ Text File : MD_BannerPopupText
 ・<strong>하루의 첫 번째</strong> 간식 타임에서 <strong>쉽게 배불러하지 않게</strong> 된다
 ・운이 좋으면 색이 다른 포켓몬과도 만날 수 있다
 ・특별 픽업 포켓몬과 수면 리서치에서 만날 때마다 프렌드 포인트 <strong>[News:Num_Count ]</strong> 상승
+신월이 뜨는 밤에 멋진 만남을!
+매월 개최되는 이 이벤트에서는 「신월의 날」과 그 전후, 총 3일간 포켓몬이 <strong>쉽게 배불러하지 않게</strong> 됩니다.
+운이 좋으면 <strong>색이 다른 포켓몬</strong>을 만날 수 있을지도 모릅니다.
+또한 특별 픽업에서 <strong>[News:PokemonName ]</strong>(와)과도 만날 수 있습니다!
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+※신월의 날: [News:Date_mda ]
+【개최 필드】
+・모든 필드
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・<strong>하루의 첫 번째</strong> 간식 타임에서 <strong>쉽게 배불러하지 않게</strong> 된다
+・운이 좋으면 색이 다른 포켓몬과도 만날 수 있다
+・환상의 포켓몬의 <strong>특별 픽업</strong>
+・특별 픽업 포켓몬과 수면 리서치에서 만날 때마다 프렌드 포인트 <strong>[News:Num_Count ]</strong> 상승
 신월이 뜨는 밤에 특별한 만남을!
 매월 개최되는 이 이벤트는 「신월의 날」과 그 전후, 총 3일간 특별 픽업이 진행되며, 기간 동안 포켓몬이 <strong>쉽게 배불러하지 않게</strong> 됩니다.
 게다가 운이 좋으면 <strong>색이 다른 포켓몬</strong>을 만날 수 있을지도 모릅니다.
@@ -4516,6 +4719,29 @@ Text File : MD_BannerPopupText
 ・요리의 최종 에너지 <strong>[News:Num_Count idx="1" ]배</strong>(<b>대성공: [News:Num_Count idx="2" ]배, 일요일 한정 [News:Num_Count idx="3" ]배</b>)
 ・모든 도우미 포켓몬이 메인 스킬 발동 시 <strong>메인 스킬 레벨 +[News:Num_Count ]</strong>
 ・수면 리서치에서 그날 리서처의 수면 타입에 상관없이 <strong>다른 수면 타입의 포켓몬도 출현</strong>
+진수성찬 준비! 사전 준비 위크!
+일주일간 진행되는 이 캠페인에서는 향후 추가되는 <strong>새로운 요리를 만들기 위해서 필요한 식재료를 많이 모아 주는 도우미 포켓몬</strong>이 <b>진화형을 포함해서</b> 픽업됩니다!
+또한 이번 캠페인에서는 「[News:PokemonName ]」, 「[News:PokemonName idx="1" ]」 등, 일부 포켓몬을 개최 기간 동안에만 <strong>연둣빛 본섬과 연둣빛 본섬 EX</strong>에서도 만날 수 있습니다!
+이에 더해 캠페인 시작과 동시에 잠자는 모습 도감의 새로운 목표로 「<b>[News:Num_Count ]종류</b>」가 추가됩니다.
+목표를 달성하면 <strong>요리 냄비를 더 확장</strong>할 수 있게 됩니다!
+<b>[News:Date_mda ]</b>부터 개최될 예정인 「뭐든지 꿀꺽! 진수성찬 위크」에서 추가되는 <strong>새로운 요리 레시피 3종류</strong>에 대비해 둡시다!
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+【개최 필드】
+・모든 필드
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・수면 리서치에서 <strong>특정 포켓몬의 출현 확률 UP</strong>
+・수면 리서치에서 그날 리서처의 수면 타입에 상관없이 <strong>다른 수면 타입의 포켓몬도 출현</strong>
+・기간 한정 「<strong>미니 사탕 부스트</strong>」 사용 가능
+・요리로 획득할 수 있는 <strong>에너지 [News:Num_Count ]배</strong>
+・특기: 식재료인 포켓몬을 리서치했을 때 포켓몬의 <strong>사탕 획득량 [News:Num_Count ]배</strong>
+・특기: 식재료인 포켓몬을 리서치했을 때 <strong>꿈의조각 획득량 [News:Num_Count ]배</strong>
+※사탕과 꿈의조각 획득량에 적용되는 보너스가 중복되는 경우, 효과가 가장 높은 보너스만 적용됩니다.
+・메인 스킬이 「식재료 셀렉트S」인 포켓몬을 리서치했을 때 <strong>사탕 획득량 [News:Num_Count ]배</strong>
+・메인 스킬이 「식재료 셀렉트S」인 포켓몬을 리서치했을 때 <strong>꿈의조각 획득량 [News:Num_Count ]배</strong>
+※「괴력집게(식재료 셀렉트S)」 등, 이름에 「식재료 셀렉트S」가 들어간 메인 스킬도 대상입니다.
 곧 2주년! 축하의 계절이 찾아왔습니다!
 「Pokémon Sleep」은 [News:Date_mda ]로 글로벌 출시 2주년을 맞이합니다!
 이 캠페인은 이를 기념하는 특별한 시간입니다.
@@ -4585,6 +4811,17 @@ Text File : MD_BannerPopupText
 ・요리가 「<strong>샐러드</strong>」로 고정
 ・수면 리서치에서 <strong>1마리 찬스 확정</strong>(1일 1회 한정)
 ・수면 리서치에서 그날 리서처의 수면 타입에 상관없이 <strong>다른 수면 타입의 포켓몬도 조금 출현</strong>
+잘 자는 아이는 성장한다! 쑥쑥 위크!
+일주일간 진행되는 이 캠페인은 개최 기간 동안 <strong>수면 EXP</strong>와 <strong>사탕 획득량</strong>이 증가하는 특별한 캠페인입니다.
+많이 자고 좋아하는 도우미 포켓몬들을 키워 봅시다!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+【개최 필드】
+・모든 필드
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・도우미 포켓몬의 수면 EXP <strong>[News:Num_Count ]배</strong>
+・하루의 첫 번째 수면 리서치에서 <strong>사탕 획득량 [News:Num_Count ]배</strong>
 무더운 여름! 든든하게 먹고 에너지 폭발! 서머 페스티벌!
 일주일간 진행되는 특별한 캠페인 기간 중에는 <strong>잠만보에게 줄 수 있는 요리가 「카레/스튜」로 고정되며, 요리의 최종 에너지가 1.5배</strong>가 됩니다!
 이 캠페인을 기념하여 <b>[News:Date_mdahm ]부터</b> <strong>「카레/스튜」의 요리 레시피가 2종류 추가</strong>됩니다!
@@ -4704,6 +4941,7 @@ Text File : MD_cooking_foods
 많이 마시면 잠이 오지 않는다.\n잠에서 깰 때는 편리하다.
 묵직하게 잘 여문\n커다란 호박.
 반들반들 빛나는 녹색은\n갓 수확해 신선하다는 증거다.
+고소하고 오독오독한 식감이 기분을 좋게 한다.\n그대로 먹어도 되지만\n요리의 포인트로 활용하기도 좋다.
 사과의 자연스러운 단맛을 느낄 수 있는\n심플한 카레.
 꼬리의 감칠맛이\n루의 맛을 한 랭크 끌어올린다.
 태양 빛으로 새빨갛게 익은 토마토로\n만든 카레.
@@ -4729,6 +4967,7 @@ Text File : MD_cooking_foods
 감칠맛 도는 화이트소스와\n크리미한 아보카도의 궁합이 매우 훌륭하다.
 겉은 바삭하고 속은 씹는 맛이 있는\n연둣빛 은혜가 가득한 카레빵.
 향신료의 풍미가 터져 나와 마음을 설레게 하지만\n카레가 튀지 않게 조심해야 한다.
+난에 듬뿍 올라간 너츠는\n호박과 옥수수를 넣은 카레와 궁합이 좋다.
 알싸하게 매운 스파이스가\n꼬리의 단맛을 더욱 돋보이게 한다.
 수면에 좋은 성분이 듬뿍 들어간 샐러드.
 눈처럼 뿌린 치즈를\n양쪽으로 나눠 먹는 베이컨 샐러드.
@@ -4755,6 +4994,7 @@ Text File : MD_cooking_foods
 연한 식재료가\n입안에서 부드럽게 부서진다.
 바삭하고 고소한 옥수수칩과\n부드럽게 으깨진 소스의 식감이 재미있다.
 큼지막하게 썬 식재료를 정성껏 쪄낸\n포슬포슬한 식감의 웜 샐러드.
+신선한 채소를 한가득 넣어서 푸짐하다.\n생강 소스를 곁들이면\n순식간에 먹어 치울 수 있다.
 감자를 잘 숙성시키면\n꿀이 필요 없을 만큼 달콤해진다.
 힘든 일이 있어도 기죽지 않고\n열심히 할 수 있도록 힘을 주는 쿠키.
 엄선한 사과로만 만든\n농후한 주스.
@@ -4783,6 +5023,7 @@ Text File : MD_cooking_foods
 채소의 단맛은 좋지만\n눈이 마주치면 깜짝 놀라 두근거린다.
 태양의 은혜가 가득해서 영양 만점이다.\n아침으로 먹기 좋다.
 카카오를 넣어 쌉싸름한 반죽에\n달콤한 꿀을 듬뿍 뿌렸다.
+맛있는꼬리를 모티브로 만든\n진한 단맛이 일품인 케이크.\n야돈처럼 느긋하게 음미하자.
 굵은대파
 풍미버섯
 특선에그
@@ -4826,6 +5067,7 @@ Text File : MD_cooking_foods
 심록 아보카도 그라탱
 연둣빛 카레빵
 뛰어오르기 카레우동
+씨폭탄 난 카레
 뒤범벅 샐러드
 야돈 꼬리 페퍼 샐러드
 버섯포자 샐러드
@@ -4853,6 +5095,7 @@ Text File : MD_cooking_foods
 깨어진 아보카도 샐러드
 땅고르기 과카몰리 칩스
 큼직큼직 열탕 샐러드
+풀묶기 샐러드랩
 뒤범벅 주스
 숙성 달콤 감자
 불굴의 진저 쿠키
@@ -4881,6 +5124,7 @@ Text File : MD_cooking_foods
 두근두근 겁나는얼굴 팬케이크
 그래스믹서 스무디
 꿀모으기 초코 와플
+맛있는꼬리 롤케이크
 뒤범벅 카레
 특선사과 카레
 훈제 꼬리 카레
@@ -4907,6 +5151,7 @@ Text File : MD_cooking_foods
 심록 아보카도 그라탱
 연둣빛 카레빵
 뛰어오르기 카레우동
+씨폭탄 난 카레
 뒤범벅 샐러드
 야돈 꼬리 페퍼 샐러드
 버섯포자 샐러드
@@ -4934,6 +5179,7 @@ Text File : MD_cooking_foods
 깨어진 아보카도 샐러드
 땅고르기 과카몰리 칩스
 큼직큼직 열탕 샐러드
+풀묶기 샐러드랩
 뒤범벅 주스
 숙성 달콤 감자
 불굴의 진저 쿠키
@@ -4962,6 +5208,7 @@ Text File : MD_cooking_foods
 두근두근 겁나는얼굴 팬케이크
 그래스믹서 스무디
 꿀모으기 초코 와플
+맛있는꼬리 롤케이크
 굵은대파
 풍미버섯
 특선에그
@@ -4981,6 +5228,7 @@ Text File : MD_cooking_foods
 각성원두
 묵직한호박
 반들반들아보카도
+한 입 너츠
 ~~~~~~~~~~~~~~~
 Text File : MD_dia_products
 ~~~~~~~~~~~~~~~
@@ -5074,6 +5322,8 @@ Pokémon Day 기념 캠페인
 미라클 스냅 미션 미니
 비경 리서치! 뮤츠를 쫓아서
 뮤츠를 쫓아서
+사전 준비 위크
+뭐든지 꿀꺽! 진수성찬 위크
 이브이
 뉴 이어1
 뉴 이어2
@@ -5127,6 +5377,7 @@ Pokémon Day 기념
 미라클 스냅 미니
 뮤츠1
 뮤츠2
+진수성찬 위크
 ~~~~~~~~~~~~~~~
 Text File : MD_event_item_packs
 ~~~~~~~~~~~~~~~
@@ -5341,6 +5592,15 @@ Pokémon Day 기념 캠페인 팩(호연&팔데아) vol.[Digit:Digit2 ]
 포켓몬 30주년 기념 팩S
 포켓몬 30주년 기념 팩M
 포켓몬 30주년 기념 팩L
+핼러윈 2026 팩S
+핼러윈 2026 팩M
+핼러윈 2026 팩L
+사전 준비 위크 팩S vol.[Digit:Digit2 ]
+사전 준비 위크 팩M vol.[Digit:Digit2 ]
+사전 준비 위크 팩L vol.[Digit:Digit2 ]
+진수성찬 위크 팩S vol.[Digit:Digit2 ]
+진수성찬 위크 팩M vol.[Digit:Digit2 ]
+진수성찬 위크 팩L vol.[Digit:Digit2 ]
 ~~~~~~~~~~~~~~~
 Text File : MD_event_purchase_item_packs
 ~~~~~~~~~~~~~~~
@@ -5397,6 +5657,19 @@ Text File : MD_event_story
 그걸 사용하면, 분명 너도\n리서치에서 [System:Color r="255" g="107" b="55" a="255" ]앤테이와 만날 수 있을 거란다![System:Color a="255" ]
 그럼 힘내서\n앤테이 리서치를 진행해 보자!
 앤테이의 활동이 잠만보에게도\n영향을 미쳤을지도 모르겠구나
+응? 이 잠만보는 모든 요리를 좋아해서\n[System:Color r="255" g="107" b="55" a="255" ]뭐든지 기쁘게 먹어 주는 것[System:Color a="255" ] 같구나!
+응? 언제나 [System:Color r="255" g="107" b="55" a="255" ]식재료를 많이 모아 주는[System:Color a="255" ]\n도우미 포켓몬이
+특히 [System:Color r="255" g="107" b="55" a="255" ]한 입 너츠[System:Color a="255" ]를\n아주 좋아하는 모양이야
+다른 식재료랑 같이\n[System:Color r="255" g="107" b="55" a="255" ]한 입 너츠[System:Color a="255" ]도 모으고 있네!
+잠만보를 크게 키우고 싶다면\n[System:Color r="255" g="107" b="55" a="255" ]한 입 너츠를 사용한 요리[System:Color a="255" ]를\n만들어 주면 좋을 것 같구나!
+아무래도 여기에 있는 잠만보는\n[System:Color r="255" g="107" b="55" a="255" ]한 입 너츠[System:Color a="255" ]를\n아주 좋아하는 모양이야
+이 잠만보가 좋아하는 식재료도 알았으니\n[System:Color r="255" g="107" b="55" a="255" ]식재료 모으기가 특기[System:Color a="255" ]인\n도우미 포켓몬은
+도우미 포켓몬들은 잠만보를 위해서\n특별히 주워다 주는 걸지도 모르겠구나
+분명 평소에 모아 오는 식재료와 함께\n한 입 너츠도 주워 줄 거란다
+게다가 이 잠만보는\n[System:Color r="255" g="107" b="55" a="255" ]어떤 요리든지\n기쁘게 먹어 주는 것[System:Color a="255" ] 같구나
+그럼 힘내서\n수면 리서치를 진행해 보자!
+[System:Color r="255" g="107" b="55" a="255" ]한 입 너츠를 사용한 요리[System:Color a="255" ]를 만들어 주면\n더 크게 자랄 것 같아!\n
+그럼 힘내서\n수면 리서치를 진행해 보자!
 안녕! 오늘은 너에게\n특별한 리서치를 부탁하려고 한단다!
 요 근래 [System:Color r="255" g="107" b="55" a="255" ]연둣빛 본섬[System:Color a="255" ] 등에서\n환경에 큰 변화가 보였거든
 조사해 보니 [System:Color r="255" g="107" b="55" a="255" ]라이코[System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ]앤테이[System:Color a="255" ],\n그리고 [System:Color r="255" g="107" b="55" a="255" ]스이쿤[System:Color a="255" ]의 활동 지역에서
@@ -5473,6 +5746,31 @@ Text File : MD_event_story
 이거 놀랍구나!
 잠자는 모습에 흥미가 가득한 뮤를\n성가신 듯이 쫓아내는\n뮤츠를 보게 되다니!
 뮤도 뮤츠의 잠자는 모습을 볼 수 있어서\n무척 기쁜 모양이야
+이대로 수면 리서치를 열심히 진행해 보자!
+상당히 안쪽까지 왔네!
+드디어 비경의 탐색도 막바지구나!\n계속해서 조사해 나가자!
+리서치하느라 수고했어!\n사실, 이런 적이 거의 없었는데\n오늘은 별로 잠을 못 잤거든...
+왠지 강한 기척이라고 할까...\n독특한 프레셔가\n느껴져서 말이야
+이렇게 강한 기척이라면\n뮤츠의 기척일지도 모르겠구나\n계속해서 리서치를 잘 부탁해!
+비경의 최심부에\n이런 장소가 있었다니...
+이곳에서 난폭한 마음을 가진 뮤츠도\n편안한 시간을 보냈을까?
+그랬으면 좋겠네
+포켓몬의 잠자는 모습에 대한 흥미는\n끊이질 않는구나!
+모처럼이니 비경에서\n잠들어 있는 포켓몬을\n계속해서 잔뜩 리서치해 보자!
+리서치하느라 수고했어!
+협력해 줘서 고마워!\n비경 조사에 많은 도움이 되었단다
+이번에는 여기에서 마무리하고\n다음에 기회가 되면 또 조사하러 오자!
+이거 놀랍구나!
+잠자는 모습에 흥미가 가득한 뮤를\n성가신 듯이 쫓아내는\n뮤츠를 보게 되다니!
+뮤도 뮤츠의 잠자는 모습을 볼 수 있어서\n무척 기쁜 모양이야
+이대로 수면 리서치를 열심히 진행해 보자!
+수고했어!
+뮤츠가 연둣빛 본섬의\n비경 안쪽 깊은 곳으로 향하는 모습을\n목격했다는 보고가 들어왔단다
+우리도\n비경 안쪽으로 가 보자!
+연둣빛 본섬의 비경 최심부에\n이런 장소가 있었다니...
+이곳에서 난폭한 마음을 가진 뮤츠도\n편안한 시간을 보냈을까?
+그랬으면 좋겠네
+포켓몬의 잠자는 모습에 대한 흥미는\n끊이질 않는구나!
 이대로 수면 리서치를 열심히 진행해 보자!
 이거 놀랍구나!\n이 잠만보는 평범한 잠만보보다\n[System:Color r="255" g="107" b="55" a="255" ]큰[System:Color a="255" ] 모양이야
 이 근처에서 발견되는\n엄청 큰 마고열매의 영향일까?
@@ -5761,6 +6059,7 @@ EX 모드 필드에 도전할 때\n필요한 티켓.
 포켓몬을 맡기고 있는 동안에만\n효과 시간이 줄어듭니다
 대상 포켓몬의 메인 스킬 레벨이\n1 오르는 신비한 씨앗.
 대상 포켓몬은 아래와 같습니다.
+어느 특정 포켓몬을 진화시키는\n이상한 돌. 태양처럼 빨갛다.
 수면 리서치로 받을 수 있는\n리서치 EXP가 2배가 된다.
 수면 리서치로 받을 수 있는\n꿈의조각이 2배가 된다.
 수면 리서치로 도우미 포켓몬이\n받을 수 있는 EXP가 2배가 된다.
@@ -5816,6 +6115,7 @@ EX 모드 필드에 도전할 때\n필요한 티켓.
 라티아스와 라티오스에게 주면\n매우 친밀해질 수 있는\n라티아스와 라티오스 전용의 특별한 간식.\n프렌드 포인트가 6 오른다.
 낮잠섬에 맡긴 포켓몬의 성장에 도움이 되는\n릴랙스 세트를 빌릴 수 있다.\n효과는 7일간 유효하다.
 대상 포켓몬의 메인 스킬 레벨이\n1 오르는 신비한 씨앗.
+어느 특정 포켓몬을 진화시키는\n이상한 돌. 태양처럼 빨갛다.
 라이코의 갈기
 앤테이의 갈기
 스이쿤의 갈기
@@ -5935,6 +6235,7 @@ EX 티켓
 나무열매쥬스
 낮잠 릴랙스 티켓
 메인 스킬 씨앗([Name:PokemonName ])
+태양의돌
 ~~~~~~~~~~~~~~~
 Text File : MD_item_packs
 ~~~~~~~~~~~~~~~
@@ -6052,6 +6353,12 @@ Text File : MD_main_mission_story
 다음 도감 목표인\n[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ]종류[System:Color a="255" ]를 달성하기 위해서도\n꼭 방문해 보렴
 그동안에 나도 또\n[System:Color r="255" g="107" b="55" a="255" ]수면 리서치에 도움이 될 만한 것[System:Color a="255" ]을\n찾아 놓을게!
 그럼 계속해서\n열심히 수면 리서치를 해 보자!
+축하해! 잠자는 모습 도감에\n포켓몬의 잠자는 모습을\n벌써 [Digit:Digit4 separator="Default" ]종류나 등록했구나!
+열심히 리서치를 진행해 준 보답으로\n[하이퍼 사블레]를 3개 선물할게!
+포켓몬한테 하이퍼 사블레를\n줘 본 적이 있니?\n이 포켓사블레는 1개만 주면
+어떤 포켓몬이라도\n[System:Color r="255" g="107" b="55" a="255" ]프렌드 포인트가 5 오르는[System:Color a="255" ]\n꽤 고급스러운 포켓사블레란다
+다양한 포켓몬과 동료가 되고\n잠만보를 쑥쑥 성장시켜 주렴!
+그럼 계속해서\n열심히 수면 리서치를 해 보자!
 다음 도감 목표를 달성하기 위해서도\n꼭 사용해 보렴
 ~~~~~~~~~~~~~~~
 Text File : MD_pokedex_data
@@ -6151,6 +6458,7 @@ Text File : MD_pokedex_data
 달빛포켓몬
 어둠포켓몬
 임금포켓몬
+야명포켓몬
 참기포켓몬
 철뱀포켓몬
 발효포켓몬
@@ -6221,6 +6529,7 @@ Text File : MD_pokedex_data
 안광포켓몬
 풍선포켓몬
 기구포켓몬
+매지컬포켓몬
 큰형님포켓몬
 분재포켓몬
 따라하기포켓몬
@@ -6242,8 +6551,12 @@ Text File : MD_pokedex_data
 암흑포켓몬
 꿈먹기포켓몬
 꿈결포켓몬
+솜뭉치포켓몬
+바람숨기포켓몬
 돌집포켓몬
 바위집포켓몬
+버섯포켓몬
+버섯포켓몬
 새끼독수리포켓몬
 용맹포켓몬
 유군포켓몬
@@ -6386,6 +6699,7 @@ Text File : MD_pokedex_data
 밤에 달의 파동을 받아 몸의 고리 무늬를 빛낸다.\n야행성이라고 하니 밤에 자고 있는 블래키는\n발견하기 매우 어려울 것 같다.
 반짝이는 것을 매우 좋아하며\n반짝이는 물건을 주워\n비밀 장소에 숨겨 두는 니로우.\n몹시 지친 건지 보석을 채 숨기기 전에\n잠들어 버릴 때도 있는 모양이다.
 바다의 현자라고 불리는 포켓몬이다.\n자고 있어도 머릿속으로는 항상 세계를 바꿀 정도의\n아이디어가 넘쳐흐르지만\n깨어나면 전부 잊어버린다고 한다.
+놀라게 하는 것을 매우 좋아하고 무서워하는 마음을\n흡수하면 목의 빨간 구슬이 수상하게 빛난다.\n잘 때도 빨간 구슬이 빛날 때는\n꿈속에서 누군가를 놀라게 하며 기뻐하고 있을지도 모른다.
 까만 꼬리를 필사적으로 숨긴다.\n잘 때도 숨기려고 하지만 숙면하고\n긴장이 풀렸을 때는 꼬리가 훤히 보인다고 한다.
 강철톤이 꾸벅 졸아도 그 거대한 몸은\n쓰러질 듯 쓰러지지 않는다.\n절묘한 밸런스로 버티고 있어\n연구자가 밤새 관찰했지만 한 번도 쓰러지지 않았다.
 발끝에서 나오는 체액이 껍질 속에 모은\n나무열매와 섞이면 나무열매쥬스가 된다.\n잘 때 발을 껍질 안에 넣으면\n몸이 흔들리며 적당히 섞여서\n더 맛있어진다고 여겨지고 있다.
@@ -6456,6 +6770,7 @@ Text File : MD_pokedex_data
 두꺼운 벽 반대편도 꿰뚫어 보는 능력을 갖췄다.\n렌트라가 깊이 잠들어 있다면\n투시 능력을 많이 사용해서 지친 몸을\n쉬고 있는 걸지도 모른다.
 동료가 필요한지 아이에게 다가가는 모습이\n발견된다. 가끔 인형을 안은 채로\n자고 있는 흔들풍손을 볼 수 있는데\n아이와 착각한 걸지도 모른다.
 사람이나 포켓몬을 운반하는 습성이 있다.\n잘 때 무언가를 안고 있지 않으면\n안심하고 잠들 수 없는 둥실라이드도 있다고 한다.
+예고 없이 나타나 주문을 외워 무서운 환상을 보여준다.\n수상한 울음소리가 들리기 시작한다면\n잠들어 있더라도 조심하자.\n가끔 잠꼬대로 주문을 외울 때가 있는 것으로 알려져 있다.
 니로우 무리를 거느린다고 알려졌다.\n부하 니로우가 모아온 것인지\n많은 보석을 끌어안고\n만족스럽게 잠든 모습이 발견된다.
 울면서 자는 것처럼 보이는 모습이 관찰된다.\n무슨 일이 있었는지 걱정되겠지만\n체내의 수분을 밖으로 내어\n조절하고 있을 뿐이므로 안심해도 된다.
 팬터마임으로 만든 침대 위에서\n자는 모습이 드물게 발견된다.\n잘 때도 다채로운 팬터마임을 보여주는 마임맨을\n열심히 흉내 내고 있다고 한다.
@@ -6477,8 +6792,12 @@ Text File : MD_pokedex_data
 사람들을 잠으로 끌어들여\n악몽을 꾸게 하는 능력을 가진 다크라이.\n잠든 동안에도 다크홀을 사용하려는 모습이\n목격되었는데, 넘쳐흐르는 힘을\n스스로도 억제할 수 없는 걸지도 모른다.
 사람이나 포켓몬이 꾼 꿈을 먹는 포켓몬.\n즐거운 꿈을 먹으면 분홍색 연기를 뿜어낸다.\n잠결에도 주위 사람이나 포켓몬의 꿈을 먹고\n즐거운 듯이 무늬를 빛내는 모습이 발견된다.
 눈을 뜨고 깨어 있는 것처럼 보이지만\n사실 잠들어 있다. 먹은 꿈을 연기로\n실체화하는 힘이 있는데, 그 연기가 꿈의 형태로\n변형되는 것을 보았다는 연구자도 있다.
+동료와 서로 달라붙는 습성이 있다.\n가끔 스스로 뿜어낸 솜에 둘러싸여 잠드는 것은\n동료들에게 둘러싸인 듯한 온기를 느끼고\n안심할 수 있기 때문이라고 한다.
+솜을 흩뿌리며 장난치는 것을 매우 좋아한다.\n가끔 솜투성이가 되어 잠든 모습을 볼 수 있는데\n장난을 친 직후인 것인지 잠자는 모습이\n어딘가 의기양양하고 만족스러워 보인다.
 마음에 드는 돌에 구멍을 파서 산다.\n가끔 돌을 껴안고 자는 모습이 발견되는데\n마음에 드는 돌을 발견해서 만족하는 사이에\n잠들어 버린 걸지도 모른다.
 자기 영역에 대한 의식이 강해 암석 지대를 둘러싸고\n암팰리스끼리 격렬히 싸운다.\n영역을 확보하고 만족했는지\n바위 위에서 무방비하게 자기도 한다.
+몬스터볼과 닮은 깜놀버슬의 무늬는\n포켓몬을 유인하는 효과가 있다고 전해진다.\n잠들어 있을 때도 포켓몬이 접근해서\n포자를 뿜어내 외부의 적으로부터 몸을 지키고 있다.
+갓을 움직여 먹이를 유인하는 춤을 추지만\n속아 넘어가는 포켓몬은 드물다.\n자면서 춤을 춰 유인하는 모습도 발견되지만\n성공률은 깨어있을 때보다 더 낮다.
 무작정 승부를 걸고 쓰러질 때마다 강하고 늠름하게\n성장해 간다. 드물게 울먹이며 잠든\n수리둥보를 볼 수 있는데, 꿈속에서도 강한 상대에게\n싸움을 걸고 있는 걸지도 모른다.
 동료를 위해서라면 아무리 상처를 입더라도\n싸움을 관두지 않는 용감한 넓은 하늘의 전사.\n언제든지 싸울 수 있도록 준비하는 건지\n잠들 때도 날개를 정돈하는 모습을 볼 수 있다.
 제멋대로에 응석꾸러기인 티고라스.\n자면서 큰 턱을 움직여서 근처에 있는 것을 \n물려고 하는 것처럼 보이지만\n꿈에서 누군가에게 응석을 부리며\n장난치고 있는 걸지도 모른다.
@@ -6624,6 +6943,7 @@ Text File : MD_pokemons
 블래키
 니로우
 야도킹
+무우마
 마자용
 강철톤
 단단지
@@ -6694,6 +7014,7 @@ Text File : MD_pokemons
 렌트라
 흔들풍손
 둥실라이드
+무우마직
 돈크로우
 꼬지지
 흉내내
@@ -6715,8 +7036,12 @@ Text File : MD_pokemons
 다크라이
 몽나
 몽얌나
+소미안
+엘풍
 돌살이
 암팰리스
+깜놀버슬
+뽀록나
 수리둥보
 워글
 티고라스
@@ -7018,6 +7343,7 @@ Text File : MD_pokemon_main_skills
 자신과 팀의 나무열매를 획득한다\n특정 조건을 만족하면 효과가 더욱 상승한다
 꿈의조각 x[Digit:Digit7 separator="Default" ]개를 획득한다\n그리고 잠만보의 에너지를 [Digit:Digit4 idx="1" separator="Default" ] 증가시킨다
 잠만보의 에너지를 [Digit:Digit7 separator="Default" ] 늘린다\n그리고 필드에 나무열매 존을 펼친다
+다음 요리에서 냄비의 용량을 [Digit:Digit7 separator="Default" ]개 늘린다\n그리고 요리의 대성공 확률이 [Digit:Digit3 idx="1" ]% 오른다
 에너지 차지S
 에너지 차지M
 꿈의조각 획득S
@@ -7067,6 +7393,7 @@ Text File : MD_pokemon_main_skills
 용성군(나무열매 버스트)
 파동탄(꿈의조각 획득S)
 사이코브레이크(나무열매 존)
+매지컬플레임(요리 어드밴스S)
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7093,6 +7420,7 @@ Text File : MD_pokemon_main_skill_filters
 마이너스
 요리 어시스트S
 나무열매 존
+요리 어드밴스S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7515,6 +7843,9 @@ Text File : MD_sleeping_faces
 빈둥빈둥잠
 현자잠
 번뜩임잠
+머리나부끼며잠
+부유잠
+놀래키며잠
 꼬리숨긴잠
 참기잠
 전용포즈잠
@@ -7726,6 +8057,9 @@ Text File : MD_sleeping_faces
 대회전잠
 부유잠
 둥가둥가잠
+삐딱부유잠
+부유잠
+주문외며잠
 날개정돈잠
 날개쉬기잠
 보석지키며잠
@@ -7789,12 +8123,24 @@ Text File : MD_sleeping_faces
 부유부비부비잠
 얼굴쓱쓱잠
 꿈연기잠
+파닥파닥잠
+빙그르르잠
+솜에묻혀잠
+왕하품잠
+둥실둥실잠
+솜어지르며잠
 껍질에숨기잠
 껍질나온잠
 껍질소중히잠
 껍질에숨기잠
 껍질나온잠
 껍질위잠
+의태잠
+갓흔들잠
+포자뿜어내고잠
+의태잠
+유인잠
+포자날리고잠
 날개쉬기잠
 날갯짓잠
 잠투정잠
@@ -8542,6 +8888,7 @@ Pokémon Sleep 세계에 어서 오렴!\n내 이름은 [System:Color r="23" g="2
 언제나처럼 잠자는 모습을 리서치하고\n포켓사블레를 주면 친해질 수 있단다
 그리고 아무래도 다크라이는\n신월 때만 잠을 자러 오는 것 같아
 그리고 아무래도 [Name:PokemonName ][Kor:Particle type="1" ]\n신월 때만 잠을 자러 오는 것 같아
+그리고 아무래도 [Name:PokemonName ][Kor:Particle type="1" ]\n특별한 기간에만\n잠을 자러 오는 것 같아
 매월 신월 때에는\n잊지 말고 수면 리서치를 해서\n다크라이도 잠자러 올 수 있게 하자
 매월 신월 때에는\n잊지 말고 수면 리서치를 해서\n[Name:PokemonName ]도 잠자러 올 수 있게 하자
 이 [System:Color r="255" g="107" b="55" a="255" ]번뜩임 씨앗[System:Color a="255" ]은 네게 돌려줄게\n나중에 다크라이에게 사용해 보렴!
@@ -8606,6 +8953,7 @@ Text File : MD_weekly_mission_types
 수면 리서치 등으로 포켓몬의 사탕을 획득해서\n포켓몬을 강화해 봅시다
 [잠자기] 버튼을 누른 뒤\n표시되는 팝업에서\n향로를 세팅하고\n수면 리서치를 진행해 봅시다
 수면 리서치에서\n미라클 스냅을 모아 봅시다
+지정된 식재료를 많이 사용해서\n요리를 만들어 봅시다
 [Name:PokemonType ]타입 포켓몬을 1마리 이상\n팀에 편성한 상태로 수면 계측을 해 봅시다\n(하루에 [Digit:Digit2 idx="1" ]시간까지 카운트됩니다)
 ~~~~~~~~~~~~~~~
 Text File : MD_weekly_report_comment
@@ -9014,6 +9362,7 @@ Lv.[Digit:Digit3 ]
 ※선택된 메인 스킬의 효과는\n[Name:MainSkill ]의\n메인 스킬 레벨에 따라 정해집니다
 ※선택된 메인 스킬의 효과는\n올마이티(손가락흔들기)의 메인 스킬 레벨과\n대상 메인 스킬의 상한 레벨에 따라 정해집니다
 ※메인 스킬의 효과로 상승하는 대성공 확률의 상한은\n최대 +[Digit:Digit4 separator="Default" ]%까지입니다\n이미 최대일 경우, 이 메인 스킬은 발동하지 않습니다
+※메인 스킬의 효과로 상승하는 대성공 확률의 상한은\n최대 [Digit:Digit4 separator="Default" ]%까지입니다
 ※메인 스킬의 효과로 소지 한도를 초과해서 보유할 수 있는\n나무열매와 식재료의 총 개수는 [Digit:Digit4 separator="Default" ]개까지입니다
 ※팀 포켓몬 1마리의 기력을 회복할 때,\n기력이 가장 낮은 포켓몬이 대상이 될 확률이 높습니다
 ※[Name:Item idx="1" ][Kor:Particle type="1" ] 도구 가방에\n최대 [Digit:Digit3 idx="2" ]개까지 소지할 수 있습니다
@@ -9078,6 +9427,7 @@ Lv.[Digit:Digit3 ]
 ※[Name:PokemonName ][Kor:Particle type="2" ]\n도우미 팀에서 제외해도\n나무열매 존의 효과는 사라지지 않습니다
 ※[나무열매 존] 효과의 상한은 [Digit:Digit4 separator="Default" ]%입니다\n메인 스킬이 발동할 때마다 [나무열매 존]의 효과는\n상한에 도달할 때까지 중첩됩니다
 ※메인 스킬 발동 시\n나무열매 상자에 들어 있는 모든 나무열매가\n즉시 에너지로 바뀝니다
+다음 요리에서 냄비의 용량을 [Digit:Digit7 separator="Default" ]개 늘린다\n그리고 요리의 대성공 확률이 [Digit:Digit3 idx="1" ]% 오른다\n효과는 요리를 대성공하거나\n필드를 이동할 때까지 지속된다
 올마이티에 대하여
 습득할 수 있는 메인 스킬 일람
 세팅할 수 있는 메인 스킬 일람
@@ -9366,6 +9716,7 @@ Text File : PokemonHeight
 1.0m
 0.5m
 2.0m
+0.7m
 1.3m
 9.2m
 0.6m
@@ -9437,6 +9788,7 @@ Text File : PokemonHeight
 0.4m
 1.2m
 0.9m
+0.9m
 0.5m
 0.6m
 0.6m
@@ -9458,7 +9810,11 @@ Text File : PokemonHeight
 0.6m
 1.1m
 0.3m
+0.7m
+0.3m
 1.4m
+0.2m
+0.6m
 0.5m
 1.5m
 0.8m
@@ -9730,6 +10086,7 @@ Text File : PokemonWeight
 27.0kg
 2.1kg
 79.5kg
+1.0kg
 28.5kg
 400.0kg
 20.5kg
@@ -9800,6 +10157,7 @@ Text File : PokemonWeight
 42.0kg
 1.2kg
 15.0kg
+4.4kg
 27.3kg
 15.0kg
 13.0kg
@@ -9821,8 +10179,12 @@ Text File : PokemonWeight
 50.5kg
 23.3kg
 60.5kg
+0.6kg
+6.6kg
 14.5kg
 200.0kg
+1.0kg
+10.5kg
 10.5kg
 41.0kg
 26.0kg
@@ -9930,6 +10292,7 @@ Galaxy Watch\n수면 리서치 특전
 Garmin\n수면 리서치 특전
 콜라보 기념 선물
 뮤 육성 선물\n[Digit:Digit2 ]일차
+이브이의 날\n스페셜 선물
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10020,6 +10383,7 @@ Text File : RecipeSortType
 ID
 에너지
 레시피 레벨
+식재료 수
 ~~~~~~~~~~~~~~~
 Text File : Remote_Title_SCENE
 ~~~~~~~~~~~~~~~
@@ -10202,6 +10566,36 @@ Google Play에서 환불 처리된 상품이 있습니다.\n해당 상품을 회
 ~~~~~~~~~~~~~~~
 Text File : Signup_SCENE
 ~~~~~~~~~~~~~~~
+개인정보처리방침
+이용약관
+발송
+취소
+다음으로
+메일 재발송/메일 주소 변경
+메일 재발송
+메일 주소의 형식이 올바르지 않습니다
+메일 주소 입력
+「Pokémon Sleep」을 플레이하려면\n보호자의 허가가 필요합니다
+보호자의 메일 주소를\n입력해 주십시오
+보호자에게 발송된 메일에서\n「Pokémon Sleep」 플레이에 대한 허가를\n받아 주십시오
+허가를 받으면\n[다음으로]를 눌러 주십시오
+기다리시는 동안 개인정보처리방침에서\n여러분의 정보가 어떻게 사용되는지\n확인하실 수 있습니다\n또한, 이용약관도 확인하실 수 있습니다
+보호자에게 발송된 메일에서\n허가 내용을 확인해 주십시오
+보호자 동의 절차
+닫는다
+보호자 동의 절차가\n완료되지 않았습니다
+보호자가 「Pokémon Sleep」\n플레이를 허가하지 않아\n절차를 진행할 수 없습니다
+「Pokémon Sleep」을\n플레이할 수 있게 되었습니다
+연결 시간이 초과되었습니다
+메일을 재발송했습니다
+확인
+확인
+확인
+확인
+확인
+OK
+보호자에 의해 동의 상태가\n변경되었습니다\n갱신을 위해 타이틀로 돌아갑니다
+확인
 동의한다
 이 어카운트의 데이터는\n이미 다른 단말기에서 이어받았습니다
 이어받은 단말기로 플레이해 주십시오
@@ -10321,6 +10715,7 @@ Pokémon Sleep을 플레이하기 위해\n필요한 저장 공간이 부족하�
 저장 데이터에 대하여
 Pokémon Sleep을 플레이하기 위해서는\n이용약관과 개인정보처리방침을 확인하고\n동의하셔야 합니다.
 이용약관에 동의합니다
+개인정보처리방침을 확인했습니다
 개인정보처리방침을 확인했습니다
 수면 계측 데이터를 포함한 저장 데이터는\n서버에 저장됩니다.
 데이터에 대하여 동의한다
@@ -10955,11 +11350,18 @@ x[Digit:Digit2 ]
 졸음 파워가 모여\n비경의 조사가 진행되었다
 모두의 졸음 파워로 조사가 진행되어\n비경의 안쪽으로 이어지는 길을 발견했다!
 졸음 파워로 조사가 진행되어\n비경의 안쪽으로 이어지는 길을 발견했다!
+모두의 졸음 파워로 조사가 진행되어\n비경의 최심부에 도착했다!
+졸음 파워로 조사가 진행되어\n비경의 최심부에 도착했다!
+모두의 졸음 파워가 모여\n비경의 조사가 더 진행되었다
+졸음 파워가 모여\n비경의 조사가 더 진행되었다
 모두의 졸음 파워도 모이기 시작했다!
 졸음 파워가 영향을 준다
 이벤트 졸음 파워
 [Name:PokemonName ][Kor:Particle type="4" ] [Name:PokemonName idx="1" ][Kor:Particle type="1" ]\n아직 기분 좋게 잠들어 있다
 [Name:PokemonName ][Kor:Particle type="1" ] 아직 잠들어 있다\n잠자는 모습을 본 [Name:PokemonName idx="1" ][Kor:Particle type="1" ]\n즐거워 보인다
+들어간다
+예사롭지 않은 기척이 느껴진다
+비경의 동굴
 번뜩임 씨앗에 대하여
 동료가 될 수 있는 [Name:PokemonName ][Kor:Particle type="1" ] 1마리뿐입니다
 프렌드 포인트를 MAX로 만들면\n[System:Color r="255" g="107" b="55" a="255" ]번뜩임 씨앗[System:Color a="255" ]을 획득할 수 있습니다
@@ -11359,6 +11761,11 @@ Text File : SnorlaxRank_Sub
 ~~~~~~~~~~~~~~~
 Text File : SocialResearch_SCENE
 ~~~~~~~~~~~~~~~
+--
+친구에서 삭제
+신청 삭제
+이 플레이어의 스테이터스는\n현재 확인 중입니다
+확인
 패턴 코드 스캔
 친구 신청을 보냈습니다
 송신 성공
@@ -11542,6 +11949,7 @@ OK
 그날의 수면 스코어
 그날의 졸음 파워
 그날의 수면 타입
+그날의 포켓몬의 수면 타입
 총 수면 시간
 역대 최고 졸음 파워
 계측 디바이스의 종류
@@ -11632,6 +12040,7 @@ Text File : SupportPokemonSkill_GROUP
 꿈의조각 x[Digit:Digit4 separator="Default" ] 획득!\n그리고 에너지 [Digit:Digit4 idx="1" separator="Default" ] 획득!
 에너지 [Digit:Digit5 separator="Default" ] 획득!\n그리고 나무열매 존 전개!\n마고열매의 에너지가 [Digit:Digit3 idx="1" ]％ 상승!
 에너지 [Digit:Digit5 separator="Default" ] 획득!\n나무열매 존의 효과가 상한에 도달하여\n나무열매 존은 펼쳐지지 않았다!
+요리 냄비의 용량이 [Digit:Digit3 ]개 늘었다!\n그리고 요리의 대성공 확률이 [Digit:Digit3 idx="1" ]% 올랐다!
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~
@@ -11683,6 +12092,7 @@ Pokémon GO Plus +와\n동기화하겠습니까?
 Now Loading...([Digit:Digit3 ]%)
 ©2023 Pokémon. ©1995-2023 Nintendo/Creatures Inc. /GAME FREAK inc. \nDeveloped by SELECT BUTTON inc.
 ©Pokémon/Nintendo/Creatures/GAME FREAK\nDeveloped by SELECT BUTTON inc.
+©Pokémon/Nintendo/Creatures/GAME FREAK
 MENU
 서포트 ID: 탭해서 표시
 Ver.[Digit:Digit2 ].[Digit:Digit3 idx="1" ].[Digit:Digit3 idx="2" ]
@@ -11861,8 +12271,10 @@ Text File : Tutorial_GROUP
 잘 준비가 됐다면 앱을 켜서 잠만보를 재워 봅시다
 [System:Color r="29" g="162" b="255" a="255" ]수면 시의 소음[System:Color a="255" ] 확인 및 분석 기능
 [System:Color r="29" g="162" b="255" a="255" ]수면 계측 실패 회피[System:Color a="255" ] 기능
+[System:Color r="29" g="162" b="255" a="255" ]수면 시의 소음 레벨 [System:Color a="255" ]측정 기능
 (앱의 백그라운드 실행으로 인한\n측정 에러 회피 기능)
 ※녹음된 음성 데이터는 [System:Color r="23" g="202" b="78" a="255" ]본인만[System:Color a="255" ] 확인할 수 있으며\n서버에 송신되지 않습니다. 또, 음성 이외의\n데이터도 제삼자에게 공유되지 않습니다.
+※[System:Color r="23" g="202" b="78" a="255" ]측정된 소음 레벨[System:Color a="255" ]은 서버에 송신되지 않습니다.\n또, 제삼자에게 공유되지 않습니다.
 수면 계측 중의 마이크 접근에 대하여
 수면 계측에 필요한\n다음 기능을 사용하기 위해서\n[System:Color r="255" g="107" b="55" a="255" ]마이크 접근 권한[System:Color a="255" ]이 필요합니다
 수면 계측 방법
@@ -11892,6 +12304,7 @@ Pokémon GO Plus +의 알람 설정과\n본체 설정 등은 홈 화면 오른�
 환상의 포켓몬 리서치
 [System:Color r="255" g="107" b="55" a="255" ]환상의 포켓몬[System:Color a="255" ]인 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ][Kor:Particle type="1" ]\n1마리만 동료로 삼을 수 있습니다\n대신, 당신의 [Name:PokemonName ][Kor:Particle type="3" ]\n신월의 [System:Color r="255" g="107" b="55" a="255" ]뉴 문 데이 기간에 한해[System:Color a="255" ]\n다시 잠들러 와 줍니다\n리서치에 협력을 받아 봅시다!
 각 [System:Color r="255" g="107" b="55" a="255" ]환상의 포켓몬[System:Color a="255" ]은\n1마리만 동료로 삼을 수 있습니다\n대신, 당신의 환상의 포켓몬이\n신월의 [System:Color r="255" g="107" b="55" a="255" ]뉴 문 데이 기간에 한해[System:Color a="255" ]\n다시 잠들러 와 줍니다\n리서치에 협력을 받아 봅시다!
+각 [System:Color r="255" g="107" b="55" a="255" ]환상의 포켓몬[System:Color a="255" ]은\n1마리만 동료로 삼을 수 있습니다\n대신, 당신의 환상의 포켓몬이\n[System:Color r="255" g="107" b="55" a="255" ]특별한 기간에 한해[System:Color a="255" ]\n다시 잠들러 와 줍니다\n리서치에 협력을 받아 봅시다!
 [Name:PokemonName ]의\n[System:Color r="255" g="107" b="55" a="255" ]프렌드 포인트가 Max[System:Color a="255" ]가 될 때마다\n[System:Color r="255" g="107" b="55" a="255" ][Name:Item type="Coin" idx="2" ][System:Color a="255" ][Kor:Particle type="2" ]\n받을 수 있습니다
 환상의 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]프렌드 포인트가 Max[System:Color a="255" ]가 될 때마다\n그 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]번뜩임 씨앗[System:Color a="255" ]을 받을 수 있습니다
 「[System:Color r="255" g="107" b="55" a="255" ]제12회 뉴 문 데이[System:Color a="255" ]」부터\n뮤가 다시 잠들러 올지도 모릅니다
