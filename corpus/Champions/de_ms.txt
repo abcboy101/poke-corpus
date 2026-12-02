@@ -30,7 +30,7 @@ Du konntest das Geschenk nicht annehmen,\nda du keinen Platz dafür hast.
 Makellose Einzelkämpfe
 Makellose Doppelkämpfe
 Überbekleidungsfan
-Sammle [Digit:3digits ] [DE:Qty S="Kleidungsstück" P="Kleidungsstücke" ] der Kategorie\nÜberbekleidung! (Oberteile zählen nicht.)
+Sammle [Digit:3digits ] [DE:Qty S="Kleidungsstück" P="Kleidungsstücke" ] der Kategorie Über-\nbekleidung oder Oberteile (keine Unterbekleidung)!
 Beinbekleidungsfan
 Sammle [Digit:3digits ] [DE:Qty S="Kleidungsstück" P="Kleidungsstücke" ] der Kategorie\nBeinbekleidung!
 Iconsammlung
@@ -322,10 +322,11 @@ Kampf! (Trainer)
 Kampf! (Trainer)
 Kampf! (Trainer)
 Zufällig
+[~ 13]
 Kampf! (Kampfkuppel)
 Kampf! (Arenaplatz)
-[~ 15]
 [~ 16]
+[~ 17]
 Für diese Kampfmusik ist eine Mitgliedschaft nötig.\nMöchtest du eine Mitgliedschaft kaufen?
 Kostenpflichtige Mitgliedschaft nötig.
 Du hast keine Kampfmusik in dieser Kategorie.
@@ -349,6 +350,14 @@ Kampf! (Team Flare Nouveau)
 Kampf! (Flordelis)
 Kampf! (Team Flare)
 Kampf! (Flordelis)
+Kampf! (Wildes Pokémon)
+Kampf! (Regirock/Regice/Registeel)
+Kampf! (Legendäres Pokémon)
+Kampf! (Legendäres Pokémon)
+Kampf! (Hüterin Connie)
+Kampf! (Wildes Pokémon)
+Kampf! (Legendärer Gigant)
+Kampf! (Hisuis Einwohner)
 ~~~~~~~~~~~~~~~
 Text File : bgm_series
 ~~~~~~~~~~~~~~~
@@ -366,6 +375,7 @@ Pokémon Sonne und Pokémon Mond
 Pokémon: Let’s Go, Pikachu! und Pokémon: Let’s Go, Evoli!
 Pokémon Schwert und Pokémon Schild
 Pokémon Strahlender Diamant und\nPokémon Leuchtende Perle
+Pokémon-Legenden: Arceus
 Pokémon Karmesin und Pokémon Purpur
 Pokémon Champions
 Pokémon-Legenden: Z-A
@@ -427,11 +437,24 @@ Möchtest du dieses Kampfteam löschen?
 Möchtest du hier eine Kopie des Kampfteams anlegen?\nHinweis: Das ursprüngliche Kampfteam wird überschrieben.
 Wähle aus, wohin du das Kampfteam kopieren möchtest.
 Bitte wähle ein Kampfteam aus.
+Austauschen
+Ins Team aufnehmen
+Ins Team aufnehmen
+Bericht
+Training
+Regulär rekrutieren
+Bitte wähle ein Pokémon aus.
+[~ 62]
+[~ 63]
+Dein Team enthält zu viele teilnahmebeschränkte\nPokémon.
 ~~~~~~~~~~~~~~~
 Text File : btl_app
 ~~~~~~~~~~~~~~~
 [Name:TrainerName ]
 Wenn du den Kampf aufgibst, wird er als Niederlage gewertet.\nBist du sicher, dass du aufgeben möchtest?
+[~ 2]
+[~ 3]
+[~ 4]
 Omni-Ring
 Zurück
 [Name:Move ]
@@ -477,12 +500,13 @@ Mega-Entwicklung
 [Name:Item Idx="1" ]\nvon [Name:PokemonNickname ]
 Eingabezeit
 [Name:Effective ]
-[~ 47]
+[~ 50]
 [Digit:3digits ]
 /[Digit:3digits ]
 [Digit:2digits Idx="1" ]
 bis zum Ende des Kampfs
 Daten werden übermittelt...
+[~ 56]
 Möchtest du das Tutorial abbrechen?\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Es wird dann nicht als abgeschlossen angesehen.[System:Color a="255" ]
 Möchtest du das Tutorial abbrechen?
 Möchtest du das Tutorial überspringen?\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Es wird dann als abgeschlossen angesehen.[System:Color a="255" ]
@@ -983,22 +1007,24 @@ Der Angriffs-Wert von [Name:PokemonNickname ] erreicht das Maximum!
 Der Angriffs-Wert von [Name:PokemonNickname ] (Gegner) erreicht das Maximum!
 [~ 198]
 [~ 199]
+[~ 200]
+[~ 201]
 [Name:PokemonNickname ] setzt Gegner mit Erzwinger unter Druck!
 [Name:PokemonNickname ] (Gegner) setzt Gegner mit Erzwinger unter Druck!
 [Name:PokemonNickname ] hat das Item [Name:Item Idx="1" ] gefunden!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] (Gegner) hat das Item\n[Name:Item Idx="1" ] gefunden!
 [Name:PokemonNickname ] konnte kein Item abgenommen werden!
 [Name:PokemonNickname ] (Gegner) konnte kein Item abgenommen werden!
-[~ 206]
-[~ 207]
-[~ 208]
-[~ 209]
-[~ 210]
-[~ 211]
+[Name:PokemonNickname ] kommt nicht in Fahrt!
+[Name:PokemonNickname ] (Gegner) kommt nicht in Fahrt!
+[Name:PokemonNickname ] kriegt schließlich doch noch die Kurve!
+[Name:PokemonNickname ] (Gegner) kriegt schließlich doch noch die Kurve!
 [~ 212]
 [~ 213]
 [~ 214]
 [~ 215]
+[~ 216]
+[~ 217]
 [Name:PokemonNickname ] tauscht Fähigkeiten mit dem Ziel!
 [Name:PokemonNickname ] (Gegner) tauscht Fähigkeiten mit dem Ziel!
 [Name:PokemonNickname ] sammelt sich, um die nächste Attacke zu überstehen!
@@ -1097,8 +1123,8 @@ Der Elektromagnetismus von [Name:PokemonNickname ] (Gegner) hört auf zu wirken!
 [Name:PokemonNickname ] (Gegner) wurde schläfrig gemacht!
 [Name:PokemonNickname ] zieht alle Aufmerksamkeit auf sich!
 [Name:PokemonNickname ] (Gegner) zieht alle Aufmerksamkeit auf sich!
-[~ 314]
-[~ 315]
+[~ 316]
+[~ 317]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] tauscht Änderungen an\nAngriff und Spezial-Angriff mit dem Ziel!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] (Gegner) tauscht Änderungen an\nAngriff und Spezial-Angriff mit dem Ziel!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] tauscht Änderungen an\nVerteidigung und Spezial-Verteidigung mit dem Ziel!
@@ -1107,8 +1133,8 @@ Der Elektromagnetismus von [Name:PokemonNickname ] (Gegner) hört auf zu wirken!
 [Name:PokemonNickname ] (Gegner) tauscht Items mit dem Ziel!
 [Name:PokemonNickname ] erhält das Item [Name:Item Idx="1" ]!
 [Name:PokemonNickname ] (Gegner) erhält das Item [Name:Item Idx="1" ]!
-[~ 324]
-[~ 325]
+[~ 326]
+[~ 327]
 Das Heilopfer erreicht [Name:PokemonNickname ]!
 Das Heilopfer erreicht [Name:PokemonNickname ] (Gegner)!
 Der Wunschtraum von [Name:PokemonNickname ] erfüllt sich!
@@ -1135,10 +1161,10 @@ Der gehortete Effekt von [Name:PokemonNickname ] (Gegner) hört auf zu wirken!
 [Name:PokemonNickname ] (Gegner) nimmt über seine Wurzeln Nährstoffe auf!
 [Name:PokemonNickname ] hat seine Wurzeln fest verankert!
 [Name:PokemonNickname ] (Gegner) hat seine Wurzeln fest verankert!
-[~ 352]
-[~ 353]
 [~ 354]
 [~ 355]
+[~ 356]
+[~ 357]
 [Name:PokemonNickname ] kommt zu [Name:TrainerName Idx="1" ] zurück!
 [Name:PokemonNickname ] (Gegner) kommt zu [Name:TrainerName Idx="1" ] zurück!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] tauscht den Wert seines Angriffs\nmit dem seiner Verteidigung!
@@ -1173,8 +1199,8 @@ Der Delegator von [Name:PokemonNickname ] (Gegner) hört auf zu wirken!
 [Name:PokemonNickname ] (Gegner) wird in dem Strudel gefangen!
 [Name:PokemonNickname ] wurde in wirbelndem Feuer eingeschlossen!
 [Name:PokemonNickname ] (Gegner) wurde in wirbelndem Feuer eingeschlossen!
-[~ 390]
-[~ 391]
+[Name:PokemonNickname ] wurde in wirbelndem Magma eingeschlossen!
+[Name:PokemonNickname ] (Gegner) wurde in wirbelndem Magma eingeschlossen!
 [Name:PokemonNickname ] wurde durch Sandgrab gefangen!
 [Name:PokemonNickname ] (Gegner) wurde durch Sandgrab gefangen!
 [Name:PokemonNickname ] hat keine Attacken mehr übrig!
@@ -1193,10 +1219,10 @@ Der Delegator von [Name:PokemonNickname ] (Gegner) hört auf zu wirken!
 [Name:PokemonNickname ] (Gegner) hat die Dimensionen verdreht!
 Abgesang von [Name:PokemonNickname ] steht bei [Digit:1digit Idx="1" ]!
 Abgesang von [Name:PokemonNickname ] (Gegner) steht bei [Digit:1digit Idx="1" ]!
-[~ 410]
-[~ 411]
 [~ 412]
 [~ 413]
+[~ 414]
+[~ 415]
 [Name:PokemonNickname ] kann nicht mehr fliehen!
 [Name:PokemonNickname ] (Gegner) kann nicht mehr fliehen!
 [Name:PokemonNickname ] kann nicht fliehen!
@@ -1246,8 +1272,8 @@ Die Heilung von [Name:PokemonNickname ] (Gegner) wurde verhindert!
 [Name:PokemonNickname ] (Gegner) verliert einige KP!
 Aber [Name:PokemonNickname ] trägt kein Item bei sich,\ndas es einsetzen könnte!
 Aber [Name:PokemonNickname ] (Gegner) trägt kein Item bei sich,\ndas es einsetzen könnte!
-[~ 463]
-[~ 464]
+[~ 465]
+[~ 466]
 Dank des Items [Name:Item Idx="1" ] kann [Name:PokemonNickname ]\nschneller handeln als sonst!
 Dank des Items [Name:Item Idx="1" ] kann [Name:PokemonNickname ] (Gegner)\nschneller handeln als sonst!
 [Name:PokemonNickname ] verbessert die Genauigkeit seiner nächsten Attacke\nmithilfe des Items [Name:Item Idx="1" ]!
@@ -1274,8 +1300,8 @@ Dank des Items [Name:Item Idx="1" ] kann [Name:PokemonNickname ] (Gegner)\nschne
 [Name:PokemonNickname ] (Gegner) wurde durch den Fluch verletzt!
 [Name:PokemonNickname ] sieht einen Angriff voraus!
 [Name:PokemonNickname ] (Gegner) sieht einen Angriff voraus!
-[~ 491]
-[~ 492]
+[~ 493]
+[~ 494]
 [Name:PokemonNickname ] wurde von [Name:Move Idx="1" ] getroffen!
 [Name:PokemonNickname ] (Gegner) wurde von [Name:Move Idx="1" ] getroffen!
 [Name:PokemonNickname ] kann aufgrund von Erdanziehung\nnicht mehr in der Luft bleiben!
@@ -1316,14 +1342,14 @@ Die nächste Attacke von [Name:PokemonNickname ] nimmt durch\nElektrifizierung d
 Die nächste Attacke von [Name:PokemonNickname ] (Gegner) nimmt durch\nElektrifizierung den Typ Elektro an!
 Dank des Items [Name:Item Idx="1" ] ist [Name:PokemonNickname ]\nnicht von [Name:Move Idx="2" ] betroffen!
 Dank des Items [Name:Item Idx="1" ] ist [Name:PokemonNickname ] (Gegner)\nnicht von [Name:Move Idx="2" ] betroffen!
-[~ 533]
-[~ 534]
+[~ 535]
+[~ 536]
 [Name:PokemonNickname ] strahlt eine Feenaura aus!
 [Name:PokemonNickname ] (Gegner) strahlt eine Feenaura aus!
 [Name:PokemonNickname ] wird vom Elektrofeld geschützt!
 [Name:PokemonNickname ] (Gegner) wird vom Elektrofeld geschützt!
-[~ 539]
-[~ 540]
+[~ 541]
+[~ 542]
 [Name:PokemonNickname ] wurde verletzt!
 [Name:PokemonNickname ] (Gegner) wurde verletzt!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] gibt [Name:PokemonNickname Idx="2" ]\ndas Item [Name:Item Idx="1" ] zum Tragen!
@@ -1332,14 +1358,12 @@ Dank des Items [Name:Item Idx="1" ] ist [Name:PokemonNickname ] (Gegner)\nnicht 
 [Name:PokemonNickname ] (Gegner) ist im Klebenetz gefangen!
 [Name:PokemonNickname ] wird vom Nebelfeld geschützt!
 [Name:PokemonNickname ] (Gegner) wird vom Nebelfeld geschützt!
-[~ 549]
-[~ 550]
+[~ 551]
+[~ 552]
 [Name:PokemonNickname Idx="1" ] plagt [Name:PokemonNickname ]!
 [Name:PokemonNickname Idx="1" ] (Gegner) plagt [Name:PokemonNickname ]!
 [Name:PokemonNickname Idx="1" ] plagt [Name:PokemonNickname ] (Gegner)!
 [Name:PokemonNickname Idx="1" ] (Gegner) plagt [Name:PokemonNickname ] (Gegner)!
-[~ 555]
-[~ 556]
 [~ 557]
 [~ 558]
 [~ 559]
@@ -1419,70 +1443,72 @@ Dank des Items [Name:Item Idx="1" ] ist [Name:PokemonNickname ] (Gegner)\nnicht 
 [~ 633]
 [~ 634]
 [~ 635]
+[~ 636]
+[~ 637]
 [Name:PokemonNickname ] tauscht seinen Initiative-Wert mit dem des Ziels!
 [Name:PokemonNickname ] (Gegner) tauscht seinen Initiative-Wert mit dem des Ziels!
 [Name:PokemonNickname ] braucht sein Feuer komplett auf!
 [Name:PokemonNickname ] (Gegner) braucht sein Feuer komplett auf!
 [Name:PokemonNickname ] kann die Attacke durch die Wirkung\nvon Neck Strike nicht einsetzen!
 [Name:PokemonNickname ] (Gegner) kann die Attacke durch die Wirkung\nvon Neck Strike nicht einsetzen!
-[~ 642]
-[~ 643]
 [~ 644]
 [~ 645]
+[~ 646]
+[~ 647]
 [Name:PokemonNickname ] wird vom Psychofeld geschützt!
 [Name:PokemonNickname ] (Gegner) wird vom Psychofeld geschützt!
 [Name:PokemonNickname ] erhitzt seinen Schnabel!
 [Name:PokemonNickname ] (Gegner) erhitzt seinen Schnabel!
-[~ 650]
-[~ 651]
 [~ 652]
 [~ 653]
 [~ 654]
+[~ 655]
+[~ 656]
 [Name:PokemonNickname Idx="1" ] führt seine zuletzt eingesetzte Attacke\nauf Befehl von [Name:PokemonNickname ] erneut aus!
 [Name:PokemonNickname Idx="1" ] (Gegner) führt seine zuletzt eingesetzte Attacke\nauf Befehl von [Name:PokemonNickname ] erneut aus!
 [Name:PokemonNickname Idx="1" ] führt seine zuletzt eingesetzte Attacke\nauf Befehl von [Name:PokemonNickname ] (Gegner) erneut aus!
 [Name:PokemonNickname Idx="1" ] (Gegner) führt seine zuletzt eingesetzte Attacke\nauf Befehl von [Name:PokemonNickname ] (Gegner) erneut aus!
 [Ctrl1:battle_oneline ]Die Fähigkeit [Name:Ability Idx="1" ] von [Name:PokemonNickname ]\nwurde übernommen!
 [Ctrl1:battle_oneline ]Die Fähigkeit [Name:Ability Idx="1" ] von [Name:PokemonNickname ] (Gegner)\nwurde übernommen!
-[~ 661]
-[~ 662]
 [~ 663]
+[~ 664]
+[~ 665]
 Die Tarnung von [Name:PokemonNickname ] ist aufgeflogen!
 Die Tarnung von [Name:PokemonNickname ] (Gegner) ist aufgeflogen!
-[~ 666]
-[~ 667]
-[~ 668]
-[~ 669]
+[Name:PokemonNickname ] ist von der Macht der Freundschaft erfüllt!
+[Name:PokemonNickname ] (Gegner) ist von der Macht der Freundschaft erfüllt!
+[~ 670]
+[~ 671]
 [Name:PokemonNickname ] konnte den Angriff nicht abwehren\nund erleidet Schaden!
 [Name:PokemonNickname ] (Gegner) konnte den Angriff\nnicht abwehren und erleidet Schaden!
-[~ 672]
-[~ 673]
 [~ 674]
 [~ 675]
 [~ 676]
 [~ 677]
 [~ 678]
 [~ 679]
+[~ 680]
+[~ 681]
 [Name:PokemonNickname ] kann nicht mehr fliehen,\nweil es Finalformation eingesetzt hat!
 [Name:PokemonNickname ] (Gegner) kann nicht mehr fliehen,\nweil es Finalformation eingesetzt hat!
-[~ 682]
-[~ 683]
 [~ 684]
 [~ 685]
 [~ 686]
 [~ 687]
+[~ 688]
+[~ 689]
 [Name:PokemonNickname ] hat die Effekte, die auf den beiden Seiten\ndes Kampffelds wirken, miteinander getauscht!
 [Name:PokemonNickname ] (Gegner) hat die Effekte, die auf den beiden Seiten\ndes Kampffelds wirken, miteinander getauscht!
 [Name:PokemonNickname ] wird in einem Fangeisen festgehalten!
 [Name:PokemonNickname ] (Gegner) wird in einem Fangeisen festgehalten!
 [Name:PokemonNickname ] kann aufgrund von Octoklammer nicht fliehen.
 [Name:PokemonNickname ] (Gegner) kann aufgrund von Octoklammer nicht fliehen.
-[~ 694]
-[~ 695]
 [~ 696]
 [~ 697]
 [~ 698]
 [~ 699]
+[~ 700]
+[~ 701]
 [Name:PokemonNickname ] wird dank Fluchttasche ausgewechselt!
 [Name:PokemonNickname ] (Gegner) wird dank Fluchttasche ausgewechselt!
 [Name:PokemonNickname ] nimmt wieder seinen ursprünglichen Typ an!
@@ -1497,20 +1523,20 @@ Kosmische Kräfte strömen aus [Name:PokemonNickname ] (Gegner)!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] hat das Item [Name:Item Idx="2" ]\nvon [Name:PokemonNickname Idx="1" ] (Gegner) zersetzt!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] (Gegner) hat das Item [Name:Item Idx="2" ]\nvon [Name:PokemonNickname Idx="1" ] zersetzt!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] (Gegner) hat das Item [Name:Item Idx="2" ]\nvon [Name:PokemonNickname Idx="1" ] (Gegner) zersetzt!
-[~ 714]
-[~ 715]
 [~ 716]
 [~ 717]
+[~ 718]
+[~ 719]
 Durch [Name:Ability Idx="1" ] kann [Name:PokemonNickname ]\nschneller handeln als sonst!
 Durch [Name:Ability Idx="1" ] kann [Name:PokemonNickname ] (Gegner)\nschneller handeln als sonst!
 Die Attacke schlug bei [Name:PokemonNickname ] fehl!
 Die Attacke schlug bei [Name:PokemonNickname ] (Gegner) fehl!
-[~ 722]
-[~ 723]
-[~ 724]
-[~ 725]
-[~ 726]
-[~ 727]
+[Name:PokemonNickname Idx="1" ] hat [Name:PokemonNickname ] eingesperrt!
+[Name:PokemonNickname Idx="1" ] (Gegner) hat [Name:PokemonNickname ] eingesperrt!
+[Name:PokemonNickname Idx="1" ] hat [Name:PokemonNickname ] (Gegner) eingesperrt!
+[Name:PokemonNickname Idx="1" ] (Gegner) hat [Name:PokemonNickname ] (Gegner) eingesperrt!
+[~ 728]
+[~ 729]
 [Name:PokemonNickname ] ist nicht mehr schläfrig!
 [Name:PokemonNickname ] (Gegner) ist nicht mehr schläfrig!
 [Name:PokemonNickname ] ist bereits schläfrig.
@@ -1529,16 +1555,14 @@ Durch den Einsatz von [Name:Move Idx="1" ] ist\n[Name:PokemonNickname ] (Gegner)
 [Name:PokemonNickname ] (Gegner) erzählt einen schlechten Witz,\nder nicht besonders gut ankommt...
 [Name:PokemonNickname ] braucht seinen Strom komplett auf!
 [Name:PokemonNickname ] (Gegner) braucht seinen Strom komplett auf!
-[~ 746]
-[~ 747]
 [~ 748]
 [~ 749]
+[~ 750]
+[~ 751]
 [Name:PokemonNickname ] hat sich verwandelt und ist zurückgekehrt!
 [Name:PokemonNickname ] (Gegner) hat sich verwandelt und ist zurückgekehrt!
-[~ 752]
-[~ 753]
-[~ 754]
-[~ 755]
+[Name:PokemonNickname ] wurde von [Name:PokemonNickname Idx="1" ] verschluckt und\nübernimmt das Kommando!
+[Name:PokemonNickname ] (Gegner) wurde von [Name:PokemonNickname Idx="1" ] verschluckt und\nübernimmt das Kommando!
 [~ 756]
 [~ 757]
 [~ 758]
@@ -1561,19 +1585,19 @@ Durch den Einsatz von [Name:Move Idx="1" ] ist\n[Name:PokemonNickname ] (Gegner)
 [~ 775]
 [~ 776]
 [~ 777]
+[~ 778]
+[~ 779]
 [Name:PokemonNickname ] gewinnt durch gefallene Mitstreiter an Kraft!
 [Name:PokemonNickname ] (Gegner) gewinnt durch gefallene Mitstreiter an Kraft!
-[~ 780]
-[~ 781]
-[~ 782]
-[~ 783]
+[Name:PokemonNickname ] kopiert die Statuswertänderungen seines Mitstreiters!
+[Ctrl1:battle_oneline ][Name:PokemonNickname ] (Gegner) kopiert die Statuswertänderungen\nseines Mitstreiters!
 [~ 784]
 [~ 785]
 [~ 786]
+[~ 787]
+[~ 788]
 [Name:PokemonNickname ] nutzt das Item Kopierkraut, um die gegnerischen\nStatuswertänderungen zu kopieren.
 [Name:PokemonNickname ] (Gegner) nutzt das Item Kopierkraut, um die gegnerischen\nStatuswertänderungen zu kopieren.
-[~ 789]
-[~ 790]
 [~ 791]
 [~ 792]
 [~ 793]
@@ -1590,16 +1614,18 @@ Durch den Einsatz von [Name:Move Idx="1" ] ist\n[Name:PokemonNickname ] (Gegner)
 [~ 804]
 [~ 805]
 [~ 806]
+[~ 807]
+[~ 808]
 [Name:PokemonNickname Idx="1" ] trinkt den von [Name:PokemonNickname ] zubereiteten Tee!
 [Name:PokemonNickname Idx="1" ] trinkt den von [Name:PokemonNickname ] (Gegner) zubereiteten Tee!
-[~ 809]
-[~ 810]
 [~ 811]
 [~ 812]
 [~ 813]
 [~ 814]
 [~ 815]
 [~ 816]
+[~ 817]
+[~ 818]
 [Name:PokemonNickname ] wurde in Sirup gehüllt!
 [Name:PokemonNickname ] (Gegner) wurde in Sirup gehüllt!
 Der Nektar von [Name:PokemonNickname ] verströmt einen süßen Geruch!
@@ -1607,9 +1633,9 @@ Der Nektar von [Name:PokemonNickname ] (Gegner) verströmt einen süßen Geruch!
 [Name:PokemonNickname ] absorbiert elektrische Energie!
 [Name:PokemonNickname ] (Gegner) absorbiert elektrische Energie!
 [Name:PokemonNickname ] legt sich ins Zeug!
-[~ 824]
-[~ 825]
 [~ 826]
+[~ 827]
+[~ 828]
 [Name:Status Idx="4" ] von [Name:PokemonNickname ] steigt!
 [Name:Status Idx="4" ] und [Name:Status Idx="5" ] von [Name:PokemonNickname ] steigen!
 [Ctrl1:battle_oneline ][Name:Status Idx="4" ], [Name:Status Idx="5" ] und [Name:Status Idx="6" ] von\n[Name:PokemonNickname ] steigen!
@@ -1770,6 +1796,8 @@ Der Nektar von [Name:PokemonNickname ] (Gegner) verströmt einen süßen Geruch!
 [Ctrl1:battle_oneline ][Name:Status Idx="4" ], [Name:Status Idx="5" ] und [Name:Status Idx="6" ] von\n[Name:PokemonNickname ] (Gegner)\r\nund\r\n[Name:PokemonNickname Idx="1" ] (Gegner)\r\nkönnen\r\nnicht\r\nweiter sinken!
 [Ctrl1:battle_oneline ][Name:Status Idx="4" ], [Name:Status Idx="5" ], [Name:Status Idx="6" ] und\n[Name:Status Idx="7" ]\r\nvon\r\n[Name:PokemonNickname ] (Gegner)\r\nund\r\n[Name:PokemonNickname Idx="1" ] (Gegner)\r\nkönnen\r\nnicht\r\nweiter sinken!
 [Ctrl1:battle_oneline ][Name:Status Idx="4" ], [Name:Status Idx="5" ], [Name:Status Idx="6" ],\n[Name:Status Idx="7" ]\r\nund\r\n[Name:Status Idx="8" ]\r\nvon\r\n[Name:PokemonNickname ] (Gegner)\r\nund\r\n[Name:PokemonNickname Idx="1" ] (Gegner)\r\nkönnen\r\nnicht\r\nweiter sinken!
+Auf Befehl des Kommandanten bleibt [Name:PokemonNickname ] auf seinem Posten!
+[Ctrl1:battle_oneline ]Auf Befehl des Kommandanten bleibt [Name:PokemonNickname ] (Gegner)\nauf seinem Posten!
 ~~~~~~~~~~~~~~~
 Text File : btl_state_syn
 ~~~~~~~~~~~~~~~
@@ -1806,7 +1834,7 @@ Das Pokémon kann nur die Attacke einsetzen,\ndie es zuletzt eingesetzt hatte, b
 Zugabe
 Die Fähigkeit des Pokémon verliert ihre Wirkung.
 Keine Fähigkeit
-Das Pokémon kann dieselbe Attacke nicht\n2-mal in Folge einsetzen.
+Das Pokémon kann dieselbe Attacke nicht\n2-mal in Folge auswählen.
 Folgensperre
 Die Initiative des Pokémon wird verdoppelt.
 Rückenwind
@@ -1859,7 +1887,7 @@ Das Pokémon nimmt zusätzlich den Typ Pflanze an.
 Waldesfluch
 Das Pokémon erleidet am Ende jeder Runde\nSchaden in Höhe von 1/8 seiner maximalen KP.\nDie KP des Pokémon an der Stelle des Anwenders\nder Attacke werden in dieser Höhe aufgefüllt.\nPflanzen-Pokémon können nicht betroffen sein.
 Egelsamen
-Das Pokémon erleidet 4 bis 5 Runden lang am\nEnde jeder Runde Schaden in Höhe von 1/8\nseiner maximalen KP und kann nicht\nausgewechselt werden.
+Das Pokémon erleidet 4 bis 5 Runden lang am\nEnde jeder Runde Schaden in Höhe von 1/8\nseiner maximalen KP.\nAußerdem kann es nicht ausgewechselt werden,\naußer es ist vom Typ Geist.
 Umschlingung
 Das Pokémon greift 2 bis 3 Runden lang an.\nWährenddessen kann es nichts anderes tun.\nDanach ist es verwirrt.
 Tobsucht
@@ -1926,11 +1954,11 @@ Komprimator
 Angriff und Verteidigung des Pokémon werden\ngetauscht.
 Ang.-Vert.-Tausch
 Die Stärke von Feuer-Attacken des Pokémon wird\num 50 % erhöht.
-Feuerfänger
-[~ 154]
-[~ 155]
-[~ 156]
-[~ 157]
+Feuer-Boost
+Das Pokémon befindet sich im Maul eines\nHeerashai und kann nicht von Attacken\ngetroffen werden oder selbst handeln.
+Kommandant
+Das Pokémon hat ein Nigiragi im Maul und kann\nnicht ausgewechselt werden.
+Kommandant
 Weder der Anwender noch das Ziel der Attacke\nkönnen ausgewechselt werden.
 Fesselbiss
 Die Genauigkeit der nächsten Attacke, die das\nPokémon einsetzt, wird um 20 % erhöht.
@@ -1953,6 +1981,7 @@ Der Kampf gegen [DE:DefArtAcc ][Name:TrainerName ] geht unentschieden aus!
 Der Kampf gegen [DE:DefArtAcc ][Name:TrainerName ] geht unentschieden aus!
 Dieser Kampf ist nicht länger gültig und wird nun beendet.
 Dieser Kampf ist nicht länger gültig und wird nun beendet.
+[~ 15]
 Es ist fehlgeschlagen!
 Das ist extrem effektiv!!
 Das ist sehr effektiv!
@@ -2031,9 +2060,9 @@ Die Zeit des anderen Spielers ist abgelaufen!\nDer Kampf wird beendet.
 Deine Zeit ist abgelaufen!\nDer Kampf wird beendet.
 Du hast zu lange keine Eingabe vorgenommen!\nDer Kampf wird beendet.
 Der andere Spieler hat zu lange keine Eingabe vorgenommen!\nDer Kampf wird beendet.
-[~ 93]
 [~ 94]
 [~ 95]
+[~ 96]
 Der Kampf wurde aufgegeben.
 Dichtes Gras schießt aus dem Boden!
 Das Grasfeld ist wieder verschwunden!
@@ -2047,9 +2076,8 @@ Das Klebenetz auf deiner Seite ist wieder verschwunden!
 Das Klebenetz auf der gegnerischen Seite ist wieder verschwunden!
 Die Attacke kann nicht eingesetzt werden, weil das Pokémon\nkeine Beere gegessen hat!
 Bei [Name:PokemonNickname ] wurde das Item\n[Name:Item Idx="1" ] erschnüffelt!
-[~ 109]
+[~ 110]
 Während der nächsten Runde ist keine Flucht möglich!
-[~ 111]
 [~ 112]
 [~ 113]
 [~ 114]
@@ -2081,17 +2109,18 @@ Während der nächsten Runde ist keine Flucht möglich!
 [~ 140]
 [~ 141]
 [~ 142]
+[~ 143]
 Der Boden fühlt sich seltsam an!
 Das Psychofeld ist wieder verschwunden!
-[~ 145]
 [~ 146]
 [~ 147]
+[~ 148]
 Beide Pokémon werden an der Flucht gehindert!
 Alle Pokémon auf dem Kampffeld beschließen,\nsich ein Tässchen Tee und eine Beere zu gönnen!
 Aber nichts geschieht!
-[~ 151]
 [~ 152]
 [~ 153]
+[~ 154]
 Es kann diese Attacke nicht einsetzen,\nweil es keine Beere trägt!
 Diese Attacke kann nicht eingesetzt werden!
 Fertig aufgeräumt!
@@ -2123,7 +2152,7 @@ Die Pokémon in deinem Team beherrschen mindestens\neine unzulässige Attacke.
 Die Probe-Rekrutierung von mindestens einem Pokémon\nin deinem Team ist abgelaufen.
 Möchtest du dein Kampfteam bearbeiten?
 Team [Digit:2digits ]
-Dein Team enthält zu viele teilnahmebeschränkte Pokémon.
+Dein Team enthält zu viele Pokémon, deren Anzahl pro Team\nbeschränkt ist.
 Das Kampfteam enthält mindestens eine unzulässige Attacke.\nErsetze sie beim Training durch eine andere.
 ~~~~~~~~~~~~~~~
 Text File : btl_tutorial
@@ -2482,8 +2511,12 @@ Es sind neue Daten vorhanden.\nDu kehrst nun zum Titelbildschirm zurück.
 Du hast ein Pokémon regulär rekrutiert!\nEs wurde in deine Box geschickt.
 Diese Funktion kannst du nicht nutzen.
 Premium-Kampfpass: Saison [Name:SeasonName ]-[Digit:2digits Idx="1" ]
-[~ 60]
+[Name:FreeWord ]
+[DE:ForceInitialCap ][Name:TransitionShort ]
+Besondere Auswahl verfügbar!
+Zu den Turnieren
 Zum Shop
+Zur Rekrutierung
 ~~~~~~~~~~~~~~~
 Text File : dressup
 ~~~~~~~~~~~~~~~
@@ -2506,7 +2539,7 @@ Fertig
 Möchtest du den derzeitigen Style speichern?
 Speichere deinen jetzigen Style oder wähle einen anderen aus.
 Nicht festgelegt
-Oberteile
+Unterbekleidung
 Überbekleidung
 Handschuhe
 Beinbekleidung
@@ -2531,6 +2564,7 @@ Lippenfarbe
 Schönheitsflecken
 Sommersprossen
 Die Farbe dieser Frisur kann nicht\ngeändert werden.
+Oberteile
 ~~~~~~~~~~~~~~~
 Text File : dressup_main
 ~~~~~~~~~~~~~~~
@@ -2804,6 +2838,33 @@ Canarys Pose
 Canarys Siegespose
 Canarys Stil
 Canarys Maske
+Matières Pose
+Matières Siegespose
+Matières Stil
+Gris’ Pose
+Gris’ Siegespose
+Gris’ Stil
+Rivalenjacke
+Rivalentasche
+Altons T-Shirt
+Altons Hose
+Altons Schuhe
+Altons Frisur (Mittelkurz)
+Zitas Frisur (Haarknoten)
+Zitas Oberteil
+Zitas Shorts
+Zitas Schuhe
+Hotpants & Gürtel
+Vincent-Haarreif
+Gwynn-Haarreif
+Professor Willows Frisur
+Professor Willows Oberteil
+Professor Willows Kittel
+Professor Willows Leggings
+Professor Willows Hose
+Professor Willows Handschuhe
+Professor Willows Schuhe
+Sehr kurze Leggings
 ~~~~~~~~~~~~~~~
 Text File : dressup_sub
 ~~~~~~~~~~~~~~~
@@ -3062,7 +3123,7 @@ Rosa und grün
 Dragoran
 [~ 253]
 [~ 254]
-[~ 255]
+Impergator
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3095,6 +3156,22 @@ Schwarz und orange
 Hellgrau
 Schwarz und orange
 Zitronengelb
+Denim (indigofarben)
+Knalliges Pink
+Schwarz und beige
+Rot und blau
+Dunkelblau
+Schwarz und grün
+Pam-Pam und Haspiror
+Skelabra
+Blau
+Schwarz und grün
+Weiß
+Schwarz und grün
+[~ 300]
+[~ 301]
+[~ 302]
+Schwarz und grau
 ~~~~~~~~~~~~~~~
 Text File : first_start
 ~~~~~~~~~~~~~~~
@@ -3178,6 +3255,7 @@ Individuelle Einstellungen
 Hilfe
 Details anzeigen
 Andere Form ansehen
+Menü ausblenden
 ~~~~~~~~~~~~~~~
 Text File : friend
 ~~~~~~~~~~~~~~~
@@ -3501,6 +3579,11 @@ Für [System:Color r="255" g="128" b="128" a="255" ]Geister-Pokémon[System:Colo
 Für [System:Color r="255" g="128" b="128" a="255" ]Unlicht-Pokémon[System:Color a="255" ] gilt:\n\n・ Status-Attacken, die durch den Effekt der Fähigkeit Strolch\nerhöhte Priorität haben, sind wirkungslos.
 Für [System:Color r="255" g="128" b="128" a="255" ]Stahl-Pokémon[System:Color a="255" ] gilt:\n\n・ Sie können nicht vergiftet oder schwer vergiftet werden.\n・ Sie erleiden keinen Schaden durch Sandstürme.
 Zeitbegrenzungen
+Auswahlhilfe
+Diese Funktion zeigt auf Grundlage aller gesammelten\nRangkampfdaten an, ob deine Pokémon gegenüber den\ngegnerischen Pokémon im Vorteil oder im Nachteil sind.
+Gegnerische Pokémon, gegen die dein Pokémon im Vorteil ist,\nwerden mit einem [System:Color r="255" g="128" b="128" a="255" ]nach oben gerichteten Dreieck[System:Color a="255" ] versehen,\nwährend jene, gegen die dein Pokémon im Nachteil ist, mit\neinem [System:Color r="255" g="128" b="128" a="255" ]nach unten gerichteten Dreieck[System:Color a="255" ] gekennzeichnet werden.
+Wenn dein Gegner über ein Pokémon verfügt, demgegenüber\nsämtliche deiner ausgewählten Pokémon im Nachteil sind,\nwird es mit einem besonderen [System:Color r="255" g="128" b="128" a="255" ]Warnsymbol[System:Color a="255" ] versehen.
+Die Anzeige der Auswahlhilfe kann in den Einstellungen\nein- oder ausgeschaltet werden.
 Bei Kämpfen gibt es verschiedene [System:Color r="255" g="128" b="128" a="255" ]Zeitbegrenzungen[System:Color a="255" ].\nMachst du etwa deine Eingaben nicht schnell genug,\nwird automatisch eine Wahl getroffen, um den Kampf\nfortzuführen.
 [System:Color r="255" g="128" b="128" a="255" ]Gesamtzeit[System:Color a="255" ]\n\nDas ist die Zeit, die für den ganzen Kampf zur Verfügung steht.\n\nWenn diese abläuft, wird der Kampf beendet. Rangkämpfe und\nZwanglose Kämpfe werden in diesem Fall als unentschieden\ngewertet und du erhältst weder VP oder SP, noch ändert sich\ndein Rang.
 [System:Color r="255" g="128" b="128" a="255" ]Deine Zeit[System:Color a="255" ]\n\nDas ist die Zeit, die dir im Kampf insgesamt zur Verfügung steht.\n\nWenn diese Zeit abläuft, endet der Kampf und wird als\n[System:Color r="255" g="128" b="128" a="255" ]Niederlage[System:Color a="255" ] für dich gewertet.
@@ -3636,6 +3719,11 @@ Das Pokémon wurde als Favorit markiert. Auswahl nicht möglich.
 Wer soll zur Rekrutierungsranch zurückgeschickt werden?
 Wer soll nach Pokémon HOME zurückgeschickt werden?
 Zurückschicken
+Wenn du [Name:PokemonNickname ] zurückschickst, kannst du es nicht\nerneut rekrutieren.\nBist du sicher, dass du es zurückschicken möchtest?
+Mindestens eins der ausgewählten Pokémon kann nicht\nerneut rekrutiert werden.\nBist du sicher, dass du sie zurückschicken möchtest?
+Dein Pokémon HOME-Konto wurde gelöscht.\n\nWenn du das Pokémon nach Pokémon HOME zurückschickst,\ngeht es für immer verloren.\n\nMöchtest du es wirklich zurückschicken?
+Dein Pokémon HOME-Konto wurde gelöscht.\n\nWenn du die Pokémon nach Pokémon HOME zurückschickst,\ngehen sie für immer verloren.\n\nMöchtest du sie wirklich zurückschicken?
+Zur Rekrutierungsranch zurückschicken
 ~~~~~~~~~~~~~~~
 Text File : initial
 ~~~~~~~~~~~~~~~
@@ -3739,7 +3827,7 @@ Senkt die Genauigkeit von Attacken, die den Träger\nals Ziel haben, um 10 %.
 Hebt Statuswertsenkungen des Trägers auf.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
 Ermöglicht es dem Träger mit 20%iger Wahrscheinlichkeit,\nbei Attacken mit gleicher Priorität zuerst zu handeln.
 Befreit den Träger von den Zuständen Anziehung,\nVerhöhner, Folgensperre, Attackenblockade,\nHeilblockade und Zugabe.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
-[~ 50]
+Erhöht den Angriff des Trägers um 50 %, aber nach dem\nersten Einsatz einer Attacke ist nur noch diese einsetzbar,\nbis der Träger ausgewechselt wird.
 Verursacht der Träger mit einer Attacke Schaden,\nschreckt das Ziel mit 10%iger Wahrscheinlichkeit zurück.
 Erhöht die Stärke von Käfer-Attacken des Trägers\num 20 %.
 [~ 53]
@@ -3773,8 +3861,8 @@ Erhöht die Stärke von sehr effektiven Attacken\ndes Trägers um 20 %.
 Verlängert die Dauer von Lichtschild, Reflektor und\nAuroraschleier des Trägers um 3 Runden, sodass sie\ninsgesamt 8 Runden anhalten.
 Erhöht die Stärke von Attacken des Trägers um 30 %,\naber mit jedem erfolgreichen Angriff verliert der Träger\n1/10 seiner maximalen KP.
 [~ 83]
-[~ 84]
-[~ 85]
+Vergiftet den Träger am Ende jeder Runde schwer.
+Fügt dem Träger am Ende jeder Runde Verbrennungen zu.
 Erleidet der Träger bei vollen KP Schaden durch eine\nAttacke, die ihn mit einem Treffer kampfunfähig machen\nwürde, übersteht er diese mit 1 KP.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
 Erhöht die Genauigkeit von Attacken des Trägers\num 20 %, wenn das Ziel vor ihm handelt.
 Erhöht die Stärke einer Attacke, wenn sie mehrmals\nin Folge ausgeführt wird, mit jedem erneuten Einsatz\num jeweils 20 %, bis zu einer maximalen Erhöhung\nvon 100 %.\nDieser Effekt geht verloren, wenn die Folge\nunterbrochen wird.
@@ -3788,7 +3876,7 @@ Verlängert die Dauer von Regen, den der Träger\ndurch Attacken oder Fähigkeit
 Erhöht die Initiative des Trägers um 50 %, aber nach dem\nersten Einsatz einer Attacke ist nur noch diese einsetzbar,\nbis der Träger ausgewechselt wird.
 Der Träger ignoriert sämtliche Effekte, die verhindern\nwürden, dass er gegen ein anderes Pokémon seines\nTeams ausgewechselt wird.
 Der Träger regeneriert mit KP-stehlenden Attacken 30 %\nmehr KP als sonst.\nWirkt auch bei Verwurzler, Kraftabsorber etc.
-[~ 99]
+Erhöht den Spezial-Angriff des Trägers um 50 %,\naber nach dem ersten Einsatz einer Attacke ist nur noch\ndiese einsetzbar, bis der Träger ausgewechselt wird.
 [~ 100]
 [~ 101]
 [~ 102]
@@ -3817,8 +3905,8 @@ Erhöht den Schaden, den der Träger durch den Zustand\nUmschlingung verursacht,
 Wechselt den Träger aus, wenn er Schaden durch eine\nAttacke erleidet.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
 Erhöht die Stärke einer Normal-Attacke um 30 %.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
 [~ 127]
-[~ 128]
-[~ 129]
+Erhöht Angriff und Spezial-Angriff des Trägers um\n2 Stufen, wenn er von einer sehr effektiven Attacke\ngetroffen wird.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
+Erhöht die Spezial-Verteidigung des Trägers um 50 %,\naber verhindert, dass er Status-Attacken einsetzt.
 [~ 130]
 [~ 131]
 [~ 132]
@@ -3851,8 +3939,8 @@ Ein getragenes Item, das es Skaraborn ermöglicht,\neine Mega-Entwicklung durchz
 Ein getragenes Item, das es Flunkifer ermöglicht,\neine Mega-Entwicklung durchzuführen.
 Ein getragenes Item, das es Voltenso ermöglicht,\neine Mega-Entwicklung durchzuführen.
 Ein getragenes Item, das es Knakrack ermöglicht,\neine Mega-Entwicklung zu Mega-Knakrack durchzuführen.
-[~ 162]
-[~ 163]
+Ein getragenes Item, das es Latias ermöglicht,\neine Mega-Entwicklung durchzuführen.
+Ein getragenes Item, das es Latios ermöglicht,\neine Mega-Entwicklung durchzuführen.
 Halbiert den Schaden einer sehr effektiven\nFeen-Attacke, von der der Träger getroffen wird.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
 [~ 165]
 [~ 166]
@@ -3902,7 +3990,7 @@ Ein getragenes Item, das es Bibor ermöglicht,\neine Mega-Entwicklung durchzufü
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Erhöht die Initiative des Trägers um 1 Stufe,\nwenn Bedroher auf ihn wirkt.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
 Verlängert die Dauer von Feldern, die der Träger mit\nAttacken oder Fähigkeiten erzeugt, um 3 Runden,\nsodass sie insgesamt 8 Runden anhalten.
 Erhöht die Verteidigung des Trägers um 1 Stufe,\nwenn ein Elektrofeld aktiv ist.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
 Erhöht die Spezial-Verteidigung des Trägers um 1 Stufe,\nwenn ein Psychofeld aktiv ist.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
@@ -3944,7 +4032,7 @@ Erhöht die Verteidigung des Trägers um 1 Stufe,\nwenn ein Grasfeld aktiv ist.\
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Werden die Statuswerte eines Gegners erhöht,\nkopiert der Träger diese Erhöhung.\nVerschwindet nach Einsatz für die restliche Dauer\ndes Kampfs.
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3960,7 +4048,7 @@ Ein getragenes Item, das es Meganie ermöglicht,\neine Mega-Entwicklung durchzuf
 Ein getragenes Item, das es Impergator ermöglicht,\neine Mega-Entwicklung durchzuführen.
 Ein getragenes Item, das es Panzaeron ermöglicht,\neine Mega-Entwicklung durchzuführen.
 Ein getragenes Item, das es Frosdedje ermöglicht,\neine Mega-Entwicklung durchzuführen.
-[~ 271]
+Ein getragenes Item, das es Heatran ermöglicht,\neine Mega-Entwicklung durchzuführen.
 [~ 272]
 Ein getragenes Item, das es Flambirex ermöglicht,\neine Mega-Entwicklung durchzuführen.
 Ein getragenes Item, das es Stalobor ermöglicht,\neine Mega-Entwicklung durchzuführen.
@@ -3995,7 +4083,7 @@ Ein getragenes Item, das es Tectass ermöglicht,\neine Mega-Entwicklung durchzuf
 [~ 303]
 Ein getragenes Item, das es Halupenjo ermöglicht,\neine Mega-Entwicklung durchzuführen.
 Ein getragenes Item, das es Espinodon ermöglicht,\neine Mega-Entwicklung durchzuführen.
-[~ 306]
+Ein getragenes Item, das es Nigiragi ermöglicht,\neine Mega-Entwicklung durchzuführen.
 Ein getragenes Item, das es Lumiflora ermöglicht,\neine Mega-Entwicklung durchzuführen.
 ~~~~~~~~~~~~~~~
 Text File : itemname
@@ -4050,7 +4138,7 @@ Blendpuder
 Schlohkraut
 Flinkklaue
 Mentalkraut
-[~ 50]
+Wahlband
 King-Stein
 Silberstaub
 [~ 53]
@@ -4084,8 +4172,8 @@ Expertengurt
 Lichtlehm
 Leben-Orb
 [~ 83]
-[~ 84]
-[~ 85]
+Toxik-Orb
+Heiß-Orb
 Fokusgurt
 Zoomlinse
 Metronom
@@ -4099,7 +4187,7 @@ Nassbrocken
 Wahlschal
 Wechselhülle
 Großwurzel
-[~ 99]
+Wahlbrille
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4128,8 +4216,8 @@ Klammerband
 Fluchtknopf
 Normaljuwel
 [~ 127]
-[~ 128]
-[~ 129]
+Schwächenschutz
+Offensivweste
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4162,8 +4250,8 @@ Skarabornit
 Flunkifernit
 Voltensonit
 Knakracknit
-[~ 162]
-[~ 163]
+Latiasnit
+Latiosnit
 Hibisbeere
 [~ 165]
 [~ 166]
@@ -4213,7 +4301,7 @@ Bibornit
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Zitter-Orb
 Feldbeschichtung
 Elektro-Samen
 Psycho-Samen
@@ -4255,7 +4343,7 @@ Gras-Samen
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Kopierkraut
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4271,7 +4359,7 @@ Meganienit
 Impergatornit
 Panzaeronit
 Frosdedjenit
-[~ 271]
+Heatranit
 [~ 272]
 Flambirexonit
 Stalobornit
@@ -4306,7 +4394,7 @@ Tectassnit
 [~ 303]
 Halupenjonit
 Espinodonit
-[~ 306]
+Nigiraginit
 Lumifloranit
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc
@@ -4361,7 +4449,7 @@ Blendpuder
 Schlohkraut
 Flinkklaue
 Mentalkraut
-[~ 50]
+Wahlband
 King-Stein
 Silberstaub
 [~ 53]
@@ -4395,8 +4483,8 @@ Expertengurt
 Lichtlehm
 Leben-Orb
 [~ 83]
-[~ 84]
-[~ 85]
+Toxik-Orb
+Heiß-Orb
 Fokusgurt
 Zoomlinse
 Metronom
@@ -4410,7 +4498,7 @@ Nassbrocken
 Wahlschal
 Wechselhülle
 Großwurzel
-[~ 99]
+Wahlbrille
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4439,8 +4527,8 @@ Klammerband
 Fluchtknopf
 Normaljuwel
 [~ 127]
-[~ 128]
-[~ 129]
+Schwächenschutz
+Offensivweste
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4473,8 +4561,8 @@ Skarabornit
 Flunkifernit
 Voltensonit
 Knakracknit
-[~ 162]
-[~ 163]
+Latiasnit
+Latiosnit
 Hibisbeere
 [~ 165]
 [~ 166]
@@ -4524,7 +4612,7 @@ Bibornit
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Zitter-Orb
 Feldbeschichtung
 Elektro-Samen
 Psycho-Samen
@@ -4566,7 +4654,7 @@ Gras-Samen
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Kopierkraut
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4582,7 +4670,7 @@ Meganienit
 Impergatornit
 Panzaeronit
 Frosdedjenit
-[~ 271]
+Heatranit
 [~ 272]
 Flambirexonit
 Stalobornit
@@ -4617,7 +4705,7 @@ Tectassnit
 [~ 303]
 Halupenjonit
 Espinodonit
-[~ 306]
+Nigiraginit
 Lumifloranit
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc_classified
@@ -4672,7 +4760,7 @@ Säckchen Blendpuder
 Blatt Schlohkraut
 Flinkklaue
 Blatt Mentalkraut
-[~ 50]
+Wahlband
 King-Stein
 Portion Silberstaub
 [~ 53]
@@ -4706,8 +4794,8 @@ Expertengurt
 Klumpen Lichtlehm
 Leben-Orb
 [~ 83]
-[~ 84]
-[~ 85]
+Toxik-Orb
+Heiß-Orb
 Fokusgurt
 Zoomlinse
 Metronom
@@ -4721,7 +4809,7 @@ Nassbrocken
 Wahlschal
 Wechselhülle
 Großwurzel
-[~ 99]
+Wahlbrille
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4750,8 +4838,8 @@ Klammerband
 Fluchtknopf
 Normaljuwel
 [~ 127]
-[~ 128]
-[~ 129]
+Exemplar Schwächenschutz
+Offensivweste
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4784,8 +4872,8 @@ Skarabornit
 Flunkifernit
 Voltensonit
 Knakracknit
-[~ 162]
-[~ 163]
+Latiasnit
+Latiosnit
 Hibisbeere
 [~ 165]
 [~ 166]
@@ -4835,7 +4923,7 @@ Bibornit
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Zitter-Orb
 Feldbeschichtung
 Elektro-Samen
 Psycho-Samen
@@ -4877,7 +4965,7 @@ Gras-Samen
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Stängel Kopierkraut
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4893,7 +4981,7 @@ Meganienit
 Impergatornit
 Panzaeronit
 Frosdedjenit
-[~ 271]
+Heatranit
 [~ 272]
 Flambirexonit
 Stalobornit
@@ -4928,7 +5016,7 @@ Tectassnit
 [~ 303]
 Halupenjonit
 Espinodonit
-[~ 306]
+Nigiraginit
 Lumifloranit
 ~~~~~~~~~~~~~~~
 Text File : itemname_classified
@@ -4983,7 +5071,7 @@ Säckchen Blendpuder
 Blatt Schlohkraut
 Flinkklaue
 Blatt Mentalkraut
-[~ 50]
+Wahlband
 King-Stein
 Portion Silberstaub
 [~ 53]
@@ -5017,8 +5105,8 @@ Expertengurt
 Klumpen Lichtlehm
 Leben-Orb
 [~ 83]
-[~ 84]
-[~ 85]
+Toxik-Orb
+Heiß-Orb
 Fokusgurt
 Zoomlinse
 Metronom
@@ -5032,7 +5120,7 @@ Nassbrocken
 Wahlschal
 Wechselhülle
 Großwurzel
-[~ 99]
+Wahlbrille
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5061,8 +5149,8 @@ Klammerband
 Fluchtknopf
 Normaljuwel
 [~ 127]
-[~ 128]
-[~ 129]
+Exemplar Schwächenschutz
+Offensivweste
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5095,8 +5183,8 @@ Skarabornit
 Flunkifernit
 Voltensonit
 Knakracknit
-[~ 162]
-[~ 163]
+Latiasnit
+Latiosnit
 Hibisbeere
 [~ 165]
 [~ 166]
@@ -5146,7 +5234,7 @@ Bibornit
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Zitter-Orb
 Feldbeschichtung
 Elektro-Samen
 Psycho-Samen
@@ -5188,7 +5276,7 @@ Gras-Samen
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Stängel Kopierkraut
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5204,7 +5292,7 @@ Meganienit
 Impergatornit
 Panzaeronit
 Frosdedjenit
-[~ 271]
+Heatranit
 [~ 272]
 Flambirexonit
 Stalobornit
@@ -5239,7 +5327,7 @@ Tectassnit
 [~ 303]
 Halupenjonit
 Espinodonit
-[~ 306]
+Nigiraginit
 Lumifloranit
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural
@@ -5294,7 +5382,7 @@ Blendpuder
 Schlohkraut
 Flinkklauen
 Mentalkraut
-[~ 50]
+Wahlbänder
 King-Steine
 Silberstaub
 [~ 53]
@@ -5328,8 +5416,8 @@ Expertengurte
 Lichtlehm
 Leben-Orbs
 [~ 83]
-[~ 84]
-[~ 85]
+Toxik-Orbs
+Heiß-Orbs
 Fokusgurte
 Zoomlinsen
 Metronome
@@ -5343,7 +5431,7 @@ Nassbrocken
 Wahlschals
 Wechselhüllen
 Großwurzeln
-[~ 99]
+Wahlbrillen
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5372,8 +5460,8 @@ Klammerbänder
 Fluchtknöpfe
 Normaljuwelen
 [~ 127]
-[~ 128]
-[~ 129]
+Schwächenschutz
+Offensivwesten
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5406,8 +5494,8 @@ Skarabornite
 Flunkifernite
 Voltensonite
 Knakracknite
-[~ 162]
-[~ 163]
+Latiasnite
+Latiosnite
 Hibisbeeren
 [~ 165]
 [~ 166]
@@ -5457,7 +5545,7 @@ Bibornite
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Zitter-Orbs
 Feldbeschichtungen
 Elektro-Samen
 Psycho-Samen
@@ -5499,7 +5587,7 @@ Gras-Samen
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Kopierkraut
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5515,7 +5603,7 @@ Meganienite
 Impergatornite
 Panzaeronite
 Frosdedjenite
-[~ 271]
+Heatranite
 [~ 272]
 Flambirexonite
 Stalobornite
@@ -5550,7 +5638,7 @@ Tectassnite
 [~ 303]
 Halupenjonite
 Espinodonite
-[~ 306]
+Nigiraginite
 Lumifloranite
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural_classified
@@ -5605,7 +5693,7 @@ Säckchen Blendpuder
 Blätter Schlohkraut
 Flinkklauen
 Blätter Mentalkraut
-[~ 50]
+Wahlbänder
 King-Steine
 Portionen Silberstaub
 [~ 53]
@@ -5639,8 +5727,8 @@ Expertengurte
 Klumpen Lichtlehm
 Leben-Orbs
 [~ 83]
-[~ 84]
-[~ 85]
+Toxik-Orbs
+Heiß-Orbs
 Fokusgurte
 Zoomlinsen
 Metronome
@@ -5654,7 +5742,7 @@ Nassbrocken
 Wahlschals
 Wechselhüllen
 Großwurzeln
-[~ 99]
+Wahlbrillen
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5683,8 +5771,8 @@ Klammerbänder
 Fluchtknöpfe
 Normaljuwelen
 [~ 127]
-[~ 128]
-[~ 129]
+Exemplare Schwächenschutz
+Offensivwesten
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5717,8 +5805,8 @@ Skarabornite
 Flunkifernite
 Voltensonite
 Knakracknite
-[~ 162]
-[~ 163]
+Latiasnite
+Latiosnite
 Hibisbeeren
 [~ 165]
 [~ 166]
@@ -5768,7 +5856,7 @@ Bibornite
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Zitter-Orbs
 Feldbeschichtungen
 Elektro-Samen
 Psycho-Samen
@@ -5810,7 +5898,7 @@ Gras-Samen
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Stängel Kopierkraut
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5826,7 +5914,7 @@ Meganienite
 Impergatornite
 Panzaeronite
 Frosdedjenite
-[~ 271]
+Heatranite
 [~ 272]
 Flambirexonite
 Stalobornite
@@ -5861,7 +5949,7 @@ Tectassnite
 [~ 303]
 Halupenjonite
 Espinodonite
-[~ 306]
+Nigiraginite
 Lumifloranite
 ~~~~~~~~~~~~~~~
 Text File : itemtag_syn
@@ -5941,6 +6029,7 @@ Feierliches Auswahlticket (Worlds 2026)
 Du besitzt keine Tickets.
 Ablaufdatum:
 [Digit:2digits Idx="2" ].[Digit:2digits Idx="1" ].[Digit:4digits Sep="0" ], [Digit:2digits Idx="3" ]:[Digit:2digits Idx="4" ] Uhr
+Besonderes-Pokémon-Garantieticket
 ~~~~~~~~~~~~~~~
 Text File : item_ticket_info
 ~~~~~~~~~~~~~~~
@@ -5965,20 +6054,20 @@ Ein Ticket, durch das du mehr Drachen-Pokémon\nkennenlernen kannst.
 Ein Ticket, durch das du mehr Unlicht-Pokémon\nkennenlernen kannst.
 Ein Ticket, durch das du mehr Feen-Pokémon\nkennenlernen kannst.
 [~ 20]
-Ein Ticket, durch das du Pokémon in Hyperbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Superbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in normalen\nPokébällen kennenlernen kannst.
+Ein Ticket, durch das du Pokémon in Hyperbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Superbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in normalen\nPokébällen kennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
 [~ 24]
-Ein Ticket, durch das du Pokémon in Netzbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Tauchbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Nestbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Wiederbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Timerbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Luxusbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Premierbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Finsterbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Heilbällen\nkennenlernen kannst.
-Ein Ticket, durch das du Pokémon in Flottbällen\nkennenlernen kannst.
+Ein Ticket, durch das du Pokémon in Netzbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Tauchbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Nestbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Wiederbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Timerbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Luxusbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Premierbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Finsterbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Heilbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du Pokémon in Flottbällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
 [~ 35]
 [~ 36]
 [~ 37]
@@ -5990,7 +6079,8 @@ Ein Ticket, durch das du Pokémon in Flottbällen\nkennenlernen kannst.
 [~ 43]
 [~ 44]
 Ein Ticket, mit dem du ein Pokémon trainieren kannst,\nohne VP einzusetzen.
-Ein Ticket, durch das du Pokémon in seltenen Bällen\nkennenlernen kannst.
+Ein Ticket, durch das du Pokémon in seltenen Bällen\nkennenlernen kannst.\n\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Gilt nicht für besondere Pokémon.[System:Color a="255" ]
+Ein Ticket, durch das du besondere Pokémon\nkennenlernen kannst.
 ~~~~~~~~~~~~~~~
 Text File : language_select
 ~~~~~~~~~~~~~~~
@@ -7238,8 +7328,9 @@ Filtern
 Aufsteigend
 Absteigend
 Zurücksetzen
-[~ 14]
-[~ 15]
+Erlernbare Attacke
+Mögliche Fähigkeit
+[~ 16]
 Aus Pokémon HOME
 Regulär
 Probe
@@ -7342,6 +7433,16 @@ Um Mitteilungen bzw. Benachrichtigungen zu erhalten,\nmusst du die Einstellungen
 Wähle aus, ob die ausgewählte Sortierung deiner Pokémon\nin der Box und beim Training gespeichert werden soll.
 Auswahlhilfe
 Wähle aus, ob bei der Pokémon-Auswahl vor Kämpfen\nauf Kampfdaten basierende, hilfreiche Informationen\nangezeigt werden sollen.
+Favoriten: Besondere Pokémon
+Wähle aus, ob Pokémon, die nur einmalig rekrutiert werden\nkönnen, bei der Rekrutierung automatisch als Favorit markiert\nwerden sollen.
+Favoriten: Schillernde Pokémon
+Wähle aus, ob Schillernde Pokémon bei der Rekrutierung\nautomatisch als Favorit markiert werden sollen.
+Favoriten: Pokémon mit Titeln
+Wähle aus, ob Pokémon mit Titeln bei der Rekrutierung\nautomatisch als Favorit markiert werden sollen.
+Favoriten: Pokémon in seltenen Bällen
+Wähle aus, ob Pokémon in seltenen Bällen bei der Rekrutierung\nautomatisch als Favorit markiert werden sollen.
+Favoriten: Geschenkte Pokémon
+Wähle aus, ob Pokémon, die du durch einen Kampfpass oder\ndein Postfach erhalten hast, bei der Rekrutierung automatisch\nals Favorit markiert werden sollen.
 ~~~~~~~~~~~~~~~
 Text File : op_event
 ~~~~~~~~~~~~~~~
@@ -7675,12 +7776,17 @@ Du kannst keine neuen Nachrichten erhalten,\nda dein Postfach voll ist. Bitte l�
 2D-Code
 Link
 Scanne diesen 2D-Code, um hierhin zu gelangen:\n[Name:FreeWord ]
+Bezüglich deiner Anfrage
+Nachricht von den Veranstaltern
+Wir entschuldigen uns für etwaige Unannehmlichkeiten und haben dir die unten\nstehende Entschädigung geschickt.\nWir hoffen, dass du auch weiterhin viel Spaß mit Pokémon Champions haben wirst.
 [Digit:7digits Sep="default" ] VP
 [Digit:5digits Sep="8239" ]
 ×[Digit:5digits Sep="8239" ]
 In VP umgewandelte Geschenke
 Starterpaket-Kaufvorteile
-Diese Vorteile erhältst du für den Kauf von Pokémon Champions + Starterpaket:\n・ Platz für 50 Pokémon mehr in deiner Box\n・ Die Kampfmusik „Kampf! (Trainerkampf)“ aus Pokémon: Let’s Go, Pikachu!\nund Pokémon: Let’s Go, Evoli!\n・ 30 Reguläre Tickets\n・ 50 Trainingstickets
+Diese Vorteile erhältst du für den Kauf des Starterpakets:\n・ Platz für 50 Pokémon mehr in deiner Box\n・ Die Kampfmusik „Kampf! (Trainerkampf)“ aus Pokémon: Let’s Go, Pikachu!\nund Pokémon: Let’s Go, Evoli!\n・ 30 Reguläre Tickets\n・ 50 Trainingstickets
+Einsteigerpaket-Kaufvorteile
+Diese Vorteile erhältst du für den Kauf des Einsteigerpakets:\n・ Platz für 20 Pokémon mehr in deiner Box\n・ Die Kampfmusik „Kampf! (Hisuis Einwohner)“ aus Pokémon-Legenden: Arceus\n・ 15 Reguläre Tickets\n・ 20 Trainingstickets\n・ 5 Seltener-Ball-Garantietickets
 ~~~~~~~~~~~~~~~
 Text File : private_lobby
 ~~~~~~~~~~~~~~~
@@ -7859,6 +7965,7 @@ Abschlusswertung
 [Name:TrainerName ]
 [Name:BattleTeam ]
 Trainer-ID: [Name:UserInput ]
+Deine Geschenke werden an dein Postfach\ngeschickt.
 ~~~~~~~~~~~~~~~
 Text File : recovery
 ~~~~~~~~~~~~~~~
@@ -7870,7 +7977,9 @@ Die Verbindung wurde wiederhergestellt.\nDu kehrst zum Kampf zurück.
 Deine Verbindung ist instabil.
 Da deine Eingabe den Server nicht rechtzeitig erreicht hat,\nwurde die Attackenauswahl automatisch vorgenommen.
 Da deine Eingabe den Server nicht rechtzeitig erreicht hat,\nwurde automatisch ein Pokémon zum Einwechseln ausgewählt.
+Da deine Eingabe den Server nicht rechtzeitig erreicht hat,\nwurden automatisch Pokémon zum Einwechseln ausgewählt.
 Da deine Eingabe den Server nicht rechtzeitig erreicht hat,\nwurden automatisch Pokémon zum Kämpfen ausgewählt.
+Da deine Eingabe den Server nicht rechtzeitig erreicht hat,\nwurde die Pokémon-Auswahl automatisch vorgenommen.
 ~~~~~~~~~~~~~~~
 Text File : rentalclub_select
 ~~~~~~~~~~~~~~~
@@ -7898,6 +8007,9 @@ Wenn du neue Pokémon kennenlernen möchtest, musst du\nzunächst eins der Poké
 ×[Digit:4digits Sep="0" ]
 ×[Digit:4digits Sep="0" ]
 Möchtest du Pokémon kennenlernen, indem du\n[DE:IndArtAcc ][Name:ProbabilityItem ] einsetzt?
+Besondere Pokémon
+Vorgestellte Pokémon
+Du kannst dieses Ticket nicht einsetzen, da du bereits alle\nbesonderen Pokémon, die in dieser Auswahl verfügbar sind,\nrekrutiert hast.
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_appear
 ~~~~~~~~~~~~~~~
@@ -7919,14 +8031,18 @@ Zeitraum: 7 Tage\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Du kan
 Reguläre Rekrutierung
 Zeitraum: unbegrenzt\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Für eine reguläre Rekrutierung benötigst du VP.[System:Color a="255" ]
 Zeitraum: unbegrenzt
-[~ 18]
-[~ 19]
-[~ 20]
-[~ 21]
+Liste der vorgestellten besonderen Pokémon
+Bereits rekrutiert
+Hinweise
+Besondere Pokémon können jeweils nur ein Mal rekrutiert\nwerden.\nSobald du sie rekrutiert hast, werden sie dir nicht noch einmal\nvorgestellt, selbst wenn du sie zur Rekrutierungsranch\nzurückschickst.\n\nBesondere Pokémon werden dir immer mit demselben Aussehen,\ndenselben Statuswerten usw. vorgestellt.
 [~ 22]
 M-A
 M-B
 M-C
+M-D
+[~ 27]
+[~ 28]
+[System:Color r="255" g="128" b="128" a="255" ]Die Fähigkeit des besonderen Pokémon Quajutsu ist\nFreundschaftsakt.[System:Color a="255" ]
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_select
 ~~~~~~~~~~~~~~~
@@ -7945,8 +8061,10 @@ Du kannst keine weiteren Pokémon rekrutieren, da deine Box\nvoll ist. Möchtest
 [Digit:7digits Sep="8239" ] VP
 Bitte wähle die Art der Rekrutierung.
 [Digit:5digits Sep="8239" ] VP
-[~ 15]
+[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Du kannst [Name:PokemonName ] nur ein Mal rekrutieren![System:Color a="255" ]
 Bitte wähle die Art der Rekrutierung.\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Um ein Pokémon trainieren zu können,\nmusst du es regulär rekrutieren.[System:Color a="255" ]
+[Digit:2digits ]
+99+
 ~~~~~~~~~~~~~~~
 Text File : rental_reception
 ~~~~~~~~~~~~~~~
@@ -8103,6 +8221,10 @@ Hoffnung ([Name:TournamentAbb Idx="10" ])
 Hoffnung ([Name:TournamentAbb Idx="10" ])
 Teilnehmer ([Name:TournamentAbb Idx="10" ])
 Teilnehmerin ([Name:TournamentAbb Idx="10" ])
+Herrscher der Winterbeere 2027
+Herrscherin der Winterbeere 2027
+Champion (Firmenturnier 2027)
+Champion (Firmenturnier 2027)
 Beweis dafür, dass man [Digit:5digits Sep="8239" ] [DE:Qty S="Kampf" P="Kämpfe" ] mit\n[Name:PokemonName Idx="4" ] gewonnen hat.
 Toller Beweis dafür, dass man [Digit:5digits Sep="8239" ] [DE:Qty S="Kampf" P="Kämpfe" ] mit\n[Name:PokemonName Idx="4" ] gewonnen hat.
 Grandioser Beweis dafür, dass man [Digit:5digits Sep="8239" ] [DE:Qty S="Kampf" P="Kämpfe" ] mit\n[Name:PokemonName Idx="4" ] gewonnen hat.
@@ -8134,11 +8256,13 @@ Beweis dafür, dass man den [Digit:5digits Sep="8239" ]. Platz bei den\nPokémon
 Beweis dafür, dass man den [Digit:5digits Sep="8239" ]. Platz bei den\nPokémon-Weltmeisterschaften belegt hat.
 Beweis dafür, dass man einen Platz zwischen [Digit:5digits Sep="0" ] und [Digit:5digits Idx="1" Sep="0" ]\nbei den Pokémon-Weltmeisterschaften belegt hat.
 Beweis dafür, dass man an den Pokémon-Weltmeisterschaften\nteilgenommen hat.
-[~ 177]
+[~ 181]
 Beweis dafür, dass man einen Platz zwischen [Digit:5digits Idx="2" Sep="8239" ] und [Digit:5digits Idx="3" Sep="8239" ]\nim Turnier [Name:TournamentAbb Idx="10" ] – [Name:MonthName Idx="1" ] [Digit:4digits Sep="0" ] belegt hat.
 Beweis für die Teilnahme am Turnier\n[Name:TournamentAbb Idx="10" ] – [Name:MonthName Idx="1" ] [Digit:4digits Sep="0" ].
 Beweis dafür, dass man den 1. Platz in einem\nUrsprungsturnier belegt hat.
 Beweis dafür, dass man den 1. Platz in einem\nPokéDoko-Turnier belegt hat.
+Beweis dafür, dass man den 1. Platz im\nWinterbeerenturnier 2027 belegt hat.
+Beweis dafür, dass man den 1. Platz im\nFirmenturnier 2027 belegt hat.
 Superball
 Hyperball
 Meisterball
@@ -8146,7 +8270,7 @@ Trainer-Icon
 Abzeichen
 NAIC
 LAIC
-[~ 189]
+EUIC
 PJCS
 PTC
 TWMBL
@@ -8172,6 +8296,8 @@ Beweis dafür, dass man zum ersten Mal die\n[Name:Rank Idx="7" ]-Klasse erreicht
 Beweis dafür, dass man zum ersten Mal in der\nChampion-Klasse gesiegt hat.
 Titel
 MCS
+[~ 221]
+Ein Trainer-Icon, das du in deinem Profil auswählen kannst.
 ~~~~~~~~~~~~~~~
 Text File : seikaku
 ~~~~~~~~~~~~~~~
@@ -8258,6 +8384,7 @@ Posen vor dem Kampf
 Wurfstile
 Siegesposen
 Kampfmusik
+Icons
 Möchtest du diese Ware erhalten?\n[System:Color r="255" g="128" b="128" a="255" ]Hinweis: Dies kann nicht rückgängig gemacht werden.[System:Color a="255" ]
 Vorgang abgeschlossen!
 Vorgang abgeschlossen!\nMöchtest du deinen Style gleich ändern?
@@ -8306,12 +8433,11 @@ Es wurden keine Transaktionsfehler gefunden.
 Alle Transaktionen wurden erfolgreich wiederhergestellt!
 Die Wiederherstellung der Transaktionen ist fehlgeschlagen.
 ・ Details und Anzahl der Produkte\nPremium-Kampfpass ×1\nWenn du einen Premium-Kampfpass kaufst, kannst du zusätzliche Geschenke erhalten,\nsobald der Level deines Kampfpasses steigt.\nWeitere Informationen zu diesen Geschenken findest du auf dem Kampfpass-Bildschirm,\nden du über den Arena-Hauptbildschirm erreichst.\n\nEin Premium-Kampfpass ist nur für die Dauer der aktuellen Saison gültig und läuft zum Ende\nder Saison aus. Für die darauffolgende Saison kann ein neuer Premium-Kampfpass\ngekauft werden.\nInformationen zu den genauen Daten einer Saison findest du auf dem Kampfpass-Bildschirm,\nden du über den Arena-Hauptbildschirm erreichst.\n\nHinweis: Geschenke, die identisch mit Items sind, die du bereits besitzt, werden\ngegebenenfalls in VP umgewandelt.\n\nZum Zeitpunkt des Kaufes eines Premium-Kampfpasses erhältst du die entsprechenden\nPremium-Kampfpass-Geschenke für alle bereits erreichten Kampfpass-Level.\n\nHinweis: Premium-Kampfpass-Geschenke werden möglicherweise zu einem späteren\nZeitpunkt im Shop oder anderwärtig erhältlich sein.\n\n\n・ Preise\nKehre zum vorherigen Bildschirm zurück, indem du „Zurück“ auswählst,\num Informationen zum Preis dieses Produkts zu erhalten.\n\n\n・ Verkaufszeitraum\nDu kannst einen Premium-Kampfpass bis zum Ende der zugehörigen Saison kaufen.\nPro Verkaufszeitraum kann nur ein Premium-Kampfpass gekauft werden.\n\nWenn du versuchst, einen Premium-Kampfpass kurz vor Ende des Verkaufszeitraums zu kaufen,\nkann es vorkommen, dass der Kauf aufgrund von Problemen mit dem Bezahlvorgang der\nPlattform nicht korrekt durchgeführt wird.\n\nBitte stelle sicher, dass beim Kauf eines Premium-Kampfpasses noch genügend Zeit bis zum\nEnde des Verkaufszeitraums vorhanden ist.\n
-[~ 62]
 [~ 63]
 [~ 64]
 [~ 65]
-1. Mitgliedschaftsvorteile (Preise und andere Details)\nEine Mitgliedschaft kann über 1 oder 12 Monate abgeschlossen werden.\nKehre zum vorherigen Bildschirm zurück, indem du „Zurück“ auswählst,\num Informationen zum Preis dieses Produkts zu erhalten.\n\nBeim Kauf einer Mitgliedschaft kannst du abhängig von deiner Region die folgenden\nVorteile erhalten:\n\n・ Du kannst 1000 Pokémon mehr in deiner Box aufbewahren.\n・ Du kannst 15 Kampfteams mehr nutzen.\n・ Mitgliedschaftsexklusive Missionen werden freigeschaltet (die entsprechenden Missionen\nfindest du auf dem Missions-Bildschirm).\n・ Mitgliedschaftsexklusive Kampfmusik wird freigeschaltet (die entsprechende Kampfmusik\nkann auf dem Bildschirm zum Wechseln der Kampfmusik eingesehen werden und ist dort\ngolden umrandet).\n\nDiese Vorteile erhältst du sofort nach dem Kauf einer Mitgliedschaft.\n\nWenn du deine Mitgliedschaft kündigst, kannst du diese Vorteile bis zum Ende der\nMitgliedschaftsdauer erhalten. Im Falle einer Kündigung gibt es keine Rückerstattung.\n\n\n2. Die automatische Verlängerung einer Mitgliedschaft\nWenn du eine Mitgliedschaft abschließt, wird diese nach Ablauf ihrer Gültigkeitsdauer\num dieselbe Dauer automatisch verlängert und die entsprechenden Gebühren dafür fallen an.\n\nHinweis: Bitte beachte, dass die Gültigkeitsdauer deiner Mitgliedschaft je nach\nZahlungsmethode anders ausfallen kann.\n\n------------------------------------------------------------------------------------\nGültigkeitsdauer der Mitgliedschaft für Nutzer der Nintendo Switch-Version\nmit aktivierter automatischer Verlängerung:\n1 Monat: Bis zur selben Uhrzeit 30 Tage nach Kauf.\n12 Monate: Bis zur selben Uhrzeit 365 Tage nach Kauf (wo erlaubt).\n\nBeispiele:\nWenn du am 1. Januar 2026 um 15:00 Uhr eine Mitgliedschaft über 1 Monat (30 Tage)\nabschließt, wird sie am 31. Januar 2026 um 15:00 Uhr automatisch um 30 Tage verlängert.\n\nWenn du am 1. Januar 2026 um 05:00 Uhr eine Mitgliedschaft über 12 Monate (365 Tage)\nabschließt, wird sie am 1. Januar 2027 um 05:00 Uhr automatisch um 12 Monate verlängert.\n\n\nGültigkeitsdauer der Mitgliedschaft für Nutzer der Mobilgerät-Version\nmit aktivierter automatischer Verlängerung:\n1 Monat: Bis 1 Monat nach Kauf (zur selben Uhrzeit und zum selben Tag des\ndarauffolgenden Monats).\n12 Monate: Bis 12 Monate nach Kauf (zur selben Uhrzeit und zum selben Tag des\ndarauffolgenden Jahres). (Wo erlaubt.)\nWenn du die Mitgliedschaft am Ende des Monats kaufst und der entsprechende Tag\nim darauffolgenden Monat oder Jahr nicht existiert, wird die Mitgliedschaft stattdessen\nzur selben Uhrzeit am letzten Tag des betreffenden Monats verlängert.\n\nBeispiele:\nWenn du am 1. Januar 2026 um 15:00 Uhr eine Mitgliedschaft über 1 Monat abschließt,\nwird sie am 1. Februar 2026 um 15:00 Uhr automatisch um 1 Monat verlängert.\n\nWenn du am 1. Januar 2026 um 05:00 Uhr eine Mitgliedschaft über 12 Monate abschließt,\nwird sie am 1. Januar 2027 um 05:00 Uhr automatisch um 12 Monate verlängert\n(wo erlaubt).\n------------------------------------------------------------------------------------\n\nSobald deine Mitgliedschaft ausgelaufen ist, kannst du die dazugehörigen Vorteile\nnicht länger erhalten.\nHinweis: Eine automatische Verlängerung der Mitgliedschaft ist je nach Region oder Alter des\nNutzers möglicherweise nicht verfügbar.\nHinweis: Wenn du die Version für mobile Geräte verwendest, melde dich bitte mit einem\nGerät an, das mit der Plattform kompatibel ist, über die du die Mitgliedschaft abgeschlossen\nhast. Die automatische Verlängerung der Mitgliedschaft wird möglicherweise nicht korrekt\nwiedergegeben, wenn du ein Gerät einer anderen Plattform verwendest.\n\nFalls du nicht möchtest, dass deine Mitgliedschaft automatisch verlängert wird,\ndeaktiviere bitte die automatische Verlängerung auf der Plattform, auf der du sie\nabgeschlossen hast:\n・ mindestens 48 Stunden vor Ablauf deiner aktuellen Mitgliedschaft für die\nNintendo Switch-Version.\n・ mindestens 24 Stunden vor Ablauf deiner aktuellen Mitgliedschaft für die\nMobilgerät-Version.\n\nInformationen zur Deaktivierung der automatischen Verlängerung findest du auf der offiziellen\nKundenservice-Webseite von Pokémon Champions.\n\n\n3. Informationen zum Kündigen der Mitgliedschaft\nWenn du deine Mitgliedschaft kündigst, kannst du die dazugehörigen Vorteile nicht\nmehr erhalten. Dies wirkt sich folgendermaßen auf dein Spiel aus:\n\n・ Die Anzahl der Plätze in deiner Box wird auf 30 zurückgesetzt (plus zusätzliche Plätze,\ndie auf anderem Wege freigeschaltet wurden).\n・ Pokémon, die nicht länger in deine Box passen, werden für folgende Funktionen gesperrt:\n① Registrierung in Kampfteams\n② Teilnahme an Kämpfen\n③ Training\n④ Ändern des Kampfnamens\n⑤ Ändern des Titels\n⑥ Ausstellen oder Verwenden der Team-ID von Teams, denen sie angehören\n\n・ Gesperrte Pokémon stehen jedoch für folgende Funktionen zur Verfügung:\n① Zurückschicken zur Rekrutierungsranch\n② Zurückschicken nach Pokémon HOME\n③ Hinzufügen oder Entfernen als Favorit\n④ Anbringen oder Entfernen von Labels\n\n・ Auch wenn du Platz in deiner Box schaffst, indem du beispielsweise Pokémon zur\nRekrutierungsranch oder nach Pokémon HOME zurückschickst, werden bereits gesperrte\nPokémon nicht entsperrt.\n・ Für aktuelle Rangkämpfe zugelassene Pokémon und in Pokémon Champions regulär\nrekrutierte Pokémon werden nur dann von der Sperrung betroffen sein, wenn dafür keine\nanderen Pokémon mehr zur Verfügung stehen.\n・ Die Sperrung deiner Pokémon wird aufgehoben, wenn du erneut eine Mitgliedschaft kaufst.\n\n・ Du kannst 15 Kampfteams weniger nutzen.\n\n・ Du erhältst nicht länger Belohnungen für mitgliedschaftsexklusive Missionen\n(die entsprechenden Missionen findest du auf dem Missions-Bildschirm).\n\n・ Du kannst nicht länger mitgliedschaftsexklusive Kampfmusik auswählen (die entsprechende\nKampfmusik kann auf dem Bildschirm zum Wechseln der Kampfmusik eingesehen werden\nund ist dort golden umrandet).\n\n4. Plattform beim Abschließen einer Mitgliedschaft\nWenn du denselben Account nutzt, um sowohl die Nintendo Switch-Version als auch\ndie Mobilgerät-Version von Pokémon Champions zu spielen, kannst du die Mitgliedschaft\nentweder auf der einen Version oder der anderen abschließen, aber nicht auf beiden\ngleichzeitig.\nNach dem Abschluss der Mitgliedschaft kannst du die damit einhergehenden\nMitgliedschaftsvorteile allerdings unabhängig davon in beiden Versionen nutzen.\n\n\n5. Sonstige Informationen\n・ Falls du die App beispielsweise aufgrund eines Gerätewechsels neu installierst,\nverknüpfe sie zunächst mit deinem gewünschten Account und melde dich dort an,\nbevor du eine Mitgliedschaft abschließt.\n・ Probleme beim Zahlungsvorgang können dazu führen, dass deine Mitgliedschaft\nnicht korrekt abgeschlossen werden kann. Bitte schließe die App nicht, während ein\nZahlungsvorgang läuft.\n・ Wenn du die Mobilgerät-Version von Pokémon Champions spielst und nicht auf deine\nMitgliedschaftsvorteile zugreifen kannst, obwohl du eine Mitgliedschaft abgeschlossen hast,\nwähle die folgende Option aus:\nArena > Shop > Premium-Shop > Mitgliedschaft > Vergangene Transaktionen wiederherstellen\n
-[~ 67]
+[~ 66]
+1. Mitgliedschaftsvorteile (Preise und andere Details)\nEine Mitgliedschaft kann über 1 oder 12 Monate abgeschlossen werden.\nKehre zum vorherigen Bildschirm zurück, indem du „Zurück“ auswählst,\num Informationen zum Preis dieses Produkts zu erhalten.\n\nBeim Kauf einer Mitgliedschaft kannst du abhängig von deiner Region die folgenden\nVorteile erhalten:\n\n・ Du kannst 1000 Pokémon mehr in deiner Box aufbewahren.\n・ Du kannst 15 Kampfteams mehr nutzen.\n・ Mitgliedschaftsexklusive Missionen werden freigeschaltet (die entsprechenden Missionen\nfindest du auf dem Missions-Bildschirm).\n・ Mitgliedschaftsexklusive Kampfmusik wird freigeschaltet (die entsprechende Kampfmusik\nkann auf dem Bildschirm zum Wechseln der Kampfmusik eingesehen werden und ist dort\ngolden umrandet).\n\nDiese Vorteile erhältst du sofort nach dem Kauf einer Mitgliedschaft.\n\nWenn du deine Mitgliedschaft kündigst, kannst du diese Vorteile bis zum Ende der\nMitgliedschaftsdauer erhalten. Im Falle einer Kündigung gibt es keine Rückerstattung.\n\n\n2. Die automatische Verlängerung einer Mitgliedschaft\nWenn du eine Mitgliedschaft abschließt, wird diese nach Ablauf ihrer Gültigkeitsdauer\num dieselbe Dauer automatisch verlängert und die entsprechenden Gebühren dafür fallen an.\n\nHinweis: Bitte beachte, dass die Gültigkeitsdauer deiner Mitgliedschaft je nach\nZahlungsmethode anders ausfallen kann.\n\n------------------------------------------------------------------------------------\nGültigkeitsdauer der Mitgliedschaft für Nutzer der Nintendo Switch-Version\nmit aktivierter automatischer Verlängerung:\n1 Monat: Bis zur selben Uhrzeit 30 Tage nach Kauf.\n12 Monate: Bis zur selben Uhrzeit 365 Tage nach Kauf (wo erlaubt).\n\nBeispiele:\nWenn du am 1. Januar 2026 um 15:00 Uhr eine Mitgliedschaft über 1 Monat (30 Tage)\nabschließt, wird sie am 31. Januar 2026 um 15:00 Uhr automatisch um 30 Tage verlängert.\n\nWenn du am 1. Januar 2026 um 05:00 Uhr eine Mitgliedschaft über 12 Monate (365 Tage)\nabschließt, wird sie am 1. Januar 2027 um 05:00 Uhr automatisch um 12 Monate verlängert.\n\n\nGültigkeitsdauer der Mitgliedschaft für Nutzer der Mobilgerät-Version\nmit aktivierter automatischer Verlängerung:\n1 Monat: Bis 1 Monat nach Kauf (zur selben Uhrzeit und zum selben Tag des\ndarauffolgenden Monats).\n12 Monate: Bis 12 Monate nach Kauf (zur selben Uhrzeit und zum selben Tag des\ndarauffolgenden Jahres). (Wo erlaubt.)\nWenn du die Mitgliedschaft am Ende des Monats kaufst und der entsprechende Tag\nim darauffolgenden Monat oder Jahr nicht existiert, wird die Mitgliedschaft stattdessen\nzur selben Uhrzeit am letzten Tag des betreffenden Monats verlängert.\n\nBeispiele:\nWenn du am 1. Januar 2026 um 15:00 Uhr eine Mitgliedschaft über 1 Monat abschließt,\nwird sie am 1. Februar 2026 um 15:00 Uhr automatisch um 1 Monat verlängert.\n\nWenn du am 1. Januar 2026 um 05:00 Uhr eine Mitgliedschaft über 12 Monate abschließt,\nwird sie am 1. Januar 2027 um 05:00 Uhr automatisch um 12 Monate verlängert\n(wo erlaubt).\n------------------------------------------------------------------------------------\n\nSobald deine Mitgliedschaft ausgelaufen ist, kannst du die dazugehörigen Vorteile\nnicht länger erhalten.\nHinweis: Eine automatische Verlängerung der Mitgliedschaft ist je nach Alter des\nNutzers in manchen Regionen möglicherweise nicht verfügbar.\nHinweis: Wenn du die Version für mobile Geräte verwendest, melde dich bitte mit einem\nGerät an, das mit der Plattform kompatibel ist, über die du die Mitgliedschaft abgeschlossen\nhast. Die automatische Verlängerung der Mitgliedschaft wird möglicherweise nicht korrekt\nwiedergegeben, wenn du ein Gerät einer anderen Plattform verwendest.\n\nFalls du nicht möchtest, dass deine Mitgliedschaft automatisch verlängert wird, überprüfe\nbitte über die Plattform, auf der du sie abgeschlossen hast, wie du die automatische\nVerlängerung vor Ablauf deiner aktuellen Mitgliedschaft deaktivieren kannst.\n\nInformationen zur Deaktivierung der automatischen Verlängerung findest du auf der\noffiziellen Kundenservice-Webseite von Pokémon Champions. In der Mobilgerät-Version\nvon Pokémon Champions kannst du wie folgt darauf zugreifen:\nArena > Untermenü > Rechtliche Hinweise etc. > Kundenservice-Webseite\n\n\n3. Informationen zum Kündigen der Mitgliedschaft\nWenn du deine Mitgliedschaft kündigst, kannst du die dazugehörigen Vorteile nicht\nmehr erhalten. Dies wirkt sich folgendermaßen auf dein Spiel aus:\n\n・ Die Anzahl der Plätze in deiner Box wird auf 30 zurückgesetzt (plus zusätzliche Plätze,\ndie auf anderem Wege freigeschaltet wurden).\n・ Pokémon, die nicht länger in deine Box passen, werden für folgende Funktionen gesperrt:\n① Registrierung in Kampfteams\n② Teilnahme an Kämpfen\n③ Training\n④ Ändern des Kampfnamens\n⑤ Ändern des Titels\n⑥ Ausstellen oder Verwenden der Team-ID von Teams, denen sie angehören\n\n・ Gesperrte Pokémon stehen jedoch für folgende Funktionen zur Verfügung:\n① Zurückschicken zur Rekrutierungsranch\n② Zurückschicken nach Pokémon HOME\n③ Hinzufügen oder Entfernen als Favorit\n④ Anbringen oder Entfernen von Labels\n\n・ Auch wenn du Platz in deiner Box schaffst, indem du beispielsweise Pokémon zur\nRekrutierungsranch oder nach Pokémon HOME zurückschickst, werden bereits gesperrte\nPokémon nicht entsperrt.\n・ Für aktuelle Rangkämpfe zugelassene Pokémon und in Pokémon Champions regulär\nrekrutierte Pokémon werden nur dann von der Sperrung betroffen sein, wenn dafür keine\nanderen Pokémon mehr zur Verfügung stehen.\n・ Die Sperrung deiner Pokémon wird aufgehoben, wenn du erneut eine Mitgliedschaft kaufst.\n\n・ Du kannst 15 Kampfteams weniger nutzen.\n\n・ Du erhältst nicht länger Belohnungen für mitgliedschaftsexklusive Missionen\n(die entsprechenden Missionen findest du auf dem Missions-Bildschirm).\n\n・ Du kannst nicht länger mitgliedschaftsexklusive Kampfmusik auswählen (die entsprechende\nKampfmusik kann auf dem Bildschirm zum Wechseln der Kampfmusik eingesehen werden\nund ist dort golden umrandet).\n\n4. Plattform beim Abschließen einer Mitgliedschaft\nWenn du denselben Account nutzt, um sowohl die Nintendo Switch-Version als auch\ndie Mobilgerät-Version von Pokémon Champions zu spielen, kannst du die Mitgliedschaft\nentweder auf der einen Version oder der anderen abschließen, aber nicht auf beiden\ngleichzeitig.\nNach dem Abschluss der Mitgliedschaft kannst du die damit einhergehenden\nMitgliedschaftsvorteile allerdings unabhängig davon in beiden Versionen nutzen.\n\n\n5. Sonstige Informationen\n・ Falls du die App beispielsweise aufgrund eines Gerätewechsels neu installierst,\nverknüpfe sie zunächst mit deinem gewünschten Account und melde dich dort an,\nbevor du eine Mitgliedschaft abschließt.\n・ Probleme beim Zahlungsvorgang können dazu führen, dass deine Mitgliedschaft\nnicht korrekt abgeschlossen werden kann. Bitte schließe die App nicht, während ein\nZahlungsvorgang läuft.\n・ Wenn du die Mobilgerät-Version von Pokémon Champions spielst und nicht auf deine\nMitgliedschaftsvorteile zugreifen kannst, obwohl du eine Mitgliedschaft abgeschlossen hast,\nwähle die folgende Option aus:\nArena > Shop > Premium-Shop > Mitgliedschaft > Vergangene Transaktionen wiederherstellen\n
 [~ 68]
 [~ 69]
 [~ 70]
@@ -8323,6 +8449,7 @@ Die Wiederherstellung der Transaktionen ist fehlgeschlagen.
 [~ 76]
 [~ 77]
 [~ 78]
+[~ 79]
 [Name:SeriesName ]
 [Name:BGMName ]
 Virtuelle Inhalte, inklusive gekaufter spielinterner Währung oder Ware, sind lizensiert und unterliegen unseren Nutzungsbedingungen.\nWeitere Einzelheiten hierzu kannst du den Nutzungsbedingungen entnehmen.
@@ -8334,6 +8461,9 @@ Automatische Verlängerung
 [Name:FreeWord ]
 Ausstehend
 Bitte schließe die Transaktion ab. Dein Kauf wird\nverfügbar, sobald die Zahlung bestätigt wurde.
+Vorteilspakete
+Informationen zum Einsteigerpaket
+・ Details und Anzahl der Produkte:\n– Platz für 20 Pokémon mehr in deiner Box\n– Die Kampfmusik „Kampf! (Hisuis Einwohner)“ aus Pokémon-Legenden: Arceus\n– 15 Reguläre Tickets\n– 20 Trainingstickets\n– 5 Seltener-Ball-Garantietickets\n\n・ Preise:\nKehre zum vorherigen Bildschirm zurück, indem du „Zurück“ auswählst,\num Informationen zum Preis dieses Produkts zu erhalten.
 ~~~~~~~~~~~~~~~
 Text File : sort
 ~~~~~~~~~~~~~~~
@@ -8512,7 +8642,7 @@ Dösigkeit
 Wolke Sieben
 Facettenauge
 Insomnia
-[~ 16]
+Farbwechsel
 Immunität
 Feuerfänger
 Puderabwehr
@@ -8537,7 +8667,7 @@ Kraftkoloss
 Giftdorn
 Konzentrator
 Magmapanzer
-[~ 41]
+Aquahülle
 [~ 42]
 Lärmschutz
 Regengenuss
@@ -8584,7 +8714,7 @@ Entlastung
 Hitzeschutz
 Wankelmut
 Trockenheit
-[~ 88]
+Download
 Eisenfaust
 Giftheilung
 Anpassung
@@ -8608,9 +8738,9 @@ Vorwarnung
 Unkenntnis
 [~ 110]
 Filter
-[~ 112]
+Saumselig
 Rauflust
-[~ 114]
+Sturmsog
 Eishaut
 Felskern
 Schneeschauer
@@ -8633,7 +8763,7 @@ Bruchrüstung
 Schwermetall
 Leichtmetall
 Multischuppe
-[~ 137]
+Giftwahn
 [~ 138]
 Reiche Ernte
 Telepathie
@@ -8691,7 +8821,7 @@ Feenaura
 Zähigkeit
 [~ 193]
 Rückzug
-[~ 195]
+Verklumpen
 Quälerei
 [~ 197]
 Beschattung
@@ -8706,7 +8836,7 @@ Plätscherstimme
 Surf-Schweif
 [~ 208]
 Kostümspuk
-[~ 210]
+Freundschaftsakt
 [~ 211]
 Korrosion
 [~ 213]
@@ -8758,8 +8888,8 @@ Heißhunger
 Schnellschuss
 Verborgene Faust
 Kuriose Arznei
-[~ 262]
-[~ 263]
+Transistor
+Drachenkiefer
 [~ 264]
 [~ 265]
 [~ 266]
@@ -8775,7 +8905,7 @@ Wachhund
 [~ 276]
 [~ 277]
 Superwechsel
-[~ 279]
+Kommandant
 Dynamo
 [~ 281]
 [~ 282]
@@ -8790,7 +8920,7 @@ Profiteur
 Wiederkäuer
 Scharfkantig
 Feldherr
-[~ 294]
+Synchronauftritt
 Giftbelag
 Schweifrüstung
 Bodenschmaus
@@ -8816,6 +8946,7 @@ Flammenmähne
 [~ 317]
 Chilispritzer
 Aura-Abwehr
+Spezialqualität
 ~~~~~~~~~~~~~~~
 Text File : tokuseiinfo_syn
 ~~~~~~~~~~~~~~~
@@ -8834,14 +8965,14 @@ Das Pokémon kann nicht in die Zustände Anziehung oder\nVerhöhner versetzt wer
 Das Pokémon hebt jegliche Wettereffekte auf.
 Die Genauigkeit der Attacken des Pokémon wird um 30 %\nerhöht.
 Das Pokémon kann nicht in Schlaf versetzt oder schläfrig\ngemacht werden.
-[~ 15]
+Erleidet das Pokémon Schaden durch eine Attacke,\nnimmt es deren Typ an.
 Das Pokémon kann nicht vergiftet oder schwer vergiftet werden.
-Feuer-Attacken haben keine Wirkung auf das Pokémon.\nStattdessen versetzen sie es in den Zustand Feuerfänger.
+Feuer-Attacken haben keine Wirkung auf das Pokémon.\nStattdessen versetzen sie es in den Zustand Feuer-Boost.
 Zusatzeffekte von Angriffen haben keine Wirkung auf\ndas Pokémon.
 Das Pokémon kann nicht verwirrt werden.\nAuch Bedroher wirkt bei ihm nicht.
 Attacken und Items anderer Pokémon, durch die das Pokémon\nausgewechselt werden würde, haben keine Wirkung auf es.
 Das Pokémon senkt bei Kampfantritt den Angriff von Gegnern\num 1 Stufe.
-Das Pokémon hindert Gegner am Auswechseln.
+Das Pokémon hindert Gegner am Auswechseln.\nDiese Fähigkeit hat keine Wirkung auf Pokémon\nvom Typ Geist.
 Wird das Pokémon von einer Kontaktattacke getroffen,\nfügt es dem Angreifer Schaden in Höhe von 1/8 von\ndessen maximalen KP zu.
 [~ 24]
 Das Pokémon gilt als nicht auf dem Boden befindlich und\nBoden-Attacken sowie die Zustände Stachler, Giftspitzen\nund Klebenetz haben keine Wirkung auf es.
@@ -8859,7 +8990,7 @@ Die Stärke von physischen Attacken des Pokémon\nwird verdoppelt.
 Wird das Pokémon von einer Kontaktattacke getroffen,\nwird der Angreifer mit 30%iger Wahrscheinlichkeit vergiftet.
 Das Pokémon schreckt durch Angriffe anderer Pokémon nicht\nzurück. Auch Bedroher wirkt bei ihm nicht.
 Das Pokémon kann nicht eingefroren werden.
-[~ 40]
+Das Pokémon kann keine Verbrennungen erleiden.
 [~ 41]
 Geräuschattacken haben keine Wirkung auf das Pokémon.
 Bei Regen regeneriert das Pokémon am Ende jeder Runde\n1/16 seiner maximalen KP.
@@ -8902,11 +9033,11 @@ Schreckt das Pokémon zurück, wird seine Initiative um 1 Stufe\nerhöht.
 Bei Schnee wird der Ausweichwert des Pokémon um 25 %\nerhöht.
 Beeren, die das Pokémon normalerweise erst dann isst,\nwenn seine KP auf 1/4 des Maximalwerts oder weniger\nfallen, isst es bereits dann, wenn sie auf die Hälfte oder\nweniger fallen.
 Erleidet das Pokémon einen Volltreffer, wird sein Angriff auf\ndie 6. Stufe erhöht.
-Wird das von ihm getragene Item verwendet oder geht\nverloren, wird die Initiative des Pokémon verdoppelt.
+Wird das von ihm getragene Item verwendet oder geht\nverloren, wird die Initiative des Pokémon verdoppelt.\nWird das Pokémon ausgewechselt, wird die verdoppelte\nInitiative zurückgesetzt.
 Der Schaden, den das Pokémon durch Feuer-Attacken und\nVerbrennungen erleidet, wird halbiert.
 Statuswertänderungen des Pokémon werden verdoppelt.
 Wasser-Attacken haben keine Wirkung auf das Pokémon.\nStattdessen füllen sie seine KP um 1/4 des Maximalwerts auf.\nDer Schaden, den es durch Feuer-Attacken erleidet,\nwird jedoch um 25 % erhöht.\nBei Regen regeneriert das Pokémon am Ende jeder Runde\n1/8 seiner maximalen KP. Bei Sonnenschein hingegen verliert\nes am Ende jeder Runde 1/8 seiner maximalen KP.
-[~ 87]
+Das Pokémon vergleicht die Verteidigung und die\nSpezial-Verteidigung von Gegnern miteinander.\nIst die Verteidigung höher, wird der eigene Spezial-Angriff\num 1 Stufe erhöht. Ist die Spezial-Verteidigung höher,\nwird der eigene Angriff um 1 Stufe erhöht.
 Die Stärke von Hiebattacken des Pokémon wird um 20 %\nerhöht.
 Ist das Pokémon vergiftet oder schwer vergiftet, erleidet es\nkeinen Schaden, sondern regeneriert am Ende jeder Runde\n1/8 seiner maximalen KP.
 Die Stärke von Attacken des Pokémon, die seinem Typ\nentsprechen, wird nicht um 50 % erhöht, sondern um 100 %.
@@ -8930,15 +9061,15 @@ Das Pokémon erkennt bei Kampfantritt eine der gegnerischen\nAttacken mit der h�
 Das Pokémon ignoriert beim Angriff sämtliche\nStatuswertänderungen von Zielen sowie sämtliche\nStatuswertänderungen von Angreifern, wenn es selbst\nZiel einer Attacke ist.\nÄnderungen an der Initiative können jedoch nicht\nignoriert werden.
 [~ 109]
 Der Schaden, den das Pokémon durch sehr effektive Attacken\nerleidet, wird um 25 % gesenkt.
-[~ 111]
+Bei Kampfantritt werden der Angriff und die Initiative des\nPokémon 5 Runden lang halbiert.
 Normal- und Kampf-Attacken des Pokémon treffen auch\nPokémon vom Typ Geist. Außerdem wirkt Bedroher bei\nihm nicht.
-[~ 113]
+Das Pokémon zieht Wasser-Attacken an, die aber keine\nWirkung auf es haben. Stattdessen erhöhen sie seinen\nSpezial-Angriff um 1 Stufe.
 Bei Schnee regeneriert das Pokémon am Ende jeder Runde\n1/16 seiner maximalen KP.
 Der Schaden, den das Pokémon durch sehr effektive Attacken\nerleidet, wird um 25 % gesenkt.
 Das Pokémon erzeugt bei Kampfantritt Schnee, der 5 Runden\nlang anhält.
 [~ 117]
 Bei Kampfantritt erkennt das Pokémon die getragenen Items\nvon Gegnern.
-Die Stärke von Attacken des Pokémon, durch die es selbst\nSchaden erleidet, wird um 20 % erhöht.
+Die Stärke von Attacken des Pokémon, durch die es selbst\ndurch Rückstoß oder bei Fehlschlag Schaden erleidet,\nwird um 20 % erhöht.
 [~ 120]
 [~ 121]
 [~ 122]
@@ -8955,7 +9086,7 @@ Erleidet das Pokémon Schaden durch eine physische Attacke,\nwird seine Verteidi
 Das Gewicht des Pokémon wird verdoppelt.
 Das Gewicht des Pokémon wird halbiert.
 Bei vollen KP wird der erlittene Schaden des Pokémon halbiert.
-[~ 136]
+Ist das Pokémon vergiftet oder schwer vergiftet,\nwird die Stärke seiner physischen Attacken verdoppelt.
 [~ 137]
 Hat das Pokémon eine Beere gegessen, kann es diese am Ende\njeder Runde mit 50%iger Wahrscheinlichkeit erneut erzeugen.\nBei Sonnenschein gelingt dies garantiert.
 Das Pokémon weicht Angriffen von Mitstreitern aus.
@@ -9013,7 +9144,7 @@ Die Stärke von Feen-Attacken aller Pokémon wird\num 33 % erhöht.
 Erleidet das Pokémon Schaden durch eine Attacke,\nwird seine Verteidigung um 1 Stufe erhöht.
 [~ 192]
 Fallen die KP des Pokémon auf die Hälfte des Maximalwerts\noder weniger, wird es ausgewechselt.
-[~ 194]
+Erleidet das Pokémon Schaden durch eine Wasser-Attacke,\nwird seine Verteidigung um 2 Stufen erhöht.
 Bei Angriffen auf vergiftete oder schwer vergiftete Ziele hat das\nPokémon Volltreffergarantie.
 [~ 196]
 Beim Angriff auf neu eingewechselte Ziele wird die\nStärke der Attacken des Pokémon verdoppelt.
@@ -9028,7 +9159,7 @@ Geräuschattacken des Pokémon nehmen den Typ Wasser an.
 Die Initiative des Pokémon wird verdoppelt,\nwenn ein Elektrofeld aktiv ist.
 [~ 207]
 Befindet sich das Pokémon in der Verkleideten Form und würde\neigentlich durch eine Attacke Schaden erleiden, verbraucht es\nstattdessen 1/8 seiner maximalen KP und wechselt in die\nEntlarvte Form.
-[~ 209]
+Der Angriff, der Spezial-Angriff und die Initiative des Pokémon\nwerden um 1 Stufe erhöht, wenn es ein anderes Pokémon mit\neinem Angriff besiegt.\nDieser Effekt wird pro Kampf nur ein Mal ausgelöst.
 [~ 210]
 Das Pokémon kann selbst Pokémon vom Typ Gift oder Stahl\nvergiften oder schwer vergiften.
 [~ 212]
@@ -9040,7 +9171,7 @@ Der Schaden, den das Pokémon durch Kontaktattacken erleidet,\nwird halbiert. Da
 [~ 218]
 [~ 219]
 Wird das Pokémon von einer Kontaktattacke getroffen,\nwird die Initiative des Angreifers um 1 Stufe gesenkt.
-Das Pokémon erhält die Fähigkeit eines Mitstreiters,\nwenn dieser besiegt wird.
+Das Pokémon nimmt die Fähigkeit eines Mitstreiters an,\nwenn dieser auf dem Kampffeld besiegt wird.
 [~ 222]
 [~ 223]
 [~ 224]
@@ -9060,7 +9191,7 @@ Einmal pro Kampfantritt nimmt das Pokémon beim Einsatz einer\nAttacke deren Typ
 [~ 238]
 Das Pokémon wirft Effekte, die seine Statuswerte senken\nwürden, auf den Verursacher zurück.
 [~ 240]
-Das Pokémon ignoriert die Effekte von Fähigkeiten und\nAttacken, die Attacken umleiten.
+Das Pokémon ignoriert die Effekte von Fähigkeiten und\nAttacken, die Attacken umleiten.\nAußerdem ignoriert es beim Einsatz von Attacken die Effekte\nvon Delegator von Zielen.
 [~ 242]
 Die Stärke der Geräuschattacken des Pokémon wird\num 30 % erhöht.\nDer Schaden, den es selbst durch Geräuschattacken erleidet,\nwird halbiert.
 Erleidet das Pokémon Schaden durch eine Attacke,\nerzeugt es einen Sandsturm, der 5 Runden lang anhält.
@@ -9080,8 +9211,8 @@ Das Pokémon ändert am Ende jeder Runde seine Form\nund wechselt somit zwischen
 Das Pokémon handelt bei Attacken mit gleicher Priorität\nmit 30%iger Wahrscheinlichkeit zuerst.
 Setzt das Pokémon eine Kontaktattacke ein, trifft sie auch\nZiele, die sich selbst schützen, und fügt ihnen 1/4 des\neigentlichen Schadens zu.\nAlle anderen Effekte werden trotzdem ausgelöst.
 Das Pokémon hebt bei Kampfantritt alle Statuswertänderungen\nvon Mitstreitern auf.
-[~ 261]
-[~ 262]
+Die Stärke von Elektro-Attacken des Pokémon wird\num 30 % erhöht.
+Die Stärke von Drachen-Attacken des Pokémon wird\num 50 % erhöht.
 [~ 263]
 [~ 264]
 [~ 265]
@@ -9097,7 +9228,7 @@ Bedroher hat keine Wirkung auf das Pokémon.\nStattdessen wird sein Angriff um 1
 [~ 275]
 [~ 276]
 Wird das Pokémon ausgewechselt, nimmt es die Heldenform an.
-[~ 278]
+Befindet sich ein Heerashai auf der Mitstreiterseite, springt das\nPokémon bei Kampfantritt in dessen Maul.\nAngriff, Verteidigung, Spezial-Angriff, Spezial-Verteidigung und\nInitiative von Heerashai werden um 2 Stufen erhöht.
 Erleidet das Pokémon Schaden durch eine Attacke,\nwird es in den Zustand Elektro-Boost versetzt.
 [~ 280]
 [~ 281]
@@ -9112,7 +9243,7 @@ Wird ein Statuswert eines Gegners erhöht, steigt der gleiche\nStatuswert des Po
 Isst das Pokémon eine Beere, wird es sie einmalig\nam Ende der nächsten Runde erneut essen.
 Die Stärke von Schnittattacken des Pokémon wird\num 50 % erhöht.
 Bei Kampfantritt wird die Stärke der Attacken des Pokémon\nfür jedes bisher besiegte Team-Mitglied um 10 % erhöht,\nbis zu einem Maximalwert von 50 %.
-[~ 293]
+Das Pokémon kopiert bei Kampfantritt die\nStatuswertänderungen eines Mitstreiters.
 Erleidet das Pokémon Schaden durch eine physische Attacke,\nerzeugt es den Zustand Giftspitzen auf der Gegnerseite.
 Gegner können keine Prioritätsattacken gegen das Pokémon\nund seine Mitstreiter einsetzen.
 Boden-Attacken haben keine Wirkung auf das Pokémon.\nStattdessen füllen sie seine KP um 1/4 des Maximalwerts auf.
@@ -9138,6 +9269,7 @@ Die Stärke von Feuer-Attacken des Pokémon wird\num 50 % erhöht.
 [~ 316]
 Erleidet das Pokémon durch eine Attacke Schaden,\nerleidet der Angreifer Verbrennungen.
 Der Schaden, den das Pokémon durch Kontaktattacken\nerleidet, wird halbiert.
+Bei Kampfantritt wird der Spezial-Angriff des Pokémon\num 1 Stufe erhöht.
 ~~~~~~~~~~~~~~~
 Text File : tournament_mode
 ~~~~~~~~~~~~~~~
@@ -9303,6 +9435,7 @@ Text File : training_code
 ~~~~~~~~~~~~~~~
 Kampfteams via Team-ID erstellen
 Kampfteams öffentlich machen
+[~ 2]
 Möchtest du dieses Kampfteam replizieren?
 Möchtest du ein neues Kampfteam erstellen?
 Möchtest du dieses Kampfteam öffentlich machen?
@@ -9498,14 +9631,14 @@ Das Ziel wird paralysiert.
 Die KP des Anwenders werden um die Hälfte des verursachten\nSchadens aufgefüllt.
 Der Anwender wird in der Runde des Einsatzes in den Zustand\nKraftsammeln versetzt und greift in der nächsten Runde an.\nDas Ziel schreckt mit 30%iger Wahrscheinlichkeit zurück.\nDer Angriff erfolgt mit um 1 Stufe erhöhter Volltrefferquote.
 Der Anwender verwandelt sich in eine Kopie des Ziels.\nDabei übernimmt er auch dessen Statuswerte, mit Ausnahme\nder KP.
-Das Ziel wird in Schlaf versetzt.\nDiese Attacke hat keine Wirkung auf Pokémon vom\nTyp Pflanze.
+[~ 65]
 Die Verteidigung des Anwenders wird um 2 Stufen erhöht.
 Der Angriff erfolgt mit um 1 Stufe erhöhter Volltrefferquote.
 Der Anwender wird bei Einsatz kampfunfähig.
 [~ 69]
 Der Anwender wird für 2 Runden in Schlaf versetzt.\nDafür werden seine KP vollständig aufgefüllt und alle\nseine Statusprobleme geheilt.\nBei vollen KP schlägt die Attacke fehl.
-Ziele schrecken mit 30%iger Wahrscheinlichkeit zurück.
-[~ 72]
+Ziele schrecken mit 20%iger Wahrscheinlichkeit zurück.
+Der Typ des Anwenders wird durch den Typ der Attacke ersetzt,\ndie sich an erster Stelle in seiner Attackenauswahl befindet.
 Das Ziel wird mit 20%iger Wahrscheinlichkeit paralysiert,\neingefroren oder erleidet Verbrennungen.
 Die verbleibenden KP des Ziels werden halbiert.\nSollte es über genau 1 KP verfügen, erleidet es Schaden\nin Höhe von 1 KP.
 Der Angriff erfolgt mit um 1 Stufe erhöhter Volltrefferquote.
@@ -9515,7 +9648,7 @@ Der Einsatz dieser Attacke ist nur möglich, wenn der Anwender\nschläft. Das Zi
 Der Anwender verliert die Hälfte seiner maximalen KP und\nversetzt das Ziel in den Zustand Fluch.
 Die Initiative des Anwenders wird um 1 Stufe gesenkt und\nsein Angriff und seine Verteidigung werden um 1 Stufe erhöht.
 Je geringer die verbleibenden KP des Anwenders,\ndesto höher die Stärke dieser Attacke.\nDie Stärke kann zwischen 20 und 200 liegen.
-[~ 82]
+Der Typ des Anwenders wird durch einen Typ ersetzt,\ngegen den die vom Ziel zuletzt eingesetzte Attacke\nnicht sehr effektiv oder wirkungslos ist.
 [~ 83]
 Die Initiative der Ziele wird um 2 Stufen gesenkt.\nDiese Attacke hat keine Wirkung auf Pokémon vom\nTyp Pflanze.
 Je geringer die verbleibenden KP des Anwenders,\ndesto höher die Stärke dieser Attacke.\nDie Stärke kann zwischen 20 und 200 liegen.
@@ -9601,8 +9734,8 @@ Die Fähigkeiten von Anwender und Ziel werden getauscht.
 Der Anwender wird in den Zustand Begrenzer versetzt.
 Der Anwender wird in der Runde des Einsatzes in den Zustand\nAbgetaucht versetzt und greift in der nächsten Runde an.
 [~ 167]
-[~ 168]
-[~ 169]
+Die Spezial-Verteidigung des Ziels wird mit 50%iger\nWahrscheinlichkeit um 1 Stufe gesenkt.
+Der Spezial-Angriff des Ziels wird mit 50%iger\nWahrscheinlichkeit um 1 Stufe gesenkt.
 Der Angriff des Ziels wird um 2 Stufen gesenkt.
 Alle am Kampf beteiligten Pokémon außer dem Anwender\nwerden verwirrt.
 Das Ziel erleidet mit 10%iger Wahrscheinlichkeit\nVerbrennungen.\nDer Angriff erfolgt mit um 1 Stufe erhöhter Volltrefferquote.
@@ -9722,8 +9855,8 @@ Der Anwender greift 2-mal in Serie an.
 [~ 286]
 [~ 287]
 [~ 288]
-[~ 289]
-[~ 290]
+Je höher die verbleibenden KP des Ziels, desto höher die\nStärke dieser Attacke.\nDie Stärke kann zwischen 1 und 120 liegen.
+Das Ziel wird in den Zustand Umschlingung versetzt.
 [~ 291]
 [~ 292]
 [~ 293]
@@ -10012,8 +10145,8 @@ Das Ziel erleidet mit 30%iger Wahrscheinlichkeit\nVerbrennungen.\nBei Einsatz we
 [~ 576]
 [~ 577]
 [~ 578]
-[~ 579]
-[~ 580]
+Das Ziel wird in den Zustand Umschlingung versetzt.
+Je geringer die verbleibenden KP des Anwenders,\ndesto niedriger die Stärke dieser Attacke.\nDie Stärke kann zwischen 1 und 150 liegen.
 [~ 581]
 [~ 582]
 [~ 583]
@@ -10050,7 +10183,7 @@ Auf der Gegnerseite wird der Zustand Stachler erzeugt.
 Das Ziel wird mit 30%iger Wahrscheinlichkeit verwirrt.\nSchlägt die Attacke fehl oder trifft nicht, erleidet der Anwender\nSchaden in Höhe der Hälfte seiner maximalen KP.
 Die Stärke dieser Attacke wird für jedes Mal, wenn ein Pokémon\nim Team des Anwenders kampfunfähig wird, um 50 erhöht.
 Die Spezial-Verteidigung des Ziels wird um 2 Stufen gesenkt.
-[~ 617]
+Der Angriff, die Verteidigung oder die Initiative des Anwenders\nwird um 1 Stufe erhöht.\nWelcher der Statuswerte erhöht wird, hängt von der Form des\nNigiragi ab, das der Anwender im Maul trägt.
 Die Verteidigung des Ziels wird um 2 Stufen gesenkt und sein\nAngriff um 2 Stufen erhöht.
 [~ 619]
 Der Anwender greift 1- bis 10-mal in Serie an.\nTrifft einer der Angriffe nicht, wird die Serie unterbrochen.
@@ -10060,7 +10193,7 @@ Ein kampfunfähiges Team-Mitglied wird wiederbelebt und\nseine KP werden um die 
 Das Ziel wird in den Zustand Pökelsalz versetzt.
 [~ 625]
 Der Anwender wird von den Zuständen Umschlingung und\nEgelsamen, und die Mitstreiterseite von Stachler, Giftspitzen,\nKlebenetz und Tarnsteine befreit. Das Ziel wird vergiftet.
-[~ 627]
+Die Fähigkeit des Anwenders und seines Mitstreiters wird\nmit der des Ziels ersetzt.
 [~ 628]
 Diese Attacke trifft garantiert.
 Diese Attacke trifft garantiert und hat Volltreffergarantie.
@@ -10106,7 +10239,7 @@ Wurden die Statuswerte des Ziels in der Runde des Einsatzes\nerhöht, wird das Z
 Hat der Anwender in der vorherigen Runde nicht gehandelt,\nist seine Attacke fehlgeschlagen oder hat nicht getroffen,\nwird die Stärke dieser Attacke verdoppelt.
 Schlägt die Attacke fehl oder trifft nicht, erleidet der Anwender\nSchaden in Höhe der Hälfte seiner maximalen KP.\nBei Zielen im Zustand Komprimator wird die Stärke der Attacke\nverdoppelt und sie trifft garantiert.
 Das Ziel wird 2 Runden lang in den Zustand Heilblockade\nversetzt.
-Das Ziel schreckt zurück.\nSetzt das Ziel keinen Prioritätsangriff ein, schlägt die\nAttacke fehl.
+Das Ziel schreckt zurück.\nDiese Attacke gelingt nur, wenn das Ziel in der Runde des\nEinsatzes einen Prioritätsangriff ausgewählt, diesen aber noch\nnicht ausgeführt hat.
 ~~~~~~~~~~~~~~~
 Text File : wazaname
 ~~~~~~~~~~~~~~~
@@ -10256,7 +10389,7 @@ Himmelsfeger
 Wandler
 Blubber
 Irrschlag
-Pilzspore
+[~ 146]
 Blitz
 Psywelle
 Platscher
@@ -11382,17 +11515,17 @@ Mega-Panzaeron
 
 
 [~ 334]
-[~ 335]
+
 [~ 336]
 [~ 337]
 [~ 338]
-[~ 339]
+
 [~ 340]
 [~ 341]
 [~ 342]
 
-[~ 344]
-[~ 345]
+
+
 [~ 346]
 [~ 347]
 [~ 348]
@@ -11408,7 +11541,7 @@ Mega-Panzaeron
 [~ 358]
 
 Formeo
-[~ 361]
+
 [~ 362]
 
 [~ 364]
@@ -11435,11 +11568,11 @@ Mega-Absol Z
 [~ 385]
 [~ 386]
 
-[~ 388]
-[~ 389]
-[~ 390]
-[~ 391]
-[~ 392]
+
+
+
+
+
 [~ 393]
 [~ 394]
 [~ 395]
@@ -11535,7 +11668,7 @@ Mega-Lucario Z
 
 
 
-[~ 488]
+
 
 [~ 490]
 [~ 491]
@@ -11547,9 +11680,9 @@ Rotom
 [~ 497]
 [~ 498]
 [~ 499]
-[~ 500]
-[~ 501]
-[~ 502]
+
+Mega-Heatran
+
 [~ 503]
 [~ 504]
 [~ 505]
@@ -11685,7 +11818,7 @@ Mega-Skelabra
 [~ 635]
 [~ 636]
 
-[~ 638]
+
 [~ 639]
 [~ 640]
 
@@ -11709,9 +11842,9 @@ Mega-Golgantes
 
 [~ 660]
 
-[~ 662]
-[~ 663]
-[~ 664]
+
+
+
 [~ 665]
 [~ 666]
 [~ 667]
@@ -11983,8 +12116,8 @@ Pappsattmuster
 [~ 933]
 [~ 934]
 [~ 935]
-[~ 936]
-[~ 937]
+
+
 [~ 938]
 [~ 939]
 [~ 940]
@@ -12020,7 +12153,7 @@ Männlich
 
 [~ 971]
 [~ 972]
-[~ 973]
+
 [~ 974]
 [~ 975]
 Alltagsform
@@ -12043,10 +12176,10 @@ Dreierfamilie
 [~ 993]
 
 Mega-Espinodon
-[~ 996]
-[~ 997]
-[~ 998]
-[~ 999]
+Gebogene Form
+Mega-Nigiragi
+Mega-Nigiragi
+Mega-Nigiragi
 [~ 1000]
 [~ 1001]
 [~ 1002]
@@ -12055,7 +12188,7 @@ Mega-Espinodon
 [~ 1005]
 [~ 1006]
 Grüngefiedert
-[~ 1008]
+
 [~ 1009]
 [~ 1010]
 [~ 1011]
@@ -12064,7 +12197,7 @@ Grüngefiedert
 
 Mega-Lumiflora
 [~ 1016]
-[~ 1017]
+
 [~ 1018]
 [~ 1019]
 [~ 1020]
@@ -12259,8 +12392,8 @@ Mega-Absol
 Mega-Firnontor
 Mega-Brutalanda
 Mega-Metagross
-[~ 1212]
-[~ 1213]
+Mega-Latias
+Mega-Latios
 [~ 1214]
 [~ 1215]
 [~ 1216]
@@ -12343,7 +12476,7 @@ Galar-Form
 [~ 1293]
 [~ 1294]
 [~ 1295]
-[~ 1296]
+Freundschaftsakt
 [~ 1297]
 [~ 1298]
 [~ 1299]
@@ -12547,8 +12680,8 @@ Weiblich
 [~ 1497]
 Heldenform
 Viererfamilie
-[~ 1500]
-[~ 1501]
+Hängende Form
+Gestreckte Form
 Blaugefiedert
 Gelbgefiedert
 Weißgefiedert
@@ -12886,17 +13019,17 @@ Text File : zkn_weight
 220,0 kg
 80,4 kg
 [~ 324]
-[~ 325]
+71,5 kg
 [~ 326]
 [~ 327]
 [~ 328]
-[~ 329]
+82,0 kg
 [~ 330]
 [~ 331]
 [~ 332]
 20,6 kg
-[~ 334]
-[~ 335]
+40,3 kg
+52,5 kg
 [~ 336]
 [~ 337]
 [~ 338]
@@ -12912,7 +13045,7 @@ Text File : zkn_weight
 [~ 348]
 162,0 kg
 0,8 kg
-[~ 351]
+22,0 kg
 [~ 352]
 12,5 kg
 [~ 354]
@@ -12937,11 +13070,11 @@ Text File : zkn_weight
 [~ 373]
 [~ 374]
 550,0 kg
-[~ 376]
-[~ 377]
-[~ 378]
-[~ 379]
-[~ 380]
+230,0 kg
+175,0 kg
+205,0 kg
+40,0 kg
+60,0 kg
 [~ 381]
 [~ 382]
 [~ 383]
@@ -13034,7 +13167,7 @@ Text File : zkn_weight
 25,9 kg
 42,5 kg
 291,0 kg
-[~ 473]
+34,0 kg
 52,0 kg
 [~ 475]
 [~ 476]
@@ -13045,8 +13178,8 @@ Text File : zkn_weight
 [~ 481]
 [~ 482]
 [~ 483]
-[~ 484]
-[~ 485]
+430,0 kg
+420,0 kg
 [~ 486]
 [~ 487]
 [~ 488]
@@ -13175,7 +13308,7 @@ Text File : zkn_weight
 [~ 611]
 [~ 612]
 260,0 kg
-[~ 614]
+148,0 kg
 [~ 615]
 [~ 616]
 11,0 kg
@@ -13198,9 +13331,9 @@ Text File : zkn_weight
 160,0 kg
 [~ 635]
 46,0 kg
-[~ 637]
-[~ 638]
-[~ 639]
+250,0 kg
+260,0 kg
+200,0 kg
 [~ 640]
 [~ 641]
 [~ 642]
@@ -13454,8 +13587,8 @@ Text File : zkn_weight
 [~ 890]
 [~ 891]
 [~ 892]
-[~ 893]
-[~ 894]
+145,0 kg
+200,0 kg
 [~ 895]
 [~ 896]
 [~ 897]
@@ -13491,7 +13624,7 @@ Text File : zkn_weight
 160,0 kg
 [~ 928]
 [~ 929]
-[~ 930]
+220,0 kg
 [~ 931]
 [~ 932]
 60,2 kg
@@ -13512,7 +13645,7 @@ Text File : zkn_weight
 [~ 948]
 [~ 949]
 210,0 kg
-[~ 951]
+8,0 kg
 [~ 952]
 [~ 953]
 [~ 954]
@@ -13521,7 +13654,7 @@ Text File : zkn_weight
 [~ 957]
 [~ 958]
 2,4 kg
-[~ 960]
+37,0 kg
 [~ 961]
 [~ 962]
 [~ 963]
@@ -13529,7 +13662,7 @@ Text File : zkn_weight
 [~ 965]
 45,0 kg
 [~ 967]
-[~ 968]
+27,2 kg
 [~ 969]
 [~ 970]
 [~ 971]
@@ -13705,8 +13838,8 @@ Text File : zkn_weight
 350,2 kg
 112,6 kg
 942,9 kg
-[~ 1144]
-[~ 1145]
+52,0 kg
+70,0 kg
 [~ 1146]
 [~ 1147]
 [~ 1148]
@@ -13738,7 +13871,7 @@ Text File : zkn_weight
 0,3 kg
 [~ 1175]
 [~ 1176]
-[~ 1177]
+570,0 kg
 [~ 1178]
 [~ 1179]
 [~ 1180]
@@ -13802,7 +13935,7 @@ Text File : zkn_weight
 [~ 1238]
 90,0 kg
 39,0 kg
-[~ 1241]
+40,0 kg
 [~ 1242]
 40,0 kg
 [~ 1244]
@@ -13998,11 +14131,11 @@ Text File : zkn_weight
 22,0 kg
 2,8 kg
 315,0 kg
-[~ 1437]
-[~ 1438]
-[~ 1439]
-[~ 1440]
-[~ 1441]
+8,0 kg
+8,0 kg
+24,0 kg
+24,0 kg
+24,0 kg
 2,4 kg
 2,4 kg
 2,4 kg

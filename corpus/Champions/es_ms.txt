@@ -30,7 +30,7 @@ No has podido aceptar la recompensa porque no tienes\nsuficiente espacio.
 Pericia en Combates Individuales
 Pericia en Combates Dobles
 Fan de las sobreprendas
-Consigue [Digit:3digits ] sobreprenda[ES:Qty P="s" ].\n(Las prendas superiores no cuentan).
+Consigue [Digit:3digits ] sobreprenda[ES:Qty P="s" ] o capa[ES:Qty P="s" ] intermedia[ES:Qty P="s" ].\n(Las prendas superiores no cuentan).
 Fan de las prendas inferiores
 Consigue [Digit:3digits ] prenda[ES:Qty P="s" ] inferior[ES:Qty P="es" ].
 Coleccionista de iconos
@@ -198,7 +198,7 @@ Puedes tener un nuevo encuentro con Pokémon de una\nselección sin gastar PV un
 ¿A qué esperas? ¡Es hora de fichar a nuevos\nPokémon para tu equipo!
 ¡Elige el Pokémon que más te guste!\c\nNormalmente, fichar a un Pokémon de forma\npermanente cuesta PV, pero esta vez corre por\r\ncuenta de la casa.\c\nPero tampoco te acostumbres, ¿eh?\n¡Venga, elige el que tú quieras sin coste alguno!
 Entrenamiento
-En la sección de entrenamiento podrás cambiar los puntos de\ncaracterística, la variación de características, los movimientos\ny la habilidad de tus Pokémon a cambio de PV.
+En la pantalla de entrenamiento podrás cambiar los puntos de\ncaracterística, la variación de características, los movimientos\ny la habilidad de tus Pokémon a cambio de PV.
 Equipos replicados
 Crea nuevos Equipos de Combate usando como referencia los\nequipos que otros Entrenadores han compartido, o comparte\nlos tuyos.
 Si las características, los movimientos o las habilidades de los\nPokémon de tu Equipo de Combate difieren de las de los\nPokémon que has replicado, puedes someterlos a todos a un\nentrenamiento para hacer que todos sus datos concuerden.
@@ -322,10 +322,11 @@ Parar
 ¡Combate! (Entrenador)
 ¡Combate! (Entrenador)
 Aleatoria
+[~ 13]
 ¡Combate! (Pabellón de combate)
 ¡Combate! (Arena del gimnasio)
-[~ 15]
 [~ 16]
+[~ 17]
 Para poder seleccionar esta música de combate es necesario\ndisponer de una membresía. ¿Quieres comprar una?
 Se necesita una membresía de pago.
 No tienes ninguna música de combate de este juego.
@@ -349,6 +350,14 @@ Membresía de pago necesaria
 ¡Combate! (Lysson)
 ¡Combate! (Team Flare)
 ¡Combate! (Lysson)
+¡Combate! (Pokémon salvaje)
+¡Combate! (Regirock, Regice y Registeel)
+¡Combate! (Pokémon legendario)
+¡Combate! (Pokémon legendario)
+¡Combate! (Corelia, la Heredera)
+¡Combate! (Pokémon salvaje)
+¡Combate! (Gigante legendario)
+¡Combate! (Gente de Hisui)
 ~~~~~~~~~~~~~~~
 Text File : bgm_series
 ~~~~~~~~~~~~~~~
@@ -366,6 +375,7 @@ Pokémon Sol y Pokémon Luna
 Pokémon Let’s Go, Pikachu! y Pokémon Let’s Go, Eevee!
 Pokémon Espada y Pokémon Escudo
 Pokémon Diamante Brillante y Pokémon Perla Reluciente
+Leyendas Pokémon: Arceus
 Pokémon Escarlata y Pokémon Púrpura
 Pokémon Champions
 Leyendas Pokémon: Z-A
@@ -427,11 +437,24 @@ No puedes usar este Pokémon sin una membresía.
 ¿Quieres copiar aquí el Equipo de Combate?\nEl Equipo de Combate en esta ranura se sobrescribirá.
 Selecciona dónde quieres copiar el Equipo de Combate.
 Selecciona un Equipo de Combate.
+Cambiar Pokémon
+Cambiar Pokémon
+Registrar Pokémon
+Datos
+Entrenar
+Fichar de forma\npermanente
+Selecciona un Pokémon.
+[~ 62]
+[~ 63]
+Tu equipo contiene más Pokémon restringidos\nde los permitidos.
 ~~~~~~~~~~~~~~~
 Text File : btl_app
 ~~~~~~~~~~~~~~~
 [Name:TrainerName ]
 Retirarse del combate cuenta como una derrota.\n¿Seguro que quieres abandonar?
+[~ 2]
+[~ 3]
+[~ 4]
 Omniaro
 Atrás
 [Name:Move ]
@@ -477,12 +500,13 @@ Megaevolución
 [Name:Item Idx="1" ]\nde [Name:PokemonNickname ]
 TIEMPO DE TURNO
 [Name:Effective ]
-[~ 47]
+[~ 50]
 [Digit:3digits ]
 /[Digit:3digits ]
 [Digit:2digits Idx="1" ]
 para el fin del combate
 Conectando...
+[~ 56]
 ¿Quieres interrumpir el tutorial?\n[System:Color r="255" g="128" b="128" a="255" ]No contará como que lo has completado.[System:Color a="255" ]
 ¿Quieres interrumpir el tutorial?
 ¿Quieres saltarte el tutorial?\n[System:Color r="255" g="128" b="128" a="255" ]Contará como que lo has completado.[System:Color a="255" ]
@@ -983,22 +1007,24 @@ No afecta al [Name:PokemonNickname ] rival...
 ¡El Ataque del [Name:PokemonNickname ] rival ha aumentado al máximo!
 [~ 198]
 [~ 199]
+[~ 200]
+[~ 201]
 ¡[Name:PokemonNickname ] ejerce presión!
 ¡El [Name:PokemonNickname ] rival ejerce presión!
 ¡[Name:PokemonNickname ] ha encontrado [ES:IndArt Ref="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ha encontrado\n[ES:IndArt Ref="1" ][Name:ItemClassified Idx="1" ]!
 ¡Es imposible robarle objetos a [Name:PokemonNickname ]!
 ¡Es imposible robarle objetos al [Name:PokemonNickname ] rival!
-[~ 206]
-[~ 207]
-[~ 208]
-[~ 209]
-[~ 210]
-[~ 211]
+¡[Name:PokemonNickname ] no rinde todo lo que podría!
+¡El [Name:PokemonNickname ] rival no rinde todo lo que podría!
+¡[Name:PokemonNickname ] ahora va a por todas!
+¡El [Name:PokemonNickname ] rival ahora va a por todas!
 [~ 212]
 [~ 213]
 [~ 214]
 [~ 215]
+[~ 216]
+[~ 217]
 ¡[Name:PokemonNickname ] ha intercambiado su habilidad con la del otro Pokémon!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ha intercambiado su habilidad con la del otro\nPokémon!
 ¡[Name:PokemonNickname ] se prepara para resistir los ataques!
@@ -1097,8 +1123,8 @@ No afecta al [Name:PokemonNickname ] rival...
 ¡El [Name:PokemonNickname ] rival está somnoliento!
 ¡[Name:PokemonNickname ] se ha convertido en el centro de atención!
 ¡El [Name:PokemonNickname ] rival se ha convertido en el centro de atención!
-[~ 314]
-[~ 315]
+[~ 316]
+[~ 317]
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] ha intercambiado los cambios en el Ataque y\nel Ataque Especial\r\ncon los del objetivo!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ha intercambiado los cambios en el Ataque\ny el Ataque Especial\r\ncon los del objetivo!
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] ha intercambiado los cambios en la Defensa y\nla Defensa Especial\r\ncon los del objetivo!
@@ -1107,8 +1133,8 @@ No afecta al [Name:PokemonNickname ] rival...
 ¡El [Name:PokemonNickname ] rival ha intercambiado su objeto con el de su objetivo!
 ¡[Name:PokemonNickname ] ha obtenido [ES:IndArt Ref="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ha obtenido\n[ES:IndArt Ref="1" ][Name:ItemClassified Idx="1" ]!
-[~ 324]
-[~ 325]
+[~ 326]
+[~ 327]
 ¡El deseo de curación se ha hecho realidad para [Name:PokemonNickname ]!
 ¡El deseo de curación se ha hecho realidad para el [Name:PokemonNickname ] rival!
 ¡El deseo de [Name:PokemonNickname ] se ha hecho realidad!
@@ -1135,10 +1161,10 @@ No afecta al [Name:PokemonNickname ] rival...
 ¡El [Name:PokemonNickname ] rival ha absorbido nutrientes a través de las raíces!
 ¡[Name:PokemonNickname ] se ha fijado al suelo con sus raíces!
 ¡El [Name:PokemonNickname ] rival se ha fijado al suelo con sus raíces!
-[~ 352]
-[~ 353]
 [~ 354]
 [~ 355]
+[~ 356]
+[~ 357]
 ¡[Name:PokemonNickname ] ha vuelto con [ES:DefArt Ref="1" ][Name:TrainerName Idx="1" ]!
 ¡El [Name:PokemonNickname ] rival ha vuelto con [ES:DefArt Ref="1" ][Name:TrainerName Idx="1" ]!
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] ha intercambiado el valor de su Ataque por el de su\nDefensa!
@@ -1173,8 +1199,8 @@ No afecta al [Name:PokemonNickname ] rival...
 ¡El [Name:PokemonNickname ] rival ha quedado atrapado dentro del torbellino!
 ¡[Name:PokemonNickname ] ha quedado atrapado en un torbellino de fuego!
 ¡El [Name:PokemonNickname ] rival ha quedado atrapado en un torbellino de fuego!
-[~ 390]
-[~ 391]
+¡[Name:PokemonNickname ] ha quedado atrapado en la lluvia ígnea!
+¡El [Name:PokemonNickname ] rival ha quedado atrapado en la lluvia ígnea!
 ¡Bucle Arena ha atrapado a [Name:PokemonNickname ]!
 ¡Bucle Arena ha atrapado al [Name:PokemonNickname ] rival!
 ¡A [Name:PokemonNickname ] no le quedan más movimientos!
@@ -1193,10 +1219,10 @@ No afecta al [Name:PokemonNickname ] rival...
 ¡El [Name:PokemonNickname ] rival ha alterado las dimensiones!
 ¡La cuenta atrás de Canto Mortal de [Name:PokemonNickname ] ha bajado a [Digit:1digit Idx="1" ]!
 ¡La cuenta atrás de Canto Mortal del [Name:PokemonNickname ] rival ha bajado a [Digit:1digit Idx="1" ]!
-[~ 410]
-[~ 411]
 [~ 412]
 [~ 413]
+[~ 414]
+[~ 415]
 ¡[Name:PokemonNickname ] ya no puede escapar!
 ¡El [Name:PokemonNickname ] rival ya no puede escapar!
 ¡[Name:PokemonNickname ] no puede escapar!
@@ -1246,8 +1272,8 @@ No afecta al [Name:PokemonNickname ] rival...
 ¡El [Name:PokemonNickname ] rival ha perdido unos pocos PS!
 ¡Pero [Name:PokemonNickname ] no tiene ningún objeto que pueda usar!
 ¡Pero el [Name:PokemonNickname ] rival no tiene ningún objeto que pueda usar!
-[~ 463]
-[~ 464]
+[~ 465]
+[~ 466]
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] puede tener prioridad gracias\n[ES:A_DefArt Ref="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival puede tener prioridad gracias\na [ES:IndArt Ref="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ]¡La precisión del próximo movimiento de [Name:PokemonNickname ] ha aumentado\ngracias\r\n[ES:A_DefArt Ref="1" ][Name:ItemClassified Idx="1" ]!
@@ -1274,8 +1300,8 @@ No afecta al [Name:PokemonNickname ] rival...
 ¡El [Name:PokemonNickname ] rival es víctima de una maldición!
 ¡[Name:PokemonNickname ] ha previsto un ataque!
 ¡El [Name:PokemonNickname ] rival ha previsto un ataque!
-[~ 491]
-[~ 492]
+[~ 493]
+[~ 494]
 ¡[Name:PokemonNickname ] ha sido alcanzado por [Name:Move Idx="1" ]!
 ¡El [Name:PokemonNickname ] rival ha sido alcanzado por [Name:Move Idx="1" ]!
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] no ha podido mantenerse en el aire debido al efecto\nde la gravedad!
@@ -1316,14 +1342,14 @@ No afecta al [Name:PokemonNickname ] rival...
 [Ctrl1:battle_oneline ]¡Electrificación hace que el siguiente movimiento del [Name:PokemonNickname ] rival\nsea\r\nde tipo Eléctrico!
 [Ctrl1:battle_oneline ]¡[Name:Move Idx="2" ] no ha afectado a [Name:PokemonNickname ] gracias\n[ES:A_DefArt Ref="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ]¡[Name:Move Idx="2" ] no ha afectado al [Name:PokemonNickname ] rival debido a\n[ES:IndArt Ref="1" ][Name:ItemClassified Idx="1" ]!
-[~ 533]
-[~ 534]
+[~ 535]
+[~ 536]
 ¡[Name:PokemonNickname ] irradia un aura feérica!
 ¡El [Name:PokemonNickname ] rival irradia un aura feérica!
 ¡El campo eléctrico ha protegido a [Name:PokemonNickname ]!
 ¡El campo eléctrico ha protegido al [Name:PokemonNickname ] rival!
-[~ 539]
-[~ 540]
+[~ 541]
+[~ 542]
 ¡[Name:PokemonNickname ] se ha herido!
 ¡El [Name:PokemonNickname ] rival se ha herido!
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] le ha dado [ES:DefArt Ref="1" ][Name:ItemClassified Idx="1" ] a\n[Name:PokemonNickname Idx="2" ]!
@@ -1332,14 +1358,12 @@ No afecta al [Name:PokemonNickname ] rival...
 ¡El [Name:PokemonNickname ] rival ha caído en una red viscosa!
 ¡El campo de niebla ha protegido a [Name:PokemonNickname ]!
 ¡El campo de niebla ha protegido al [Name:PokemonNickname ] rival!
-[~ 549]
-[~ 550]
+[~ 551]
+[~ 552]
 ¡[Name:PokemonNickname ] es presa del acoso de [Name:PokemonNickname Idx="1" ]!
 ¡[Name:PokemonNickname ] es presa del acoso del [Name:PokemonNickname Idx="1" ] rival!
 ¡El [Name:PokemonNickname ] rival es presa del acoso de [Name:PokemonNickname Idx="1" ]!
 ¡El [Name:PokemonNickname ] rival es presa del acoso del [Name:PokemonNickname Idx="1" ] rival!
-[~ 555]
-[~ 556]
 [~ 557]
 [~ 558]
 [~ 559]
@@ -1419,70 +1443,72 @@ No afecta al [Name:PokemonNickname ] rival...
 [~ 633]
 [~ 634]
 [~ 635]
+[~ 636]
+[~ 637]
 ¡[Name:PokemonNickname ] cambia su Velocidad por la de su objetivo!
 ¡El [Name:PokemonNickname ] rival cambia su Velocidad por la de su objetivo!
 ¡El fuego interior de [Name:PokemonNickname ] se ha extinguido!
 ¡El fuego interior del [Name:PokemonNickname ] rival se ha extinguido!
 ¡El efecto de Golpe Mordaza impide a [Name:PokemonNickname ] usar el movimiento!
 [Ctrl1:battle_oneline ]¡El efecto de Golpe Mordaza impide al [Name:PokemonNickname ] rival usar\nel movimiento!
-[~ 642]
-[~ 643]
 [~ 644]
 [~ 645]
+[~ 646]
+[~ 647]
 ¡El campo psíquico ha protegido a [Name:PokemonNickname ]!
 ¡El campo psíquico ha protegido al [Name:PokemonNickname ] rival!
 ¡[Name:PokemonNickname ] empieza a calentar su pico!
 ¡El [Name:PokemonNickname ] rival empieza a calentar su pico!
-[~ 650]
-[~ 651]
 [~ 652]
 [~ 653]
 [~ 654]
+[~ 655]
+[~ 656]
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname Idx="1" ] sigue el mandato de [Name:PokemonNickname ] y repite su último\nmovimiento!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname Idx="1" ] rival sigue el mandato de [Name:PokemonNickname ] y repite\nsu último\r\nmovimiento!
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname Idx="1" ] sigue el mandato del [Name:PokemonNickname ] rival y repite\nsu último\r\nmovimiento!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname Idx="1" ] rival sigue el mandato del [Name:PokemonNickname ] rival y repite\nsu último\r\nmovimiento!
 [Ctrl1:battle_oneline ]¡El Pokémon ha recibido la habilidad [Name:Ability Idx="1" ]\nde [Name:PokemonNickname ]!
 [Ctrl1:battle_oneline ]¡El Pokémon ha recibido la habilidad [Name:Ability Idx="1" ]\ndel [Name:PokemonNickname ] rival!
-[~ 661]
-[~ 662]
 [~ 663]
+[~ 664]
+[~ 665]
 ¡El disfraz de [Name:PokemonNickname ] se ha roto!
 ¡El disfraz del [Name:PokemonNickname ] rival se ha roto!
-[~ 666]
-[~ 667]
-[~ 668]
-[~ 669]
+¡[Name:PokemonNickname ] siente la fuerza de vuestro afecto mutuo!
+¡El [Name:PokemonNickname ] rival siente la fuerza del afecto!
+[~ 670]
+[~ 671]
 ¡[Name:PokemonNickname ] no se ha podido proteger del ataque y ha recibido daño!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival no se ha podido proteger del ataque y ha recibido\ndaño!
-[~ 672]
-[~ 673]
 [~ 674]
 [~ 675]
 [~ 676]
 [~ 677]
 [~ 678]
 [~ 679]
+[~ 680]
+[~ 681]
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] ya no puede ser cambiado por otro porque ha usado\nBastión Final!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ya no puede ser cambiado por otro porque\nha usado\r\nBastión Final!
-[~ 682]
-[~ 683]
 [~ 684]
 [~ 685]
 [~ 686]
 [~ 687]
+[~ 688]
+[~ 689]
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] ha intercambiado los estados de cada lado del terreno\nde combate!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ha intercambiado los estados de cada lado\ndel terreno de combate!
 ¡[Name:PokemonNickname ] ha quedado atrapado en un cepo!
 ¡El [Name:PokemonNickname ] rival ha quedado atrapado en un cepo!
 ¡Octopresa impide que [Name:PokemonNickname ] sea cambiado por otro!
 ¡Octopresa impide que el [Name:PokemonNickname ] rival sea cambiado por otro!
-[~ 694]
-[~ 695]
 [~ 696]
 [~ 697]
 [~ 698]
 [~ 699]
+[~ 700]
+[~ 701]
 ¡[Name:PokemonNickname ] regresa gracias a la Mochila Escape!
 ¡El [Name:PokemonNickname ] rival regresa gracias a la Mochila Escape!
 ¡[Name:PokemonNickname ] ha recobrado su tipo original!
@@ -1497,20 +1523,20 @@ No afecta al [Name:PokemonNickname ] rival...
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] ha derretido [ES:DefArt Ref="2" ][Name:ItemClassified Idx="2" ]\ndel [Name:PokemonNickname Idx="1" ] rival!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ha derretido\n[ES:DefArt Ref="2" ][Name:ItemClassified Idx="2" ]\r\nde [Name:PokemonNickname Idx="1" ]!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ha derretido\n[ES:DefArt Ref="2" ][Name:ItemClassified Idx="2" ]\r\ndel [Name:PokemonNickname Idx="1" ] rival!
-[~ 714]
-[~ 715]
 [~ 716]
 [~ 717]
+[~ 718]
+[~ 719]
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] ataca primero gracias a la habilidad\n[Name:Ability Idx="1" ]!
 [Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ataca primero gracias a la habilidad\n[Name:Ability Idx="1" ]!
 No afecta a [Name:PokemonNickname ]...
 No afecta al [Name:PokemonNickname ] rival...
-[~ 722]
-[~ 723]
-[~ 724]
-[~ 725]
-[~ 726]
-[~ 727]
+¡[Name:PokemonNickname Idx="1" ] ha enjaulado a [Name:PokemonNickname ]!
+¡El [Name:PokemonNickname Idx="1" ] rival ha enjaulado a [Name:PokemonNickname ]!
+¡[Name:PokemonNickname Idx="1" ] ha enjaulado al [Name:PokemonNickname ] rival!
+¡El [Name:PokemonNickname Idx="1" ] rival ha enjaulado al [Name:PokemonNickname ] rival!
+[~ 728]
+[~ 729]
 ¡[Name:PokemonNickname ] ya no está somnoliento!
 ¡El [Name:PokemonNickname ] rival ya no está somnoliento!
 ¡[Name:PokemonNickname ] ya está somnoliento!
@@ -1529,16 +1555,14 @@ No afecta al [Name:PokemonNickname ] rival...
 El [Name:PokemonNickname ] rival se prepara para contar un chiste malo...
 ¡[Name:PokemonNickname ] ha descargado toda su electricidad!
 ¡El [Name:PokemonNickname ] rival ha descargado toda su electricidad!
-[~ 746]
-[~ 747]
 [~ 748]
 [~ 749]
+[~ 750]
+[~ 751]
 ¡[Name:PokemonNickname ] ha vuelto con una transformación heroica!
 ¡El [Name:PokemonNickname ] rival ha vuelto con una transformación heroica!
-[~ 752]
-[~ 753]
-[~ 754]
-[~ 755]
+[Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] ha sido engullido por [Name:PokemonNickname Idx="1" ] y se ha convertido\nen su comandante!
+[Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ha sido engullido por [Name:PokemonNickname Idx="1" ]\ny se ha convertido\r\nen su comandante!
 [~ 756]
 [~ 757]
 [~ 758]
@@ -1561,19 +1585,19 @@ El [Name:PokemonNickname ] rival se prepara para contar un chiste malo...
 [~ 775]
 [~ 776]
 [~ 777]
+[~ 778]
+[~ 779]
 ¡[Name:PokemonNickname ] recibe fuerzas de los aliados caídos!
 ¡El [Name:PokemonNickname ] rival recibe fuerzas de los aliados caídos!
-[~ 780]
-[~ 781]
-[~ 782]
-[~ 783]
+¡[Name:PokemonNickname ] ha copiado los cambios en las características de su aliado!
+[Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival ha copiado los cambios en las características de\nsu aliado!
 [~ 784]
 [~ 785]
 [~ 786]
+[~ 787]
+[~ 788]
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] ha usado una Hierba Copia y ha copiado los cambios\nen las características\r\ndel rival!
 ¡El [Name:PokemonNickname ] rival ha usado una Hierba Copia y ha copiado los cambios\nen las características del rival!
-[~ 789]
-[~ 790]
 [~ 791]
 [~ 792]
 [~ 793]
@@ -1590,16 +1614,18 @@ El [Name:PokemonNickname ] rival se prepara para contar un chiste malo...
 [~ 804]
 [~ 805]
 [~ 806]
+[~ 807]
+[~ 808]
 ¡[Name:PokemonNickname Idx="1" ] se ha bebido el té que ha preparado [Name:PokemonNickname ]!
 [Ctrl1:battle_oneline ]¡[Name:PokemonNickname Idx="1" ] se ha bebido el té que ha preparado el [Name:PokemonNickname ]\nrival!
-[~ 809]
-[~ 810]
 [~ 811]
 [~ 812]
 [~ 813]
 [~ 814]
 [~ 815]
 [~ 816]
+[~ 817]
+[~ 818]
 ¡[Name:PokemonNickname ] está caramelizado!
 ¡El [Name:PokemonNickname ] rival está caramelizado!
 ¡El néctar de [Name:PokemonNickname ] desprende un aroma dulzón!
@@ -1607,9 +1633,9 @@ El [Name:PokemonNickname ] rival se prepara para contar un chiste malo...
 ¡[Name:PokemonNickname ] está acumulando electricidad!
 ¡El [Name:PokemonNickname ] rival está acumulando electricidad!
 ¡[Name:PokemonNickname ] lo ha dado todo!
-[~ 824]
-[~ 825]
 [~ 826]
+[~ 827]
+[~ 828]
 ¡[ES:DefArtCap Ref="4" ][Name:Status Idx="4" ] de [Name:PokemonNickname ] ha aumentado!
 [Ctrl1:battle_oneline ]¡[ES:DefArtCap Ref="4" ][Name:Status Idx="4" ] y [ES:DefArt Ref="5" ][Name:Status Idx="5" ] de [Name:PokemonNickname ]\nhan aumentado!
 [Ctrl1:battle_oneline ]¡[ES:DefArtCap Ref="4" ][Name:Status Idx="4" ], [ES:DefArt Ref="5" ][Name:Status Idx="5" ] y [ES:DefArt Ref="6" ][Name:Status Idx="6" ]\nde [Name:PokemonNickname ]\r\nhan aumentado!
@@ -1770,6 +1796,8 @@ El [Name:PokemonNickname ] rival se prepara para contar un chiste malo...
 [Ctrl1:battle_oneline ]¡[ES:DefArtCap Ref="4" ][Name:Status Idx="4" ], [ES:DefArt Ref="5" ][Name:Status Idx="5" ] y [ES:DefArt Ref="6" ][Name:Status Idx="6" ]\ndel [Name:PokemonNickname ]\r\ny el [Name:PokemonNickname Idx="1" ] rivales\r\nno pueden\r\ndisminuir más!
 [Ctrl1:battle_oneline ]¡[ES:DefArtCap Ref="4" ][Name:Status Idx="4" ], [ES:DefArt Ref="5" ][Name:Status Idx="5" ], [ES:DefArt Ref="6" ][Name:Status Idx="6" ]\ny [ES:DefArt Ref="7" ][Name:Status Idx="7" ]\r\ndel [Name:PokemonNickname ]\r\ny el [Name:PokemonNickname Idx="1" ] rivales\r\nno pueden\r\ndisminuir más!
 [Ctrl1:battle_oneline ]¡[ES:DefArtCap Ref="4" ][Name:Status Idx="4" ], [ES:DefArt Ref="5" ][Name:Status Idx="5" ], [ES:DefArt Ref="6" ][Name:Status Idx="6" ],\n[ES:DefArt Ref="7" ][Name:Status Idx="7" ]\r\ny [ES:DefArt Ref="8" ][Name:Status Idx="8" ]\r\ndel [Name:PokemonNickname ]\r\ny el [Name:PokemonNickname Idx="1" ] rivales\r\nno pueden\r\ndisminuir más!
+[Ctrl1:battle_oneline ]¡[Name:PokemonNickname ] no abandona el terreno de combate por orden de su\ncomandante!
+[Ctrl1:battle_oneline ]¡El [Name:PokemonNickname ] rival no abandona el terreno de combate por orden\nde su\r\ncomandante!
 ~~~~~~~~~~~~~~~
 Text File : btl_state_syn
 ~~~~~~~~~~~~~~~
@@ -1806,7 +1834,7 @@ El Pokémon solo puede usar el último\nmovimiento que usó antes de adquirir\ne
 Otra Vez
 La habilidad del Pokémon ya no tiene efecto.
 Habilidad anulada
-El Pokémon no puede usar el mismo movimiento\ndos veces seguidas.
+No se puede elegir el mismo movimiento\ndos veces seguidas.
 Repetición anulada
 Duplica la Velocidad del Pokémon.
 Viento Afín
@@ -1859,7 +1887,7 @@ El Pokémon adquiere el tipo Planta además de\nconservar sus propios tipos.
 Condena Silvana
 El Pokémon pierde 1/8 de sus PS máximos\nal final de cada turno. Cualquier Pokémon que\nocupe la posición del usuario de Drenadoras\nrecupera esa misma cantidad de PS.\nNo afecta a los Pokémon de tipo Planta.
 Drenadoras
-El Pokémon pierde 1/8 de sus PS máximos al\nfinal de cada turno durante cuatro o cinco turnos\ny no puede ser cambiado por otro.
+El Pokémon pierde 1/8 de sus PS máximos\nal final de cada turno durante cuatro o cinco\nturnos. Además, si no es de tipo Fantasma,\nno puede ser cambiado por otro.
 Apresado
 El Pokémon ataca durante dos o tres turnos,\nen los cuales no puede realizar otras acciones.\nDespués, se queda confuso.
 Enfurecido
@@ -1926,11 +1954,11 @@ Reducido
 Se intercambian los valores del Ataque y\nla Defensa de los Pokémon.
 Ataque y Defensa invertidos
 Aumenta un 50 % la potencia de los movimientos\nde tipo Fuego del Pokémon.
-Absorbe Fuego
-[~ 154]
-[~ 155]
-[~ 156]
-[~ 157]
+Fuego avivado
+El Pokémon se ha introducido en la boca de\nDondozo y evita todos los movimientos, pero\nno puede realizar ninguna acción.
+Comandar
+El Pokémon tiene un Tatsugiri en la boca y\nno puede ser cambiado por otro.
+Comandar
 Ni el usuario de Presa Maxilar ni el Pokémon que\nha recibido el movimiento pueden ser cambiados\npor otros.
 Presa Maxilar
 Aumenta un 20 % la precisión del siguiente\nmovimiento que use el Pokémon.
@@ -1953,6 +1981,7 @@ N.º de golpes: [Digit:2digits ].
 ¡El combate ha terminado en empate!
 Se ha invalidado el combate y, por lo tanto, se da por finalizado.
 Se ha invalidado el combate y, por lo tanto, se da por finalizado.
+[~ 15]
 ¡Pero ha fallado!
 ¡Es hipereficaz!
 ¡Es supereficaz!
@@ -2031,9 +2060,9 @@ Los efectos de Zona Mágica sobre los objetos de los Pokémon han\ndesaparecido.
 ¡Se te ha acabado el tiempo!\n¡Fin del combate!
 ¡Has pasado demasiado tiempo sin realizar ninguna acción!\n¡Fin del combate!
 ¡El rival ha pasado demasiado tiempo sin realizar ninguna acción!\n¡Fin del combate!
-[~ 93]
 [~ 94]
 [~ 95]
+[~ 96]
 El combate ha finalizado por una retirada.
 ¡El terreno de combate se ha cubierto de hierba!
 La hierba ha desaparecido.
@@ -2047,9 +2076,8 @@ La red viscosa que rodeaba a tu lado ha desaparecido.
 La red viscosa que rodeaba al lado rival ha desaparecido.
 El Pokémon no puede ejecutar este movimiento, ya que no ha comido\nninguna baya.
 [Ctrl1:battle_oneline ]¡Al cachear a [Name:PokemonNickname ] se ha descubierto que tiene\n[ES:IndArt Ref="1" ][Name:ItemClassified Idx="1" ]!
-[~ 109]
+[~ 110]
 Ningún Pokémon podrá ser cambiado por otro durante el próximo turno.
-[~ 111]
 [~ 112]
 [~ 113]
 [~ 114]
@@ -2081,17 +2109,18 @@ Ningún Pokémon podrá ser cambiado por otro durante el próximo turno.
 [~ 140]
 [~ 141]
 [~ 142]
+[~ 143]
 ¡El terreno de combate se ha vuelto muy extraño!
 Ha desaparecido la extraña sensación que se percibía en el terreno\nde combate.
-[~ 145]
 [~ 146]
 [~ 147]
+[~ 148]
 ¡Ninguno de los dos Pokémon puede ser cambiado por otro!
 ¡Es la hora del té! A comer bayas se ha dicho.
 Pero no ha sucedido nada.
-[~ 151]
 [~ 152]
 [~ 153]
+[~ 154]
 El Pokémon no puede ejecutar este movimiento, ya que no lleva ninguna baya.
 ¡No se puede usar este movimiento!
 ¡Limpieza general completada!
@@ -2123,7 +2152,7 @@ Alguno de los movimientos no está permitido.
 El período de prueba de alguno de los Pokémon ha terminado.
 ¿Quieres modificar tu Equipo de Combate?
 Equipo [Digit:2digits ]
-Hay demasiados Pokémon restringidos.
+El número de Pokémon restringidos del equipo supera el límite\npermitido.
 Alguno de los movimientos de tus Pokémon no está permitido.\nEnséñales uno distinto desde la pantalla de entrenamiento.
 ~~~~~~~~~~~~~~~
 Text File : btl_tutorial
@@ -2482,8 +2511,12 @@ Hay nuevos datos disponibles.\nRegresarás a la pantalla del título.
 Has fichado al Pokémon de forma permanente y se ha enviado\na la caja.
 No puedes usar esta función.
 Pase de combate prémium: temporada [Name:SeasonName ]-[Digit:2digits Idx="1" ]
-[~ 60]
-Ir a la tienda
+[Name:FreeWord ]
+[Name:TransitionShort ]
+¡Selección especial disponible!
+Torneos
+Tienda
+Fichajes
 ~~~~~~~~~~~~~~~
 Text File : dressup
 ~~~~~~~~~~~~~~~
@@ -2531,6 +2564,7 @@ Color de pintalabios
 Lunares
 Pecas
 No puedes cambiar el color de pelo con\neste peinado.
+Capas intermedias
 ~~~~~~~~~~~~~~~
 Text File : dressup_main
 ~~~~~~~~~~~~~~~
@@ -2804,6 +2838,33 @@ Naria
 Naria
 Naria
 Mascarilla de Naria
+Matière
+Matière
+Matière
+Grisel
+Grisel
+Grisel
+Chaqueta de los rivales
+Riñonera de los rivales
+Camiseta de Urbi
+Pantalón de Urbi
+Deportivas de Urbi
+Semicorto estilo Urbi
+Semirrecogido estilo Muni
+Top de cuello alto de Muni
+Pantalón corto de Muni
+Deportivas de Muni
+Pantalón corto ceñido
+Diadema estilo Airén
+Tocado de Inma
+Corto estilo Profesor Willow
+Camiseta del Profesor Willow
+Bata del Profesor Willow
+Leggings del Profesor Willow
+Pantalón del Profesor Willow
+Guantes del Profesor Willow
+Zapatos del Profesor Willow
+Leggings muy cortos
 ~~~~~~~~~~~~~~~
 Text File : dressup_sub
 ~~~~~~~~~~~~~~~
@@ -3062,7 +3123,7 @@ Rosa y verde
 Dragonite
 [~ 253]
 [~ 254]
-[~ 255]
+Feraligatr
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3095,6 +3156,22 @@ Negro y naranja
 Gris claro
 Negro y naranja
 Amarillo limón
+Tela vaquera índigo
+Rosa chicle
+Negro y beis
+Rojo y azul
+Azul oscuro
+Negro y verde
+Pancham y Buneary
+Chandelure
+Azul
+Negro y verde
+Blanco
+Negro y verde
+[~ 300]
+[~ 301]
+[~ 302]
+Negro y gris
 ~~~~~~~~~~~~~~~
 Text File : first_start
 ~~~~~~~~~~~~~~~
@@ -3178,6 +3255,7 @@ Ajustes individuales
 Ayuda
 Ver detalles
 Ver otras formas
+Ocultar interfaz
 ~~~~~~~~~~~~~~~
 Text File : friend
 ~~~~~~~~~~~~~~~
@@ -3480,7 +3558,7 @@ Denominamos [System:Color r="255" g="128" b="128" a="255" ]compatibilidad entre 
 [System:Color r="255" g="128" b="128" a="255" ]Supereficaz[System:Color a="255" ]\n\nLos movimientos supereficaces infligen el [System:Color r="255" g="128" b="128" a="255" ]doble de daño[System:Color a="255" ].\n\nEjemplo:\nVenusaur, de tipo Planta, recibe Lanzallamas, un movimiento\nde tipo Fuego.
 [System:Color r="255" g="128" b="128" a="255" ]Poco eficaz[System:Color a="255" ]\n\nLos movimientos poco eficaces infligen la [System:Color r="255" g="128" b="128" a="255" ]mitad de daño[System:Color a="255" ].\n\nEjemplo:\nVenusaur, de tipo Planta, recibe Hidrobomba, un movimiento\nde tipo Agua.
 [System:Color r="255" g="128" b="128" a="255" ]Sin efecto[System:Color a="255" ]\n\nLos movimientos sin efecto [System:Color r="255" g="128" b="128" a="255" ]no infligen daño[System:Color a="255" ].\n\nEjemplo:\nGengar, de tipo Fantasma, recibe Vozarrón, un movimiento\nde tipo Normal.
-Pokémon con dos tipos
+Pokémon de tipo dual
 Algunos Pokémon cuentan con dos tipos.\n\nEn estos casos, se tienen en cuenta ambos tipos al calcular el\ndaño que reciben de ataques.\n\nVeamos dos casos distintos: cuando los movimientos resultan\n[System:Color r="255" g="128" b="128" a="255" ]hipereficaces[System:Color a="255" ] o [System:Color r="255" g="128" b="128" a="255" ]muy poco eficaces[System:Color a="255" ].
 [System:Color r="255" g="128" b="128" a="255" ]Hipereficaz[System:Color a="255" ]\n\nLos movimientos hipereficaces infligen [System:Color r="255" g="128" b="128" a="255" ]cuatro veces más daño[System:Color a="255" ].\n\nEjemplo:\nScizor, de tipo Bicho y Acero, recibe Lanzallamas, un\nmovimiento de tipo Fuego.
 [System:Color r="255" g="128" b="128" a="255" ]Muy poco eficaz[System:Color a="255" ]\n\nLos movimientos muy poco eficaces infligen [System:Color r="255" g="128" b="128" a="255" ]un cuarto de daño[System:Color a="255" ].\n\nEjemplo:\nScizor, de tipo Bicho y Acero, recibe Rayo Solar, un movimiento\nde tipo Planta.
@@ -3501,6 +3579,11 @@ Particularidades de los tipos Fantasma, Siniestro y Acero
 [System:Color r="255" g="128" b="128" a="255" ]Pokémon de tipo Siniestro[System:Color a="255" ]\n\n・ Inmunes a los movimientos de estado cuya prioridad haya\n   aumentado gracias a la habilidad Bromista.
 [System:Color r="255" g="128" b="128" a="255" ]Pokémon de tipo Acero[System:Color a="255" ]\n\n・ No pueden ser envenenados ni gravemente envenenados.\n・ Inmunes al daño causado por las tormentas de arena.
 Límites de tiempo
+Selección asistida
+Esta función se basa en los datos de los Combates\nClasificatorios para mostrar si tus Pokémon tienen ventaja\no no frente a los de tu adversario.
+Si se muestra un [System:Color r="255" g="128" b="128" a="255" ]triángulo hacia arriba[System:Color a="255" ] junto a un Pokémon rival,\nsignifica que tu Pokémon tiene ventaja contra él. Si se muestra\nun [System:Color r="255" g="128" b="128" a="255" ]triángulo hacia abajo[System:Color a="255" ], significa que tu Pokémon está en\ndesventaja.
+Si los Pokémon que has seleccionado para el combate están\nen desventaja contra alguno de los Pokémon de tu adversario,\neste se marcará con un [System:Color r="255" g="128" b="128" a="255" ]símbolo de advertencia[System:Color a="255" ].
+Puedes activar o desactivar la selección asistida desde\nla pantalla de opciones.
 Durante los combates existen diversos [System:Color r="255" g="128" b="128" a="255" ]límites de tiempo[System:Color a="255" ].\nEn caso de excederlos, las acciones se llevarán a cabo de\nforma automática para que el combate pueda proseguir.
 [System:Color r="255" g="128" b="128" a="255" ]Tiempo de combate\n[System:Color a="255" ]\nIndica el tiempo total disponible para el combate.\n\nEn caso de llegar al límite de tiempo, el combate, ya sea\nun Combate Clasificatorio o un Combate Amistoso, terminará\nen empate y no obtendrás PV ni puntos de combate de la\ntemporada (PCT). Tu rango tampoco se verá afectado.
 [System:Color r="255" g="128" b="128" a="255" ]Tiempo del jugador[System:Color a="255" ]\n\nEs la cantidad de tiempo asignada a cada jugador para todo el\ncombate.\n\nSi se le termina este tiempo a algún jugador, el combate se dará\npor terminado y le contará como una [System:Color r="255" g="128" b="128" a="255" ]derrota[System:Color a="255" ].
@@ -3636,6 +3719,11 @@ No puedes seleccionarlo porque está marcado como favorito.
 Elige los Pokémon que quieras devolver al centro de fichaje.
 Elige los Pokémon que quieras devolver a Pokémon HOME.
 Devolver
+Si devuelves a [Name:PokemonNickname ] al centro de fichaje,\nno podrás volver a ficharlo más adelante.\n¿Seguro que quieres devolverlo?
+Tu selección incluye al menos un Pokémon\nque no podrás volver a fichar más adelante.\n¿Seguro que quieres continuar?
+Tu cuenta de Pokémon HOME ha sido eliminada, por lo que,\nsi devuelves tu Pokémon a Pokémon HOME, lo perderás\npermanentemente.\n\n¿Seguro que quieres continuar?
+Tu cuenta de Pokémon HOME ha sido eliminada, por lo que,\nsi devuelves tus Pokémon a Pokémon HOME, los perderás\npermanentemente.\n\n¿Seguro que quieres continuar?
+Devolver al centro de fichaje
 ~~~~~~~~~~~~~~~
 Text File : initial
 ~~~~~~~~~~~~~~~
@@ -3739,7 +3827,7 @@ Reduce un 10 % la precisión de los movimientos\nque el rival usa contra el po
 Restaura las características del portador que se hayan\nvisto reducidas. Puede usarse una vez por combate.
 Hace que el portador tenga una probabilidad del 20 %\nde actuar primero cuando su movimiento tiene la misma\nprioridad que otros.
 Elimina los estados Enamorado, Mofa, Repetición\nanulada, Movimiento anulado, Cura anulada y Otra Vez\ndel portador. Puede usarse una vez por combate.
-[~ 50]
+Aumenta un 50 % el Ataque del portador, pero, una vez\nque haya utilizado un movimiento, solo podrá usar el\nmismo hasta que sea cambiado por otro Pokémon.
 Hace que el portador tenga una probabilidad del 10 %\nde amedrentar al objetivo al infligirle daño con un\nmovimiento.
 Aumenta un 20 % la potencia de los movimientos de tipo\nBicho del portador.
 [~ 53]
@@ -3773,8 +3861,8 @@ Aumenta un 20 % la potencia de los movimientos\nsupereficaces del portador.
 Prolonga tres turnos la duración de Pantalla de Luz,\nReflejo o Velo Aurora del portador, haciendo que duren\nocho turnos en total.
 Aumenta un 30 % la potencia de los movimientos del\nportador, pero hace que pierda 1/10 de sus PS máximos\ncada vez que un ataque alcanza a su objetivo.
 [~ 83]
-[~ 84]
-[~ 85]
+Envenena gravemente al portador al final del turno.
+Quema al portador al final del turno.
 Si el portador tiene los PS al máximo, aguanta con\n1 PS un movimiento que lo debilitaría de un golpe.\nPuede usarse una vez por combate.
 Aumenta un 20 % la precisión de los movimientos\ndel portador si actúa después que el objetivo.
 Potencia un movimiento que el portador use de forma\nconsecutiva. Aumenta un 20 % adicional la potencia\noriginal del movimiento cada vez que se usa, hasta un\nmáximo de un 100 %. El efecto se pierde si se usa otro\nmovimiento.
@@ -3788,7 +3876,7 @@ Prolonga tres turnos la duración de la lluvia provocada\npor los movimientos o 
 Aumenta un 50 % la Velocidad del portador, pero,\nuna vez que haya utilizado un movimiento, solo podrá\nusar el mismo hasta que sea cambiado por otro\nPokémon.
 Permite que el portador pueda cambiarse por otro\nPokémon aunque haya efectos que lo impidan.
 Hace que el portador recupere un 30 % más de\nPS al usar movimientos que drenan PS, tales como\nAbsorbefuerza o Arraigo.
-[~ 99]
+Aumentan un 50 % el Ataque Especial del portador,\npero, una vez que haya utilizado un movimiento, solo\npodrá usar el mismo hasta que sea cambiado por otro\nPokémon.
 [~ 100]
 [~ 101]
 [~ 102]
@@ -3817,8 +3905,8 @@ Aumenta el daño que el portador inflige al objetivo con\nel estado Apresado, qu
 Si el portador recibe daño de un movimiento, se retirará\ndel combate. Puede usarse una vez por combate.
 Aumenta un 30 % la potencia de un movimiento de tipo\nNormal del portador. Puede usarse una vez por combate.
 [~ 127]
-[~ 128]
-[~ 129]
+Aumenta dos niveles el Ataque y el Ataque Especial del\nportador si recibe un ataque supereficaz. Puede usarse\nuna vez por combate.
+Aumenta un 50 % la Defensa Especial del portador,\npero le impide usar movimientos de estado.
 [~ 130]
 [~ 131]
 [~ 132]
@@ -3851,8 +3939,8 @@ Si la lleva Heracross, le permite megaevolucionar.
 Si la lleva Mawile, le permite megaevolucionar.
 Si la lleva Manectric, le permite megaevolucionar.
 Si la lleva Garchomp, le permite megaevolucionar.
-[~ 162]
-[~ 163]
+Si la lleva Latias, le permite megaevolucionar.
+Si la lleva Latios, le permite megaevolucionar.
 Reduce a la mitad el daño de un ataque supereficaz\nde tipo Hada que el portador reciba. Puede usarse\nuna vez por combate.
 [~ 165]
 [~ 166]
@@ -3902,7 +3990,7 @@ Si la lleva Beedrill, le permite megaevolucionar.
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Aumenta un nivel la Velocidad del portador si se siente\nintimidado. Puede usarse una vez por combate.
 Prolonga tres turnos la duración de los campos creados\nen el terreno de combate con los movimientos o la\nhabilidad del portador, haciendo que duren ocho turnos\nen total.
 Aumenta un nivel la Defensa del portador cuando hay\nun campo eléctrico activo en el terreno de combate.\nPuede usarse una vez por combate.
 Aumenta un nivel la Defensa Especial del portador\ncuando hay un campo psíquico activo en el terreno\nde combate. Puede usarse una vez por combate.
@@ -3944,7 +4032,7 @@ Aumenta un nivel la Defensa del portador cuando hay\nun campo de hierba activo e
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Si el rival aumenta sus características, el portador\naumenta las suyas de igual modo. Puede usarse\nuna vez por combate.
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3960,7 +4048,7 @@ Si la lleva Meganium, le permite megaevolucionar.
 Si la lleva Feraligatr, le permite megaevolucionar.
 Si la lleva Skarmory, le permite megaevolucionar.
 Si la lleva Froslass, le permite megaevolucionar.
-[~ 271]
+Si la lleva Heatran, le permite megaevolucionar.
 [~ 272]
 Si la lleva Emboar, le permite megaevolucionar.
 Si la lleva Excadrill, le permite megaevolucionar.
@@ -3995,7 +4083,7 @@ Si la lleva Golisopod, le permite megaevolucionar.
 [~ 303]
 Si la lleva Scovillain, le permite megaevolucionar.
 Si la lleva Baxcalibur, le permite megaevolucionar.
-[~ 306]
+Si la lleva Tatsugiri, le permite megaevolucionar.
 Si la lleva Glimmora, le permite megaevolucionar.
 ~~~~~~~~~~~~~~~
 Text File : itemname
@@ -4050,7 +4138,7 @@ Polvo Brillo
 Hierba Blanca
 Garra Rápida
 Hierba Mental
-[~ 50]
+Cinta Elección
 Roca del Rey
 Polvo Plata
 [~ 53]
@@ -4084,8 +4172,8 @@ Cinturón de Experto
 Refleluz
 Vidasfera
 [~ 83]
-[~ 84]
-[~ 85]
+Toxisfera
+Llamasfera
 Banda Aguante
 Telescopio
 Metrónomo
@@ -4099,7 +4187,7 @@ Roca Lluvia
 Pañuelo Elección
 Muda Concha
 Raíz Grande
-[~ 99]
+Gafas Elección
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4128,8 +4216,8 @@ Banda Atadura
 Botón Escape
 Gema Normal
 [~ 127]
-[~ 128]
-[~ 129]
+Seguro de Debilidad
+Chaleco Asalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4162,8 +4250,8 @@ Heracrossita
 Mawilita
 Manectricita
 Garchompita
-[~ 162]
-[~ 163]
+Latiasita
+Latiosita
 Baya Hibis
 [~ 165]
 [~ 166]
@@ -4213,7 +4301,7 @@ Beedrillita
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Nerviosfera
 Cubresuelos
 Semilla Electro
 Semilla Psique
@@ -4255,7 +4343,7 @@ Semilla Hierba
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Hierba Copia
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4271,7 +4359,7 @@ Meganiumita
 Feraligatrita
 Skarmorita
 Froslassita
-[~ 271]
+Heatranita
 [~ 272]
 Emboarita
 Excadrillita
@@ -4306,7 +4394,7 @@ Golisopodita
 [~ 303]
 Scovillainita
 Baxcaliburita
-[~ 306]
+Tatsugirita
 Glimmoranita
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc
@@ -4361,7 +4449,7 @@ Polvo Brillo
 Hierba Blanca
 Garra Rápida
 Hierba Mental
-[~ 50]
+Cinta Elección
 Roca del Rey
 Polvo Plata
 [~ 53]
@@ -4395,8 +4483,8 @@ Cinturón de Experto
 Refleluz
 Vidasfera
 [~ 83]
-[~ 84]
-[~ 85]
+Toxisfera
+Llamasfera
 Banda Aguante
 Telescopio
 Metrónomo
@@ -4410,7 +4498,7 @@ Roca Lluvia
 Pañuelo Elección
 Muda Concha
 Raíz Grande
-[~ 99]
+Gafas Elección
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4439,8 +4527,8 @@ Banda Atadura
 Botón Escape
 Gema Normal
 [~ 127]
-[~ 128]
-[~ 129]
+Seguro de Debilidad
+Chaleco Asalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4473,8 +4561,8 @@ Heracrossita
 Mawilita
 Manectricita
 Garchompita
-[~ 162]
-[~ 163]
+Latiasita
+Latiosita
 Baya Hibis
 [~ 165]
 [~ 166]
@@ -4524,7 +4612,7 @@ Beedrillita
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Nerviosfera
 Cubresuelos
 Semilla Electro
 Semilla Psique
@@ -4566,7 +4654,7 @@ Semilla Hierba
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Hierba Copia
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4582,7 +4670,7 @@ Meganiumita
 Feraligatrita
 Skarmorita
 Froslassita
-[~ 271]
+Heatranita
 [~ 272]
 Emboarita
 Excadrillita
@@ -4617,7 +4705,7 @@ Golisopodita
 [~ 303]
 Scovillainita
 Baxcaliburita
-[~ 306]
+Tatsugirita
 Glimmoranita
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc_classified
@@ -4672,7 +4760,7 @@ saquito de Polvo Brillo
 Hierba Blanca
 Garra Rápida
 Hierba Mental
-[~ 50]
+Cinta Elección
 Roca del Rey
 puñado de Polvo Plata
 [~ 53]
@@ -4706,8 +4794,8 @@ Cinturón de Experto
 Refleluz
 Vidasfera
 [~ 83]
-[~ 84]
-[~ 85]
+Toxisfera
+Llamasfera
 Banda Aguante
 Telescopio
 Metrónomo
@@ -4721,7 +4809,7 @@ Roca Lluvia
 Pañuelo Elección
 Muda Concha
 Raíz Grande
-[~ 99]
+Gafas Elección
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4750,8 +4838,8 @@ Banda Atadura
 Botón Escape
 Gema Normal
 [~ 127]
-[~ 128]
-[~ 129]
+Seguro de Debilidad
+Chaleco Asalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4784,8 +4872,8 @@ Heracrossita
 Mawilita
 Manectricita
 Garchompita
-[~ 162]
-[~ 163]
+Latiasita
+Latiosita
 Baya Hibis
 [~ 165]
 [~ 166]
@@ -4835,7 +4923,7 @@ Beedrillita
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Nerviosfera
 bote de Cubresuelos
 Semilla Electro
 Semilla Psique
@@ -4877,7 +4965,7 @@ Semilla Hierba
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Hierba Copia
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4893,7 +4981,7 @@ Meganiumita
 Feraligatrita
 Skarmorita
 Froslassita
-[~ 271]
+Heatranita
 [~ 272]
 Emboarita
 Excadrillita
@@ -4928,7 +5016,7 @@ Golisopodita
 [~ 303]
 Scovillainita
 Baxcaliburita
-[~ 306]
+Tatsugirita
 Glimmoranita
 ~~~~~~~~~~~~~~~
 Text File : itemname_classified
@@ -4983,7 +5071,7 @@ saquito de Polvo Brillo
 Hierba Blanca
 Garra Rápida
 Hierba Mental
-[~ 50]
+Cinta Elección
 Roca del Rey
 puñado de Polvo Plata
 [~ 53]
@@ -5017,8 +5105,8 @@ Cinturón de Experto
 Refleluz
 Vidasfera
 [~ 83]
-[~ 84]
-[~ 85]
+Toxisfera
+Llamasfera
 Banda Aguante
 Telescopio
 Metrónomo
@@ -5032,7 +5120,7 @@ Roca Lluvia
 Pañuelo Elección
 Muda Concha
 Raíz Grande
-[~ 99]
+Gafas Elección
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5061,8 +5149,8 @@ Banda Atadura
 Botón Escape
 Gema Normal
 [~ 127]
-[~ 128]
-[~ 129]
+Seguro de Debilidad
+Chaleco Asalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5095,8 +5183,8 @@ Heracrossita
 Mawilita
 Manectricita
 Garchompita
-[~ 162]
-[~ 163]
+Latiasita
+Latiosita
 Baya Hibis
 [~ 165]
 [~ 166]
@@ -5146,7 +5234,7 @@ Beedrillita
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Nerviosfera
 bote de Cubresuelos
 Semilla Electro
 Semilla Psique
@@ -5188,7 +5276,7 @@ Semilla Hierba
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Hierba Copia
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5204,7 +5292,7 @@ Meganiumita
 Feraligatrita
 Skarmorita
 Froslassita
-[~ 271]
+Heatranita
 [~ 272]
 Emboarita
 Excadrillita
@@ -5239,7 +5327,7 @@ Golisopodita
 [~ 303]
 Scovillainita
 Baxcaliburita
-[~ 306]
+Tatsugirita
 Glimmoranita
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural
@@ -5294,7 +5382,7 @@ Polvos Brillo
 Hierbas Blancas
 Garras Rápidas
 Hierbas Mentales
-[~ 50]
+Cintas Elección
 Rocas del Rey
 Polvos Plata
 [~ 53]
@@ -5328,8 +5416,8 @@ Cinturones de Experto
 Refleluces
 Vidasferas
 [~ 83]
-[~ 84]
-[~ 85]
+Toxisferas
+Llamasferas
 Bandas Aguante
 Telescopios
 Metrónomos
@@ -5343,7 +5431,7 @@ Rocas Lluvia
 Pañuelos Elección
 Mudas Concha
 Raíces Grandes
-[~ 99]
+Gafas Elección
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5372,8 +5460,8 @@ Bandas Atadura
 Botones Escape
 Gemas Normal
 [~ 127]
-[~ 128]
-[~ 129]
+Seguros de Debilidad
+Chalecos Asalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5406,8 +5494,8 @@ Heracrossitas
 Mawilitas
 Manectricitas
 Garchompitas
-[~ 162]
-[~ 163]
+Latiasitas
+Latiositas
 Bayas Hibis
 [~ 165]
 [~ 166]
@@ -5457,7 +5545,7 @@ Beedrillitas
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Nerviosferas
 Cubresuelos
 Semillas Electro
 Semillas Psique
@@ -5499,7 +5587,7 @@ Semillas Hierba
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Hierbas Copia
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5515,7 +5603,7 @@ Meganiumitas
 Feraligatritas
 Skarmoritas
 Froslassitas
-[~ 271]
+Heatranitas
 [~ 272]
 Emboaritas
 Excadrillitas
@@ -5550,7 +5638,7 @@ Golisopoditas
 [~ 303]
 Scovillainitas
 Baxcaliburitas
-[~ 306]
+Tatsugiritas
 Glimmoranitas
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural_classified
@@ -5605,7 +5693,7 @@ saquitos de Polvo Brillo
 Hierbas Blancas
 Garras Rápidas
 Hierbas Mentales
-[~ 50]
+Cintas Elección
 Rocas del Rey
 puñados de Polvo Plata
 [~ 53]
@@ -5639,8 +5727,8 @@ Cinturones de Experto
 Refleluces
 Vidasferas
 [~ 83]
-[~ 84]
-[~ 85]
+Toxisferas
+Llamasferas
 Bandas Aguante
 Telescopios
 Metrónomos
@@ -5654,7 +5742,7 @@ Rocas Lluvia
 Pañuelos Elección
 Mudas Concha
 Raíces Grandes
-[~ 99]
+Gafas Elección
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5683,8 +5771,8 @@ Bandas Atadura
 Botones Escape
 Gemas Normal
 [~ 127]
-[~ 128]
-[~ 129]
+Seguros de Debilidad
+Chalecos Asalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5717,8 +5805,8 @@ Heracrossitas
 Mawilitas
 Manectricitas
 Garchompitas
-[~ 162]
-[~ 163]
+Latiasitas
+Latiositas
 Bayas Hibis
 [~ 165]
 [~ 166]
@@ -5768,7 +5856,7 @@ Beedrillitas
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Nerviosferas
 botes de Cubresuelos
 Semillas Electro
 Semillas Psique
@@ -5810,7 +5898,7 @@ Semillas Hierba
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Hierbas Copia
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5826,7 +5914,7 @@ Meganiumitas
 Feraligatritas
 Skarmoritas
 Froslassitas
-[~ 271]
+Heatranitas
 [~ 272]
 Emboaritas
 Excadrillitas
@@ -5861,7 +5949,7 @@ Golisopoditas
 [~ 303]
 Scovillainitas
 Baxcaliburitas
-[~ 306]
+Tatsugiritas
 Glimmoranitas
 ~~~~~~~~~~~~~~~
 Text File : itemtag_syn
@@ -5941,6 +6029,7 @@ Ticket de selección conmemorativa del Mundial 2026
 No tienes ningún ticket.
 Caducidad:
 [Digit:2digits Idx="2" ]/[Digit:2digits Idx="1" ]/[Digit:4digits Sep="0" ] a las [Digit:2digits Idx="3" ]:[Digit:2digits Idx="4" ]
+Ticket predeterminado Pokémon especiales
 ~~~~~~~~~~~~~~~
 Text File : item_ticket_info
 ~~~~~~~~~~~~~~~
@@ -5965,20 +6054,20 @@ Ticket que permite que aparezcan más Pokémon\nde tipo Dragón en un encuentro.
 Ticket que permite que aparezcan más Pokémon\nde tipo Siniestro en un encuentro.
 Ticket que permite que aparezcan más Pokémon\nde tipo Hada en un encuentro.
 [~ 20]
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Ultra Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Super Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Poké Balls.
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Ultra Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Super Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Poké Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
 [~ 24]
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Malla Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Buceo Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Nido Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Acopio Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Turno Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Lujo Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Honor Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Ocaso Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Sana Balls.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Veloz Balls.
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Malla Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Buceo Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Nido Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Acopio Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Turno Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Lujo Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Honor Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Ocaso Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Sana Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Veloz Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
 [~ 35]
 [~ 36]
 [~ 37]
@@ -5990,7 +6079,8 @@ Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro
 [~ 43]
 [~ 44]
 Ticket que permite entrenar un Pokémon sin gastar PV.
-Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Poké Balls poco comunes.
+Ticket que garantiza que los Pokémon de un encuentro\nestén almacenados dentro de Poké Balls poco comunes.\n\n[System:Color r="255" g="128" b="128" a="255" ]Nota: No se aplica a los Pokémon especiales.[System:Color a="255" ]
+Ticket que garantiza que aparezcan Pokémon especiales\nen un encuentro.
 ~~~~~~~~~~~~~~~
 Text File : language_select
 ~~~~~~~~~~~~~~~
@@ -7238,8 +7328,9 @@ Filtrar
 Ascendente
 Descendente
 Restablecer
-[~ 14]
-[~ 15]
+Movimiento que puede aprender
+Habilidad que puede tener
+[~ 16]
 De visita desde Pokémon HOME
 Permanente
 De prueba
@@ -7342,6 +7433,16 @@ Para recibir notificaciones, debes cambiar los ajustes de\ntu dispositivo. ¿Qui
 Elige si quieres guardar el orden en el que se muestran\nlos Pokémon en la caja y en la pantalla de entrenamiento.
 Activar selección asistida
 Elige si quieres que se muestre o no información auxiliar basada\nen los datos de combate al seleccionar Pokémon.
+Favoritos: Pokémon especiales
+Elige si quieres que los Pokémon especiales que solo pueden\nficharse una vez se marquen automáticamente como favoritos\nal ficharlos.
+Favoritos: Pokémon variocolor
+Elige si quieres que los Pokémon variocolor se marquen\nautomáticamente como favoritos al ficharlos.
+Favoritos: Pokémon con títulos
+Elige si quieres que los Pokémon con títulos se marquen\nautomáticamente como favoritos al ficharlos.
+Favoritos: Poké Balls poco comunes
+Elige si quieres que los Pokémon almacenados dentro\nde Poké Balls poco comunes se marquen automáticamente\ncomo favoritos al ficharlos.
+Favoritos: regalos y recompensas
+Elige si quieres que los Pokémon que obtienes con el pase\nde combate o que recibes en tu bandeja de entrada\nse marquen automáticamente como favoritos.
 ~~~~~~~~~~~~~~~
 Text File : op_event
 ~~~~~~~~~~~~~~~
@@ -7675,12 +7776,17 @@ Tu bandeja de entrada está llena y no puede recibir\nmás mensajes. Borra los m
 Código 2D
 Enlace
 Escanea este código 2D para visitar el siguiente sitio:\n[Name:FreeWord ]
+En relación con tu consulta
+Mensaje de los organizadores
+Acepta este regalo como disculpa por las molestias ocasionadas.\nEsperamos que sigas disfrutando de Pokémon Champions.
 [Digit:7digits Sep="default" ] PV
 [Digit:5digits Sep="default" ]
 ×[Digit:5digits Sep="default" ]
 Regalos que se han convertido en PV:
 Ventajas por comprar el Lote de inicio
-Disfruta de las siguientes ventajas por comprar Pokémon Champions + Lote de inicio:\n・ Espacio para almacenar 50 Pokémon más en tu caja\n・ La música [Character2:StraightDoubleQuot. ]¡Combate! (Entrenador)[Character2:StraightDoubleQuot. ] de Pokémon: Let[Character2:StraightSingleQuot. ]s Go, Pikachu! y\nPokémon: Let[Character2:StraightSingleQuot. ]s Go, Eevee!\n・ 30 tickets de fichaje\n・ 50 tickets de entrenamiento
+Disfruta de las siguientes ventajas por comprar el Lote de inicio:\n・ Espacio para almacenar 50 Pokémon más en tu caja\n・ La música [Character2:StraightDoubleQuot. ]¡Combate! (Entrenador)[Character2:StraightDoubleQuot. ] de Pokémon: Let[Character2:StraightSingleQuot. ]s Go, Pikachu! y\nPokémon: Let[Character2:StraightSingleQuot. ]s Go, Eevee!\n・ 30 tickets de fichaje\n・ 50 tickets de entrenamiento
+Ventajas por comprar el Lote para nuevos jugadores
+Disfruta de las siguientes ventajas por comprar el Lote para nuevos jugadores:\n・ Espacio para almacenar 20 Pokémon más en tu caja\n・ La música [Character2:StraightDoubleQuot. ]¡Combate! (Gente de Hisui)[Character2:StraightDoubleQuot. ] de Leyendas Pokémon: Arceus\n・ 15 tickets de fichaje\n・ 20 tickets de entrenamiento\n・ 5 tickets predeterminados Poké Ball poco común
 ~~~~~~~~~~~~~~~
 Text File : private_lobby
 ~~~~~~~~~~~~~~~
@@ -7859,6 +7965,7 @@ Puntos
 [Name:TrainerName ]
 [Name:BattleTeam ]
 ID de Entrenador: [Name:UserInput ]
+Las recompensas se han enviado a tu bandeja\nde entrada.
 ~~~~~~~~~~~~~~~
 Text File : recovery
 ~~~~~~~~~~~~~~~
@@ -7870,7 +7977,9 @@ Conexión restablecida.\nRetomando el combate...
 Tu conexión es inestable.
 Tu selección no se ha comunicado al servidor a tiempo,\npor lo que se ha elegido un movimiento automáticamente.
 Tu selección no se ha comunicado al servidor a tiempo, por lo\nque se ha elegido automáticamente un Pokémon para combatir.
+Tu selección no se ha comunicado al servidor a tiempo, por lo\nque se han elegido automáticamente Pokémon para combatir.
 Tu selección no se ha comunicado al servidor a tiempo, por lo\nque se han elegido automáticamente Pokémon para el combate.
+Tu selección no se ha comunicado al servidor a tiempo, por lo\nque se ha elegido un Pokémon automáticamente.
 ~~~~~~~~~~~~~~~
 Text File : rentalclub_select
 ~~~~~~~~~~~~~~~
@@ -7898,6 +8007,9 @@ Para encontrarte con Pokémon nuevos, es necesario que fiches\nprimero a un Pok�
 ×[Digit:4digits Sep="0" ]
 ×[Digit:4digits Sep="0" ]
 ¿Quieres encontrarte con Pokémon nuevos a cambio de\n[ES:IndArt ][Name:ProbabilityItem ]?
+Pokémon especiales
+Pokémon de la selección
+No puedes usar el ticket porque ya has fichado a todos\nlos Pokémon especiales disponibles en esta selección.
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_appear
 ~~~~~~~~~~~~~~~
@@ -7919,14 +8031,18 @@ Período: 7 días\n[System:Color r="255" g="128" b="128" a="255" ]No puedes entr
 Fichaje permanente
 Período: ilimitado\n[System:Color r="255" g="128" b="128" a="255" ]Para fichar de forma permanente, es necesario usar PV.[System:Color a="255" ]
 Período: ilimitado
-[~ 18]
-[~ 19]
-[~ 20]
-[~ 21]
+Pokémon especiales que puedes encontrar en esta selección
+Ya fichados
+Notas
+Cada Pokémon especial solo puede ficharse una vez.\n\nCuando lo hayas fichado, no volverá a aparecer en futuros\nencuentros aunque lo devuelvas al centro de fichaje.\n\nLos Pokémon especiales de los encuentros siempre tendrán\nlas mismas características y el mismo aspecto, entre otros\natributos.
 [~ 22]
 M-A
 M-B
 M-C
+M-D
+[~ 27]
+[~ 28]
+[System:Color r="255" g="128" b="128" a="255" ]La habilidad del Pokémon especial Greninja es Fuerte Afecto.[System:Color a="255" ]
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_select
 ~~~~~~~~~~~~~~~
@@ -7945,8 +8061,10 @@ La caja está llena, así que no puedes fichar más Pokémon.\n¿Quieres devolve
 [Digit:7digits Sep="default" ] PV
 ¿Qué tipo de fichaje quieres hacer?
 [Digit:5digits Sep="default" ] PV
-[~ 15]
+[System:Color r="255" g="128" b="128" a="255" ]¡Solo puedes fichar a [Name:PokemonName ] una vez![System:Color a="255" ]
 ¿Qué tipo de fichaje quieres hacer?\n[System:Color r="255" g="128" b="128" a="255" ]Debes fichar a este Pokémon de forma permanente si quieres\nentrenarlo.[System:Color a="255" ]
+[Digit:2digits ]
+99+
 ~~~~~~~~~~~~~~~
 Text File : rental_reception
 ~~~~~~~~~~~~~~~
@@ -8103,6 +8221,10 @@ Promesa ([Name:TournamentAbb Idx="10" ])
 Promesa ([Name:TournamentAbb Idx="10" ])
 Participante ([Name:TournamentAbb Idx="10" ])
 Participante ([Name:TournamentAbb Idx="10" ])
+As del acebo 2027
+As del acebo 2027
+Campeón (Torneo Interempresarial 2027)
+Campeona (Torneo Interempresarial 2027)
 Prueba de quien ha obtenido [Digit:5digits Sep="default" ] victoria[ES:Qty P="s" ] con\n[Name:PokemonName Idx="4" ].
 Prueba de la tenacidad de quien ha obtenido [Digit:5digits Sep="default" ] victoria[ES:Qty P="s" ]\ncon [Name:PokemonName Idx="4" ].
 Prueba de la tenacidad inquebrantable de quien ha obtenido\n[Digit:5digits Sep="default" ] victoria[ES:Qty P="s" ] con [Name:PokemonName Idx="4" ].
@@ -8134,11 +8256,13 @@ Prueba de quien ha quedado en el puesto n.º [Digit:5digits Sep="default" ]\ndel
 Prueba de quien ha quedado en el puesto n.º [Digit:5digits Sep="default" ]\ndel Campeonato Mundial Pokémon.
 Prueba de quien ha quedado entre el puesto n.º [Digit:5digits Sep="default" ]\ny el n.º [Digit:5digits Idx="1" Sep="default" ] del Campeonato Mundial Pokémon.
 Prueba de quien ha participado en el Campeonato Mundial\nPokémon.
-[~ 177]
+[~ 181]
 Prueba de quien ha quedado entre el puesto n.º [Digit:5digits Idx="2" Sep="default" ] y el n.º [Digit:5digits Idx="3" Sep="default" ]\ndel torneo [Name:TournamentAbb Idx="10" ] de [Name:MonthName Idx="1" ] de [Digit:4digits Sep="0" ].
 Prueba de quien ha participado en el torneo\n[Name:TournamentAbb Idx="10" ] de [Name:MonthName Idx="1" ] de [Digit:4digits Sep="0" ].
 Prueba de quien ha quedado en el puesto n.º 1\nde uno de los torneos As de los Comienzos.
 Prueba de quien ha quedado en el puesto n.º 1\nde uno de los torneos Pokédoko.
+Prueba de quien ha quedado en el puesto n.º 1\ndel torneo As del Acebo 2027.
+Prueba de quien ha quedado en el puesto n.º 1\ndel Torneo Interempresarial 2027.
 Super Ball
 Ultra Ball
 Master Ball
@@ -8146,7 +8270,7 @@ Icono de Entrenador
 Medalla
 NAIC
 LAIC
-[~ 189]
+EUIC
 PJCS
 PTC
 TWMBL
@@ -8172,6 +8296,8 @@ Prueba de quien ha alcanzado el Nivel [Name:Rank Idx="7" ]\npor primera vez.
 Prueba de quien ha vencido en el Nivel Champions por primera\nvez.
 Título
 MCS
+[~ 221]
+Un icono de Entrenador que puedes configurar desde tu perfil.
 ~~~~~~~~~~~~~~~
 Text File : seikaku
 ~~~~~~~~~~~~~~~
@@ -8258,6 +8384,7 @@ Poses precombate
 Lanzamientos
 Poses de victoria
 Música de combate
+Iconos
 ¿Seguro que quieres este artículo?\n[System:Color r="255" g="128" b="128" a="255" ]Una vez realizada la transacción, no podrás cancelarla.[System:Color a="255" ]
 ¡Transacción finalizada!
 ¡Transacción finalizada!\n¿Te gustaría cambiar tu estilo ahora?
@@ -8306,12 +8433,11 @@ No se han encontrado errores.
 Se han restaurado todas las transacciones.
 No se han podido restaurar las transacciones.
 ・ Detalles y cantidad del producto\nPase de combate prémium ×1\nComprar un pase de combate prémium te permite recibir recompensas adicionales al subir\nel nivel del pase de combate.\nPara conocer más detalles sobre dichas recompensas, consulta la pantalla del pase de\ncombate. Puedes acceder a ella desde la pantalla principal del gimnasio.\n\nUn pase de combate prémium es válido mientras dure la temporada en curso.\nCuando termine la temporada, el pase caducará y podrás comprar un nuevo pase\nde combate prémium para la temporada siguiente.\nPuedes comprobar el período concreto de cada temporada desde la pantalla del pase\nde combate. Puedes acceder a ella desde la pantalla principal del gimnasio.\n\nEs posible que las recompensas que sean idénticas a objetos que ya tienes se conviertan\nen PV.\n\nEn el momento de la compra del pase de combate prémium, obtendrás todas las\nrecompensas del pase de combate prémium que te correspondan según el nivel que\nya hayas alcanzado en el pase de combate.\n\nEs posible que las recompensas obtenidas con el pase de combate prémium puedan\ncomprarse más adelante en la tienda u obtenerse de algún otro modo.\n\n\n・ Precio\nPara ver el precio del producto, selecciona [Character2:StraightDoubleQuot. ]Atrás[Character2:StraightDoubleQuot. ] para regresar a la pantalla anterior\ny consulta la información que encontrarás allí.\n\n\n・ Período de venta\nPuedes comprar un pase de combate prémium hasta el final de la temporada durante la que\nse vende dicho pase.\nSolo es posible comprar un pase de combate prémium por período de venta.\n\nSi intentas comprar un pase de combate prémium justo antes de que finalice el período de\nventa, es posible que la compra no se complete correctamente debido a problemas de pago\nen la plataforma.\n\nAsegúrate de realizar la compra del pase de combate prémium con suficiente antelación\ndentro del período de venta.\n
-[~ 62]
 [~ 63]
 [~ 64]
 [~ 65]
-1. Ventajas de tener una membresía (precio y otros detalles)\nSe ofrecen dos planes distintos para las membresías: el plan de 1 mes y el plan de 12 meses.\nPara ver el precio de estos productos, selecciona [Character2:StraightDoubleQuot. ]Atrás[Character2:StraightDoubleQuot. ] para regresar a la pantalla anterior\ny consulta la información que encontrarás allí.\n\nDependiendo del territorio, comprar una membresía te permitirá disfrutar de las siguientes\nventajas:\n\n・ El número de Pokémon que puedes almacenar en la caja aumentará en 1000.\n・ El número de Equipos de Combate que puedes usar aumentará en 15.\n・ Se desbloquearán misiones exclusivas (se puede consultar cuáles son en la pantalla de\nmisiones).\n・ Se desbloqueará música de combate exclusiva (se muestra con un marco dorado y\naparecerá en la pantalla de selección de música).\n\nEstas ventajas estarán disponibles inmediatamente tras la compra de la membresía.\n\nSi cancelas la membresía, podrás seguir disfrutando de estas ventajas hasta que esta\ncaduque, pero ten en cuenta que no se te reembolsará el dinero.\n\n\n2. Renovación automática de la membresía\nUna vez comprada una membresía, esta se renovará de forma automática con el mismo plan\nal finalizar su período de validez, y se efectuará el cargo correspondiente.\nTen en cuenta que el período de validez de la membresía puede variar según el método de\ncompra utilizado.\n\n------------------------------------------------------------------------------------\nPeríodo de validez de la membresía para los jugadores de la versión para Nintendo Switch\ndel juego que tengan la renovación automática activada\n\nPlan de 1 mes: hasta la misma hora 30 días después de la compra.\nPlan de 12 meses: hasta la misma hora 365 días después de la compra (donde se permita).\n\nPor ejemplo:\nSi compras el plan de 1 mes (30 días) el 1 de enero de 2026 a las 15:00, se renovará\nautomáticamente por otros 30 días el 31 de enero de 2026 a las 15:00.\n\nSi compras el plan de 12 meses (365 días) el 1 de enero de 2026 a las 05:00, se renovará\nautomáticamente por otros 12 meses el 1 de enero de 2027 a las 05:00.\n\n\nPeríodo de validez de la membresía para los jugadores de la versión para dispositivos\nmóviles del juego que tengan la renovación automática activada\n\nPlan de 1 mes: un mes desde la fecha de la compra (es decir, hasta la misma hora\ndel mismo día del mes siguiente).\nPlan de 12 meses: un año desde la fecha de la compra (es decir, hasta la misma\nhora del mismo día del año siguiente) (donde se permita).\nEn caso de comprar la membresía a finales de mes, si no existe un día equivalente en el mes\no año siguiente, la membresía se renovará a la misma hora del último día del mes que\ncorresponda.\n\nPor ejemplo:\nSi compras el plan de 1 mes el 1 de enero de 2026 a las 15:00, se renovará\nautomáticamente por otro mes el 1 de febrero de 2026 a las 15:00.\n\nSi compras el plan de 12 meses el 1 de enero de 2026 a las 05:00, se renovará\nautomáticamente por otros 12 meses el 1 de enero de 2027 a las 05:00 (donde se permita).\n------------------------------------------------------------------------------------\n\nCuando tu membresía caduque, dejarás de disfrutar de sus ventajas.\nEs posible que la renovación automática no funcione en ciertos países o territorios\ndependiendo de la edad del jugador.\nEn caso de jugar a la versión para dispositivos móviles, inicia sesión con un dispositivo\ncompatible con la plataforma en la que compraste la membresía.\nSi inicias sesión con un dispositivo que usa una plataforma diferente, es posible que la\nrenovación automática de la membresía no se efectúe correctamente.\n\nSi no quieres que tu membresía se renueve automáticamente, cancela la renovación\nautomática en la plataforma en la que compraste la membresía al menos 48 horas antes\ndel final del período de validez de la membresía actual en el caso de la versión para\nNintendo Switch y al menos 24 horas antes del final del período de validez de la membresía\nactual para la versión para dispositivos móviles.\n\nPara obtener información acerca de la cancelación de la renovación automática,\nconsulta el sitio oficial de atención al cliente de Pokémon Champions.\n\n\n3. Información sobre la cancelación de la membresía\nSi cancelas tu membresía, dejarás de disfrutar de las ventajas que ofrece\ny se producirán los siguientes cambios en ciertas funciones del juego.\n\n・ El número de espacios de la caja se revertirá a 30, además de contar con aquellos\nadicionales que hayas obtenido por otros medios.\n・ Los Pokémon que excedan el límite de la caja quedarán bloqueados y no podrás hacer\nlo siguiente:\n① Registrarlos en Equipos de Combate.\n② Hacer que participen en combates.\n③ Entrenarlos.\n④ Cambiar su apodo de combate.\n⑤ Cambiar su título.\n⑥ Generar ni usar los ID de equipo para equipos de los que formen parte.\n\n・ Cosas que sí puedes hacer con los Pokémon bloqueados:\n① Devolverlos al centro de fichaje.\n② Devolverlos a Pokémon HOME.\n③ Añadirlos o quitarlos de favoritos.\n④ Asignarles o quitarles etiquetas.\n\n・ Aunque devuelvas Pokémon al centro de fichaje o a Pokémon HOME, los Pokémon\nbloqueados no se desbloquearán para ocupar los espacios libres de la caja.\n・ Los Pokémon que se hayan fichado de forma permanente en Pokémon Champions y que\nactualmente puedan participar en los Combates Clasificatorios serán los últimos en ser\nbloqueados.\n・ Los Pokémon bloqueados se desbloquearán en cuanto vuelvas a comprar una membresía.\n\n・ El número de Equipos de Combate que puedes usar se reducirá en 15.\n\n・ No podrás obtener recompensas de misiones exclusivas (se puede\nconsultar cuáles son en la pantalla de misiones).\n\n・ No podrás seleccionar música de combate exclusiva (se muestra con un marco dorado\ny aparecerá en la pantalla de selección de música).\n\n\n4. Plataforma para comprar la membresía\nSi usas la misma cuenta para jugar a la versión para Nintendo Switch y a la versión para\ndispositivos móviles de Pokémon Champions, podrás comprar la membresía en una\nu otra versión, pero no en ambas a la vez.\nLas ventajas se aplicarán a ambas versiones, independientemente de si compraste\nla membresía en la versión para Nintendo Switch o en la versión para dispositivos móviles.\n\n\n5. Otros\n・ Si reinstalas el juego a causa de haber cambiado de dispositivo o por algún otro motivo,\nasegúrate de vincular la cuenta correspondiente e iniciar sesión con la cuenta que quieras\nque se asocie con la membresía antes de comprarla.\n・ Si se produce algún error en el procesamiento del pago en la plataforma, es posible que\nsurjan problemas en la activación de la membresía. No cierres la aplicación mientras se está\nrealizando un pago.\n・ Si juegas a la versión para dispositivos móviles de Pokémon Champions y no se aplican\nlas ventajas tras comprar la membresía, prueba a seleccionar las siguientes opciones desde\nel menú principal del gimnasio:\nTienda > Tienda prémium > Membresía > Restaurar transacciones anteriores\n
-[~ 67]
+[~ 66]
+1. Ventajas de tener una membresía (precio y otros detalles)\nSe ofrecen dos planes distintos para las membresías: el plan de 1 mes y el plan de 12 meses.\nPara ver el precio de estos productos, selecciona [Character2:StraightDoubleQuot. ]Atrás[Character2:StraightDoubleQuot. ] para regresar a la pantalla anterior\ny consulta la información que encontrarás allí.\n\nDependiendo del territorio, comprar una membresía te permitirá disfrutar de las siguientes\nventajas:\n\n・ El número de Pokémon que puedes almacenar en la caja aumentará en 1000.\n・ El número de Equipos de Combate que puedes usar aumentará en 15.\n・ Se desbloquearán misiones exclusivas (se puede consultar cuáles son en la pantalla de\nmisiones).\n・ Se desbloqueará música de combate exclusiva (se muestra con un marco dorado y\naparecerá en la pantalla de selección de música).\n\nEstas ventajas estarán disponibles inmediatamente tras la compra de la membresía.\n\nSi cancelas la membresía, podrás seguir disfrutando de estas ventajas hasta que esta\ncaduque, pero ten en cuenta que no se te reembolsará el dinero.\n\n\n2. Renovación automática de la membresía\nUna vez comprada una membresía, esta se renovará de forma automática con el mismo plan\nal finalizar su período de validez, y se efectuará el cargo correspondiente.\nTen en cuenta que el período de validez de la membresía puede variar según el método de\ncompra utilizado.\n\n------------------------------------------------------------------------------------\nPeríodo de validez de la membresía para los jugadores de la versión para Nintendo Switch\ndel juego que tengan la renovación automática activada\n\nPlan de 1 mes: hasta la misma hora 30 días después de la compra.\nPlan de 12 meses: hasta la misma hora 365 días después de la compra (donde se permita).\n\nPor ejemplo:\nSi compras el plan de 1 mes (30 días) el 1 de enero de 2026 a las 15:00, se renovará\nautomáticamente por otros 30 días el 31 de enero de 2026 a las 15:00.\n\nSi compras el plan de 12 meses (365 días) el 1 de enero de 2026 a las 05:00, se renovará\nautomáticamente por otros 12 meses el 1 de enero de 2027 a las 05:00.\n\n\nPeríodo de validez de la membresía para los jugadores de la versión para dispositivos\nmóviles del juego que tengan la renovación automática activada\n\nPlan de 1 mes: un mes desde la fecha de la compra (es decir, hasta la misma hora\ndel mismo día del mes siguiente).\nPlan de 12 meses: un año desde la fecha de la compra (es decir, hasta la misma\nhora del mismo día del año siguiente) (donde se permita).\nEn caso de comprar la membresía a finales de mes, si no existe un día equivalente en el mes\no año siguiente, la membresía se renovará a la misma hora del último día del mes que\ncorresponda.\n\nPor ejemplo:\nSi compras el plan de 1 mes el 1 de enero de 2026 a las 15:00, se renovará\nautomáticamente por otro mes el 1 de febrero de 2026 a las 15:00.\n\nSi compras el plan de 12 meses el 1 de enero de 2026 a las 05:00, se renovará\nautomáticamente por otros 12 meses el 1 de enero de 2027 a las 05:00 (donde se permita).\n------------------------------------------------------------------------------------\n\nCuando tu membresía caduque, dejarás de disfrutar de sus ventajas.\nEs posible que la renovación automática no funcione en ciertos países o territorios\ndependiendo de la edad del jugador.\nEn caso de jugar a la versión para dispositivos móviles, inicia sesión con un dispositivo\ncompatible con la plataforma en la que compraste la membresía.\nSi inicias sesión con un dispositivo que usa una plataforma diferente, es posible que la\nrenovación automática de la membresía no se efectúe correctamente.\n\nSi no quieres que tu membresía se renueve automáticamente, consulta en la plataforma\nque usaste para comprarla cómo cancelar la renovación automática antes de que finalice\nel período de validez de la membresía actual.\n\nPara obtener información acerca de la cancelación de la renovación automática,\nconsulta el sitio oficial de atención al cliente de Pokémon Champions.\nEn la versión para dispositivos móviles, puedes acceder a él siguiendo las siguientes\nopciones desde la pantalla principal del gimnasio:\nMenú secundario > Información legal y otros > Página de ayuda\n\n\n3. Información sobre la cancelación de la membresía\nSi cancelas tu membresía, dejarás de disfrutar de las ventajas que ofrece\ny se producirán los siguientes cambios en ciertas funciones del juego.\n\n・ El número de espacios de la caja se revertirá a 30, además de contar con aquellos\nadicionales que hayas obtenido por otros medios.\n・ Los Pokémon que excedan el límite de la caja quedarán bloqueados y no podrás hacer\nlo siguiente:\n① Registrarlos en Equipos de Combate.\n② Hacer que participen en combates.\n③ Entrenarlos.\n④ Cambiar su apodo de combate.\n⑤ Cambiar su título.\n⑥ Generar ni usar los ID de equipo para equipos de los que formen parte.\n\n・ Cosas que sí puedes hacer con los Pokémon bloqueados:\n① Devolverlos al centro de fichaje.\n② Devolverlos a Pokémon HOME.\n③ Añadirlos o quitarlos de favoritos.\n④ Asignarles o quitarles etiquetas.\n\n・ Aunque devuelvas Pokémon al centro de fichaje o a Pokémon HOME, los Pokémon\nbloqueados no se desbloquearán para ocupar los espacios libres de la caja.\n・ Los Pokémon que se hayan fichado de forma permanente en Pokémon Champions y que\nactualmente puedan participar en los Combates Clasificatorios serán los últimos en ser\nbloqueados.\n・ Los Pokémon bloqueados se desbloquearán en cuanto vuelvas a comprar una membresía.\n\n・ El número de Equipos de Combate que puedes usar se reducirá en 15.\n\n・ No podrás obtener recompensas de misiones exclusivas (se puede\nconsultar cuáles son en la pantalla de misiones).\n\n・ No podrás seleccionar música de combate exclusiva (se muestra con un marco dorado\ny aparecerá en la pantalla de selección de música).\n\n\n4. Plataforma para comprar la membresía\nSi usas la misma cuenta para jugar a la versión para Nintendo Switch y a la versión para\ndispositivos móviles de Pokémon Champions, podrás comprar la membresía en una\nu otra versión, pero no en ambas a la vez.\nLas ventajas se aplicarán a ambas versiones, independientemente de si compraste\nla membresía en la versión para Nintendo Switch o en la versión para dispositivos móviles.\n\n\n5. Otros\n・ Si reinstalas el juego a causa de haber cambiado de dispositivo o por algún otro motivo,\nasegúrate de vincular la cuenta correspondiente e iniciar sesión con la cuenta que quieras\nque se asocie con la membresía antes de comprarla.\n・ Si se produce algún error en el procesamiento del pago en la plataforma, es posible que\nsurjan problemas en la activación de la membresía. No cierres la aplicación mientras se está\nrealizando un pago.\n・ Si juegas a la versión para dispositivos móviles de Pokémon Champions y no se aplican\nlas ventajas tras comprar la membresía, prueba a seleccionar las siguientes opciones desde\nel menú principal del gimnasio:\nTienda > Tienda prémium > Membresía > Restaurar transacciones anteriores\n
 [~ 68]
 [~ 69]
 [~ 70]
@@ -8323,6 +8449,7 @@ No se han podido restaurar las transacciones.
 [~ 76]
 [~ 77]
 [~ 78]
+[~ 79]
 [Name:SeriesName ]
 [Name:BGMName ]
 El contenido virtual, que incluye monedas y artículos comprados en el juego, se usa bajo licencia sujeta a nuestros términos de uso.\nPara obtener más información, consulta los términos de uso que hay más arriba.
@@ -8334,6 +8461,9 @@ Renovación automática
 [Name:FreeWord ]
 Pendiente
 Es necesario que finalices la transacción.\nTu compra estará disponible en cuanto se haya\nconfirmado el pago.
+Lotes prácticos
+Acerca del Lote para nuevos jugadores
+・ Detalles y cantidad del producto\n- Espacio para almacenar 20 Pokémon más en tu caja\n- La música [Character2:StraightDoubleQuot. ]¡Combate! (Gente de Hisui)[Character2:StraightDoubleQuot. ] de Leyendas Pokémon: Arceus\n- 20 tickets de entrenamiento\n- 15 tickets de fichaje\n- 5 tickets predeterminados Poké Ball poco común\n\n・ Precio\nPara ver el precio del producto, selecciona [Character2:StraightDoubleQuot. ]Atrás[Character2:StraightDoubleQuot. ] para regresar a la pantalla anterior\ny consulta la información que encontrarás allí.
 ~~~~~~~~~~~~~~~
 Text File : sort
 ~~~~~~~~~~~~~~~
@@ -8512,7 +8642,7 @@ Despiste
 Aclimatación
 Ojo Compuesto
 Insomnio
-[~ 16]
+Cambio Color
 Inmunidad
 Absorbe Fuego
 Polvo Escudo
@@ -8537,7 +8667,7 @@ Potencia
 Punto Tóxico
 Fuerza Mental
 Escudo Magma
-[~ 41]
+Velo Agua
 [~ 42]
 Insonorizar
 Cura Lluvia
@@ -8584,7 +8714,7 @@ Liviano
 Ignífugo
 Simple
 Piel Seca
-[~ 88]
+Descarga
 Puño Férreo
 Antídoto
 Adaptable
@@ -8608,9 +8738,9 @@ Alerta
 Ignorante
 [~ 110]
 Filtro
-[~ 112]
+Inicio Lento
 Intrépido
-[~ 114]
+Colector
 Gélido
 Roca Sólida
 Nevada
@@ -8633,7 +8763,7 @@ Armadura Frágil
 Metal Pesado
 Metal Liviano
 Multiescamas
-[~ 137]
+Ímpetu Tóxico
 [~ 138]
 Cosecha
 Telepatía
@@ -8691,7 +8821,7 @@ Aura Feérica
 Firmeza
 [~ 193]
 Retirada
-[~ 195]
+Hidrorrefuerzo
 Ensañamiento
 [~ 197]
 Vigilante
@@ -8706,7 +8836,7 @@ Voz Fluida
 Cola Surf
 [~ 208]
 Disfraz
-[~ 210]
+Fuerte Afecto
 [~ 211]
 Corrosión
 [~ 213]
@@ -8758,8 +8888,8 @@ Mutapetito
 Mano Rápida
 Puño Invisible
 Medicina Extraña
-[~ 262]
-[~ 263]
+Transistor
+Mandíbula Dragón
 [~ 264]
 [~ 265]
 [~ 266]
@@ -8775,7 +8905,7 @@ Perro Guardián
 [~ 276]
 [~ 277]
 Cambio Heroico
-[~ 279]
+Comandar
 Dinamo
 [~ 281]
 [~ 282]
@@ -8790,7 +8920,7 @@ Oportunista
 Rumia
 Cortante
 General Supremo
-[~ 294]
+Unísono
 Capa Tóxica
 Cola Armadura
 Geofagia
@@ -8816,6 +8946,7 @@ Crin de Fuego
 [~ 317]
 Salpicante
 Aura Protectora
+Comanda Especial
 ~~~~~~~~~~~~~~~
 Text File : tokuseiinfo_syn
 ~~~~~~~~~~~~~~~
@@ -8834,14 +8965,14 @@ Evita que el Pokémon adquiera los estados Enamorado y\nMofa y que se sienta int
 Anula todos los efectos del tiempo atmosférico.
 Aumenta un 30 % la precisión de los movimientos del Pokémon.
 Evita que el Pokémon pueda quedarse dormido o somnoliento.
-[~ 15]
+Cambia el tipo del Pokémon al tipo del movimiento del que\nrecibe daño.
 Evita que el Pokémon pueda ser envenenado o gravemente\nenvenenado.
-Hace al Pokémon inmune a los movimientos de tipo Fuego\ny le provoca el estado Absorbe Fuego si recibe uno.
+Hace al Pokémon inmune a los movimientos de tipo Fuego\ny le provoca el estado Fuego avivado si recibe uno.
 Hace al Pokémon inmune a los efectos secundarios de\nlos ataques.
 Evita que el Pokémon pueda ser confundido o se sienta\nintimidado.
 Hace al Pokémon inmune a los movimientos y objetos de otros\nPokémon que fuerzan el cambio.
 Reduce un nivel el Ataque del rival cuando el Pokémon entra\nen combate.
-Impide que el rival sea cambiado por otro Pokémon.
+Impide que el rival sea cambiado por otro Pokémon.\nNo afecta a los Pokémon de tipo Fantasma.
 Hace que el atacante pierda 1/8 de sus PS máximos\nsi el Pokémon es alcanzado por un movimiento de contacto.
 [~ 24]
 Hace que el Pokémon flote y deje de estar en contacto con\nel suelo, lo que impide que le afecten los movimientos de tipo\nTierra y los estados Púas, Púas tóxicas y Red Viscosa.
@@ -8859,7 +8990,7 @@ Duplica la potencia de los ataques físicos del Pokémon.
 Tiene una probabilidad del 30 % de envenenar al atacante\nsi el Pokémon es alcanzado por un movimiento de contacto.
 Evita que el Pokémon se amedrente ante los ataques de otros\nPokémon y que se sienta intimidado.
 Evita que el Pokémon pueda ser congelado.
-[~ 40]
+Evita que el Pokémon pueda ser quemado.
 [~ 41]
 Hace al Pokémon inmune a los movimientos que usan sonido.
 Restaura 1/16 de los PS máximos del Pokémon al final de cada\nturno cuando llueve.
@@ -8900,13 +9031,13 @@ Hace al Pokémon inmune a los movimientos de tipo Eléctrico\ny aumenta un nivel
 Aumenta un 25 % la potencia de los movimientos del Pokémon\nsi el objetivo es del mismo sexo o la reduce un 25 % si es del\nsexo opuesto. Se mantiene igual si se desconoce el sexo del\nPokémon o del objetivo.
 Aumenta un nivel la Velocidad del Pokémon cuando se\namedrenta.
 Aumenta un 25 % la Evasión del Pokémon cuando nieva.
-Permite que el Pokémon consuma la baya que lleva cuando\nsus PS máximos se ven reducidos a la mitad o menos en vez\nde esperar a que le queden 1/4 o menos.
+Hace que el Pokémon consuma la baya que lleva cuando\nsus PS máximos se ven reducidos a la mitad o menos en vez\nde esperar a que le queden 1/4 o menos.
 Aumenta hasta el sexto nivel el Ataque del Pokémon si recibe\nun golpe crítico.
-Duplica la Velocidad del Pokémon si consume o pierde\nel objeto que lleva.
+Duplica la Velocidad del Pokémon si consume o pierde\nel objeto que lleva. La Velocidad duplicada vuelve a su valor\noriginal cuando se retira del combate.
 Reduce a la mitad el daño que el Pokémon recibe de\nmovimientos de tipo Fuego y por quemaduras.
 Duplica los cambios en las características.
 Hace al Pokémon inmune a los movimientos de tipo Agua\ny restaura 1/4 de sus PS máximos si recibe uno, pero aumenta\nun 25 % el daño que recibe de movimientos de tipo Fuego.\nRestaura 1/8 de sus PS máximos al final de cada turno cuando\nllueve, pero resta 1/8 de sus PS máximos al final de cada turno\ncuando hace sol.
-[~ 87]
+Compara los valores de la Defensa y la Defensa Especial\ndel rival. Si el valor de la Defensa es más alto, aumenta\nun nivel el Ataque Especial del Pokémon. Si es más alto\nel de la Defensa Especial, aumenta un nivel su Ataque.
 Aumenta un 20 % la potencia de los movimientos con los puños\ndel Pokémon.
 Restaura 1/8 de los PS máximos del Pokémon al final de cada\nturno en vez de restárselos si resulta envenenado o gravemente\nenvenenado.
 Aumenta un 100 % la potencia de los movimientos cuyo tipo\ncoincida con el del Pokémon en vez de un 50 %.
@@ -8930,15 +9061,15 @@ Permite identificar el movimiento más potente del rival cuando\nel Pokémon ent
 Ignora los cambios en las características del objetivo,\na excepción de la Velocidad, cuando el Pokémon ataca\no recibe daño.
 [~ 109]
 Reduce un 25 % el daño que el Pokémon recibe de movimientos\nsupereficaces.
-[~ 111]
+Reduce a la mitad el Ataque y la Velocidad del Pokémon\ndurante cinco turnos cuando entra en combate.
 Permite alcanzar a Pokémon de tipo Fantasma con movimientos\nde tipo Normal o Lucha. Además, evita que el Pokémon se\nsienta intimidado.
-[~ 113]
+Atrae hacia el Pokémon los movimientos de tipo Agua y lo hace\ninmune a ellos. Además, aumenta un nivel su Ataque Especial si\nrecibe uno.
 Restaura 1/16 de los PS máximos del Pokémon al final de cada\nturno cuando nieva.
 Reduce un 25 % el daño que el Pokémon recibe de movimientos\nsupereficaces.
 Hace que nieve durante cinco turnos cuando el Pokémon entra\nen combate.
 [~ 117]
 Permite identificar el objeto que lleva el rival cuando el\nPokémon entra en combate.
-Aumenta un 20 % la potencia de los movimientos del Pokémon\nque también hieren al usuario.
+Aumenta un 20 % la potencia de los movimientos del Pokémon\nque hieren al usuario, ya sea al usarlos o al fallar.
 [~ 120]
 [~ 121]
 [~ 122]
@@ -8955,7 +9086,7 @@ Reduce un nivel la Defensa del Pokémon y aumenta dos niveles\nsu Velocidad cuan
 Duplica el peso del Pokémon.
 Reduce a la mitad el peso del Pokémon.
 Reduce a la mitad el daño que recibe el Pokémon cuando sus\nPS están al máximo.
-[~ 136]
+Duplica la potencia de los ataques físicos del Pokémon\ncuando está envenenado o gravemente envenenado.
 [~ 137]
 Tras consumir una baya, el Pokémon tiene una probabilidad\ndel 50 % de recolectar otra igual al final de cada turno.\nLa probabilidad es del 100 % cuando hace sol.
 Permite evadir los ataques de los aliados.
@@ -9013,7 +9144,7 @@ Aumenta un 33 % la potencia de los movimientos de tipo Hada\nde todos los Pok�
 Aumenta un nivel la Defensa del Pokémon si recibe daño de\nun movimiento.
 [~ 192]
 Hace que el Pokémon se retire del combate cuando sus PS\nmáximos se ven reducidos a la mitad o menos.
-[~ 194]
+Aumenta dos niveles la Defensa del Pokémon si recibe daño\nde un movimiento de tipo Agua.
 Hace que el Pokémon siempre aseste un golpe crítico al atacar\nsi el objetivo está envenenado o gravemente envenenado.
 [~ 196]
 Duplica la potencia de los movimientos del Pokémon si\nel objetivo acaba de entrar en combate para sustituir a otro.
@@ -9028,7 +9159,7 @@ Convierte los movimientos que usan sonido del Pokémon\nen movimientos de tipo A
 Duplica la Velocidad del Pokémon cuando hay un campo\neléctrico activo en el terreno de combate.
 [~ 207]
 Si el Pokémon recibe un ataque cuando está en su Forma\nEncubierta, pierde 1/8 de sus PS máximos en vez de recibir\ndaño y cambia a su Forma Descubierta.
-[~ 209]
+Aumenta un nivel el Ataque, el Ataque Especial y la Velocidad\ndel Pokémon cuando debilita a un objetivo con un ataque.\nSolo tiene efecto una vez por combate.
 [~ 210]
 Permite envenenar o envenenar gravemente incluso a Pokémon\nde tipo Acero o Veneno.
 [~ 212]
@@ -9040,7 +9171,7 @@ Reduce a la mitad el daño que el Pokémon recibe de\nmovimientos de contacto, p
 [~ 218]
 [~ 219]
 Reduce un nivel la Velocidad del atacante si el Pokémon\nes alcanzado por un movimiento de contacto.
-Hace que el Pokémon adquiera la habilidad de un aliado\ndebilitado.
+Sustituye la habilidad del Pokémon por la de un aliado\npresente en combate cuando este se debilita.
 [~ 222]
 [~ 223]
 [~ 224]
@@ -9060,7 +9191,7 @@ Cambia el tipo del Pokémon al del primer movimiento que va\na usar tras entrar 
 [~ 238]
 Devuelve los efectos de reducción de características dirigidos\nal Pokémon sin que se vea afectado por ellos.
 [~ 240]
-Ignora los efectos de las habilidades o los movimientos que\npermiten a un Pokémon centrar la atención sobre sí.
+Ignora los efectos de las habilidades o los movimientos que\npermiten a un Pokémon centrar la atención sobre sí. Cuando\nel Pokémon usa un movimiento, ignora el sustituto del objetivo.
 [~ 242]
 Aumenta un 30 % la potencia de los movimientos que usan\nsonido del Pokémon y reduce a la mitad el daño que recibe\nde dichos movimientos.
 Provoca una tormenta de arena que dura cinco turnos cuando\nel Pokémon recibe daño de un movimiento.
@@ -9080,8 +9211,8 @@ El Pokémon alterna entre su Forma Saciada y Forma Voraz\nal final de cada turno
 Hace que el Pokémon tenga una probabilidad del 30 % de\nactuar primero cuando su movimiento tiene la misma prioridad\nque otros.
 Cuando el Pokémon ataca con un movimiento de contacto,\nes capaz de alcanzar incluso a objetivos que se hayan\nprotegido y les inflige 1/4 del daño original. El resto de\nlos efectos no se ven afectados por esta habilidad y se\nactivarán de forma habitual.
 Elimina los cambios en las características de los aliados cuando\nel Pokémon entra en combate.
-[~ 261]
-[~ 262]
+Aumenta un 30 % la potencia de los movimientos de tipo\nEléctrico del Pokémon.
+Aumenta un 50 % la potencia de los movimientos de tipo\nDragón del Pokémon.
 [~ 263]
 [~ 264]
 [~ 265]
@@ -9097,7 +9228,7 @@ Aumenta un nivel el Ataque del Pokémon en vez de\nsentirse intimidado. Además,
 [~ 275]
 [~ 276]
 El Pokémon adopta su Forma Heroica cuando se retira del\ncombate.
-[~ 278]
+Cuando el Pokémon entra en combate y coincide con un\nDondozo aliado, se cuela en el interior de su boca.\nAumenta dos niveles el Ataque, la Defensa, el Ataque Especial,\nla Defensa Especial y la Velocidad del Dondozo.
 El Pokémon adquiere el estado Cargado de electricidad\nsi recibe daño de un movimiento.
 [~ 280]
 [~ 281]
@@ -9112,7 +9243,7 @@ Si el rival aumenta sus características, el Pokémon aumenta\nlas suyas de igua
 Si el Pokémon consume una baya, vuelve a consumirla una vez\nmás al final del siguiente turno.
 Aumenta un 50 % la potencia de los movimientos cortantes\ndel Pokémon.
 Cuando el Pokémon entra en combate, aumenta un 10 %\nla potencia de sus movimientos por cada miembro del equipo\nque se haya debilitado, hasta un máximo del 50 %.
-[~ 293]
+El Pokémon copia los cambios en las características de\nun aliado cuando entra en combate.
 Provoca el estado Púas tóxicas en el lado rival cuando\nel Pokémon recibe daño de un ataque físico.
 Impide que el rival use movimientos de prioridad alta contra\nel Pokémon y sus aliados.
 Hace al Pokémon inmune a los movimientos de tipo Tierra\ny restaura 1/4 de sus PS máximos si recibe uno.
@@ -9138,6 +9269,7 @@ Aumenta un 50 % la potencia de los movimientos de tipo Fuego\ndel Pokémon.
 [~ 316]
 Si el Pokémon recibe daño de un movimiento, quema al\natacante.
 Reduce a la mitad el daño que el Pokémon recibe de\nmovimientos de contacto.
+Aumenta un nivel el Ataque Especial del Pokémon cuando entra\nen combate.
 ~~~~~~~~~~~~~~~
 Text File : tournament_mode
 ~~~~~~~~~~~~~~~
@@ -9303,6 +9435,7 @@ Text File : training_code
 ~~~~~~~~~~~~~~~
 Crear mediante ID de equipo
 Compartir Equipos de Combate
+[~ 2]
 ¿Quieres replicar este Equipo de Combate?
 ¿Quieres crear un nuevo Equipo de Combate?
 ¿Quieres compartir este Equipo de Combate?
@@ -9498,14 +9631,14 @@ Paraliza al objetivo.
 El usuario recupera una cantidad de PS equivalente a la mitad\ndel daño que inflige.
 El usuario adquiere el estado Cargando en el turno en el\nque usa este movimiento y ataca en el siguiente. Tiene una\nprobabilidad del 30 % de amedrentar al objetivo. Aumenta\nun nivel la probabilidad de asestar golpes críticos del usuario\ndurante este ataque.
 Transforma al usuario en el mismo Pokémon que el objetivo.\nCopia todos los valores de las características del objetivo a\nexcepción de los PS.
-Duerme al objetivo. No afecta a los Pokémon de tipo Planta.
+[~ 65]
 Aumenta dos niveles la Defensa del usuario.
 Aumenta un nivel la probabilidad de asestar golpes críticos\ndel usuario durante este ataque.
 El usuario se debilita tras usar este movimiento.
 [~ 69]
 Restaura todos los PS y elimina todos los problemas de\nestado del usuario, pero lo duerme durante dos turnos.\nFalla si el usuario tiene los PS al máximo.
-Tiene una probabilidad del 30 % de amedrentar al objetivo.
-[~ 72]
+Tiene una probabilidad del 20 % de amedrentar al objetivo.
+Cambia el tipo del usuario al tipo del primer movimiento\nen su lista.
 Tiene una probabilidad del 20 % de paralizar, quemar\no congelar al objetivo.
 El objetivo pierde la mitad de sus PS restantes.\nSi solo le queda 1 PS, pierde 1 PS.
 Aumenta un nivel la probabilidad de asestar golpes críticos\ndel usuario durante este ataque.
@@ -9514,11 +9647,11 @@ Si el usuario no lleva un objeto, roba el del objetivo.
 Solo puede usarse si el usuario está dormido.\nTiene una probabilidad del 30 % de amedrentar al objetivo.
 Sacrifica la mitad de los PS máximos del usuario para provocar\nel estado Maldición en el objetivo.
 Reduce un nivel la Velocidad del usuario y aumenta un nivel\nsu Ataque y su Defensa.
-Tiene mayor potencia cuantos menos PS tenga el usuario,\ncon un rango entre 20 y 200.
-[~ 82]
+Tiene mayor potencia cuantos menos PS le queden al usuario,\ncon un rango entre 20 y 200.
+Cambia el tipo del usuario para que el tipo del último\nmovimiento usado por el objetivo resulte poco eficaz\no no tenga efecto.
 [~ 83]
 Reduce dos niveles la Velocidad del objetivo. No afecta a\nlos Pokémon de tipo Planta.
-Tiene mayor potencia cuantos menos PS tenga el usuario,\ncon un rango entre 20 y 200.
+Tiene mayor potencia cuantos menos PS le queden al usuario,\ncon un rango entre 20 y 200.
 Reduce 4 PP del último movimiento usado por el objetivo.
 Protege al usuario de los movimientos de los demás Pokémon\ndurante ese turno. Con cada uso consecutivo, la probabilidad\nde éxito del movimiento se reduce a 1/3 con respecto a la\nprobabilidad anterior.
 Reduce dos niveles la Velocidad del objetivo.
@@ -9596,13 +9729,13 @@ Elimina los estados Pantalla de Luz, Reflejo y Velo Aurora\nen el lado del objet
 Provoca somnolencia al objetivo. Nunca falla.
 Aumenta un 50 % su potencia si el objetivo lleva un objeto.\nHace que el objetivo pierda el objeto que lleva.
 Inflige una cantidad de daño equivalente a la diferencia entre\nlos PS restantes del objetivo y los del usuario.\nFalla si el objetivo tiene los mismos PS que el usuario o menos.
-Tiene menor potencia cuantos menos PS tenga el usuario,\ncon un rango entre 1 y 150.
+Tiene menor potencia cuantos menos PS le queden al usuario,\ncon un rango entre 1 y 150.
 Intercambia las habilidades del usuario y el objetivo.
 Provoca el estado Sellar en el usuario.
 El usuario adquiere el estado Sumergido en el turno en el que\nusa este movimiento y ataca en el siguiente.
 [~ 167]
-[~ 168]
-[~ 169]
+Tiene una probabilidad del 50 % de reducir un nivel\nla Defensa Especial del objetivo.
+Tiene una probabilidad del 50 % de reducir un nivel\nel Ataque Especial del objetivo.
 Reduce dos niveles el Ataque del objetivo.
 Confunde a todos los Pokémon en combate salvo al usuario.
 Tiene una probabilidad del 10 % de quemar al objetivo.\nAumenta un nivel la probabilidad de asestar golpes críticos\ndel usuario durante este ataque.
@@ -9620,7 +9753,7 @@ Reduce un nivel la Velocidad del objetivo.
 Reduce dos niveles la Defensa Especial del objetivo.
 Reduce un nivel el Ataque y la Defensa del objetivo.
 Aumenta un nivel la Defensa y la Defensa Especial del usuario.
-Tiene menor potencia cuantos menos PS tenga el usuario,\ncon un rango entre 1 y 150.
+Tiene menor potencia cuantos menos PS le queden al usuario,\ncon un rango entre 1 y 150.
 Nunca falla.
 Tiene una probabilidad del 10 % de amedrentar al objetivo.
 Provoca el estado Apresado en el objetivo.
@@ -9722,8 +9855,8 @@ Ataca dos veces seguidas.
 [~ 286]
 [~ 287]
 [~ 288]
-[~ 289]
-[~ 290]
+Tiene mayor potencia cuantos más PS le queden al objetivo,\ncon un rango entre 1 y 120.
+Provoca el estado Apresado en el objetivo.
 [~ 291]
 [~ 292]
 [~ 293]
@@ -10012,8 +10145,8 @@ Tiene una probabilidad del 30 % de quemar al objetivo.\nElimina la congelació
 [~ 576]
 [~ 577]
 [~ 578]
-[~ 579]
-[~ 580]
+Provoca el estado Apresado en el objetivo.
+Tiene menor potencia cuantos menos PS le queden al usuario,\ncon un rango entre 1 y 150.
 [~ 581]
 [~ 582]
 [~ 583]
@@ -10050,7 +10183,7 @@ Provoca el estado Púas en el lado rival.
 Tiene una probabilidad del 30 % de confundir al objetivo.\nEl usuario recibe daño equivalente a la mitad de sus PS máximos\nsi falla.
 Aumenta en 50 su potencia cada vez que se debilita\nun Pokémon del equipo del usuario.
 Reduce dos niveles la Defensa Especial del objetivo.
-[~ 617]
+Aumenta un nivel el Ataque, la Defensa o la Velocidad del\nusuario. La característica que aumenta viene determinada por\nla forma del Tatsugiri que el usuario lleve en la boca.
 Reduce dos niveles la Defensa y aumenta dos niveles el Ataque\ndel objetivo.
 [~ 619]
 Ataca de una a diez veces seguidas. Se detiene si falla.
@@ -10060,7 +10193,7 @@ Revive a un Pokémon del equipo del usuario que se haya\ndebilitado y le restaur
 Provoca el estado Salazón en el objetivo.
 [~ 625]
 Elimina los estados Apresado y Drenadoras del usuario, así\ncomo los estados Púas, Púas tóxicas, Red Viscosa y Trampa\nRocas en el lado del usuario. Envenena al objetivo.
-[~ 627]
+Sustituye las habilidades del usuario y sus aliados por\nla del objetivo.
 [~ 628]
 Nunca falla.
 Nunca falla y siempre asesta un golpe crítico.
@@ -10100,13 +10233,13 @@ Tiene una probabilidad del 30 % de que su potencia se\nduplique.
 [~ 664]
 [~ 665]
 [~ 666]
-Tiene mayor potencia cuantos más PS tenga el objetivo,\ncon un rango entre 1 y 100.
+Tiene mayor potencia cuantos más PS le queden al objetivo,\ncon un rango entre 1 y 100.
 Provoca el estado Más Críticos +1 en los aliados. Si son\nde tipo Dragón, les provoca el estado Más Críticos +2.
 Confunde al objetivo si sus características han aumentado en\nese turno.
 Su potencia se duplica si el usuario no pudo actuar o falló\nsu movimiento en el turno anterior.
 El usuario recibe daño equivalente a la mitad de sus PS máximos\nsi falla. Su potencia se duplica y nunca falla contra objetivos con\nel estado Reducido.
 Provoca el estado Cura anulada en el objetivo durante\ndos turnos.
-Amedrenta al objetivo. Falla si el objetivo no va a usar\nun ataque de prioridad alta.
+Amedrenta al objetivo. Falla si el objetivo no ha seleccionado\nun ataque de prioridad alta o si ya ha atacado en ese turno.
 ~~~~~~~~~~~~~~~
 Text File : wazaname
 ~~~~~~~~~~~~~~~
@@ -10256,7 +10389,7 @@ Ataque Aéreo
 Transformación
 Burbuja
 Puño Mareo
-Espora
+[~ 146]
 Destello
 Psicoonda
 Salpicadura
@@ -11382,17 +11515,17 @@ Mega-Skarmory
 
 
 [~ 334]
-[~ 335]
+
 [~ 336]
 [~ 337]
 [~ 338]
-[~ 339]
+
 [~ 340]
 [~ 341]
 [~ 342]
 
-[~ 344]
-[~ 345]
+
+
 [~ 346]
 [~ 347]
 [~ 348]
@@ -11408,7 +11541,7 @@ Mega-Skarmory
 [~ 358]
 
 Forma de Castform
-[~ 361]
+
 [~ 362]
 
 [~ 364]
@@ -11435,11 +11568,11 @@ Mega-Absol Z
 [~ 385]
 [~ 386]
 
-[~ 388]
-[~ 389]
-[~ 390]
-[~ 391]
-[~ 392]
+
+
+
+
+
 [~ 393]
 [~ 394]
 [~ 395]
@@ -11535,7 +11668,7 @@ Mega-Lucario Z
 
 
 
-[~ 488]
+
 
 [~ 490]
 [~ 491]
@@ -11547,9 +11680,9 @@ Forma de Rotom
 [~ 497]
 [~ 498]
 [~ 499]
-[~ 500]
-[~ 501]
-[~ 502]
+
+Mega-Heatran
+
 [~ 503]
 [~ 504]
 [~ 505]
@@ -11685,7 +11818,7 @@ Mega-Chandelure
 [~ 635]
 [~ 636]
 
-[~ 638]
+
 [~ 639]
 [~ 640]
 
@@ -11709,9 +11842,9 @@ Mega-Golurk
 
 [~ 660]
 
-[~ 662]
-[~ 663]
-[~ 664]
+
+
+
 [~ 665]
 [~ 666]
 [~ 667]
@@ -11983,8 +12116,8 @@ Forma Saciada
 [~ 933]
 [~ 934]
 [~ 935]
-[~ 936]
-[~ 937]
+
+
 [~ 938]
 [~ 939]
 [~ 940]
@@ -12020,7 +12153,7 @@ Macho
 
 [~ 971]
 [~ 972]
-[~ 973]
+
 [~ 974]
 [~ 975]
 Forma Ingenua
@@ -12043,10 +12176,10 @@ Familia de Tres
 [~ 993]
 
 Mega-Baxcalibur
-[~ 996]
-[~ 997]
-[~ 998]
-[~ 999]
+Forma Curvada
+Mega-Tatsugiri
+Mega-Tatsugiri
+Mega-Tatsugiri
 [~ 1000]
 [~ 1001]
 [~ 1002]
@@ -12055,7 +12188,7 @@ Mega-Baxcalibur
 [~ 1005]
 [~ 1006]
 Plumaje Verde
-[~ 1008]
+
 [~ 1009]
 [~ 1010]
 [~ 1011]
@@ -12064,7 +12197,7 @@ Plumaje Verde
 
 Mega-Glimmora
 [~ 1016]
-[~ 1017]
+
 [~ 1018]
 [~ 1019]
 [~ 1020]
@@ -12259,8 +12392,8 @@ Mega-Absol
 Mega-Glalie
 Mega-Salamence
 Mega-Metagross
-[~ 1212]
-[~ 1213]
+Mega-Latias
+Mega-Latios
 [~ 1214]
 [~ 1215]
 [~ 1216]
@@ -12343,7 +12476,7 @@ Forma de Galar
 [~ 1293]
 [~ 1294]
 [~ 1295]
-[~ 1296]
+Fuerte Afecto
 [~ 1297]
 [~ 1298]
 [~ 1299]
@@ -12547,8 +12680,8 @@ Hembra
 [~ 1497]
 Forma Heroica
 Familia de Cuatro
-[~ 1500]
-[~ 1501]
+Forma Lánguida
+Forma Recta
 Plumaje Azul
 Plumaje Amarillo
 Plumaje Blanco
@@ -12886,17 +13019,17 @@ Text File : zkn_weight
 220,0 kg
 80,4 kg
 [~ 324]
-[~ 325]
+71,5 kg
 [~ 326]
 [~ 327]
 [~ 328]
-[~ 329]
+82,0 kg
 [~ 330]
 [~ 331]
 [~ 332]
 20,6 kg
-[~ 334]
-[~ 335]
+40,3 kg
+52,5 kg
 [~ 336]
 [~ 337]
 [~ 338]
@@ -12912,7 +13045,7 @@ Text File : zkn_weight
 [~ 348]
 162,0 kg
 0,8 kg
-[~ 351]
+22,0 kg
 [~ 352]
 12,5 kg
 [~ 354]
@@ -12937,11 +13070,11 @@ Text File : zkn_weight
 [~ 373]
 [~ 374]
 550,0 kg
-[~ 376]
-[~ 377]
-[~ 378]
-[~ 379]
-[~ 380]
+230,0 kg
+175,0 kg
+205,0 kg
+40,0 kg
+60,0 kg
 [~ 381]
 [~ 382]
 [~ 383]
@@ -13034,7 +13167,7 @@ Text File : zkn_weight
 25,9 kg
 42,5 kg
 291,0 kg
-[~ 473]
+34,0 kg
 52,0 kg
 [~ 475]
 [~ 476]
@@ -13045,8 +13178,8 @@ Text File : zkn_weight
 [~ 481]
 [~ 482]
 [~ 483]
-[~ 484]
-[~ 485]
+430,0 kg
+420,0 kg
 [~ 486]
 [~ 487]
 [~ 488]
@@ -13175,7 +13308,7 @@ Text File : zkn_weight
 [~ 611]
 [~ 612]
 260,0 kg
-[~ 614]
+148,0 kg
 [~ 615]
 [~ 616]
 11,0 kg
@@ -13198,9 +13331,9 @@ Text File : zkn_weight
 160,0 kg
 [~ 635]
 46,0 kg
-[~ 637]
-[~ 638]
-[~ 639]
+250,0 kg
+260,0 kg
+200,0 kg
 [~ 640]
 [~ 641]
 [~ 642]
@@ -13454,8 +13587,8 @@ Text File : zkn_weight
 [~ 890]
 [~ 891]
 [~ 892]
-[~ 893]
-[~ 894]
+145,0 kg
+200,0 kg
 [~ 895]
 [~ 896]
 [~ 897]
@@ -13491,7 +13624,7 @@ Text File : zkn_weight
 160,0 kg
 [~ 928]
 [~ 929]
-[~ 930]
+220,0 kg
 [~ 931]
 [~ 932]
 60,2 kg
@@ -13512,7 +13645,7 @@ Text File : zkn_weight
 [~ 948]
 [~ 949]
 210,0 kg
-[~ 951]
+8,0 kg
 [~ 952]
 [~ 953]
 [~ 954]
@@ -13521,7 +13654,7 @@ Text File : zkn_weight
 [~ 957]
 [~ 958]
 2,4 kg
-[~ 960]
+37,0 kg
 [~ 961]
 [~ 962]
 [~ 963]
@@ -13529,7 +13662,7 @@ Text File : zkn_weight
 [~ 965]
 45,0 kg
 [~ 967]
-[~ 968]
+27,2 kg
 [~ 969]
 [~ 970]
 [~ 971]
@@ -13705,8 +13838,8 @@ Text File : zkn_weight
 350,2 kg
 112,6 kg
 942,9 kg
-[~ 1144]
-[~ 1145]
+52,0 kg
+70,0 kg
 [~ 1146]
 [~ 1147]
 [~ 1148]
@@ -13738,7 +13871,7 @@ Text File : zkn_weight
 0,3 kg
 [~ 1175]
 [~ 1176]
-[~ 1177]
+570,0 kg
 [~ 1178]
 [~ 1179]
 [~ 1180]
@@ -13802,7 +13935,7 @@ Text File : zkn_weight
 [~ 1238]
 90,0 kg
 39,0 kg
-[~ 1241]
+40,0 kg
 [~ 1242]
 40,0 kg
 [~ 1244]
@@ -13998,11 +14131,11 @@ Text File : zkn_weight
 22,0 kg
 2,8 kg
 315,0 kg
-[~ 1437]
-[~ 1438]
-[~ 1439]
-[~ 1440]
-[~ 1441]
+8,0 kg
+8,0 kg
+24,0 kg
+24,0 kg
+24,0 kg
 2,4 kg
 2,4 kg
 2,4 kg

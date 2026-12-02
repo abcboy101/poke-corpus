@@ -30,7 +30,7 @@ Text File : achievements
 싱글배틀 완봉
 더블배틀 완봉
 상의 매니아
-상의를 [Digit:3digits ]종류 모으자!\n※이너 제외
+상의와 미들레이어를 [Digit:3digits ]종류 모으자!\n※이너 제외
 하의 매니아
 하의를 [Digit:3digits ]종류 모으자!
 아이콘 컬렉터
@@ -322,10 +322,11 @@ Text File : bgm
 배틀! 트레이너
 배틀! 트레이너
 랜덤 재생
+[~ 13]
 배틀! 배틀 아레나
 배틀! 체육관 코트
-[~ 15]
 [~ 16]
+[~ 17]
 멤버십에 가입하면\n이 배틀 음악을 세팅할 수 있습니다.\n멤버십에 가입하겠습니까?
 멤버십에 가입하지 않아 세팅할 수 없습니다.
 해당하는 게임의 배틀 음악을 가지고 있지 않습니다.
@@ -349,6 +350,14 @@ Text File : bgm
 배틀! 플라드리
 배틀! 플레어단
 배틀! 플라드리
+배틀! 야생 포켓몬
+배틀! 레지락, 레지아이스, 레지스틸
+배틀! 전설의 포켓몬
+배틀! 전설의 포켓몬
+배틀! 계승자 코르니
+배틀! 야생 포켓몬
+배틀! 전설의 거인
+배틀:히스이지방 사람들
 ~~~~~~~~~~~~~~~
 Text File : bgm_series
 ~~~~~~~~~~~~~~~
@@ -366,6 +375,7 @@ Text File : bgm_series
 포켓몬스터 레츠고! 피카츄・레츠고! 이브이
 포켓몬스터소드・실드
 포켓몬스터 브릴리언트 다이아몬드・샤이닝 펄
+Pokémon LEGENDS 아르세우스
 포켓몬스터스칼렛・바이올렛
 Pokémon Champions
 Pokémon LEGENDS Z-A
@@ -427,11 +437,24 @@ Text File : box_teamorganize
 배틀팀을 복사하겠습니까?\n※기존 배틀팀에 덮어쓰입니다.
 복사할 배틀팀을 선택해 주십시오.
 배틀팀을 선택해 주십시오.
+포켓몬을\n변경한다
+포켓몬을\n교체한다
+포켓몬을\n등록한다
+능력치를\n확인한다
+트레이닝
+레귤러로\n갱신한다
+포켓몬을 선택해 주십시오.
+[~ 62]
+[~ 63]
+편성에 제한이 있는 포켓몬이\n허용된 수보다 많습니다.
 ~~~~~~~~~~~~~~~
 Text File : btl_app
 ~~~~~~~~~~~~~~~
 [Name:TrainerName ]
 승부를 포기하고 항복합니다.\n패배로 처리됩니다만 괜찮겠습니까?
+[~ 2]
+[~ 3]
+[~ 4]
 모두링
 돌아간다
 [Name:Move ]
@@ -477,12 +500,13 @@ COMMAND
 [Name:PokemonNickname ]의\n[Name:Item Idx="1" ]
 COMMAND TIME
 [Name:Effective ]
-[~ 47]
+[~ 50]
 [Digit:3digits ]
 /[Digit:3digits ]
 [Digit:2digits Idx="1" ]
 대전 종료까지
 통신 대기 중
+[~ 56]
 튜토리얼을 중단하겠습니까?\n[System:Color r="255" g="128" b="128" a="255" ]※달성한 것으로 처리되지는 않습니다.[System:Color a="255" ]
 튜토리얼을 중단하겠습니까?
 튜토리얼을 스킵하겠습니까?\n[System:Color r="255" g="128" b="128" a="255" ]※이 튜토리얼은 달성한 것으로 처리됩니다.[System:Color a="255" ]
@@ -983,22 +1007,24 @@ Text File : btl_set
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n공격이 최고치까지 올라갔다!
 [~ 198]
 [~ 199]
+[~ 200]
+[~ 201]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n프레셔를 발산하고 있다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n프레셔를 발산하고 있다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:Item Idx="1" ][Kor:Particle char="wo" ] 주워 왔다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:Item Idx="1" ][Kor:Particle char="wo" ] 주워 왔다!
 [Name:PokemonNickname ]의\n도구를 빼앗을 수 없다!
 상대 [Name:PokemonNickname ]의\n도구를 빼앗을 수 없다!
-[~ 206]
-[~ 207]
-[~ 208]
-[~ 209]
-[~ 210]
-[~ 211]
+[Name:PokemonNickname ][Kor:Particle char="ha" ]\n컨디션이 좋아지지 않는다!
+상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n컨디션이 좋아지지 않는다!
+[Name:PokemonNickname ][Kor:Particle char="ha" ]\n컨디션을 회복했다!
+상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n컨디션을 회복했다!
 [~ 212]
 [~ 213]
 [~ 214]
 [~ 215]
+[~ 216]
+[~ 217]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n서로의 특성을 교체했다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n서로의 특성을 교체했다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n버티기 태세에 들어갔다!
@@ -1097,8 +1123,8 @@ Text File : btl_set
 상대 [Name:PokemonNickname ]의\n졸음을 유도했다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n주목의 대상이 되었다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n주목의 대상이 되었다!
-[~ 314]
-[~ 315]
+[~ 316]
+[~ 317]
 [Name:PokemonNickname ][Kor:Particle char="ha" ] 상대와 자신의\n공격과 특수공격의\r\n능력 변화를 바꿨다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] 상대와 자신의\n공격과 특수공격의\r\n능력 변화를 바꿨다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ] 상대와 자신의\n방어와 특수방어의\r\n능력 변화를 바꿨다!
@@ -1107,8 +1133,8 @@ Text File : btl_set
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] 서로의\n도구를 교체했다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:Item Idx="1" ][Kor:Particle char="wo" ] 손에 넣었다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:Item Idx="1" ][Kor:Particle char="wo" ] 손에 넣었다!
-[~ 324]
-[~ 325]
+[~ 326]
+[~ 327]
 치유소원이\n[Name:PokemonNickname ]에게 전해졌다!
 치유소원이\n상대 [Name:PokemonNickname ]에게 전해졌다!
 [Name:PokemonNickname ]의\n희망사항이 이루어졌다!
@@ -1135,10 +1161,10 @@ Text File : btl_set
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] 뿌리로부터\n양분을 흡수했다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ] 뿌리를 뻗어서\n움직이지 않는다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] 뿌리를 뻗어서\n움직이지 않는다!
-[~ 352]
-[~ 353]
 [~ 354]
 [~ 355]
+[~ 356]
+[~ 357]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:TrainerName Idx="1" ]의 곁으로 돌아간다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:TrainerName Idx="1" ]의 곁으로 돌아간다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n공격과 방어를 바꿨다!
@@ -1173,8 +1199,8 @@ Text File : btl_set
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n소용돌이 속에 갇혔다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n불꽃의 소용돌이에 갇혔다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n불꽃의 소용돌이에 갇혔다!
-[~ 390]
-[~ 391]
+[Name:PokemonNickname ][Kor:Particle char="ha" ]\n마그마의 소용돌이에 갇혔다!
+상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n마그마의 소용돌이에 갇혔다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n모래지옥에 붙잡혔다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n모래지옥에 붙잡혔다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n쓸 수 있는 기술이 없다!
@@ -1193,10 +1219,10 @@ Text File : btl_set
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n시공을 뒤틀었다!
 [Name:PokemonNickname ]의\n멸망의 카운트가 [Digit:1digit Idx="1" ][Kor:Particle char="ga" ] 되었다!
 상대 [Name:PokemonNickname ]의\n멸망의 카운트가 [Digit:1digit Idx="1" ][Kor:Particle char="ga" ] 되었다!
-[~ 410]
-[~ 411]
 [~ 412]
 [~ 413]
+[~ 414]
+[~ 415]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n이제 도망칠 수 없다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n이제 도망칠 수 없다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n도망칠 수 없다!
@@ -1246,8 +1272,8 @@ Text File : btl_set
 상대 [Name:PokemonNickname ]의\n생명이 조금 깎였다!
 ...그러나 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n쓸 수 있는 도구를 가지고 있지 않았다!
 ...그러나 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n쓸 수 있는 도구를 가지고 있지 않았다!
-[~ 463]
-[~ 464]
+[~ 465]
+[~ 466]
 [Name:PokemonNickname ][Kor:Particle char="ha" ] [Name:Item Idx="1" ][Kor:Particle char="ni" ]로\n행동이 빨라졌다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] [Name:Item Idx="1" ][Kor:Particle char="ni" ]로\n행동이 빨라졌다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ] [Name:Item Idx="1" ][Kor:Particle char="ni" ]로\n다음에 쓸 기술이 명중하기 쉬워졌다!
@@ -1274,8 +1300,8 @@ Text File : btl_set
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n저주받고 있다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n미래의 공격을 예지했다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n미래의 공격을 예지했다!
-[~ 491]
-[~ 492]
+[~ 493]
+[~ 494]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:Move Idx="1" ] 공격을 받았다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:Move Idx="1" ] 공격을 받았다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n중력의 영향으로\r\n공중에 있을 수 없게 되었다!
@@ -1316,14 +1342,14 @@ Text File : btl_set
 상대 [Name:PokemonNickname ]의 기술이\n송전으로 전기타입이 되었다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ] [Name:Item Idx="1" ] 때문에\n[Name:Move Idx="2" ]에 당하지 않는다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] [Name:Item Idx="1" ] 때문에\n[Name:Move Idx="2" ]에 당하지 않는다!
-[~ 533]
-[~ 534]
+[~ 535]
+[~ 536]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n페어리오라를 발산하고 있다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n페어리오라를 발산하고 있다!
 [Name:PokemonNickname ][Kor:Particle char="wo" ]\n일렉트릭필드가 지켜 주고 있다!
 상대 [Name:PokemonNickname ][Kor:Particle char="wo" ]\n일렉트릭필드가 지켜 주고 있다!
-[~ 539]
-[~ 540]
+[~ 541]
+[~ 542]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n상처를 입었다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n상처를 입었다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ] [Name:Item Idx="1" ][Kor:Particle char="wo" ]\n[Name:PokemonNickname Idx="2" ]에게 지니게 했다!
@@ -1332,14 +1358,12 @@ Text File : btl_set
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n끈적끈적네트에 걸렸다!
 [Name:PokemonNickname ][Kor:Particle char="wo" ]\n미스트필드가 지켜 주고 있다!
 상대 [Name:PokemonNickname ][Kor:Particle char="wo" ]\n미스트필드가 지켜 주고 있다!
-[~ 549]
-[~ 550]
+[~ 551]
+[~ 552]
 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ]\n[Name:PokemonNickname ]에게 엉겨 붙었다!
 상대 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ]\n[Name:PokemonNickname ]에게 엉겨 붙었다!
 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ]\n상대 [Name:PokemonNickname ]에게 엉겨 붙었다!
 상대 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ]\n상대 [Name:PokemonNickname ]에게 엉겨 붙었다!
-[~ 555]
-[~ 556]
 [~ 557]
 [~ 558]
 [~ 559]
@@ -1419,70 +1443,72 @@ Text File : btl_set
 [~ 633]
 [~ 634]
 [~ 635]
+[~ 636]
+[~ 637]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n서로의 스피드를 교체했다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n서로의 스피드를 교체했다!
 [Name:PokemonNickname ]의 불꽃은 다 타 버렸다!
 상대 [Name:PokemonNickname ]의 불꽃은 다 타 버렸다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n지옥찌르기 효과로 기술을 쓸 수 없다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n지옥찌르기 효과로 기술을 쓸 수 없다!
-[~ 642]
-[~ 643]
 [~ 644]
 [~ 645]
+[~ 646]
+[~ 647]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n사이코필드가 지켜 주고 있다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n사이코필드가 지켜 주고 있다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n부리를 가열하기 시작했다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n부리를 가열하기 시작했다!
-[~ 650]
-[~ 651]
 [~ 652]
 [~ 653]
 [~ 654]
+[~ 655]
+[~ 656]
 [Name:PokemonNickname ]의 지시로\n[Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ] 기술을 사용했다!
 [Name:PokemonNickname ]의 지시로\n상대 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ] 기술을 사용했다!
 상대 [Name:PokemonNickname ]의 지시로\n[Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ] 기술을 사용했다!
 상대 [Name:PokemonNickname ]의 지시로\n상대 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ] 기술을 사용했다!
 [Name:PokemonNickname ]의\n[Name:Ability Idx="1" ][Kor:Particle char="wo" ] 이어받았다!
 상대 [Name:PokemonNickname ]의\n[Name:Ability Idx="1" ][Kor:Particle char="wo" ] 이어받았다!
-[~ 661]
-[~ 662]
 [~ 663]
+[~ 664]
+[~ 665]
 [Name:PokemonNickname ]의\n정체가 드러났다!
 상대 [Name:PokemonNickname ]의\n정체가 드러났다!
-[~ 666]
-[~ 667]
-[~ 668]
-[~ 669]
+[Name:PokemonNickname ][Kor:Particle char="ni" ]로부터\n유대의 힘이 넘쳐흐른다!
+상대 [Name:PokemonNickname ][Kor:Particle char="ni" ]로부터\n유대의 힘이 넘쳐흐른다!
+[~ 670]
+[~ 671]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n공격을 막아 내지 못하고 데미지를 입었다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n공격을 막아 내지 못하고 데미지를 입었다!
-[~ 672]
-[~ 673]
 [~ 674]
 [~ 675]
 [~ 676]
 [~ 677]
 [~ 678]
 [~ 679]
+[~ 680]
+[~ 681]
 [Name:PokemonNickname ][Kor:Particle char="ha" ] 배수의 진을 쳐서\n도망칠 수 없게 되었다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] 배수의 진을 쳐서\n도망칠 수 없게 되었다!
-[~ 682]
-[~ 683]
 [~ 684]
 [~ 685]
 [~ 686]
 [~ 687]
+[~ 688]
+[~ 689]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n서로의 필드 효과를 교체했다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n서로의 필드 효과를 교체했다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n집게덫에 붙잡혔다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n집게덫에 붙잡혔다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n문어굳히기 때문에 도망칠 수 없게 되었다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n문어굳히기 때문에 도망칠 수 없게 되었다!
-[~ 694]
-[~ 695]
 [~ 696]
 [~ 697]
 [~ 698]
 [~ 699]
+[~ 700]
+[~ 701]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n탈출팩 때문에 돌아간다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n탈출팩 때문에 돌아간다!
 [Name:PokemonNickname ]의\n타입이 원래대로 되돌아왔다!
@@ -1497,20 +1523,20 @@ Text File : btl_set
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n상대 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ga" ] 지닌\r\n[Name:Item Idx="2" ][Kor:Particle char="wo" ] 녹여 버렸다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:PokemonNickname Idx="1" ][Kor:Particle char="ga" ] 지닌\r\n[Name:Item Idx="2" ][Kor:Particle char="wo" ] 녹여 버렸다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n상대 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ga" ] 지닌\r\n[Name:Item Idx="2" ][Kor:Particle char="wo" ] 녹여 버렸다!
-[~ 714]
-[~ 715]
 [~ 716]
 [~ 717]
+[~ 718]
+[~ 719]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:Ability Idx="1" ]에 의해 행동이 빨라졌다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n[Name:Ability Idx="1" ]에 의해 행동이 빨라졌다!
 [Name:PokemonNickname ]에게는\n실패하고 말았다!!
 상대 [Name:PokemonNickname ]에게는\n실패하고 말았다!!
-[~ 722]
-[~ 723]
-[~ 724]
-[~ 725]
-[~ 726]
-[~ 727]
+[Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ]\n[Name:PokemonNickname ][Kor:Particle char="wo" ] 가두었다!
+상대 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ]\n[Name:PokemonNickname ][Kor:Particle char="wo" ] 가두었다!
+[Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ]\n상대 [Name:PokemonNickname ][Kor:Particle char="wo" ] 가두었다!
+상대 [Name:PokemonNickname Idx="1" ][Kor:Particle char="ha" ]\n상대 [Name:PokemonNickname ][Kor:Particle char="wo" ] 가두었다!
+[~ 728]
+[~ 729]
 [Name:PokemonNickname ]의\n졸음이 달아났다!
 상대 [Name:PokemonNickname ]의\n졸음이 달아났다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n이미 졸린 상태다.
@@ -1529,16 +1555,14 @@ Text File : btl_set
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n썰렁한 개그를 선보였다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n전기를 다 써 버렸다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n전기를 다 써 버렸다!
-[~ 746]
-[~ 747]
 [~ 748]
 [~ 749]
+[~ 750]
+[~ 751]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n변신하고 돌아왔다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n변신하고 돌아왔다!
-[~ 752]
-[~ 753]
-[~ 754]
-[~ 755]
+[Name:PokemonNickname ][Kor:Particle char="ha" ] 사령탑이 되어\n[Name:PokemonNickname Idx="1" ]에게 삼켜졌다!
+상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] 사령탑이 되어\n[Name:PokemonNickname Idx="1" ]에게 삼켜졌다!
 [~ 756]
 [~ 757]
 [~ 758]
@@ -1561,19 +1585,19 @@ Text File : btl_set
 [~ 775]
 [~ 776]
 [~ 777]
+[~ 778]
+[~ 779]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n쓰러진 동료에게서 힘을 받았다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n쓰러진 동료에게서 힘을 받았다!
-[~ 780]
-[~ 781]
-[~ 782]
-[~ 783]
+[Name:PokemonNickname ][Kor:Particle char="ha" ]\n같은 편의 능력 변화를 복사했다!
+상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n같은 편의 능력 변화를 복사했다!
 [~ 784]
 [~ 785]
 [~ 786]
+[~ 787]
+[~ 788]
 [Name:PokemonNickname ][Kor:Particle char="ha" ] 흉내허브를 써서\n상대의 능력 변화를 흉내 냈다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] 흉내허브를 써서\n상대의 능력 변화를 흉내 냈다!
-[~ 789]
-[~ 790]
 [~ 791]
 [~ 792]
 [~ 793]
@@ -1590,16 +1614,18 @@ Text File : btl_set
 [~ 804]
 [~ 805]
 [~ 806]
+[~ 807]
+[~ 808]
 [Name:PokemonNickname ][Kor:Particle char="ga" ] 내온 차를\n[Name:PokemonNickname Idx="1" ][Kor:Particle char="ga" ] 모두 비웠다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ga" ] 내온 차를\n[Name:PokemonNickname Idx="1" ][Kor:Particle char="ga" ] 모두 비웠다!
-[~ 809]
-[~ 810]
 [~ 811]
 [~ 812]
 [~ 813]
 [~ 814]
 [~ 815]
 [~ 816]
+[~ 817]
+[~ 818]
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n물엿범벅이 되었다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n물엿범벅이 되었다!
 [Name:PokemonNickname ]의 꿀에서\n달콤한 향기가 나고 있다!
@@ -1607,9 +1633,9 @@ Text File : btl_set
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n전기를 흡수했다!
 상대 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n전기를 흡수했다!
 [Name:PokemonNickname ][Kor:Particle char="ha" ]\n전력을 다하기 시작했다!
-[~ 824]
-[~ 825]
 [~ 826]
+[~ 827]
+[~ 828]
 [Name:PokemonNickname ]의\n[Name:Status Idx="4" ][Kor:Particle char="ga" ] 올라갔다!
 [Name:PokemonNickname ]의\n[Name:Status Idx="4" ][Kor:Particle char="to" ] [Name:Status Idx="5" ][Kor:Particle char="ga" ] 올라갔다!
 [Name:PokemonNickname ]의\n[Name:Status Idx="4" ][Kor:Particle char="to" ] [Name:Status Idx="5" ], [Name:Status Idx="6" ][Kor:Particle char="ga" ] 올라갔다!
@@ -1770,6 +1796,8 @@ Text File : btl_set
 상대 [Name:PokemonNickname ][Kor:Particle char="to" ] 상대 [Name:PokemonNickname Idx="1" ]의\n[Name:Status Idx="4" ][Kor:Particle char="to" ] [Name:Status Idx="5" ], [Name:Status Idx="6" ][Kor:Particle char="ha" ] 더 떨어지지 않는다!
 상대 [Name:PokemonNickname ][Kor:Particle char="to" ] 상대 [Name:PokemonNickname Idx="1" ]의\n[Name:Status Idx="4" ][Kor:Particle char="to" ] [Name:Status Idx="5" ], [Name:Status Idx="6" ],\r\n[Name:Status Idx="7" ][Kor:Particle char="ha" ] 더 떨어지지 않는다!
 상대 [Name:PokemonNickname ][Kor:Particle char="to" ] 상대 [Name:PokemonNickname Idx="1" ]의\n[Name:Status Idx="4" ][Kor:Particle char="to" ] [Name:Status Idx="5" ], [Name:Status Idx="6" ],\r\n[Name:Status Idx="7" ], [Name:Status Idx="8" ][Kor:Particle char="ha" ] 더 떨어지지 않는다!
+사령탑의 지시를 받는\n[Name:PokemonNickname ][Kor:Particle char="ha" ] 물러나지 않는다!
+사령탑의 지시를 받는\n상대 [Name:PokemonNickname ][Kor:Particle char="ha" ] 물러나지 않는다!
 ~~~~~~~~~~~~~~~
 Text File : btl_state_syn
 ~~~~~~~~~~~~~~~
@@ -1806,7 +1834,7 @@ Text File : btl_state_syn
 앙코르 상태
 특성의 효과가 사라진다.
 특성 없음 상태
-같은 기술을 연속해서 사용할 수 없다.
+같은 기술을 연속해서 선택할 수 없다.
 연속 불가 상태
 스피드가 2배가 된다.
 순풍 상태
@@ -1859,7 +1887,7 @@ Text File : btl_state_syn
 숲의저주 상태
 턴 종료 시\n최대 HP의 1/8만큼 데미지를 입고\n그만큼 기술을 사용한 포켓몬이 있던\n자리에 있는 상대가 회복한다.\n풀타입 포켓몬에게는 효과가 없다.
 씨뿌리기 상태
-4~5턴 동안 턴 종료 시\n최대 HP의 1/8만큼 데미지를 입는다.\n교체할 수 없다.
+4~5턴 동안 턴 종료 시\n최대 HP의 1/8만큼 데미지를 입는다.\n교체할 수 없다.\n고스트타입 포켓몬에게는 효과가 없다.
 바인드 상태
 2~3턴 동안 연속해서 공격한다.\n그동안 다른 행동을 할 수 없다.\n이후 혼란 상태가 된다.
 난동 상태
@@ -1926,11 +1954,11 @@ Text File : btl_state_syn
 공격과 방어를 바꾼다.
 공방반전 상태
 불꽃타입 기술의 위력이 1.5배가 된다.
-타오르는불꽃 상태
-[~ 154]
-[~ 155]
-[~ 156]
-[~ 157]
+불꽃위력업 상태
+어써러셔의 입속에 들어간 상태.\n기술에 맞지 않으며\n행동할 수 없게 된다.
+사령탑 상태
+싸리용을 입속에 넣은 상태.\n교체할 수 없다.
+사령탑 상태
 기술을 사용한 쪽과 받은 쪽 모두\n교체할 수 없다.
 물고버티기 상태
 다음에 사용하는\n기술의 명중률이 1.2배가 된다.
@@ -1953,6 +1981,7 @@ Text File : btl_std
 [Name:TrainerName ][Kor:Particle char="to" ]의\n승부에서 비겼다!
 승부가 무효가 되었습니다.\n대전을 종료합니다.
 승부가 무효가 되었습니다.\n대전을 종료합니다.
+[~ 15]
 그러나 실패하고 말았다!!
 효과가 매우 굉장했다!!
 효과가 굉장했다!
@@ -2031,9 +2060,9 @@ Text File : btl_std
 당신의 제한 시간이 되었습니다!\n대전을 종료합니다!
 일정 시간 동안 조작하지 않았습니다!\n대전을 종료합니다!
 일정 시간 동안 상대가 조작하지 않았습니다!\n대전을 종료합니다!
-[~ 93]
 [~ 94]
 [~ 95]
+[~ 96]
 항복으로 대전이 중지되었습니다.
 발밑에 풀이 무성해졌다!
 발밑의 풀이 사라졌다!
@@ -2047,9 +2076,8 @@ Text File : btl_std
 상대 발밑의\n끈적끈적네트가 사라졌다!
 나무열매를 안 먹었기 때문에\n기술을 쓸 수 없다!
 [Name:PokemonNickname ]의\n[Name:Item Idx="1" ]도 통찰했다!
-[~ 109]
+[~ 110]
 다음 턴은 도망갈 수 없다!
-[~ 111]
 [~ 112]
 [~ 113]
 [~ 114]
@@ -2081,17 +2109,18 @@ Text File : btl_std
 [~ 140]
 [~ 141]
 [~ 142]
+[~ 143]
 발밑에서 이상한 느낌이 든다!
 발밑의 이상한 느낌이 사라졌다!
-[~ 145]
 [~ 146]
 [~ 147]
+[~ 148]
 서로의 포켓몬은\n도망칠 수 없게 되었다!
 다과회를 열어서\n다 같이 나무열매를 먹었다!
 그러나 아무 일도 일어나지 않았다!
-[~ 151]
 [~ 152]
 [~ 153]
+[~ 154]
 나무열매를 지니고 있지 않아 기술을 쓸 수 없다!
 이 기술은 쓸 수 없다!
 정리정돈 끝!
@@ -2123,7 +2152,7 @@ Text File : btl_team
 트라이얼 기한이 종료된 포켓몬이 포함되어 있습니다.
 배틀팀을 편성하겠습니까?
 팀 [Digit:2digits ]
-제한된 포켓몬이 너무 많습니다.
+편성할 수 있는 수가 제한된 포켓몬이\n팀에 너무 많습니다.
 배틀팀에 사용할 수 없는 기술이 포함되어 있습니다.\n트레이닝에서 다른 기술을 가르쳐 주십시오.
 ~~~~~~~~~~~~~~~
 Text File : btl_tutorial
@@ -2482,8 +2511,12 @@ VP가 부족합니다.
 포켓몬을 레귤러 스카우트하여\n박스로 보냈습니다.
 이 기능은 이용할 수 없습니다.
 프리미엄 배틀 패스 시즌 [Name:SeasonName ]-[Digit:2digits Idx="1" ]
-[~ 60]
-숍으로
+[Name:FreeWord ]
+[Name:TransitionShort ][Kor:Particle char="ni" ]로
+특별한 셀렉트 개최 중!
+대회
+숍
+스카우트
 ~~~~~~~~~~~~~~~
 Text File : dressup
 ~~~~~~~~~~~~~~~
@@ -2531,6 +2564,7 @@ Text File : dressup
 점
 주근깨
 이 헤어스타일은\n머리색을 변경할 수 없습니다.
+미들레이어
 ~~~~~~~~~~~~~~~
 Text File : dressup_main
 ~~~~~~~~~~~~~~~
@@ -2804,6 +2838,33 @@ WCS2026 캡
 카나리 승리 포즈
 카나리 스타일
 카나리 코디 마스크
+마티에르 포즈
+마티에르 승리 포즈
+마티에르 스타일
+그리 포즈
+그리 승리 포즈
+그리 스타일
+라이벌 코디 상의
+라이벌 코디 파우치
+가이 코디 셔츠
+가이 코디 하의
+가이 코디 슈즈
+가이 스타일 미디엄 쇼트
+타니 스타일 시뇽
+타니 코디 이너
+타니 코디 쇼트 팬츠
+타니 코디 슈즈
+핫팬츠 세트
+머스캣 코디 헤어밴드
+무쿠 코디 헤어밴드
+윌로우박사 스타일 헤어
+윌로우박사 코디 셔츠
+윌로우박사 코디 코트
+윌로우박사 코디 레깅스
+윌로우박사 코디 하의
+윌로우박사 코디 글러브
+윌로우박사 코디 슈즈
+0.5부 레깅스
 ~~~~~~~~~~~~~~~
 Text File : dressup_sub
 ~~~~~~~~~~~~~~~
@@ -3062,7 +3123,7 @@ Text File : dressup_sub
 망나뇽 무늬
 [~ 253]
 [~ 254]
-[~ 255]
+장크로다일 무늬
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3095,6 +3156,22 @@ MZ단 로고
 라이트그레이
 블랙×오렌지
 레몬 옐로
+인디고 데님
+태피 핑크
+블랙×베이지
+레드×블루
+다크 블루
+블랙×그린
+판짱×이어롤
+샹델라
+블루
+블랙×그린
+화이트
+블랙×그린
+[~ 300]
+[~ 301]
+[~ 302]
+블랙×그레이
 ~~~~~~~~~~~~~~~
 Text File : first_start
 ~~~~~~~~~~~~~~~
@@ -3178,6 +3255,7 @@ Text File : footer
 도움말
 설명 확인
 다른 모습을 본다
+화면 UI를 숨긴다
 ~~~~~~~~~~~~~~~
 Text File : friend
 ~~~~~~~~~~~~~~~
@@ -3501,6 +3579,11 @@ PP가 0이 되면 그 기술은 해당 대전 중에\n사용할 수 없게 됩�
 [System:Color r="255" g="128" b="128" a="255" ]악[System:Color a="255" ]\n\n・짓궂은마음의 효과로\n　우선도가 오른 변화 기술의 효과를 받지 않게 된다.
 [System:Color r="255" g="128" b="128" a="255" ]강철[System:Color a="255" ]\n\n・독, 맹독 상태가 되지 않는다.\n・모래바람 상태의 데미지를 입지 않는다.
 제한 시간
+선택 서포트
+랭크배틀의 집계 데이터를 기반으로\n자신의 포켓몬이 상대의 포켓몬에게\n유리한지 혹은 불리한지를 표시합니다.
+유리한 상대의 포켓몬에게는 [System:Color r="255" g="128" b="128" a="255" ]위를 향하는 삼각형[System:Color a="255" ]이\n불리한 포켓몬에게는 [System:Color r="255" g="128" b="128" a="255" ]아래를 향하는 삼각형[System:Color a="255" ]이 표시됩니다.
+싸울 포켓몬을 선택했을 때\n불리한 조합만 존재하는 상대의 포켓몬에게는\n[System:Color r="255" g="128" b="128" a="255" ]전용 주의 마크[System:Color a="255" ]가 붙습니다.
+옵션에서 선택 서포트 정보를\n표시할지 비표시할지 설정할 수 있습니다.
 대전에는 다양한 [System:Color r="255" g="128" b="128" a="255" ]제한 시간[System:Color a="255" ]이 정해져 있으며\n시간이 다하면 강제적으로 대전이 진행됩니다.
 [System:Color r="255" g="128" b="128" a="255" ]총합 시간\n[System:Color a="255" ]\n대전 전체의 제한 시간입니다.\n시간이 다하면 대전이 종료되며\n랭크배틀, 캐주얼배틀에서는 무승부가 됩니다.\n무승부가 되면 VP와 SBP를 획득할 수 없으며\n랭크도 변하지 않습니다.
 [System:Color r="255" g="128" b="128" a="255" ]플레이어당 제한 시간\n[System:Color a="255" ]\n대전에서 자신이 가지고 있는 시간입니다.\n\n제한 시간을 모두 사용하면 대전이 종료되며\n[System:Color r="255" g="128" b="128" a="255" ]패배[System:Color a="255" ]하게 됩니다.
@@ -3636,6 +3719,11 @@ Pokémon HOME으로 돌려보냈습니다.
 스카우트 목장에 돌려보낼 포켓몬을 선택해 주십시오.
 Pokémon HOME으로 돌려보낼 포켓몬을 선택해 주십시오.
 돌려보낸다
+[Name:PokemonNickname ][Kor:Particle char="ha" ]\n더는 스카우트할 수 없는 포켓몬입니다.\n정말 돌려보내겠습니까?
+더는 스카우트할 수 없는 포켓몬이 포함되어 있습니다.\n정말 돌려보내겠습니까?
+Pokémon HOME의 어카운트가 삭제되었습니다.\n\nPokémon HOME으로 포켓몬을 돌려보내면\n다시 원정 보낼 수 없습니다.\n\n정말 돌려보내겠습니까?
+Pokémon HOME의 어카운트가 삭제되었습니다.\n\nPokémon HOME으로 포켓몬을 돌려보내면\n다시 원정 보낼 수 없습니다.\n\n정말 돌려보내겠습니까?
+스카우트 목장으로 돌려보낸다
 ~~~~~~~~~~~~~~~
 Text File : initial
 ~~~~~~~~~~~~~~~
@@ -3739,7 +3827,7 @@ PP가 0이 된 기술의 PP를 10 회복한다.\n한 번 사용하면 그 대전
 능력이 떨어지면 원래대로 되돌린다.\n한 번 사용하면 그 대전 중에는 사라진다.
 20% 확률로\n우선도가 같은 기술 중에서 가장 먼저 행동한다.
 헤롱헤롱, 도발, 연속 불가,\n기술봉인, 회복봉인, 앙코르 상태를 회복한다.\n한 번 사용하면 그 대전 중에는 사라진다.
-[~ 50]
+공격이 1.5배가 되지만\n한번 기술을 사용하면 교체하기 전까지\n그 기술만 사용할 수 있게 된다.
 기술로 데미지를 주었을 때\n10% 확률로 상대를 풀죽게 한다.
 벌레타입 기술의 위력이 1.2배가 된다.
 [~ 53]
@@ -3773,8 +3861,8 @@ PP가 0이 된 기술의 PP를 10 회복한다.\n한 번 사용하면 그 대전
 빛의장막, 리플렉터, 오로라베일을 사용했을 때\n지속 시간이 3턴 증가한다. (총 8턴)
 기술의 위력이 1.3배가 되지만\n공격이 성공할 때마다\n최대 HP의 1/10만큼 HP가 줄어든다.
 [~ 83]
-[~ 84]
-[~ 85]
+턴 종료 시 맹독 상태가 된다.
+턴 종료 시 화상 상태가 된다.
 HP가 꽉 찼을 때\n일격에 기절할 듯한 기술로 데미지를 입으면\nHP를 1 남기고 버틴다.\n한 번 사용하면 그 대전 중에는 사라진다.
 상대보다 행동 순서가 늦으면\n기술의 명중률이 1.2배가 된다.
 같은 기술을 연속해서 사용하면 위력이 올라간다.\n2회 연속 시 1.2배, 3회 연속 시 1.4배가 올라가며\n최대 2배까지 올라간다. 멈추면 원래대로 돌아온다.
@@ -3788,7 +3876,7 @@ HP가 꽉 찼을 때\n일격에 기절할 듯한 기술로 데미지를 입으�
 스피드가 1.5배가 되지만\n한번 기술을 사용하면 교체하기 전까지\n그 기술만 사용할 수 있게 된다.
 교체를 방해하는 효과를 무시하고\n다른 지닌 포켓몬과 교체할 수 있게 된다.
 HP를 흡수하는 기술의 회복량이 1.3배가 된다.\n뿌리박기, 힘흡수 등도 1.3배가 된다.
-[~ 99]
+특수공격이 1.5배가 되지만\n한번 기술을 사용하면 교체하기 전까지\n그 기술만 사용할 수 있게 된다.
 [~ 100]
 [~ 101]
 [~ 102]
@@ -3817,8 +3905,8 @@ HP를 흡수하는 기술의 회복량이 1.3배가 된다.\n뿌리박기, 힘�
 기술로 데미지를 입으면\n지닌 포켓몬으로 돌아간다.\n한 번 사용하면 그 대전 중에는 사라진다.
 노말타입 기술의 위력이 1.3배가 된다.\n한 번 사용하면 그 대전 중에는 사라진다.
 [~ 127]
-[~ 128]
-[~ 129]
+효과가 굉장한 기술을 받으면\n공격, 특수공격이 2단계 올라간다.\n한 번 사용하면 그 대전 중에는 사라진다.
+특수방어가 1.5배가 되지만\n변화 기술을 사용할 수 없게 된다.
 [~ 130]
 [~ 131]
 [~ 132]
@@ -3851,8 +3939,8 @@ HP를 흡수하는 기술의 회복량이 1.3배가 된다.\n뿌리박기, 힘�
 입치트가 메가진화할 수 있게 되는 도구.
 썬더볼트가 메가진화할 수 있게 되는 도구.
 한카리아스가 메가진화할 수 있게 되는 도구.\n(메가한카리아스)
-[~ 162]
-[~ 163]
+라티아스가 메가진화할 수 있게 되는 도구.
+라티오스가 메가진화할 수 있게 되는 도구.
 효과가 굉장한 페어리타입 기술을 받으면\n데미지가 반감된다.\n한 번 사용하면 그 대전 중에는 사라진다.
 [~ 165]
 [~ 166]
@@ -3902,7 +3990,7 @@ HP를 흡수하는 기술의 회복량이 1.3배가 된다.\n뿌리박기, 힘�
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+위협을 받으면\n스피드가 1단계 올라간다.\n한 번 사용하면 그 대전 중에는 사라진다.
 기술이나 특성으로 필드를 전개했을 때\n지속 시간이 3턴 증가한다. (총 8턴)
 일렉트릭필드 상태일 때\n방어가 1단계 올라간다.\n한 번 사용하면 그 대전 중에는 사라진다.
 사이코필드 상태일 때\n특수방어가 1단계 올라간다.\n한 번 사용하면 그 대전 중에는 사라진다.
@@ -3944,7 +4032,7 @@ HP를 흡수하는 기술의 회복량이 1.3배가 된다.\n뿌리박기, 힘�
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+상대의 능력이 올라가면\n자신도 똑같이 능력이 올라간다.\n한 번 사용하면 그 대전 중에는 사라진다.
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3960,7 +4048,7 @@ HP를 흡수하는 기술의 회복량이 1.3배가 된다.\n뿌리박기, 힘�
 장크로다일이 메가진화할 수 있게 되는 도구.
 무장조가 메가진화할 수 있게 되는 도구.
 눈여아가 메가진화할 수 있게 되는 도구.
-[~ 271]
+히드런이 메가진화할 수 있게 되는 도구.
 [~ 272]
 염무왕이 메가진화할 수 있게 되는 도구.
 몰드류가 메가진화할 수 있게 되는 도구.
@@ -3995,7 +4083,7 @@ HP를 흡수하는 기술의 회복량이 1.3배가 된다.\n뿌리박기, 힘�
 [~ 303]
 스코빌런이 메가진화할 수 있게 되는 도구.
 드닐레이브가 메가진화할 수 있게 되는 도구.
-[~ 306]
+싸리용이 메가진화할 수 있게 되는 도구.
 킬라플로르가 메가진화할 수 있게 되는 도구.
 ~~~~~~~~~~~~~~~
 Text File : itemname
@@ -4050,7 +4138,7 @@ Text File : itemname
 하양허브
 선제공격손톱
 멘탈허브
-[~ 50]
+구애머리띠
 왕의징표석
 은빛가루
 [~ 53]
@@ -4084,8 +4172,8 @@ Text File : itemname
 빛의점토
 생명의구슬
 [~ 83]
-[~ 84]
-[~ 85]
+맹독구슬
+화염구슬
 기합의띠
 포커스렌즈
 메트로놈
@@ -4099,7 +4187,7 @@ Text File : itemname
 구애스카프
 아름다운허물
 큰뿌리
-[~ 99]
+구애안경
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4128,8 +4216,8 @@ Text File : itemname
 탈출버튼
 노말주얼
 [~ 127]
-[~ 128]
-[~ 129]
+약점보험
+돌격조끼
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4162,8 +4250,8 @@ Text File : itemname
 입치트나이트
 썬더볼트나이트
 한카리아스나이트
-[~ 162]
-[~ 163]
+라티아스나이트
+라티오스나이트
 로셀열매
 [~ 165]
 [~ 166]
@@ -4213,7 +4301,7 @@ Text File : itemname
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+주눅구슬
 그라운드코트
 일렉트릭시드
 사이코시드
@@ -4255,7 +4343,7 @@ Text File : itemname
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+흉내허브
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4271,7 +4359,7 @@ Text File : itemname
 장크로다일나이트
 무장조나이트
 눈여아나이트
-[~ 271]
+히드런나이트
 [~ 272]
 염무왕나이트
 몰드류나이트
@@ -4306,7 +4394,7 @@ Text File : itemname
 [~ 303]
 스코빌런나이트
 드닐레이브나이트
-[~ 306]
+싸리용나이트
 킬라플로르나이트
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc
@@ -4361,7 +4449,7 @@ Text File : itemname_acc
 하양허브
 선제공격손톱
 멘탈허브
-[~ 50]
+구애머리띠
 왕의징표석
 은빛가루
 [~ 53]
@@ -4395,8 +4483,8 @@ Text File : itemname_acc
 빛의점토
 생명의구슬
 [~ 83]
-[~ 84]
-[~ 85]
+맹독구슬
+화염구슬
 기합의띠
 포커스렌즈
 메트로놈
@@ -4410,7 +4498,7 @@ Text File : itemname_acc
 구애스카프
 아름다운허물
 큰뿌리
-[~ 99]
+구애안경
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4439,8 +4527,8 @@ Text File : itemname_acc
 탈출버튼
 노말주얼
 [~ 127]
-[~ 128]
-[~ 129]
+약점보험
+돌격조끼
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4473,8 +4561,8 @@ Text File : itemname_acc
 입치트나이트
 썬더볼트나이트
 한카리아스나이트
-[~ 162]
-[~ 163]
+라티아스나이트
+라티오스나이트
 로셀열매
 [~ 165]
 [~ 166]
@@ -4524,7 +4612,7 @@ Text File : itemname_acc
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+주눅구슬
 그라운드코트
 일렉트릭시드
 사이코시드
@@ -4566,7 +4654,7 @@ Text File : itemname_acc
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+흉내허브
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4582,7 +4670,7 @@ Text File : itemname_acc
 장크로다일나이트
 무장조나이트
 눈여아나이트
-[~ 271]
+히드런나이트
 [~ 272]
 염무왕나이트
 몰드류나이트
@@ -4617,7 +4705,7 @@ Text File : itemname_acc
 [~ 303]
 스코빌런나이트
 드닐레이브나이트
-[~ 306]
+싸리용나이트
 킬라플로르나이트
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc_classified
@@ -4672,7 +4760,7 @@ Text File : itemname_acc_classified
 하양허브
 선제공격손톱
 멘탈허브
-[~ 50]
+구애머리띠
 왕의징표석
 은빛가루
 [~ 53]
@@ -4706,8 +4794,8 @@ Text File : itemname_acc_classified
 빛의점토
 생명의구슬
 [~ 83]
-[~ 84]
-[~ 85]
+맹독구슬
+화염구슬
 기합의띠
 포커스렌즈
 메트로놈
@@ -4721,7 +4809,7 @@ Text File : itemname_acc_classified
 구애스카프
 아름다운허물
 큰뿌리
-[~ 99]
+구애안경
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4750,8 +4838,8 @@ Text File : itemname_acc_classified
 탈출버튼
 노말주얼
 [~ 127]
-[~ 128]
-[~ 129]
+약점보험
+돌격조끼
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4784,8 +4872,8 @@ Text File : itemname_acc_classified
 입치트나이트
 썬더볼트나이트
 한카리아스나이트
-[~ 162]
-[~ 163]
+라티아스나이트
+라티오스나이트
 로셀열매
 [~ 165]
 [~ 166]
@@ -4835,7 +4923,7 @@ Text File : itemname_acc_classified
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+주눅구슬
 그라운드코트
 일렉트릭시드
 사이코시드
@@ -4877,7 +4965,7 @@ Text File : itemname_acc_classified
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+흉내허브
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4893,7 +4981,7 @@ Text File : itemname_acc_classified
 장크로다일나이트
 무장조나이트
 눈여아나이트
-[~ 271]
+히드런나이트
 [~ 272]
 염무왕나이트
 몰드류나이트
@@ -4928,7 +5016,7 @@ Text File : itemname_acc_classified
 [~ 303]
 스코빌런나이트
 드닐레이브나이트
-[~ 306]
+싸리용나이트
 킬라플로르나이트
 ~~~~~~~~~~~~~~~
 Text File : itemname_classified
@@ -4983,7 +5071,7 @@ Text File : itemname_classified
 하양허브
 선제공격손톱
 멘탈허브
-[~ 50]
+구애머리띠
 왕의징표석
 은빛가루
 [~ 53]
@@ -5017,8 +5105,8 @@ Text File : itemname_classified
 빛의점토
 생명의구슬
 [~ 83]
-[~ 84]
-[~ 85]
+맹독구슬
+화염구슬
 기합의띠
 포커스렌즈
 메트로놈
@@ -5032,7 +5120,7 @@ Text File : itemname_classified
 구애스카프
 아름다운허물
 큰뿌리
-[~ 99]
+구애안경
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5061,8 +5149,8 @@ Text File : itemname_classified
 탈출버튼
 노말주얼
 [~ 127]
-[~ 128]
-[~ 129]
+약점보험
+돌격조끼
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5095,8 +5183,8 @@ Text File : itemname_classified
 입치트나이트
 썬더볼트나이트
 한카리아스나이트
-[~ 162]
-[~ 163]
+라티아스나이트
+라티오스나이트
 로셀열매
 [~ 165]
 [~ 166]
@@ -5146,7 +5234,7 @@ Text File : itemname_classified
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+주눅구슬
 그라운드코트
 일렉트릭시드
 사이코시드
@@ -5188,7 +5276,7 @@ Text File : itemname_classified
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+흉내허브
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5204,7 +5292,7 @@ Text File : itemname_classified
 장크로다일나이트
 무장조나이트
 눈여아나이트
-[~ 271]
+히드런나이트
 [~ 272]
 염무왕나이트
 몰드류나이트
@@ -5239,7 +5327,7 @@ Text File : itemname_classified
 [~ 303]
 스코빌런나이트
 드닐레이브나이트
-[~ 306]
+싸리용나이트
 킬라플로르나이트
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural
@@ -5294,7 +5382,7 @@ Text File : itemname_plural
 하양허브
 선제공격손톱
 멘탈허브
-[~ 50]
+구애머리띠
 왕의징표석
 은빛가루
 [~ 53]
@@ -5328,8 +5416,8 @@ Text File : itemname_plural
 빛의점토
 생명의구슬
 [~ 83]
-[~ 84]
-[~ 85]
+맹독구슬
+화염구슬
 기합의띠
 포커스렌즈
 메트로놈
@@ -5343,7 +5431,7 @@ Text File : itemname_plural
 구애스카프
 아름다운허물
 큰뿌리
-[~ 99]
+구애안경
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5372,8 +5460,8 @@ Text File : itemname_plural
 탈출버튼
 노말주얼
 [~ 127]
-[~ 128]
-[~ 129]
+약점보험
+돌격조끼
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5406,8 +5494,8 @@ Text File : itemname_plural
 입치트나이트
 썬더볼트나이트
 한카리아스나이트
-[~ 162]
-[~ 163]
+라티아스나이트
+라티오스나이트
 로셀열매
 [~ 165]
 [~ 166]
@@ -5457,7 +5545,7 @@ Text File : itemname_plural
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+주눅구슬
 그라운드코트
 일렉트릭시드
 사이코시드
@@ -5499,7 +5587,7 @@ Text File : itemname_plural
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+흉내허브
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5515,7 +5603,7 @@ Text File : itemname_plural
 장크로다일나이트
 무장조나이트
 눈여아나이트
-[~ 271]
+히드런나이트
 [~ 272]
 염무왕나이트
 몰드류나이트
@@ -5550,7 +5638,7 @@ Text File : itemname_plural
 [~ 303]
 스코빌런나이트
 드닐레이브나이트
-[~ 306]
+싸리용나이트
 킬라플로르나이트
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural_classified
@@ -5605,7 +5693,7 @@ Text File : itemname_plural_classified
 하양허브
 선제공격손톱
 멘탈허브
-[~ 50]
+구애머리띠
 왕의징표석
 은빛가루
 [~ 53]
@@ -5639,8 +5727,8 @@ Text File : itemname_plural_classified
 빛의점토
 생명의구슬
 [~ 83]
-[~ 84]
-[~ 85]
+맹독구슬
+화염구슬
 기합의띠
 포커스렌즈
 메트로놈
@@ -5654,7 +5742,7 @@ Text File : itemname_plural_classified
 구애스카프
 아름다운허물
 큰뿌리
-[~ 99]
+구애안경
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5683,8 +5771,8 @@ Text File : itemname_plural_classified
 탈출버튼
 노말주얼
 [~ 127]
-[~ 128]
-[~ 129]
+약점보험
+돌격조끼
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5717,8 +5805,8 @@ Text File : itemname_plural_classified
 입치트나이트
 썬더볼트나이트
 한카리아스나이트
-[~ 162]
-[~ 163]
+라티아스나이트
+라티오스나이트
 로셀열매
 [~ 165]
 [~ 166]
@@ -5768,7 +5856,7 @@ Text File : itemname_plural_classified
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+주눅구슬
 그라운드코트
 일렉트릭시드
 사이코시드
@@ -5810,7 +5898,7 @@ Text File : itemname_plural_classified
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+흉내허브
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5826,7 +5914,7 @@ Text File : itemname_plural_classified
 장크로다일나이트
 무장조나이트
 눈여아나이트
-[~ 271]
+히드런나이트
 [~ 272]
 염무왕나이트
 몰드류나이트
@@ -5861,7 +5949,7 @@ Text File : itemname_plural_classified
 [~ 303]
 스코빌런나이트
 드닐레이브나이트
-[~ 306]
+싸리용나이트
 킬라플로르나이트
 ~~~~~~~~~~~~~~~
 Text File : itemtag_syn
@@ -5941,6 +6029,7 @@ WCS2026 기념 셀렉트 티켓
 티켓을 가지고 있지 않습니다.
 사용 기한
 [Digit:4digits Sep="0" ]/[Digit:2digits Idx="1" ]/[Digit:2digits Idx="2" ] [Digit:2digits Idx="3" ]:[Digit:2digits Idx="4" ]
+특별한 포켓몬 확정 티켓
 ~~~~~~~~~~~~~~~
 Text File : item_ticket_info
 ~~~~~~~~~~~~~~~
@@ -5965,20 +6054,20 @@ VP를 사용하지 않고 포켓몬을\n레귤러 스카우트할 수 있는 티
 악타입 포켓몬을\n많이 소개해 주는 티켓.
 페어리타입 포켓몬을\n많이 소개해 주는 티켓.
 [~ 20]
-하이퍼볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-슈퍼볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-몬스터볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
+하이퍼볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+슈퍼볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+몬스터볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
 [~ 24]
-네트볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-다이브볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-네스트볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-리피트볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-타이머볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-럭셔리볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-프리미어볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-다크볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-힐볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
-퀵볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
+네트볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+다이브볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+네스트볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+리피트볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+타이머볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+럭셔리볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+프리미어볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+다크볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+힐볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+퀵볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
 [~ 35]
 [~ 36]
 [~ 37]
@@ -5990,7 +6079,8 @@ VP를 사용하지 않고 포켓몬을\n레귤러 스카우트할 수 있는 티
 [~ 43]
 [~ 44]
 VP를 사용하지 않고 포켓몬을\n트레이닝할 수 있는 티켓.
-희귀한 볼에 들어 있는 포켓몬을\n소개해 주는 티켓.
+희귀한 볼에 들어 있는 포켓몬을\n소개해 주는 티켓.\n\n[System:Color r="255" g="128" b="128" a="255" ]※특별한 포켓몬에는 적용되지 않습니다.[System:Color a="255" ]
+특별한 포켓몬을\n소개해 주는 티켓.
 ~~~~~~~~~~~~~~~
 Text File : language_select
 ~~~~~~~~~~~~~~~
@@ -7238,8 +7328,9 @@ Text File : narrowdown
 오름차순
 내림차순
 초기화
-[~ 14]
-[~ 15]
+배울 수 있는 기술
+가질 수 있는 특성
+[~ 16]
 Pokémon HOME
 레귤러
 트라이얼
@@ -7342,6 +7433,16 @@ Pokémon Champions의\n모든 알림을 받습니다.
 박스와 트레이닝의\n포켓몬 순서 설정을 저장할 수 있습니다.
 선택 서포트 정보
 배틀 데이터를 기반으로 한 선택 서포트 정보를\n표시할지 비표시할지 설정할 수 있습니다.
+즐겨찾기: 특별한 포켓몬
+셀렉트에서 1번만 스카우트할 수 있는 포켓몬을\n스카우트했을 때 자동으로 즐겨찾기로 설정할 수 있습니다.
+즐겨찾기: 색이 다른 모습
+색이 다른 모습의 포켓몬을 스카우트했을 때\n자동으로 즐겨찾기로 설정할 수 있습니다.
+즐겨찾기: 칭호
+칭호를 가진 포켓몬을 스카우트했을 때\n자동으로 즐겨찾기로 설정할 수 있습니다.
+즐겨찾기: 레어 볼
+레어 볼에 들어 있는 포켓몬을 스카우트했을 때\n자동으로 즐겨찾기로 설정할 수 있습니다.
+즐겨찾기: 선물
+배틀 패스나 메일 박스에서 포켓몬을 받았을 때\n자동으로 즐겨찾기로 설정할 수 있습니다.
 ~~~~~~~~~~~~~~~
 Text File : op_event
 ~~~~~~~~~~~~~~~
@@ -7675,12 +7776,17 @@ Text File : present_box
 패턴 코드
 링크
 패턴 코드를 스캔하면\n[Name:FreeWord ][Kor:Particle char="ni" ]로 연결됩니다.
+문의주신 내용에 대하여
+운영에서 드리는 연락 사항
+트레이너 여러분에게 불편을 끼쳐드려 대단히 죄송합니다.\n이에 대해 아래 아이템을 보내드립니다.\n앞으로도 「Pokémon Champions」에 많은 관심 부탁드립니다.
 [Digit:7digits Sep="default" ]VP
 [Digit:5digits Sep="0" ]
 ×[Digit:5digits Sep="0" ]
 VP로 전환된 선물
 + 스타터 팩 구입 특전
 + 스타터 팩 구입 특전입니다.\n・박스에 넣을 수 있는 포켓몬 수가 50마리만큼 증가\n・배틀 음악 「배틀(VS 트레이너)」\n　포켓몬스터 레츠고! 피카츄・레츠고! 이브이\n・레귤러 티켓 30장\n・트레이닝 티켓 50장
+비기너즈 팩 구입 특전
+비기너즈 팩 구입 특전입니다.\n・박스에 넣을 수 있는 포켓몬 수가 20마리만큼 증가\n・배틀 음악 「배틀:히스이지방 사람들」\n　Pokémon LEGENDS 아르세우스\n・레귤러 티켓 15장\n・트레이닝 티켓 20장\n・레어 볼 확정 티켓 5장
 ~~~~~~~~~~~~~~~
 Text File : private_lobby
 ~~~~~~~~~~~~~~~
@@ -7859,6 +7965,7 @@ Text File : rank_achievements
 [Name:TrainerName ]
 [Name:BattleTeam ]
 트레이너 ID: [Name:UserInput ]
+선물은\n메일 박스로 보내졌습니다.
 ~~~~~~~~~~~~~~~
 Text File : recovery
 ~~~~~~~~~~~~~~~
@@ -7870,7 +7977,9 @@ OK
 통신 환경이 불안정합니다.
 서버에 입력이 전달되지 않아\n기술이 자동으로 선택되었습니다.
 서버에 입력이 전달되지 않아\n교체할 포켓몬이 자동으로 선택되었습니다.
+서버에 입력이 전달되지 않아\n교체할 포켓몬이 자동으로 선택되었습니다.
 서버에 입력이 전달되지 않아\n싸울 포켓몬이 자동으로 선택되었습니다.
+서버에 입력이 전달되지 않아\n포켓몬이 자동으로 선택되었습니다.
 ~~~~~~~~~~~~~~~
 Text File : rentalclub_select
 ~~~~~~~~~~~~~~~
@@ -7898,6 +8007,9 @@ Text File : rentalclub_select
 ×[Digit:4digits Sep="0" ]
 ×[Digit:4digits Sep="0" ]
 [Name:ProbabilityItem ][Kor:Particle char="wo" ]\n사용하여 포켓몬을 소개받겠습니까?
+특별한 포켓몬
+소개받을 수 있는 포켓몬
+이 셀렉트에 등장하는 특별한 포켓몬을\n모두 스카우트하였으므로\n티켓을 사용할 수 없습니다.
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_appear
 ~~~~~~~~~~~~~~~
@@ -7919,14 +8031,18 @@ Text File : rental_poke_appear
 【레귤러 스카우트】
 기한: 없음\n[System:Color r="255" g="128" b="128" a="255" ]※레귤러 스카우트는 VP가 필요합니다.[System:Color a="255" ]
 기한: 없음
-[~ 18]
-[~ 19]
-[~ 20]
-[~ 21]
+소개받을 수 있는 특별한 포켓몬 리스트
+스카우트 완료
+주의 사항
+특별한 포켓몬은 각각 1번만 스카우트할 수 있습니다.\n\n1번 스카우트하면 스카우트 목장에 돌려보내도\n다시 소개받을 수 없습니다.\n\n특별한 포켓몬의 능력이나 겉모습 등은\n모두 같은 상태로 소개받습니다.
 [~ 22]
 M-A
 M-B
 M-C
+M-D
+[~ 27]
+[~ 28]
+[System:Color r="255" g="128" b="128" a="255" ]특별한 포켓몬인 개굴닌자의 특성은\n유대변화입니다.[System:Color a="255" ]
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_select
 ~~~~~~~~~~~~~~~
@@ -7945,8 +8061,10 @@ Text File : rental_poke_select
 [Digit:7digits Sep="default" ]VP
 어떤 방법으로 스카우트하겠습니까?
 [Digit:5digits Sep="default" ]VP
-[~ 15]
+[System:Color r="255" g="128" b="128" a="255" ]※[Name:PokemonName ][Kor:Particle char="ha" ]\n1번만 스카우트할 수 있습니다![System:Color a="255" ]
 어떤 방법으로 스카우트하겠습니까?\n[System:Color r="255" g="128" b="128" a="255" ]※트레이닝을 진행하려면\n　레귤러로 스카우트해야 합니다.[System:Color a="255" ]
+[Digit:2digits ]
+99+
 ~~~~~~~~~~~~~~~
 Text File : rental_reception
 ~~~~~~~~~~~~~~~
@@ -8103,6 +8221,10 @@ PokéDoko의 왕
 [Name:TournamentAbb Idx="10" ] 호프
 [Name:TournamentAbb Idx="10" ] 챌린저
 [Name:TournamentAbb Idx="10" ] 챌린저
+호랑가시나무의 왕2027
+호랑가시나무의 왕2027
+기업 교류전2027 챔피언
+기업 교류전2027 챔피언
 [Name:PokemonName Idx="4" ][Kor:Particle char="wo" ] 배틀에서 선택해\n[Digit:5digits Sep="0" ]회 승리한 증표.
 [Name:PokemonName Idx="4" ][Kor:Particle char="wo" ] 배틀에서 선택해\n[Digit:5digits Sep="0" ]회 승리한 대단한 증표.
 [Name:PokemonName Idx="4" ][Kor:Particle char="wo" ] 배틀에서 선택해\n[Digit:5digits Sep="0" ]회 승리한 빛나는 증표.
@@ -8134,11 +8256,13 @@ PokéDoko의 왕
 월드챔피언십에서\n[Digit:5digits Sep="0" ]위를 달성한 증표.
 월드챔피언십에서\n[Digit:5digits Sep="0" ]~[Digit:5digits Idx="1" Sep="0" ]위를 달성한 증표.
 월드챔피언십에 참가한 증표.
-[~ 177]
+[~ 181]
 [Name:TournamentAbb Idx="10" ][Digit:4digits Sep="0" ][Digit:2digits Idx="1" ]에서\n[Digit:5digits Idx="2" Sep="0" ]~[Digit:5digits Idx="3" Sep="0" ]위를 달성한 증표.
 [Name:TournamentAbb Idx="10" ][Digit:4digits Sep="0" ][Digit:2digits Idx="1" ]에\n참가한 증표.
 시작의 왕 결정전에서\n1위를 달성한 증표.
 PokéDoko 대회에서\n1위를 달성한 증표.
+호랑가시나무의 왕2027 대회에서\n1위를 달성한 증표
+기업 교류전2027에서\n1위를 달성한 증표
 슈퍼볼
 하이퍼볼
 마스터볼
@@ -8146,7 +8270,7 @@ PokéDoko 대회에서\n1위를 달성한 증표.
 배지
 NAIC
 LAIC
-[~ 189]
+EUIC
 PJCS
 PTC
 TWMBL
@@ -8172,6 +8296,8 @@ IDMBL
 챔피언급에서\n처음으로 승리한 증표.
 칭호
 MCS
+[~ 221]
+프로필에서 설정할 수 있는\n트레이너 아이콘.
 ~~~~~~~~~~~~~~~
 Text File : seikaku
 ~~~~~~~~~~~~~~~
@@ -8258,6 +8384,7 @@ Text File : shop
 투구 폼
 승리 포즈
 배틀 음악
+아이콘
 상품을 구입하겠습니까?\n[System:Color r="255" g="128" b="128" a="255" ]※구입 후에 취소할 수 없습니다.[System:Color a="255" ]
 구입했습니다.
 구입했습니다.\n지금 바로 스타일을 변경하겠습니까?
@@ -8306,12 +8433,11 @@ Text File : shop
 구입 상황을 복원했습니다.
 구입 상황을 복원하지 못했습니다.
 ◆상품 내용 및 분량\n프리미엄 배틀 패스×1개\n프리미엄 배틀 패스를 구입하면 배틀 패스 레벨이 오를 때\n보상으로 추가 선물을 획득할 수 있습니다.\n선물의 구체적인 내용은 배틀 패스 화면에서 확인해 주십시오.\n(체육관 화면에서 이동할 수 있는 배틀 패스 화면에 기재되어 있습니다.)\n\n프리미엄 배틀 패스는 시즌 중에만 유효합니다.\n프리미엄 배틀 패스는 시즌이 종료되면 효과가 사라지며\n새로운 시즌에서 재구입이 필요합니다.\n시즌의 구체적인 기간은 배틀 패스 화면에서 확인해 주십시오.\n(체육관 화면에서 이동할 수 있는 배틀 패스 화면에 기재되어 있습니다.)\n\n또한 보유 중인 아이템과 중복되는 선물인 경우에는\nVP로 변환되는 경우가 있습니다.\n프리미엄 배틀 패스를 구입한 시점에서\n구입 시점까지 달성한 배틀 패스 레벨에 따른 선물을 획득할 수 있습니다.\n※프리미엄 배틀 패스에서 획득한 선물은\n추후 숍에서 구입, 획득할 수 있는 가능성이 있습니다.\n\n\n◆판매 가격\n가격에 대해서는 「돌아간다」를 선택하신 뒤\n이전 화면에 표시된 내용을 확인해 주십시오.\n\n\n◆판매 기간 등\n프리미엄 배틀 패스는 대상이 되는 프리미엄 배틀 패스가 판매된\n해당 월의 시즌 종료 시까지 구입할 수 있습니다.\n프리미엄 배틀 패스는 판매 기간 중 1번에 한하여 구입할 수 있습니다.\n\n판매 기간 종료 직전에 프리미엄 배틀 패스를 구입하려는 경우에는\n플랫폼의 결제 등의 문제로 정상적인 구매가 진행되지 않는 경우가 있습니다.\n프리미엄 배틀 패스를 구입하는 경우에는\n판매 기간 내에 여유를 가지고 구입해 주시기 바랍니다.\n
-[~ 62]
 [~ 63]
 [~ 64]
 [~ 65]
-1. 멤버십의 회원 특전(상품의 가격, 내용, 분량)\n멤버십에는 1개월 플랜과 12개월 플랜 2종류가 있습니다.\n각각의 가격에 대해서는 「돌아간다」를 선택하신 뒤\n이전 화면에 표시된 내용을 확인해 주십시오.\n\n멤버십에 가입하면 아래 특전을 받을 수 있습니다.\n・박스에 넣을 수 있는 포켓몬 수가 1000마리만큼 증가\n・사용할 수 있는 배틀팀 수가 15팀만큼 증가\n・멤버십 전용 미션 개방\n　(해당하는 미션은 미션 화면에서 확인할 수 있습니다.)\n・멤버십 전용 배틀 음악 개방\n　(해당하는 배틀 음악은 항목이 금색 테두리로 표시되며\n　배틀 음악 변경 화면에서 확인할 수 있습니다.)\n\n특전은 가입 후 즉시 받을 수 있습니다.\n\n멤버십을 해지하더라도 환불되지 않으며\n그 유효 기한이 갱신될 때까지 특전을 받을 수 있습니다.\n\n2. 멤버십의 자동 갱신\n\n멤버십은 가입 후, 구입한 멤버십의 유효 기한에 따라\n같은 플랜으로 자동 갱신되며 금액이 자동 이체됩니다.\n※구입 방법에 따라 유효 기한이 다른 경우가 있으니 특히 주의해 주십시오.\n\n====================\nNintendo Switch 버전을 이용 중이신 경우:\n멤버십 유효 기한은 1개월 플랜인 경우, 가입으로부터 30일 후의 같은 시각까지\n12개월 플랜인 경우에는 가입으로부터 365일 후의 같은 시각까지입니다.\n\n예시:\n2026년 1월 1일 15:00에 1개월 플랜(30일간)으로 가입한 경우,\n2026년 1월 31일 15:00에 자동으로 30일간 갱신됩니다.\n\n2026년 1월 1일 05:00에 12개월 플랜(365일간)으로 가입한 경우,\n2027년 1월 1일 05:00에 자동으로 12개월간 갱신됩니다.\n\n\n스마트폰 버전을 이용 중이신 경우:\n멤버십 유효 기한은 1개월 플랜인 경우, 가입으로부터 1개월간,\n12개월 플랜인 경우에는 가입으로부터 12개월간입니다.\n\n「가입으로부터 1개월간」이란 가입일의 다음 달 같은 날, 같은 시각까지\n「가입으로부터 12개월간」이란 가입일의 다음 해 같은 날, 같은 시각까지이며\n월말에 가입하여 가입일에 해당하는 날짜가 다음 달 혹은 다음 해에 없는 경우에는\n그 달의 마지막 날의 같은 시각에 갱신됩니다.\n\n예시:\n2026년 1월 1일 15:00에 1개월 플랜으로 가입한 경우,\n2026년 2월 1일 15:00에 자동으로 1개월간 갱신됩니다.\n\n2026년 1월 1일 05:00에 12개월 플랜으로 가입한 경우,\n2027년 1월 1일 05:00에 자동으로 12개월간 갱신됩니다.\n====================\n\n유효 기한이 끝난 타이밍에 특전을 받을 수 없게 됩니다.\n※일부 국가나 지역, 고객님의 연령에 따라\n자동 갱신이 적용되지 않는 경우가 있습니다.\n※스마트폰 버전에서는 가입한 플랫폼의 대응 기종에서 로그인해 주십시오.\n다른 플랫폼의 대응 기종에서 로그인하면\n자동 갱신이 정상적으로 반영되지 않는 경우가 있습니다.\n\n자동 갱신을 희망하지 않는 경우에는 현재 유효 기한의 24시간 전까지\n가입한 플랫폼에서 자동 갱신 정지 절차를 진행해 주십시오.\n\n자동 갱신 정지 절차에 대해서는\nPokémon Champions의 공식 고객센터를 확인해 주십시오.\n\n\n3. 해지 시 주의 사항\n멤버십을 해지하면 특전을 받을 수 없게 되며\n아래와 같은 기능이 변경됩니다.\n\n・박스에 넣을 수 있는 포켓몬의 수가 1000마리만큼 감소합니다.\n・박스에 넣을 수 없게 된 포켓몬은 아래 행동을 할 수 없으며 잠금 처리 됩니다.\n①배틀팀 등록\n②배틀 참가\n③트레이닝\n④배틀 네임 변경\n⑤칭호 변경\n⑥그 포켓몬이 들어 있는 팀의 팀 ID 발행과 적용\n\n・잠금 처리된 포켓몬이 할 수 있는 행동\n①스카우트 목장으로 돌려보내기\n②Pokémon HOME으로 돌려보내기\n③즐겨찾기 등록 및 해제\n④라벨 등록 및 해제\n\n・스카우트 목장에서 스카우트한 포켓몬을 돌려보내거나\nPokémon HOME에서 원정 온 포켓몬을 돌려보내서\n박스의 여유 공간을 만들어도\n잠금 중인 포켓몬이 여유 공간만큼 해제되지 않습니다.\n・현재 랭크배틀에서 사용 가능하며 Pokémon Champions에서\n레귤러 스카우트한 포켓몬은 우선적으로 잠금 대상에서 제외됩니다.\n・멤버십에 다시 가입하면 잠금이 해제됩니다.\n\n・사용할 수 있는 배틀팀의 수는 15팀만큼 감소합니다.\n\n・멤버십 전용 미션에서 선물을 받을 수 없습니다.\n(해당하는 미션은 미션 화면에서 확인할 수 있습니다.)\n\n・멤버십 전용 배틀 음악을 세팅할 수 없게 됩니다.\n(해당하는 배틀 음악은 항목이 금색 테두리로 표시되며\n배틀 음악 변경 화면에서 확인할 수 있습니다.)\n\n4. 가입하는 플랫폼\n1개의 어카운트에서 Nintendo Switch 버전과 스마트폰 버전을\n모두 플레이하고 있는 경우에는\n어느 한쪽에서만 가입할 수 있습니다.\n특전은 가입 절차를 진행한 단말기에 상관없이\nNintendo Switch 버전과 스마트폰 버전 어느 쪽에서도 받을 수 있습니다.\n\n\n5. 기타\n・단말기 변경 등으로 인해 앱을 다시 설치한 뒤\n멤버십에 가입하는 경우에는\n가입 전에 어카운트 연동 등을 진행하고\n멤버십에 가입하고 싶은 어카운트에 로그인한 다음\n멤버십에 가입해 주시기 바랍니다.\n・플랫폼 상에서 결제 등과 관련하여\n멤버십 이용을 위한 내부 처리에 문제가 발생할 가능성이 있습니다.\n결제 등의 처리를 진행 중인 경우에는 앱 종료 등을 진행하지 말아 주십시오.\n・스마트폰 버전에서 멤버십에 가입한 뒤\n멤버십 특전 등이 적절하게 부여, 반영되지 않는 경우에는\n체육관 > 숍 > 프리미엄 숍 > 멤버십 > 구입 복원\n을 시도해 주십시오.\n
-[~ 67]
+[~ 66]
+1. 멤버십의 회원 특전(상품의 가격, 내용, 분량)\n멤버십에는 1개월 플랜과 12개월 플랜 2종류가 있습니다.\n각각의 가격에 대해서는 「돌아간다」를 선택하신 뒤\n이전 화면에 표시된 내용을 확인해 주십시오.\n\n멤버십에 가입하면 아래 특전을 받을 수 있습니다.\n・박스에 넣을 수 있는 포켓몬 수가 1000마리만큼 증가\n・사용할 수 있는 배틀팀 수가 15팀만큼 증가\n・멤버십 전용 미션 개방\n　(해당하는 미션은 미션 화면에서 확인할 수 있습니다.)\n・멤버십 전용 배틀 음악 개방\n　(해당하는 배틀 음악은 항목이 금색 테두리로 표시되며\n　배틀 음악 변경 화면에서 확인할 수 있습니다.)\n\n특전은 가입 후 즉시 받을 수 있습니다.\n\n멤버십을 해지하더라도 환불되지 않으며\n그 유효 기한이 갱신될 때까지 특전을 받을 수 있습니다.\n\n2. 멤버십의 자동 갱신\n\n멤버십은 가입 후, 구입한 멤버십의 유효 기한에 따라\n같은 플랜으로 자동 갱신되며 금액이 자동 이체됩니다.\n※구입 방법에 따라 유효 기한이 다른 경우가 있으니 특히 주의해 주십시오.\n\n====================\nNintendo Switch 버전을 이용 중이신 경우:\n멤버십 유효 기한은 1개월 플랜인 경우, 가입으로부터 30일 후의 같은 시각까지\n12개월 플랜인 경우에는 가입으로부터 365일 후의 같은 시각까지입니다.\n\n예시:\n2026년 1월 1일 15:00에 1개월 플랜(30일간)으로 가입한 경우,\n2026년 1월 31일 15:00에 자동으로 30일간 갱신됩니다.\n\n2026년 1월 1일 05:00에 12개월 플랜(365일간)으로 가입한 경우,\n2027년 1월 1일 05:00에 자동으로 12개월간 갱신됩니다.\n\n\n스마트폰 버전을 이용 중이신 경우:\n멤버십 유효 기한은 1개월 플랜인 경우, 가입으로부터 1개월간,\n12개월 플랜인 경우에는 가입으로부터 12개월간입니다.\n\n「가입으로부터 1개월간」이란 가입일의 다음 달 같은 날, 같은 시각까지\n「가입으로부터 12개월간」이란 가입일의 다음 해 같은 날, 같은 시각까지이며\n월말에 가입하여 가입일에 해당하는 날짜가 다음 달 혹은 다음 해에 없는 경우에는\n그 달의 마지막 날의 같은 시각에 갱신됩니다.\n\n예시:\n2026년 1월 1일 15:00에 1개월 플랜으로 가입한 경우,\n2026년 2월 1일 15:00에 자동으로 1개월간 갱신됩니다.\n\n2026년 1월 1일 05:00에 12개월 플랜으로 가입한 경우,\n2027년 1월 1일 05:00에 자동으로 12개월간 갱신됩니다.\n====================\n\n유효 기한이 끝난 타이밍에 특전을 받을 수 없게 됩니다.\n※일부 국가나 지역, 고객님의 연령에 따라\n자동 갱신이 적용되지 않는 경우가 있습니다.\n※스마트폰 버전에서는 가입한 플랫폼의 대응 기종에서 로그인해 주십시오.\n다른 플랫폼의 대응 기종에서 로그인하면\n자동 갱신이 정상적으로 반영되지 않는 경우가 있습니다.\n\n자동 갱신을 희망하지 않는 경우에는 가입한 플랫폼의 안내를 확인하시고\n자동 갱신 정지 절차를 진행해 주십시오.\n\n자동 갱신 정지 절차에 대해서는\nPokémon Champions의 공식 고객센터를 확인해 주십시오.\n스마트폰 버전에서는\n체육관 > 서브 메뉴 > 법무 정보/기타 > 서포트 사이트에서\nPokémon Champions의 공식 고객센터를\n확인할 수 있습니다.\n\n\n3. 해지 시 주의 사항\n멤버십을 해지하면 특전을 받을 수 없게 되며\n아래와 같은 기능이 변경됩니다.\n\n・박스에 넣을 수 있는 포켓몬의 수가 1000마리만큼 감소합니다.\n・박스에 넣을 수 없게 된 포켓몬은 아래 행동을 할 수 없으며 잠금 처리 됩니다.\n①배틀팀 등록\n②배틀 참가\n③트레이닝\n④배틀 네임 변경\n⑤칭호 변경\n⑥그 포켓몬이 들어 있는 팀의 팀 ID 발행과 적용\n\n・잠금 처리된 포켓몬이 할 수 있는 행동\n①스카우트 목장으로 돌려보내기\n②Pokémon HOME으로 돌려보내기\n③즐겨찾기 등록 및 해제\n④라벨 등록 및 해제\n\n・스카우트 목장에서 스카우트한 포켓몬을 돌려보내거나\nPokémon HOME에서 원정 온 포켓몬을 돌려보내서\n박스의 여유 공간을 만들어도\n잠금 중인 포켓몬이 여유 공간만큼 해제되지 않습니다.\n・현재 랭크배틀에서 사용 가능하며 Pokémon Champions에서\n레귤러 스카우트한 포켓몬은 우선적으로 잠금 대상에서 제외됩니다.\n・멤버십에 다시 가입하면 잠금이 해제됩니다.\n\n・사용할 수 있는 배틀팀의 수는 15팀만큼 감소합니다.\n\n・멤버십 전용 미션에서 선물을 받을 수 없습니다.\n(해당하는 미션은 미션 화면에서 확인할 수 있습니다.)\n\n・멤버십 전용 배틀 음악을 세팅할 수 없게 됩니다.\n(해당하는 배틀 음악은 항목이 금색 테두리로 표시되며\n배틀 음악 변경 화면에서 확인할 수 있습니다.)\n\n4. 가입하는 플랫폼\n1개의 어카운트에서 Nintendo Switch 버전과 스마트폰 버전을\n모두 플레이하고 있는 경우에는\n어느 한쪽에서만 가입할 수 있습니다.\n특전은 가입 절차를 진행한 단말기에 상관없이\nNintendo Switch 버전과 스마트폰 버전 어느 쪽에서도 받을 수 있습니다.\n\n\n5. 기타\n・단말기 변경 등으로 인해 앱을 다시 설치한 뒤\n멤버십에 가입하는 경우에는\n가입 전에 어카운트 연동 등을 진행하고\n멤버십에 가입하고 싶은 어카운트에 로그인한 다음\n멤버십에 가입해 주시기 바랍니다.\n・플랫폼 상에서 결제 등과 관련하여\n멤버십 이용을 위한 내부 처리에 문제가 발생할 가능성이 있습니다.\n결제 등의 처리를 진행 중인 경우에는 앱 종료 등을 진행하지 말아 주십시오.\n・스마트폰 버전에서 멤버십에 가입한 뒤\n멤버십 특전 등이 적절하게 부여, 반영되지 않는 경우에는\n체육관 > 숍 > 프리미엄 숍 > 멤버십 > 구입 복원\n을 시도해 주십시오.\n
 [~ 68]
 [~ 69]
 [~ 70]
@@ -8323,6 +8449,7 @@ Text File : shop
 [~ 76]
 [~ 77]
 [~ 78]
+[~ 79]
 [Name:SeriesName ]
 [Name:BGMName ]
 본 콘텐츠 구입에 의해 당사의 이용 약관에 의거하여 본 콘텐츠를 사용하는 라이선스가 부여됩니다.\n자세한 내용은 상단의 이용 약관을 확인해 주십시오.
@@ -8334,6 +8461,9 @@ Text File : shop
 [Name:FreeWord ]
 보류 중
 결제 절차를 진행해 주시기 바랍니다.\n확인되는 대로 구입 내용이 반영됩니다.
+실속 팩
+비기너즈 팩에 대하여
+◆상품 내용 및 분량\n・박스에 넣을 수 있는 포켓몬 수가 20마리만큼 증가\n・배틀 음악 「배틀:히스이지방 사람들」 Pokémon LEGENDS 아르세우스\n・트레이닝 티켓 20장\n・레귤러 티켓 15장\n・레어 볼 확정 티켓 5장\n\n◆판매 가격\n가격에 대해서는 「돌아간다」를 선택하신 뒤\n이전 화면에 표시된 내용을 확인해 주십시오.
 ~~~~~~~~~~~~~~~
 Text File : sort
 ~~~~~~~~~~~~~~~
@@ -8512,7 +8642,7 @@ Text File : tokusei
 날씨부정
 복안
 불면
-[~ 16]
+변색
 면역
 타오르는불꽃
 인분
@@ -8537,7 +8667,7 @@ Text File : tokusei
 독가시
 정신력
 마그마의무장
-[~ 41]
+수의베일
 [~ 42]
 방음
 젖은접시
@@ -8584,7 +8714,7 @@ Text File : tokusei
 내열
 단순
 건조피부
-[~ 88]
+다운로드
 철주먹
 포이즌힐
 적응력
@@ -8608,9 +8738,9 @@ Text File : tokusei
 천진
 [~ 110]
 필터
-[~ 112]
+슬로스타트
 배짱
-[~ 114]
+마중물
 아이스바디
 하드록
 눈퍼뜨리기
@@ -8633,7 +8763,7 @@ Text File : tokusei
 헤비메탈
 라이트메탈
 멀티스케일
-[~ 137]
+독폭주
 [~ 138]
 수확
 텔레파시
@@ -8691,7 +8821,7 @@ Text File : tokusei
 지구력
 [~ 193]
 위기회피
-[~ 195]
+꾸덕꾸덕굳기
 무도한행동
 [~ 197]
 잠복
@@ -8706,7 +8836,7 @@ Text File : tokusei
 서핑테일
 [~ 208]
 탈
-[~ 210]
+유대변화
 [~ 211]
 부식
 [~ 213]
@@ -8758,8 +8888,8 @@ Text File : tokusei
 퀵드로
 보이지않는주먹
 기묘한약
-[~ 262]
-[~ 263]
+트랜지스터
+용의턱
 [~ 264]
 [~ 265]
 [~ 266]
@@ -8775,7 +8905,7 @@ Text File : tokusei
 [~ 276]
 [~ 277]
 마이티체인지
-[~ 279]
+사령탑
 전기로바꾸기
 [~ 281]
 [~ 282]
@@ -8790,7 +8920,7 @@ Text File : tokusei
 되새김질
 예리함
 총대장
-[~ 294]
+협연
 독치장
 테일아머
 흙먹기
@@ -8816,6 +8946,7 @@ Text File : tokusei
 [~ 317]
 하바네로분출
 파동의방호
+특상
 ~~~~~~~~~~~~~~~
 Text File : tokuseiinfo_syn
 ~~~~~~~~~~~~~~~
@@ -8834,14 +8965,14 @@ HP가 꽉 찼을 때\n일격에 기절할 듯한 기술로 데미지를 입으�
 모든 날씨의 영향을 없앤다.
 기술의 명중률이 1.3배가 된다.
 잠듦, 졸음 상태가 되지 않는다.
-[~ 15]
+자신의 타입을 데미지를 입은 기술과\n같은 타입으로 바꾼다.
 독, 맹독 상태가 되지 않는다.
-불꽃타입 기술의 효과를 받지 않으며\n자신은 타오르는불꽃 상태가 된다.
+불꽃타입 기술의 효과를 받지 않으며\n자신은 불꽃위력업 상태가 된다.
 공격의 추가 효과를 받지 않는다.
 혼란 상태가 되지 않으며\n위협의 효과도 받지 않는다.
 상대의 교체시키는 기술이나 도구의 효과를 받지 않는다.
 등장 시 상대의 공격을 1단계 떨어뜨린다.
-상대는 교체할 수 없게 된다.
+상대는 교체할 수 없게 된다.\n고스트타입 포켓몬에게는 효과가 없다.
 접촉 기술을 받으면\n상대 최대 HP의 1/8만큼 데미지를 준다.
 [~ 24]
 땅 위에 있지 않게 되어\n땅타입 기술, 압정뿌리기, 독압정,\n끈적끈적네트 상태의 효과를 받지 않는다.
@@ -8859,7 +8990,7 @@ HP가 꽉 찼을 때\n일격에 기절할 듯한 기술로 데미지를 입으�
 접촉 기술을 받으면\n30% 확률로 상대를 독 상태로 만든다.
 상대의 공격에 풀죽지 않으며\n위협의 효과도 받지 않는다.
 얼음 상태가 되지 않는다.
-[~ 40]
+화상 상태가 되지 않는다.
 [~ 41]
 소리 기술의 효과를 받지 않는다.
 비 상태일 때 턴 종료 시\n최대 HP의 1/16만큼 회복한다.
@@ -8902,11 +9033,11 @@ HP가 최대 HP의 1/3 이하가 되면\n벌레타입 기술의 위력이 1.5배
 눈 상태일 때 회피율이 1.25배가 된다.
 HP가 1/4일 때 먹는 나무열매를\nHP가 1/2일 때 먹어 버린다.
 상대의 공격이 급소에 맞으면\n자신의 공격이 6단계까지 올라간다.
-지니고 있는 도구가 없어지면\n스피드가 2배가 된다.
+지니고 있는 도구가 없어지면\n스피드가 2배가 된다.\n지닌 포켓몬으로 돌아오면\n2배가 된 스피드가 원래대로 돌아온다.
 불꽃타입 기술로 입는 데미지가 반감된다.\n화상 상태의 데미지도 반감된다.
 능력 변화가 평소의 2배가 된다.
 물타입 기술의 효과를 받지 않으며\n최대 HP의 1/4만큼 HP를 회복하지만\n불꽃타입 기술로 입는 데미지가 1.25배가 된다.\n비 상태일 때 턴 종료 시\n최대 HP의 1/8만큼 HP를 회복하지만\n쾌청 상태일 때 턴 종료 시\n최대 HP의 1/8만큼 HP가 줄어든다.
-[~ 87]
+상대의 방어와 특수방어의 수치를 비교해서\n방어가 높을 경우 자신의 특수공격을\n특수방어가 높을 경우 자신의 공격을 1단계 올린다.
 펀치 기술의 위력이 1.2배가 된다.
 독, 맹독 상태가 되면\n턴 종료 시 HP가 줄어드는 대신\n최대 HP의 1/8만큼 회복한다.
 자신과 타입이 같은 기술의 위력이\n1.5배가 아닌 2배가 된다.
@@ -8930,15 +9061,15 @@ HP가 1/4일 때 먹는 나무열매를\nHP가 1/2일 때 먹어 버린다.
 상대의 능력 변화를 무시하고 공격할 수 있다.\n상대의 능력 변화를 무시하고 공격을 받는다.\n스피드는 무시할 수 없다.
 [~ 109]
 효과가 굉장한 기술로\n입는 데미지가 3/4이 된다.
-[~ 111]
+등장 시 5턴 동안\n공격, 스피드가 1/2이 된다.
 노말타입과 격투타입 기술을\n고스트타입에게 맞힐 수 있다.\n위협의 효과도 받지 않는다.
-[~ 113]
+물타입 기술을 자신에게 끌어모은다.\n그 기술의 효과를 받지 않고\n특수공격이 1단계 올라간다.
 눈 상태일 때 턴 종료 시\n최대 HP의 1/16만큼 회복한다.
 효과가 굉장한 기술로\n입는 데미지가 3/4이 된다.
 등장 시 5턴 동안\n눈 상태로 만든다.
 [~ 117]
 등장 시 상대가 지니고 있는 도구를 통찰할 수 있다.
-자신까지 데미지를 입는 기술의 위력이\n1.2배가 된다.
+자신까지 데미지를 입거나\n빗나갔을 때 데미지를 입는 기술의 위력이\n1.2배가 된다.
 [~ 120]
 [~ 121]
 [~ 122]
@@ -8955,7 +9086,7 @@ HP가 1/4일 때 먹는 나무열매를\nHP가 1/2일 때 먹어 버린다.
 자신의 무게가 2배가 된다.
 자신의 무게가 1/2이 된다.
 HP가 꽉 찼을 때\n입는 데미지가 반감된다.
-[~ 136]
+독, 맹독 상태일 때\n물리 기술의 위력이 2배가 된다.
 [~ 137]
 사용한 나무열매를 턴 종료 시\n50% 확률로 만들어 낸다.\n쾌청 상태일 때는 반드시 만들어 낸다.
 같은 편의 공격을 회피한다.
@@ -9013,7 +9144,7 @@ HP가 꽉 찼을 때\n비행타입 기술의 우선도가 1단계 올라간다.
 기술로 데미지를 입으면\n방어가 1단계 올라간다.
 [~ 192]
 HP가 1/2 이하가 되면\n지닌 포켓몬으로 돌아간다.
-[~ 194]
+물타입 기술로 데미지를 입으면\n방어가 2단계 올라간다.
 독, 맹독 상태인 상대를 공격하면\n반드시 급소에 맞는다.
 [~ 196]
 교체로 나온 상대를 공격할 때\n기술의 위력이 2배가 된다.
@@ -9028,7 +9159,7 @@ HP가 1/2 이하가 되면\n지닌 포켓몬으로 돌아간다.
 일렉트릭필드 상태일 때 스피드가 2배가 된다.
 [~ 207]
 둔갑한 모습일 때 기술로 데미지를 입으면\n데미지를 입는 대신 최대 HP의 1/8을 소비하여\n들킨 모습으로 변화한다.
-[~ 209]
+공격으로 상대를 쓰러뜨리면\n공격, 특수공격, 스피드가 1단계 올라간다.\n배틀 중 한 번만 발동한다.
 [~ 210]
 강철타입, 독타입 포켓몬도\n독, 맹독 상태로 만들 수 있다.
 [~ 212]
@@ -9040,7 +9171,7 @@ HP가 1/2 이하가 되면\n지닌 포켓몬으로 돌아간다.
 [~ 218]
 [~ 219]
 접촉 기술을 받으면\n상대의 스피드를 1단계 떨어뜨린다.
-쓰러진 같은 편의 특성과 같은 특성이 된다.
+필드에 있는 같은 편이 쓰러지면\n그 같은 편의 특성과 같은 특성이 된다.
 [~ 222]
 [~ 223]
 [~ 224]
@@ -9060,7 +9191,7 @@ HP가 1/2 이하가 되면\n지닌 포켓몬으로 돌아간다.
 [~ 238]
 자신이 받는 능력을 떨어뜨리는 효과를 받지 않으며\n상대에게 되받아친다.
 [~ 240]
-기술을 끌어모으는\n특성이나 기술의 영향을 무시한다.
+기술을 끌어모으는\n상대의 대타출동을\n무시하고 기술을 사용할 수 있다.
 [~ 242]
 소리 기술의 위력이 1.3배가 되며\n소리 기술로 입는 데미지는 반감된다.
 기술로 데미지를 입으면 5턴 동안\n모래바람 상태로 만든다.
@@ -9080,8 +9211,8 @@ HP가 1/2 이하가 되면\n지닌 포켓몬으로 돌아간다.
 30% 확률로\n우선도가 같은 기술 중에서 가장 먼저 행동한다.
 접촉 기술을 사용할 때\n상대의 방어 효과를 무시하고\n본래 데미지의 1/4만큼 데미지를 준다.\n상대의 방어 효과 이외에는 발동된다.
 등장 시 같은 편의 능력 변화를 원래대로 되돌린다.
-[~ 261]
-[~ 262]
+전기타입 기술의 위력이 1.3배가 된다.
+드래곤타입 기술의 위력이 1.5배가 된다.
 [~ 263]
 [~ 264]
 [~ 265]
@@ -9097,7 +9228,7 @@ HP가 1/2 이하가 되면\n지닌 포켓몬으로 돌아간다.
 [~ 275]
 [~ 276]
 지닌 포켓몬으로 돌아오면\n마이티폼으로 변화한다.
-[~ 278]
+등장 시 같은 편이 어써러셔인 경우\n어써러셔의 입속에 들어가고 공격, 방어,\n특수공격, 특수방어, 스피드를 2단계 올린다.
 기술로 데미지를 입으면\n전기위력업 상태가 된다.
 [~ 280]
 [~ 281]
@@ -9112,7 +9243,7 @@ HP가 1/2 이하가 되면\n지닌 포켓몬으로 돌아간다.
 나무열매를 먹으면, 다음 턴 종료 시\n같은 나무열매를 한 번 더 먹는다.
 베는 기술의 위력이 1.5배가 된다.
 등장 시 배틀 중 쓰러진 지닌 포켓몬 1마리당\n기술의 위력이 10%씩 올라간다.\n최대 50%까지 올라간다.
-[~ 293]
+등장 시 같은 편의 능력 변화를\n자신도 똑같이 만든다.
 물리 기술로 데미지를 입으면\n상대 필드를 독압정 상태로 만든다.
 자신과 같은 편에게\n상대는 선제 기술을 사용할 수 없다.
 땅타입 기술의 효과를 받지 않으며\n최대 HP의 1/4만큼 회복한다.
@@ -9138,6 +9269,7 @@ HP가 1/2 이하가 되면\n지닌 포켓몬으로 돌아간다.
 [~ 316]
 기술로 데미지를 입으면\n상대를 화상 상태로 만든다.
 접촉 기술로 입는 데미지가 반감된다.
+등장 시 특수공격이 1단계 올라간다.
 ~~~~~~~~~~~~~~~
 Text File : tournament_mode
 ~~~~~~~~~~~~~~~
@@ -9303,6 +9435,7 @@ Text File : training_code
 ~~~~~~~~~~~~~~~
 팀 ID로 편성
 배틀팀 공개 관리
+[~ 2]
 이 배틀팀을 재현하겠습니까?
 새로운 배틀팀을 편성하겠습니까?
 이 배틀팀을 공개하겠습니까?
@@ -9498,14 +9631,14 @@ Text File : wazainfo_syn
 상대에게 준 데미지의 1/2만큼\n자신의 HP를 회복한다.
 사용한 턴에 차지 상태가 되어 다음 턴에 공격한다.\n30% 확률로 상대를 풀죽게 한다.\n급소업+1로 공격한다.
 상대와 같은 포켓몬으로 변신한다.\nHP 이외의 스테이터스도 똑같아진다.
-상대를 잠듦 상태로 만든다.\n풀타입 포켓몬에게는 효과가 없다.
+[~ 65]
 자신의 방어를 2단계 올린다.
 급소업+1로 공격한다.
 사용하면 자신은 기절하게 된다.
 [~ 69]
 자신의 HP와 상태 이상을 모두 회복한다.\n2턴 동안 잠듦 상태가 된다.\nHP가 꽉 찬 상태면 실패한다.
-30% 확률로 상대를 풀죽게 한다.
-[~ 72]
+20% 확률로 상대를 풀죽게 한다.
+자신의 타입을 배운 기술 중\n가장 위에 있는 기술과\n같은 타입으로 바꾼다.
 20% 확률로 상대를 마비, 화상, 얼음 중\n하나의 상태로 만든다.
 상대의 남은 HP의 절반만큼 데미지를 준다.\n1만 남은 경우 1데미지를 준다.
 급소업+1로 공격한다.
@@ -9515,7 +9648,7 @@ Text File : wazainfo_syn
 자신의 최대 HP의 1/2만큼 HP를 소비하여\n상대를 저주 상태로 만든다.
 자신의 스피드를 1단계 떨어뜨리고\n공격, 방어를 1단계 올린다.
 자신의 남은 HP가 적을수록 위력이 올라간다.\n(위력은 20~200)
-[~ 82]
+자신의 타입을\n상대가 직전에 사용한 기술의 타입에\n효과가 별로거나 효과가 없는 타입으로 바꾼다.
 [~ 83]
 상대의 스피드를 2단계 떨어뜨린다.\n풀타입 포켓몬에게는 효과가 없다.
 자신의 남은 HP가 적을수록 위력이 올라간다.\n(위력은 20~200)
@@ -9601,8 +9734,8 @@ Text File : wazainfo_syn
 자신은 봉인 상태가 된다.
 사용한 턴에 수중 상태가 되어\n다음 턴에 공격한다.
 [~ 167]
-[~ 168]
-[~ 169]
+50% 확률로 상대의 특수방어를 1단계 떨어뜨린다.
+50% 확률로 상대의 특수공격을 1단계 떨어뜨린다.
 상대의 공격을 2단계 떨어뜨린다.
 자신을 제외한 필드의 전원을\n혼란 상태로 만든다.
 10% 확률로 상대를 화상 상태로 만든다.\n급소업+1로 공격한다.
@@ -9722,8 +9855,8 @@ Text File : wazainfo_syn
 [~ 286]
 [~ 287]
 [~ 288]
-[~ 289]
-[~ 290]
+상대의 남은 HP가 많을수록 위력이 올라간다.\n(위력은 1~120)
+상대를 바인드 상태로 만든다.
 [~ 291]
 [~ 292]
 [~ 293]
@@ -10012,8 +10145,8 @@ Text File : wazainfo_syn
 [~ 576]
 [~ 577]
 [~ 578]
-[~ 579]
-[~ 580]
+상대를 바인드 상태로 만든다.
+자신의 남은 HP가 적을수록 위력이 떨어진다.\n(위력은 1~150)
 [~ 581]
 [~ 582]
 [~ 583]
@@ -10050,7 +10183,7 @@ Text File : wazainfo_syn
 30% 확률로 상대를 혼란 상태로 만든다.\n빗나가거나 실패하면 자신의 최대 HP의\n1/2만큼 데미지를 입는다.
 지닌 포켓몬이 1마리 기절할 때마다\n위력이 50 올라간다.
 상대의 특수방어를 2단계 떨어뜨린다.
-[~ 617]
+자신의 공격, 방어, 스피드 중 하나를 1단계 올린다.\n입속에 들어간 싸리용의 폼에 따라\n올라가는 능력이 바뀐다.
 상대의 방어를 2단계 떨어뜨리고\n공격을 2단계 올린다.
 [~ 619]
 1~10회 연속으로 공격한다.\n도중에 빗나가면 공격이 끝난다.
@@ -10060,7 +10193,7 @@ Text File : wazainfo_syn
 상대를 소금절이 상태로 만든다.
 [~ 625]
 자신의 바인드, 씨뿌리기 상태와\n같은 편 필드의 압정뿌리기, 독압정,\n끈적끈적네트, 스텔스록 상태를 해제한다.\n상대를 독 상태로 만든다.
-[~ 627]
+자신과 같은 편의 특성을\n상대의 특성과 같은 특성으로 만든다.
 [~ 628]
 상대에게 반드시 명중한다.
 상대에게 반드시 명중한다.\n반드시 급소에 맞는다.
@@ -10106,7 +10239,7 @@ Text File : wazainfo_syn
 직전 턴에 자신이 행동하지 못했거나\n기술이 빗나가거나 실패한 경우\n위력이 2배가 된다.
 빗나가거나 실패하면 자신의 최대 HP의\n1/2만큼 데미지를 입는다.\n작아지기 상태인 상대에게는\n위력이 2배가 되며 반드시 명중한다.
 2턴 동안\n상대를 회복봉인 상태로 만든다.
-상대가 선제 공격 기술을 사용하지 않은 경우 실패한다.\n상대를 풀죽게 한다.
+상대를 풀죽게 한다.\n상대가 선제 공격 기술을 선택하였고\n이 기술을 사용한 턴 동안\n이미 공격하였다면 실패한다.
 ~~~~~~~~~~~~~~~
 Text File : wazaname
 ~~~~~~~~~~~~~~~
@@ -10256,7 +10389,7 @@ HP회복
 변신
 거품
 잼잼펀치
-버섯포자
+[~ 146]
 플래시
 사이코웨이브
 튀어오르기
@@ -11382,17 +11515,17 @@ Text File : zkn_form_syn
 
 
 [~ 334]
-[~ 335]
+
 [~ 336]
 [~ 337]
 [~ 338]
-[~ 339]
+
 [~ 340]
 [~ 341]
 [~ 342]
 
-[~ 344]
-[~ 345]
+
+
 [~ 346]
 [~ 347]
 [~ 348]
@@ -11408,7 +11541,7 @@ Text File : zkn_form_syn
 [~ 358]
 
 캐스퐁의 모습
-[~ 361]
+
 [~ 362]
 
 [~ 364]
@@ -11435,11 +11568,11 @@ Text File : zkn_form_syn
 [~ 385]
 [~ 386]
 
-[~ 388]
-[~ 389]
-[~ 390]
-[~ 391]
-[~ 392]
+
+
+
+
+
 [~ 393]
 [~ 394]
 [~ 395]
@@ -11535,7 +11668,7 @@ Text File : zkn_form_syn
 
 
 
-[~ 488]
+
 
 [~ 490]
 [~ 491]
@@ -11547,9 +11680,9 @@ Text File : zkn_form_syn
 [~ 497]
 [~ 498]
 [~ 499]
-[~ 500]
-[~ 501]
-[~ 502]
+
+메가히드런
+
 [~ 503]
 [~ 504]
 [~ 505]
@@ -11685,7 +11818,7 @@ Text File : zkn_form_syn
 [~ 635]
 [~ 636]
 
-[~ 638]
+
 [~ 639]
 [~ 640]
 
@@ -11709,9 +11842,9 @@ Text File : zkn_form_syn
 
 [~ 660]
 
-[~ 662]
-[~ 663]
-[~ 664]
+
+
+
 [~ 665]
 [~ 666]
 [~ 667]
@@ -11983,8 +12116,8 @@ Text File : zkn_form_syn
 [~ 933]
 [~ 934]
 [~ 935]
-[~ 936]
-[~ 937]
+
+
 [~ 938]
 [~ 939]
 [~ 940]
@@ -12020,7 +12153,7 @@ Text File : zkn_form_syn
 
 [~ 971]
 [~ 972]
-[~ 973]
+
 [~ 974]
 [~ 975]
 나이브폼
@@ -12043,10 +12176,10 @@ Text File : zkn_form_syn
 [~ 993]
 
 메가드닐레이브
-[~ 996]
-[~ 997]
-[~ 998]
-[~ 999]
+젖힌 모습
+메가싸리용
+메가싸리용
+메가싸리용
 [~ 1000]
 [~ 1001]
 [~ 1002]
@@ -12055,7 +12188,7 @@ Text File : zkn_form_syn
 [~ 1005]
 [~ 1006]
 그린 페더
-[~ 1008]
+
 [~ 1009]
 [~ 1010]
 [~ 1011]
@@ -12064,7 +12197,7 @@ Text File : zkn_form_syn
 
 메가킬라플로르
 [~ 1016]
-[~ 1017]
+
 [~ 1018]
 [~ 1019]
 [~ 1020]
@@ -12259,8 +12392,8 @@ Text File : zkn_form_syn
 메가얼음귀신
 메가보만다
 메가메타그로스
-[~ 1212]
-[~ 1213]
+메가라티아스
+메가라티오스
 [~ 1214]
 [~ 1215]
 [~ 1216]
@@ -12343,7 +12476,7 @@ Text File : zkn_form_syn
 [~ 1293]
 [~ 1294]
 [~ 1295]
-[~ 1296]
+유대변화
 [~ 1297]
 [~ 1298]
 [~ 1299]
@@ -12547,8 +12680,8 @@ Text File : zkn_form_syn
 [~ 1497]
 마이티폼
 네 식구
-[~ 1500]
-[~ 1501]
+늘어진 모습
+뻗은 모습
 블루 페더
 옐로 페더
 화이트 페더
@@ -12886,17 +13019,17 @@ Text File : zkn_weight
 220.0kg
 80.4kg
 [~ 324]
-[~ 325]
+71.5kg
 [~ 326]
 [~ 327]
 [~ 328]
-[~ 329]
+82.0kg
 [~ 330]
 [~ 331]
 [~ 332]
 20.6kg
-[~ 334]
-[~ 335]
+40.3kg
+52.5kg
 [~ 336]
 [~ 337]
 [~ 338]
@@ -12912,7 +13045,7 @@ Text File : zkn_weight
 [~ 348]
 162.0kg
 0.8kg
-[~ 351]
+22.0kg
 [~ 352]
 12.5kg
 [~ 354]
@@ -12937,11 +13070,11 @@ Text File : zkn_weight
 [~ 373]
 [~ 374]
 550.0kg
-[~ 376]
-[~ 377]
-[~ 378]
-[~ 379]
-[~ 380]
+230.0kg
+175.0kg
+205.0kg
+40.0kg
+60.0kg
 [~ 381]
 [~ 382]
 [~ 383]
@@ -13034,7 +13167,7 @@ Text File : zkn_weight
 25.9kg
 42.5kg
 291.0kg
-[~ 473]
+34.0kg
 52.0kg
 [~ 475]
 [~ 476]
@@ -13045,8 +13178,8 @@ Text File : zkn_weight
 [~ 481]
 [~ 482]
 [~ 483]
-[~ 484]
-[~ 485]
+430.0kg
+420.0kg
 [~ 486]
 [~ 487]
 [~ 488]
@@ -13175,7 +13308,7 @@ Text File : zkn_weight
 [~ 611]
 [~ 612]
 260.0kg
-[~ 614]
+148.0kg
 [~ 615]
 [~ 616]
 11.0kg
@@ -13198,9 +13331,9 @@ Text File : zkn_weight
 160.0kg
 [~ 635]
 46.0kg
-[~ 637]
-[~ 638]
-[~ 639]
+250.0kg
+260.0kg
+200.0kg
 [~ 640]
 [~ 641]
 [~ 642]
@@ -13454,8 +13587,8 @@ Text File : zkn_weight
 [~ 890]
 [~ 891]
 [~ 892]
-[~ 893]
-[~ 894]
+145.0kg
+200.0kg
 [~ 895]
 [~ 896]
 [~ 897]
@@ -13491,7 +13624,7 @@ Text File : zkn_weight
 160.0kg
 [~ 928]
 [~ 929]
-[~ 930]
+220.0kg
 [~ 931]
 [~ 932]
 60.2kg
@@ -13512,7 +13645,7 @@ Text File : zkn_weight
 [~ 948]
 [~ 949]
 210.0kg
-[~ 951]
+8.0kg
 [~ 952]
 [~ 953]
 [~ 954]
@@ -13521,7 +13654,7 @@ Text File : zkn_weight
 [~ 957]
 [~ 958]
 2.4kg
-[~ 960]
+37.0kg
 [~ 961]
 [~ 962]
 [~ 963]
@@ -13529,7 +13662,7 @@ Text File : zkn_weight
 [~ 965]
 45.0kg
 [~ 967]
-[~ 968]
+27.2kg
 [~ 969]
 [~ 970]
 [~ 971]
@@ -13705,8 +13838,8 @@ Text File : zkn_weight
 350.2kg
 112.6kg
 942.9kg
-[~ 1144]
-[~ 1145]
+52.0kg
+70.0kg
 [~ 1146]
 [~ 1147]
 [~ 1148]
@@ -13738,7 +13871,7 @@ Text File : zkn_weight
 0.3kg
 [~ 1175]
 [~ 1176]
-[~ 1177]
+570.0kg
 [~ 1178]
 [~ 1179]
 [~ 1180]
@@ -13802,7 +13935,7 @@ Text File : zkn_weight
 [~ 1238]
 90.0kg
 39.0kg
-[~ 1241]
+40.0kg
 [~ 1242]
 40.0kg
 [~ 1244]
@@ -13998,11 +14131,11 @@ Text File : zkn_weight
 22.0kg
 2.8kg
 315.0kg
-[~ 1437]
-[~ 1438]
-[~ 1439]
-[~ 1440]
-[~ 1441]
+8.0kg
+8.0kg
+24.0kg
+24.0kg
+24.0kg
 2.4kg
 2.4kg
 2.4kg

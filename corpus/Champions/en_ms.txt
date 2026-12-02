@@ -30,7 +30,7 @@ You couldn’t claim your reward since doing so\nwould exceed the limit for cert
 Single Battle Sweeper
 Double Battle Sweeper
 Outerwear Collector
-Collect [Digit:3digits ] clothing item[EN:Qty P="s" ] categorized\nas outerwear! (Tops do not count.)
+Collect [Digit:3digits ] clothing item[EN:Qty P="s" ] categorized as\nouterwear or midlayers! (Tops do not count.)
 Bottoms Collector
 Collect [Digit:3digits ] clothing item[EN:Qty P="s" ] categorized\nas bottoms!
 Icon Collector
@@ -322,10 +322,11 @@ Battle! (Trainer)
 Battle! (Trainer)
 Battle! (Trainer)
 Randomize
+[~ 13]
 Battle! (Battle Arena)
 Battle! (Gym Court)
-[~ 15]
 [~ 16]
+[~ 17]
 This battle song requires a membership.\nDo you wish to purchase a membership?
 Paid membership required.
 You don’t have any battle songs in this category.
@@ -349,6 +350,14 @@ Battle! (Team Flare Nouveau)
 Battle! (Lysandre)
 Battle! (Team Flare)
 Battle! (Lysandre)
+Battle! (Wild Pokémon)
+Battle! (Regirock/Regice/Registeel)
+Battle! (Legendary Pokémon)
+Battle! (Legendary Pokémon)
+Battle! (Successor Korrina)
+Battle! (Wild Pokémon)
+Battle! (The Giant of Legend)
+Battle! (People of Hisui)
 ~~~~~~~~~~~~~~~
 Text File : bgm_series
 ~~~~~~~~~~~~~~~
@@ -366,6 +375,7 @@ Pokémon Sun & Pokémon Moon
 Pokémon: Let’s Go, Pikachu! & Pokémon: Let’s Go, Eevee!
 Pokémon Sword & Pokémon Shield
 Pokémon Brilliant Diamond & Pokémon Shining Pearl
+Pokémon Legends: Arceus
 Pokémon Scarlet & Pokémon Violet
 Pokémon Champions
 Pokémon Legends: Z‑A
@@ -427,11 +437,24 @@ Are you sure you want to delete this Battle Team?
 Are you sure you want to copy your Battle Team to this slot?\nNote: The Battle Team currently in this slot will be overwritten.
 Select where you’d like to save your Battle Team.
 Select a Battle Team
+Swap Pokémon
+Swap Pokémon
+Register Pokémon
+Check Summary
+Train Pokémon
+Recruit Permanently
+Select a Pokémon
+[~ 62]
+[~ 63]
+Your team contains more than the allowable\nnumber of restricted Pokémon.
 ~~~~~~~~~~~~~~~
 Text File : btl_app
 ~~~~~~~~~~~~~~~
 [Name:TrainerName ]
 If you forfeit, this battle will be counted as a loss.\nAre you sure you wish to forfeit?
+[~ 2]
+[~ 3]
+[~ 4]
 Omni Ring
 Back
 [Name:Move ]
@@ -477,12 +500,13 @@ Mega Evolution
 [Name:PokemonNickname ]’s\n[Name:Item Idx="1" ]
 MOVE TIME
 [Name:Effective ]
-[~ 47]
+[~ 50]
 [Digit:3digits ]
 /[Digit:3digits ]
 [Digit:2digits Idx="1" ]
 Until Battle Ends
 Communicating...
+[~ 56]
 Do you want to exit the tutorial?\n[System:Color r="255" g="128" b="128" a="255" ]Note: This will not count as having completed it.[System:Color a="255" ]
 Do you want to exit the tutorial?
 Do you want to skip the tutorial?\n[System:Color r="255" g="128" b="128" a="255" ]Note: This will count as having completed it.[System:Color a="255" ]
@@ -983,22 +1007,24 @@ The opposing [Name:PokemonNickname ]’s illusion wore off!
 The opposing [Name:PokemonNickname ] maxed its Attack!
 [~ 198]
 [~ 199]
+[~ 200]
+[~ 201]
 [Name:PokemonNickname ] is exerting its pressure!
 The opposing [Name:PokemonNickname ] is exerting its pressure!
 [Name:PokemonNickname ] found [EN:IndArt Ref="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] found\n[EN:IndArt Ref="1" ][Name:ItemClassified Idx="1" ]!
 [Name:PokemonNickname ]’s item cannot be removed!
 The opposing [Name:PokemonNickname ]’s item cannot be removed!
-[~ 206]
-[~ 207]
-[~ 208]
-[~ 209]
-[~ 210]
-[~ 211]
+[Name:PokemonNickname ] is slow to get going!
+The opposing [Name:PokemonNickname ] is slow to get going!
+[Name:PokemonNickname ] finally got its act together!
+The opposing [Name:PokemonNickname ] finally got its act together!
 [~ 212]
 [~ 213]
 [~ 214]
 [~ 215]
+[~ 216]
+[~ 217]
 [Name:PokemonNickname ] swapped Abilities with its target!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] swapped Abilities\nwith its target!
 [Name:PokemonNickname ] braced itself!
@@ -1097,8 +1123,8 @@ The opposing [Name:PokemonNickname ] began charging power!
 The opposing [Name:PokemonNickname ] grew drowsy!
 [Name:PokemonNickname ] became the center of attention!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] became the center\nof attention!
-[~ 314]
-[~ 315]
+[~ 316]
+[~ 317]
 [Name:PokemonNickname ] switched all changes to its Attack and\nSp. Atk with its target!
 The opposing [Name:PokemonNickname ] switched all changes to\nits Attack and Sp. Atk with its target!
 [Name:PokemonNickname ] switched all changes to its Defense and\nSp. Def with its target!
@@ -1107,8 +1133,8 @@ The opposing [Name:PokemonNickname ] switched all changes to its\nDefense and Sp
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] switched items with\nits target!
 [Name:PokemonNickname ] obtained [EN:IndArt Ref="1" ][Name:ItemClassified Idx="1" ].
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] obtained\n[EN:IndArt Ref="1" ][Name:ItemClassified Idx="1" ].
-[~ 324]
-[~ 325]
+[~ 326]
+[~ 327]
 The healing wish came true for [Name:PokemonNickname ]!
 [Ctrl1:battle_oneline ]The healing wish came true for\nthe opposing [Name:PokemonNickname ]!
 [Name:PokemonNickname ]’s wish came true!
@@ -1135,10 +1161,10 @@ The opposing [Name:PokemonNickname ] planted its roots!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] absorbed nutrients with\nits roots!
 [Name:PokemonNickname ] is anchored in place with its roots!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] is anchored in place\nwith its roots!
-[~ 352]
-[~ 353]
 [~ 354]
 [~ 355]
+[~ 356]
+[~ 357]
 [Name:PokemonNickname ] went back to [Name:TrainerName Idx="1" ]!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] went back\nto [Name:TrainerName Idx="1" ]!
 [Name:PokemonNickname ] switched its Attack and Defense!
@@ -1173,8 +1199,8 @@ Quick Guard protected the opposing [Name:PokemonNickname ]!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] became trapped in\nthe vortex!
 [Name:PokemonNickname ] became trapped in the fiery vortex!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] became trapped in\nthe fiery vortex!
-[~ 390]
-[~ 391]
+[Name:PokemonNickname ] became trapped by swirling magma!
+[Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] became trapped by\nswirling magma!
 [Name:PokemonNickname ] became trapped by the quicksand!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] became trapped by\nthe quicksand!
 [Name:PokemonNickname ] has no moves left that it can use!
@@ -1193,10 +1219,10 @@ Pointed stones dug into the opposing [Name:PokemonNickname ]!
 The opposing [Name:PokemonNickname ] twisted the dimensions!
 [Name:PokemonNickname ]’s perish count fell to [Digit:1digit Idx="1" ]!
 The opposing [Name:PokemonNickname ]’s perish count fell to [Digit:1digit Idx="1" ]!
-[~ 410]
-[~ 411]
 [~ 412]
 [~ 413]
+[~ 414]
+[~ 415]
 [Name:PokemonNickname ] can no longer escape!
 The opposing [Name:PokemonNickname ] can no longer escape!
 [Name:PokemonNickname ] can’t escape!
@@ -1246,8 +1272,8 @@ The opposing [Name:PokemonNickname ] kept going and crashed!
 The opposing [Name:PokemonNickname ] lost some of its HP!
 ...But [Name:PokemonNickname ] was not holding a usable item!
 [Ctrl1:battle_oneline ]...But the opposing [Name:PokemonNickname ] was not holding\na usable item!
-[~ 463]
-[~ 464]
+[~ 465]
+[~ 466]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] can act faster than normal, thanks to\nits [Name:Item Idx="1" ]!
 The opposing [Name:PokemonNickname ] can act faster than normal,\nthanks to its [Name:Item Idx="1" ]!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] boosted the accuracy of its next move using\nits [Name:Item Idx="1" ]!
@@ -1274,8 +1300,8 @@ The opposing [Name:PokemonNickname ] is getting pumped!
 The opposing [Name:PokemonNickname ] is afflicted by the curse!
 [Name:PokemonNickname ] foresaw an attack!
 The opposing [Name:PokemonNickname ] foresaw an attack!
-[~ 491]
-[~ 492]
+[~ 493]
+[~ 494]
 [Name:PokemonNickname ] took the [Name:Move Idx="1" ] attack!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] took\nthe [Name:Move Idx="1" ] attack!
 [Name:PokemonNickname ] fell from the sky due to the gravity!
@@ -1316,14 +1342,14 @@ All stat changes on the opposing [Name:PokemonNickname ] were inverted!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ]’s moves have\nbeen electrified!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] is not affected by [Name:Move Idx="2" ]\nthanks to its [Name:Item Idx="1" ]!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] is not affected by\n[Name:Move Idx="2" ]\r\nthanks\r\nto its [Name:Item Idx="1" ]!
-[~ 533]
-[~ 534]
+[~ 535]
+[~ 536]
 [Name:PokemonNickname ] is radiating a fairy aura!
 The opposing [Name:PokemonNickname ] is radiating a fairy aura!
 [Name:PokemonNickname ] is protected by the Electric Terrain!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] is protected by\nthe Electric Terrain!
-[~ 539]
-[~ 540]
+[~ 541]
+[~ 542]
 [Name:PokemonNickname ] was hurt!
 The opposing [Name:PokemonNickname ] was hurt!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] shared its [Name:Item Idx="1" ]\nwith [Name:PokemonNickname Idx="2" ]!
@@ -1332,14 +1358,12 @@ The opposing [Name:PokemonNickname ] was hurt!
 The opposing [Name:PokemonNickname ] was caught in a sticky web!
 [Name:PokemonNickname ] surrounds itself with a protective mist!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] surrounds itself with\na protective mist!
-[~ 549]
-[~ 550]
+[~ 551]
+[~ 552]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] has been afflicted with an infestation\nby [Name:PokemonNickname Idx="1" ]!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] has been afflicted with an infestation by\nthe opposing [Name:PokemonNickname Idx="1" ]!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] has been afflicted with\nan infestation by [Name:PokemonNickname Idx="1" ]!
 The opposing [Name:PokemonNickname ] has been afflicted with\nan infestation by the opposing [Name:PokemonNickname Idx="1" ]!
-[~ 555]
-[~ 556]
 [~ 557]
 [~ 558]
 [~ 559]
@@ -1419,70 +1443,72 @@ The opposing [Name:PokemonNickname ] has been afflicted with\nan infestation by 
 [~ 633]
 [~ 634]
 [~ 635]
+[~ 636]
+[~ 637]
 [Name:PokemonNickname ] switched Speed with its target!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] switched Speed with\nits target!
 [Name:PokemonNickname ] burned itself out!
 The opposing [Name:PokemonNickname ] burned itself out!
 [Ctrl1:battle_oneline ]The effects of Throat Chop prevent [Name:PokemonNickname ] from using\ncertain moves!
 [Ctrl1:battle_oneline ]The effects of Throat Chop prevent the opposing [Name:PokemonNickname ] from using\ncertain moves!
-[~ 642]
-[~ 643]
 [~ 644]
 [~ 645]
+[~ 646]
+[~ 647]
 [Name:PokemonNickname ] is protected by the Psychic Terrain!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] is protected by\nthe Psychic Terrain!
 [Name:PokemonNickname ] started heating up its beak!
 The opposing [Name:PokemonNickname ] started heating up its beak!
-[~ 650]
-[~ 651]
 [~ 652]
 [~ 653]
 [~ 654]
+[~ 655]
+[~ 656]
 [Name:PokemonNickname Idx="1" ] followed [Name:PokemonNickname ]’s instructions!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname Idx="1" ] followed\n[Name:PokemonNickname ]’s instructions!
 [Ctrl1:battle_oneline ][Name:PokemonNickname Idx="1" ] followed the opposing [Name:PokemonNickname ]’s\ninstructions!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname Idx="1" ] followed the opposing\n[Name:PokemonNickname ]’s instructions!
 [Name:PokemonNickname ]’s [Name:Ability Idx="1" ] was taken over!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ]’s [Name:Ability Idx="1" ]\nwas taken over!
-[~ 661]
-[~ 662]
 [~ 663]
+[~ 664]
+[~ 665]
 [Name:PokemonNickname ]’s disguise was busted!
 The opposing [Name:PokemonNickname ]’s disguise was busted!
-[~ 666]
-[~ 667]
-[~ 668]
-[~ 669]
+[Ctrl1:battle_oneline ][Name:PokemonNickname ] became fully charged due to its bond\nwith its Trainer!
+[Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] became fully charged due to\nits bond with its Trainer!
+[~ 670]
+[~ 671]
 [Name:PokemonNickname ] couldn’t fully protect itself and got hurt!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] couldn’t fully protect itself\nand got hurt!
-[~ 672]
-[~ 673]
 [~ 674]
 [~ 675]
 [~ 676]
 [~ 677]
 [~ 678]
 [~ 679]
+[~ 680]
+[~ 681]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] can no longer\nescape\r\nbecause\r\nit\r\nused\r\nNo Retreat!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] can no longer\nescape\r\nbecause\r\nit\r\nused\r\nNo Retreat!
-[~ 682]
-[~ 683]
 [~ 684]
 [~ 685]
 [~ 686]
 [~ 687]
+[~ 688]
+[~ 689]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] swapped the battle effects affecting each\nside of the field!
 The opposing [Name:PokemonNickname ] swapped the battle effects\naffecting each side of the field!
 [Name:PokemonNickname ] got trapped by a snap trap!
 The opposing [Name:PokemonNickname ] got trapped by a snap trap!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] can no longer escape because\nof Octolock!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] can no longer escape\nbecause of Octolock!
-[~ 694]
-[~ 695]
 [~ 696]
 [~ 697]
 [~ 698]
 [~ 699]
+[~ 700]
+[~ 701]
 [Name:PokemonNickname ] is switched out by the Eject Pack!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] is switched out by\nthe Eject Pack!
 [Name:PokemonNickname ] returned to its original type!
@@ -1497,20 +1523,20 @@ The opposing [Name:PokemonNickname ] is overflowing with space power!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] corroded the opposing\n[Name:PokemonNickname Idx="1" ]’s [Name:Item Idx="2" ]!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] corroded\n[Name:PokemonNickname Idx="1" ]’s [Name:Item Idx="2" ]!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] corroded the\nopposing [Name:PokemonNickname Idx="1" ]’s [Name:Item Idx="2" ]!
-[~ 714]
-[~ 715]
 [~ 716]
 [~ 717]
+[~ 718]
+[~ 719]
 [Name:Ability Idx="1" ] made [Name:PokemonNickname ] move faster!
 [Ctrl1:battle_oneline ][Name:Ability Idx="1" ] made the opposing [Name:PokemonNickname ]\nmove\r\nfaster!
 But it failed to affect [Name:PokemonNickname ]!
 But it failed to affect the opposing [Name:PokemonNickname ]!
-[~ 722]
-[~ 723]
-[~ 724]
-[~ 725]
-[~ 726]
-[~ 727]
+[Name:PokemonNickname Idx="1" ] trapped [Name:PokemonNickname ]!
+The opposing [Name:PokemonNickname Idx="1" ] trapped [Name:PokemonNickname ]!
+[Name:PokemonNickname Idx="1" ] trapped the opposing [Name:PokemonNickname ]!
+[Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname Idx="1" ] trapped the\nopposing\r\n[Name:PokemonNickname ]!
+[~ 728]
+[~ 729]
 [Name:PokemonNickname ] fought off its drowsiness!
 The opposing [Name:PokemonNickname ] fought off its drowsiness!
 [Name:PokemonNickname ] is already drowsy.
@@ -1529,16 +1555,14 @@ The opposing [Name:PokemonNickname ] shed its tail to create a decoy!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] is preparing to tell a chillingly\nbad joke!
 [Name:PokemonNickname ] used up all its electricity!
 The opposing [Name:PokemonNickname ] used up all its electricity!
-[~ 746]
-[~ 747]
 [~ 748]
 [~ 749]
+[~ 750]
+[~ 751]
 [Name:PokemonNickname ] underwent a heroic transformation!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] underwent a\nheroic transformation!
-[~ 752]
-[~ 753]
-[~ 754]
-[~ 755]
+[Ctrl1:battle_oneline ][Name:PokemonNickname ] was swallowed by [Name:PokemonNickname Idx="1" ]\nand\r\nbecame\r\n[Name:PokemonNickname Idx="1" ]’s\r\ncommander!
+[Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] was swallowed by\n[Name:PokemonNickname Idx="1" ]\r\nand\r\nbecame\r\n[Name:PokemonNickname Idx="1" ]’s\r\ncommander!
 [~ 756]
 [~ 757]
 [~ 758]
@@ -1561,19 +1585,19 @@ The opposing [Name:PokemonNickname ] used up all its electricity!
 [~ 775]
 [~ 776]
 [~ 777]
+[~ 778]
+[~ 779]
 [Name:PokemonNickname ] gained strength from the fallen!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] gained strength from the fallen!
-[~ 780]
-[~ 781]
-[~ 782]
-[~ 783]
+[Name:PokemonNickname ] copied its ally’s stat changes!
+The opposing [Name:PokemonNickname ] copied its ally’s stat changes!
 [~ 784]
 [~ 785]
 [~ 786]
+[~ 787]
+[~ 788]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] used its Mirror Herb to mirror its opponent’s\nstat changes!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] used its Mirror Herb to mirror its\nopponent’s\r\nstat changes!
-[~ 789]
-[~ 790]
 [~ 791]
 [~ 792]
 [~ 793]
@@ -1590,16 +1614,18 @@ The opposing [Name:PokemonNickname ] used up all its electricity!
 [~ 804]
 [~ 805]
 [~ 806]
+[~ 807]
+[~ 808]
 [Ctrl1:battle_oneline ][Name:PokemonNickname Idx="1" ] drank down all the matcha that\n[Name:PokemonNickname ]\r\nmade!
 [Ctrl1:battle_oneline ][Name:PokemonNickname Idx="1" ] drank down all the matcha that the opposing\n[Name:PokemonNickname ]\r\nmade!
-[~ 809]
-[~ 810]
 [~ 811]
 [~ 812]
 [~ 813]
 [~ 814]
 [~ 815]
 [~ 816]
+[~ 817]
+[~ 818]
 [Name:PokemonNickname ] got covered in sticky candy syrup!
 The opposing [Name:PokemonNickname ] got covered in sticky candy syrup!
 [Ctrl1:battle_oneline ]A supersweet aroma is wafting from the syrup covering\n[Name:PokemonNickname ]!
@@ -1607,9 +1633,9 @@ The opposing [Name:PokemonNickname ] got covered in sticky candy syrup!
 [Name:PokemonNickname ] absorbed electricity!
 The opposing [Name:PokemonNickname ] absorbed electricity!
 [Name:PokemonNickname ] is going all out for this attack!
-[~ 824]
-[~ 825]
 [~ 826]
+[~ 827]
+[~ 828]
 [Name:PokemonNickname ]’s [Name:Status Idx="4" ] rose!
 [Name:PokemonNickname ]’s [Name:Status Idx="4" ] and [Name:Status Idx="5" ] rose!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ]’s [Name:Status Idx="4" ], [Name:Status Idx="5" ], and\n[Name:Status Idx="6" ] rose!
@@ -1770,6 +1796,8 @@ The opposing [Name:PokemonNickname ]’s [Name:Status Idx="4" ] won’t go any l
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] and the opposing\n[Name:PokemonNickname Idx="1" ]’s\r\n[Name:Status Idx="4" ],\r\n[Name:Status Idx="5" ],\r\nand\r\n[Name:Status Idx="6" ]\r\nwon’t\r\ngo\r\nany\r\nlower!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] and the opposing\n[Name:PokemonNickname Idx="1" ]’s\r\n[Name:Status Idx="4" ],\r\n[Name:Status Idx="5" ],\r\n[Name:Status Idx="6" ],\r\nand\r\n[Name:Status Idx="7" ]\r\nwon’t\r\ngo\r\nany\r\nlower!
 [Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ] and the opposing\n[Name:PokemonNickname Idx="1" ]’s\r\n[Name:Status Idx="4" ],\r\n[Name:Status Idx="5" ],\r\n[Name:Status Idx="6" ],\r\n[Name:Status Idx="7" ],\r\nand\r\n[Name:Status Idx="8" ]\r\nwon’t\r\ngo\r\nany\r\nlower!
+[Name:PokemonNickname ]’s commander ordered it to hold its ground!
+[Ctrl1:battle_oneline ]The opposing [Name:PokemonNickname ]’s commander ordered it to hold its\nground!
 ~~~~~~~~~~~~~~~
 Text File : btl_state_syn
 ~~~~~~~~~~~~~~~
@@ -1806,7 +1834,7 @@ The Pokémon can only use whichever move it last\nused before gaining the Encore
 Encore
 The Pokémon’s Ability loses its effect.
 No Ability
-The Pokémon cannot use the same move twice\nin a row.
+The Pokémon cannot have the same move chosen\nfor it twice in a row.
 Unable to Repeat
 Doubles the Pokémon’s Speed stat.
 Tailwind
@@ -1859,7 +1887,7 @@ The Pokémon gains the Grass type.
 Forest Cursed
 The Pokémon takes damage equal to 1/8 of its\nmax HP at the end of every turn. The Pokémon in\nthe spot of the Pokémon that caused the Leech\nSeeded status has its HP restored by the same\namount. Grass-type Pokémon are unaffected.
 Leech Seeded
-For 4–5 turns, the Pokémon takes damage equal\nto 1/8 of its max HP at the end of every turn. It\ncannot be switched out of battle.
+For 4–5 turns, the Pokémon takes damage equal\nto 1/8 of its max HP at the end of every turn. It\nalso cannot be switched out of battle (unless it is\na Ghost-type Pokémon).
 Bound
 For 2–3 turns, the Pokémon continues its attack\nand is unable to take any other actions. After\nthat, it becomes confused.
 Rampaging
@@ -1926,11 +1954,11 @@ Minimized
 The Pokémon’s Attack and Defense stats\nare swapped.
 Atk/Def Swapped
 Boosts the power of the Pokémon’s Fire-type\nmoves by 50%.
-Flash Fire
-[~ 154]
-[~ 155]
-[~ 156]
-[~ 157]
+Fire Boost
+The Pokémon is inside a Dondozo’s mouth and\ncannot be hit by moves or take any actions.
+Commander
+The Pokémon has a Tatsugiri inside its mouth and\ncannot be switched out of battle.
+Commander
 Neither the Pokémon that caused the Jaw Locked\nstatus nor the Pokémon on the receiving end can\nbe switched out of battle.
 Jaw Locked
 Boosts the accuracy of the Pokémon’s next move\nby 20%.
@@ -1953,6 +1981,7 @@ You battled to a draw against [EN:DefArt ][Name:TrainerName ]!
 The Trainers battled to a draw!
 The battle has been invalidated and is now over!
 The battle has been invalidated and is now over!
+[~ 15]
 But it failed!
 It’s extremely effective!
 It’s super effective!
@@ -2031,9 +2060,9 @@ The opposing player’s time has run out!\nThe battle is over!
 Your time has run out!\nThe battle is over!
 You have been idle for too long!\nThe battle is over!
 The opposing player has been idle for too long!\nThe battle is over!
-[~ 93]
 [~ 94]
 [~ 95]
+[~ 96]
 The battle has ended due to a forfeit.
 Grass grew to cover the battlefield!
 The grass disappeared from the battlefield.
@@ -2047,9 +2076,8 @@ The sticky web has disappeared from the ground on your side!
 The sticky web has disappeared from the ground on the opposing side!
 Your Pokémon can’t use this move because it hasn’t eaten any Berries!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] was frisked, revealing\nits [Name:Item Idx="1" ]!
-[~ 109]
+[~ 110]
 No one will be able to leave the battlefield during the next turn!
-[~ 111]
 [~ 112]
 [~ 113]
 [~ 114]
@@ -2081,17 +2109,18 @@ No one will be able to leave the battlefield during the next turn!
 [~ 140]
 [~ 141]
 [~ 142]
+[~ 143]
 The battlefield got weird!
 The weirdness disappeared from the battlefield!
-[~ 145]
 [~ 146]
 [~ 147]
+[~ 148]
 Neither Pokémon can run away!
 It’s teatime! Everyone dug in to their Berries!
 But nothing happened!
-[~ 151]
 [~ 152]
 [~ 153]
+[~ 154]
 It can’t use the move because it doesn’t have a Berry!
 This move can’t be used!
 Tidying up complete!
@@ -2123,7 +2152,7 @@ The Pokémon in your team know at least\none move that is not allowed.
 Your team contains at least one Pokémon\nwhose trial period has expired.
 Would you like to edit your Battle Team?
 Team [Digit:2digits ]
-Your team contains too many restricted Pokémon.
+Your team contains more than the allowable number of\nrestricted Pokémon.
 The Pokémon in your Battle Team know at least one move that\nis not allowed. Teach your Pokémon a new move via training.
 ~~~~~~~~~~~~~~~
 Text File : btl_tutorial
@@ -2482,8 +2511,12 @@ You are now being returned to the title screen\nbecause new data has become avai
 You’ve recruited a Pokémon permanently!\nThe Pokémon has been sent to your Box.
 You can’t use this feature.
 Premium Battle Pass Season [Name:SeasonName ]-[Digit:2digits Idx="1" ]
-[~ 60]
-Go to Shops
+[Name:FreeWord ]
+To [Name:TransitionShort ]
+Special Roster Now Live!
+Competitions
+Shops
+Roster Ranch
 ~~~~~~~~~~~~~~~
 Text File : dressup
 ~~~~~~~~~~~~~~~
@@ -2531,6 +2564,7 @@ Lipstick Color
 Beauty Spot
 Freckles
 You can’t change your hair color\nwith this hairstyle.
+Midlayers
 ~~~~~~~~~~~~~~~
 Text File : dressup_main
 ~~~~~~~~~~~~~~~
@@ -2804,6 +2838,33 @@ Canari’s Pose
 Canari-Style Winner
 Canari Style
 Canari’s Face Mask
+Emma’s Pose
+Emma-Style Winner
+Emma Style
+Grisham’s Pose
+Grisham-Style Winner
+Grisham Style
+Rival’s Jacket
+Rival’s Satchel
+Urbain’s Shirt
+Urbain’s Track Pants
+Urbain’s Sneakers
+Urbain-Style Short Cut
+Taunie-Style Chignon
+Taunie’s Cropped Turtleneck
+Taunie’s Casual Shorts
+Taunie’s Sneakers
+Short Shorts
+Vinnie’s Headband
+Gwynn’s Headband
+Professor Willow–Style Hair
+Professor Willow’s Shirt
+Professor Willow’s Lab Coat
+Professor Willow’s Leggings
+Professor Willow’s Shorts
+Professor Willow’s Gloves
+Professor Willow’s Shoes
+Super Short Leggings
 ~~~~~~~~~~~~~~~
 Text File : dressup_sub
 ~~~~~~~~~~~~~~~
@@ -3062,7 +3123,7 @@ Pink / Green
 Dragonite
 [~ 253]
 [~ 254]
-[~ 255]
+Feraligatr
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3095,6 +3156,22 @@ Black / Orange
 Light Gray
 Black / Orange
 Lemon Yellow
+Indigo Denim
+Taffy Pink
+Black / Beige
+Red / Blue
+Dark Blue
+Black / Green
+Pancham / Buneary
+Chandelure
+Blue
+Black / Green
+White
+Black / Green
+[~ 300]
+[~ 301]
+[~ 302]
+Black / Gray
 ~~~~~~~~~~~~~~~
 Text File : first_start
 ~~~~~~~~~~~~~~~
@@ -3178,6 +3255,7 @@ Additional Settings
 More Info
 View Details
 View Other Forms
+Hide UI
 ~~~~~~~~~~~~~~~
 Text File : friend
 ~~~~~~~~~~~~~~~
@@ -3501,6 +3579,11 @@ Notable Traits of Ghost, Dark, and Steel Types
 [System:Color r="255" g="128" b="128" a="255" ]Dark Types[System:Color a="255" ]\n\n ・ Are immune to status moves that have their priority increased\n    by Prankster
 [System:Color r="255" g="128" b="128" a="255" ]Steel Types[System:Color a="255" ]\n\n ・ Cannot be poisoned or badly poisoned\n ・ Do not take damage from sandstorms
 Time Limits
+Selection Support
+This feature allows you to see whether your Pokémon are\nat an advantage or disadvantage against your opponent’s\nPokémon, based on the data tallied from Ranked Battles.
+An [System:Color r="255" g="128" b="128" a="255" ]upward arrow[System:Color a="255" ] indicates that you have an advantage over\nthe opposing Pokémon, while a [System:Color r="255" g="128" b="128" a="255" ]downward arrow[System:Color a="255" ] indicates\nthat you’re at a disadvantage against the opposing Pokémon.
+Once you’ve selected enough Pokémon to send into battle,\nany opposing Pokémon that your team would be at an overall\ndisadvantage against will have a [System:Color r="255" g="128" b="128" a="255" ]special warning symbol[System:Color a="255" ]\ndisplayed next to them.
+You can choose whether to display selection support\nfrom the Settings screen.
 There are a variety of different [System:Color r="255" g="128" b="128" a="255" ]time limits[System:Color a="255" ] that come into play\nwhen battling. If you don’t make a decision in time, an action\nwill automatically be decided for you to keep the battle moving.
 [System:Color r="255" g="128" b="128" a="255" ]Total Time\n[System:Color a="255" ]\nThis is the total time available for the entire battle.\n\nIf this time runs out, the battle will end, and the result will be a\ndraw if you’re having a Casual Battle or Ranked Battle.\nA draw doesn’t award Victory Points (VP) or Season Points (SP),\nand your rank does not change.
 [System:Color r="255" g="128" b="128" a="255" ]Your Time[System:Color a="255" ]\n\nThis is the total time that you, as an individual, are given to\ndecide all your actions in a battle.\n\nIf you run out of this time, the battle will end, and it will be\nconsidered a [System:Color r="255" g="128" b="128" a="255" ]loss[System:Color a="255" ] for you.
@@ -3636,6 +3719,11 @@ You can’t select a Pokémon that has been marked as a favorite!
 Select the Pokémon you want to return to Roster Ranch.
 Select the Pokémon you want to send back to Pokémon HOME.
 Send Back
+If you return [Name:PokemonNickname ] to Roster Ranch,\nyou won’t be able to recruit it again later.\nAre you sure you want to return it?
+Your selection includes at least one Pokémon\nthat you won’t be able to recruit again later.\nAre you sure you want to return these Pokémon?
+Your Pokémon HOME account has been deleted.\n\nIf you try to send your Pokémon back to Pokémon HOME,\nit will be permanently lost.\n\nAre you sure you want to proceed?
+Your Pokémon HOME account has been deleted.\n\nIf you try to send your Pokémon back to Pokémon HOME,\nthey will be permanently lost.\n\nAre you sure you want to proceed?
+Return to Roster Ranch
 ~~~~~~~~~~~~~~~
 Text File : initial
 ~~~~~~~~~~~~~~~
@@ -3739,7 +3827,7 @@ Lowers the accuracy of moves used by opponents\nagainst the holder by 10%.
 Restores the holder’s stats to their usual value when they\nare lowered. Disappears for the duration of the battle\nafter a single use.
 Gives the holder’s moves a 20% chance of going first\namong moves of the same priority.
 Cures the holder of the Infatuated, Taunted, Unable to\nRepeat, Move Disabled, Healing Prevented, and Encore\nstatuses. Disappears for the duration of the battle after a\nsingle use.
-[~ 50]
+Boosts the holder’s Attack stat by 50%. However, once\nthe holder uses a move, it becomes unable to use any\nother move but that one until it switches out of battle.
 When the holder deals damage with its moves, there is a\n10% chance that targets will flinch.
 Boosts the power of the holder’s Bug-type moves\nby 20%.
 [~ 53]
@@ -3773,8 +3861,8 @@ Boosts the power of the holder’s supereffective moves\nby 20%.
 When the holder uses Light Screen, Reflect, or\nAurora Veil, the duration is extended by 3 turns.\n(Total duration: 8 turns)
 Boosts the power of the holder’s moves by 30%.\nHowever, the holder also loses 1/10 of its max HP\neach time it successfully lands an attack.
 [~ 83]
-[~ 84]
-[~ 85]
+Badly poisons the holder at the end of the turn.
+Burns the holder at the end of the turn.
 If the holder has full HP and takes damage from a move\nthat would knock it out in one hit, it will endure the hit\nwith 1 HP. Disappears for the duration of the battle after\na single use.
 Boosts the accuracy of the holder’s moves by 20% when\nthe holder acts after the targets.
 Boosts the power of a move that is used repeatedly.\nThis boost will be 20% on the second usage, 40% on\nthe third, and so on, up to a maximum boost of 100%.\nIf the streak is broken, the move’s power returns to its\nusual value.
@@ -3788,7 +3876,7 @@ When the holder summons rain with its moves or\nAbility, the duration is extende
 Boosts the holder’s Speed stat by 50%. However, once\nthe holder uses a move, it becomes unable to use any\nother move but that one until it switches out of battle.
 Enables the holder to ignore any effects that would\nusually prevent it from switching out of battle and being\nreplaced by another party Pokémon.
 Boosts the amount of HP restored through HP-absorbing\nmoves by 30%. HP restored by moves such as Ingrain\nand Strength Sap will also be boosted by 30%.
-[~ 99]
+Boosts the holder’s Sp. Atk stat by 50%. However, once\nthe holder uses a move, it becomes unable to use any\nother move but that one until it switches out of battle.
 [~ 100]
 [~ 101]
 [~ 102]
@@ -3817,8 +3905,8 @@ Increases the damage dealt to targets that have the\nBound status. Targets will 
 Switches the holder out of battle when the holder takes\ndamage from a move. Disappears for the duration of the\nbattle after a single use.
 Boosts the power of the holder’s Normal-type moves by\n30%. Disappears for the duration of the battle after a\nsingle use.
 [~ 127]
-[~ 128]
-[~ 129]
+Boosts the holder’s Attack and Sp. Atk stats by 2\nstages when the holder is hit with a supereffective\nmove. Disappears for the duration of the battle after\na single use.
+Boosts the holder’s Sp. Def stat by 50%. However,\nthe holder also becomes unable to use status moves.
 [~ 130]
 [~ 131]
 [~ 132]
@@ -3851,8 +3939,8 @@ A held item that allows Heracross to Mega Evolve.
 A held item that allows Mawile to Mega Evolve.
 A held item that allows Manectric to Mega Evolve.
 A held item that allows Garchomp to Mega Evolve into\nMega Garchomp.
-[~ 162]
-[~ 163]
+A held item that allows Latias to Mega Evolve.
+A held item that allows Latios to Mega Evolve.
 Halves the damage taken when the holder is hit with a\nsupereffective Fairy-type move. Disappears for the\nduration of the battle after a single use.
 [~ 165]
 [~ 166]
@@ -3902,7 +3990,7 @@ A held item that allows Beedrill to Mega Evolve.
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Boosts the holder’s Speed stat by 1 stage when the\nholder is on the receiving end of Intimidate. Disappears\nfor the duration of the battle after a single use.
 When the holder creates terrain with its moves or\nAbility, the duration is extended by 3 turns.\n(Total duration: 8 turns)
 Boosts the holder’s Defense stat by 1 stage on Electric\nTerrain. Disappears for the duration of the battle after a\nsingle use.
 Boosts the holder’s Sp. Def stat by 1 stage on Psychic\nTerrain. Disappears for the duration of the battle after a\nsingle use.
@@ -3944,7 +4032,7 @@ Boosts the holder’s Defense stat by 1 stage on Grassy\nTerrain. Disappears for
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+When an opponent’s stats are boosted, this item allows\nthe holder to boost its own stats in the exact same way.\nDisappears for the duration of the battle after a single use.
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3960,7 +4048,7 @@ A held item that allows Meganium to Mega Evolve.
 A held item that allows Feraligatr to Mega Evolve.
 A held item that allows Skarmory to Mega Evolve.
 A held item that allows Froslass to Mega Evolve.
-[~ 271]
+A held item that allows Heatran to Mega Evolve.
 [~ 272]
 A held item that allows Emboar to Mega Evolve.
 A held item that allows Excadrill to Mega Evolve.
@@ -3995,7 +4083,7 @@ A held item that allows Golisopod to Mega Evolve.
 [~ 303]
 A held item that allows Scovillain to Mega Evolve.
 A held item that allows Baxcalibur to Mega Evolve.
-[~ 306]
+A held item that allows Tatsugiri to Mega Evolve.
 A held item that allows Glimmora to Mega Evolve.
 ~~~~~~~~~~~~~~~
 Text File : itemname
@@ -4050,7 +4138,7 @@ Bright Powder
 White Herb
 Quick Claw
 Mental Herb
-[~ 50]
+Choice Band
 King’s Rock
 Silver Powder
 [~ 53]
@@ -4084,8 +4172,8 @@ Expert Belt
 Light Clay
 Life Orb
 [~ 83]
-[~ 84]
-[~ 85]
+Toxic Orb
+Flame Orb
 Focus Sash
 Zoom Lens
 Metronome
@@ -4099,7 +4187,7 @@ Damp Rock
 Choice Scarf
 Shed Shell
 Big Root
-[~ 99]
+Choice Specs
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4128,8 +4216,8 @@ Binding Band
 Eject Button
 Normal Gem
 [~ 127]
-[~ 128]
-[~ 129]
+Weakness Policy
+Assault Vest
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4162,8 +4250,8 @@ Heracronite
 Mawilite
 Manectite
 Garchompite
-[~ 162]
-[~ 163]
+Latiasite
+Latiosite
 Roseli Berry
 [~ 165]
 [~ 166]
@@ -4213,7 +4301,7 @@ Beedrillite
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Adrenaline Orb
 Terrain Extender
 Electric Seed
 Psychic Seed
@@ -4255,7 +4343,7 @@ Grassy Seed
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Mirror Herb
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4271,7 +4359,7 @@ Meganiumite
 Feraligite
 Skarmorite
 Froslassite
-[~ 271]
+Heatranite
 [~ 272]
 Emboarite
 Excadrite
@@ -4306,7 +4394,7 @@ Golisopite
 [~ 303]
 Scovillainite
 Baxcalibrite
-[~ 306]
+Tatsugirinite
 Glimmoranite
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc
@@ -4361,7 +4449,7 @@ Bright Powder
 White Herb
 Quick Claw
 Mental Herb
-[~ 50]
+Choice Band
 King’s Rock
 Silver Powder
 [~ 53]
@@ -4395,8 +4483,8 @@ Expert Belt
 Light Clay
 Life Orb
 [~ 83]
-[~ 84]
-[~ 85]
+Toxic Orb
+Flame Orb
 Focus Sash
 Zoom Lens
 Metronome
@@ -4410,7 +4498,7 @@ Damp Rock
 Choice Scarf
 Shed Shell
 Big Root
-[~ 99]
+Choice Specs
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4439,8 +4527,8 @@ Binding Band
 Eject Button
 Normal Gem
 [~ 127]
-[~ 128]
-[~ 129]
+Weakness Policy
+Assault Vest
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4473,8 +4561,8 @@ Heracronite
 Mawilite
 Manectite
 Garchompite
-[~ 162]
-[~ 163]
+Latiasite
+Latiosite
 Roseli Berry
 [~ 165]
 [~ 166]
@@ -4524,7 +4612,7 @@ Beedrillite
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Adrenaline Orb
 Terrain Extender
 Electric Seed
 Psychic Seed
@@ -4566,7 +4654,7 @@ Grassy Seed
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Mirror Herb
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4582,7 +4670,7 @@ Meganiumite
 Feraligite
 Skarmorite
 Froslassite
-[~ 271]
+Heatranite
 [~ 272]
 Emboarite
 Excadrite
@@ -4617,7 +4705,7 @@ Golisopite
 [~ 303]
 Scovillainite
 Baxcalibrite
-[~ 306]
+Tatsugirinite
 Glimmoranite
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc_classified
@@ -4672,7 +4760,7 @@ bag of Bright Powder
 White Herb
 Quick Claw
 Mental Herb
-[~ 50]
+Choice Band
 King’s Rock
 pile of Silver Powder
 [~ 53]
@@ -4706,8 +4794,8 @@ Expert Belt
 lump of Light Clay
 Life Orb
 [~ 83]
-[~ 84]
-[~ 85]
+Toxic Orb
+Flame Orb
 Focus Sash
 Zoom Lens
 Metronome
@@ -4721,7 +4809,7 @@ Damp Rock
 Choice Scarf
 Shed Shell
 Big Root
-[~ 99]
+pair of Choice Specs
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4750,8 +4838,8 @@ Binding Band
 Eject Button
 Normal Gem
 [~ 127]
-[~ 128]
-[~ 129]
+Weakness Policy
+Assault Vest
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4784,8 +4872,8 @@ Heracronite stone
 Mawilite stone
 Manectite stone
 Garchompite stone
-[~ 162]
-[~ 163]
+Latiasite stone
+Latiosite stone
 Roseli Berry
 [~ 165]
 [~ 166]
@@ -4835,7 +4923,7 @@ Beedrillite stone
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Adrenaline Orb
 Terrain Extender
 Electric Seed
 Psychic Seed
@@ -4877,7 +4965,7 @@ Grassy Seed
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Mirror Herb
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4893,7 +4981,7 @@ Meganiumite stone
 Feraligite stone
 Skarmorite stone
 Froslassite stone
-[~ 271]
+Heatranite stone
 [~ 272]
 Emboarite stone
 Excadrite stone
@@ -4928,7 +5016,7 @@ Golisopite stone
 [~ 303]
 Scovillainite stone
 Baxcalibrite stone
-[~ 306]
+Tatsugirinite stone
 Glimmoranite stone
 ~~~~~~~~~~~~~~~
 Text File : itemname_classified
@@ -4983,7 +5071,7 @@ bag of Bright Powder
 White Herb
 Quick Claw
 Mental Herb
-[~ 50]
+Choice Band
 King’s Rock
 pile of Silver Powder
 [~ 53]
@@ -5017,8 +5105,8 @@ Expert Belt
 lump of Light Clay
 Life Orb
 [~ 83]
-[~ 84]
-[~ 85]
+Toxic Orb
+Flame Orb
 Focus Sash
 Zoom Lens
 Metronome
@@ -5032,7 +5120,7 @@ Damp Rock
 Choice Scarf
 Shed Shell
 Big Root
-[~ 99]
+pair of Choice Specs
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5061,8 +5149,8 @@ Binding Band
 Eject Button
 Normal Gem
 [~ 127]
-[~ 128]
-[~ 129]
+Weakness Policy
+Assault Vest
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5095,8 +5183,8 @@ Heracronite stone
 Mawilite stone
 Manectite stone
 Garchompite stone
-[~ 162]
-[~ 163]
+Latiasite stone
+Latiosite stone
 Roseli Berry
 [~ 165]
 [~ 166]
@@ -5146,7 +5234,7 @@ Beedrillite stone
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Adrenaline Orb
 Terrain Extender
 Electric Seed
 Psychic Seed
@@ -5188,7 +5276,7 @@ Grassy Seed
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Mirror Herb
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5204,7 +5292,7 @@ Meganiumite stone
 Feraligite stone
 Skarmorite stone
 Froslassite stone
-[~ 271]
+Heatranite stone
 [~ 272]
 Emboarite stone
 Excadrite stone
@@ -5239,7 +5327,7 @@ Golisopite stone
 [~ 303]
 Scovillainite stone
 Baxcalibrite stone
-[~ 306]
+Tatsugirinite stone
 Glimmoranite stone
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural
@@ -5294,7 +5382,7 @@ Bright Powders
 White Herbs
 Quick Claws
 Mental Herbs
-[~ 50]
+Choice Bands
 King’s Rocks
 Silver Powders
 [~ 53]
@@ -5328,8 +5416,8 @@ Expert Belts
 Light Clays
 Life Orbs
 [~ 83]
-[~ 84]
-[~ 85]
+Toxic Orbs
+Flame Orbs
 Focus Sashes
 Zoom Lenses
 Metronomes
@@ -5343,7 +5431,7 @@ Damp Rocks
 Choice Scarves
 Shed Shells
 Big Roots
-[~ 99]
+Choice Specs
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5372,8 +5460,8 @@ Binding Bands
 Eject Buttons
 Normal Gems
 [~ 127]
-[~ 128]
-[~ 129]
+Weakness Policies
+Assault Vests
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5406,8 +5494,8 @@ Heracronites
 Mawilites
 Manectites
 Garchompites
-[~ 162]
-[~ 163]
+Latiasites
+Latiosites
 Roseli Berries
 [~ 165]
 [~ 166]
@@ -5457,7 +5545,7 @@ Beedrillites
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Adrenaline Orbs
 Terrain Extenders
 Electric Seeds
 Psychic Seeds
@@ -5499,7 +5587,7 @@ Grassy Seeds
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Mirror Herbs
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5515,7 +5603,7 @@ Meganiumites
 Feraligites
 Skarmorites
 Froslassites
-[~ 271]
+Heatranites
 [~ 272]
 Emboarites
 Excadrites
@@ -5550,7 +5638,7 @@ Golisopites
 [~ 303]
 Scovillainites
 Baxcalibrites
-[~ 306]
+Tatsugirinites
 Glimmoranites
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural_classified
@@ -5605,7 +5693,7 @@ bags of Bright Powder
 White Herbs
 Quick Claws
 Mental Herbs
-[~ 50]
+Choice Bands
 King’s Rocks
 piles of Silver Powder
 [~ 53]
@@ -5639,8 +5727,8 @@ Expert Belts
 lumps of Light Clay
 Life Orbs
 [~ 83]
-[~ 84]
-[~ 85]
+Toxic Orbs
+Flame Orbs
 Focus Sashes
 Zoom Lenses
 Metronomes
@@ -5654,7 +5742,7 @@ Damp Rocks
 Choice Scarves
 Shed Shells
 Big Roots
-[~ 99]
+pairs of Choice Specs
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5683,8 +5771,8 @@ Binding Bands
 Eject Buttons
 Normal Gems
 [~ 127]
-[~ 128]
-[~ 129]
+Weakness Policies
+Assault Vests
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5717,8 +5805,8 @@ Heracronite stones
 Mawilite stones
 Manectite stones
 Garchompite stones
-[~ 162]
-[~ 163]
+Latiasite stones
+Latiosite stones
 Roseli Berries
 [~ 165]
 [~ 166]
@@ -5768,7 +5856,7 @@ Beedrillite stones
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Adrenaline Orbs
 Terrain Extenders
 Electric Seeds
 Psychic Seeds
@@ -5810,7 +5898,7 @@ Grassy Seeds
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Mirror Herbs
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5826,7 +5914,7 @@ Meganiumite stones
 Feraligite stones
 Skarmorite stones
 Froslassite stones
-[~ 271]
+Heatranite stones
 [~ 272]
 Emboarite stones
 Excadrite stones
@@ -5861,7 +5949,7 @@ Golisopite stones
 [~ 303]
 Scovillainite stones
 Baxcalibrite stones
-[~ 306]
+Tatsugirinite stones
 Glimmoranite stones
 ~~~~~~~~~~~~~~~
 Text File : itemtag_syn
@@ -5941,6 +6029,7 @@ Rare Poké Ball Guaranteed Ticket
 You don’t have any tickets.
 Expiration Date:
 [Digit:2digits Idx="3" ]:[Digit:2digits Idx="4" ] [Name:MonthNameShort Idx="1" ] [Digit:2digits Idx="2" ], [Digit:4digits Sep="0" ]
+Special Pokémon Guaranteed Ticket
 ~~~~~~~~~~~~~~~
 Text File : item_ticket_info
 ~~~~~~~~~~~~~~~
@@ -5965,20 +6054,20 @@ A ticket that makes you more likely to meet\nDragon-type Pokémon in the next li
 A ticket that makes you more likely to meet\nDark-type Pokémon in the next lineup.
 A ticket that makes you more likely to meet\nFairy-type Pokémon in the next lineup.
 [~ 20]
-A ticket that will let you meet a lineup of\nPokémon that are inside Ultra Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Great Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside regular Poké Balls.
+A ticket that will let you meet a lineup of\nPokémon that are inside Ultra Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Great Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside regular Poké Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
 [~ 24]
-A ticket that will let you meet a lineup of\nPokémon that are inside Net Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Dive Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Nest Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Repeat Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Timer Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Luxury Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Premier Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Dusk Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Heal Balls.
-A ticket that will let you meet a lineup of\nPokémon that are inside Quick Balls.
+A ticket that will let you meet a lineup of\nPokémon that are inside Net Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Dive Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Nest Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Repeat Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Timer Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Luxury Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Premier Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Dusk Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Heal Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet a lineup of\nPokémon that are inside Quick Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
 [~ 35]
 [~ 36]
 [~ 37]
@@ -5990,7 +6079,8 @@ A ticket that will let you meet a lineup of\nPokémon that are inside Quick Ball
 [~ 43]
 [~ 44]
 A ticket that lets you train a Pokémon\nwithout using VP.
-A ticket that will let you meet a lineup of\nPokémon that are inside rare Poké Balls.
+A ticket that will let you meet a lineup of\nPokémon that are inside rare Poké Balls.\n\n[System:Color r="255" g="128" b="128" a="255" ]Note: Not applicable to special Pokémon.[System:Color a="255" ]
+A ticket that will let you meet special Pokémon\nin the next lineup.
 ~~~~~~~~~~~~~~~
 Text File : language_select
 ~~~~~~~~~~~~~~~
@@ -7238,8 +7328,9 @@ Filter
 Ascending
 Descending
 Reset Filters
-[~ 14]
-[~ 15]
+Learnable Move
+Available Ability
+[~ 16]
 Visiting from Pokémon HOME
 Recruited (Permanent)
 Recruited (Trial Ongoing)
@@ -7342,6 +7433,16 @@ To receive notifications, you must change your notification\nsettings on your de
 Choose whether to save how your Pokémon are sorted\nin your Box and during training.
 Display Selection Support
 Choose whether to display information based off of battle data\nto assist you when selecting Pokémon to send into battle.
+Favoriting: Special Pokémon
+Choose whether to automatically favorite Pokémon upon\nrecruitment if they are special Pokémon that can only be\nrecruited once.
+Favoriting: Shiny Pokémon
+Choose whether to automatically favorite Shiny Pokémon upon\nrecruitment.
+Favoriting: Titles
+Choose whether to automatically favorite Pokémon upon\nrecruitment if they have titles.
+Favoriting: Rare Poké Balls
+Choose whether to automatically favorite Pokémon upon\nrecruitment if they are inside rare Poké Balls.
+Favoriting: Rewards and Gifts
+Choose whether to automatically favorite Pokémon when\nyou receive them via your Battle Pass or mailbox.
 ~~~~~~~~~~~~~~~
 Text File : op_event
 ~~~~~~~~~~~~~~~
@@ -7675,12 +7776,17 @@ You’ve reached the maximum number of messages\nthat can be saved in your mailb
 Code Pattern
 Link
 Scan this code pattern to visit the following location:\n[Name:FreeWord ].
+Regarding Your Inquiry
+Message from the Battle Organizers
+We apologize for any inconvenience caused. We hope you continue to enjoy\nPokémon Champions. The following has been sent as compensation:
 [Digit:7digits Sep="44" ] VP
 [Digit:5digits Sep="44" ]
 ×[Digit:5digits Sep="44" ]
 Gifts Converted to VP
 Starter Pack Purchase Benefits
-Please enjoy these benefits for purchasing Pokémon Champions + Starter Pack!\n・ Storage space for 50 more Pokémon in your Box\n・ The [Character2:L_DoubleQuot. ]Battle! (Trainer Battle)[Character2:R_DoubleQuot. ] song from Pokémon: Let’s Go, Pikachu! and\n   Pokémon: Let’s Go, Eevee!\n・ 30 Teammate Tickets\n・ 50 Training Tickets
+Please enjoy these benefits for purchasing the Starter Pack!\n・ Storage space for 50 more Pokémon in your Box\n・ The [Character2:L_DoubleQuot. ]Battle! (Trainer Battle)[Character2:R_DoubleQuot. ] song from Pokémon: Let’s Go, Pikachu! and\n   Pokémon: Let’s Go, Eevee!\n・ 30 Teammate Tickets\n・ 50 Training Tickets
+Beginner Pack Purchase Benefits
+Please enjoy these benefits for purchasing the Beginner Pack!\n・ Storage space for 20 more Pokémon in your Box\n・ The [Character2:L_DoubleQuot. ]Battle! (People of Hisui)[Character2:R_DoubleQuot. ] song from Pokémon Legends: Arceus\n・ 15 Teammate Tickets\n・ 20 Training Tickets\n・ 5 Rare Poké Ball Guaranteed Tickets
 ~~~~~~~~~~~~~~~
 Text File : private_lobby
 ~~~~~~~~~~~~~~~
@@ -7859,6 +7965,7 @@ Final Rating
 [Name:TrainerName ]
 [Name:BattleTeam ]
 Trainer ID: [Name:UserInput ]
+Your rewards have been sent to your mailbox!
 ~~~~~~~~~~~~~~~
 Text File : recovery
 ~~~~~~~~~~~~~~~
@@ -7870,7 +7977,9 @@ Connection reestablished!\nReturning to your battle.
 Your internet connection is unstable.
 The server did not receive your input, so\na move was automatically chosen for you.
 The server did not receive your input, so a Pokémon\nto switch in was automatically chosen for you.
+The server did not receive your input, so Pokémon\nto switch in were automatically chosen for you.
 The server did not receive your input, so Pokémon\nto send into battle were automatically chosen for you.
+The server did not receive your input, so a Pokémon\nwas automatically chosen for you.
 ~~~~~~~~~~~~~~~
 Text File : rentalclub_select
 ~~~~~~~~~~~~~~~
@@ -7898,6 +8007,9 @@ To meet a new lineup from this roster, you’ll first\nneed to recruit a Pokémo
 ×[Digit:4digits Sep="44" ]
 ×[Digit:4digits Sep="44" ]
 Would you like to meet new Pokémon from this roster\nusing [EN:IndArt ][Name:ProbabilityItem ]?
+Special Pokémon
+Featured Pokémon
+You cannot use your ticket because you have already\nrecruited all of the special Pokémon in this roster.
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_appear
 ~~~~~~~~~~~~~~~
@@ -7919,14 +8031,18 @@ Duration: 7 days\n[System:Color r="255" g="128" b="128" a="255" ]Note: You canno
 Permanent Recruitment
 Duration: permanent\n[System:Color r="255" g="128" b="128" a="255" ]Note: You need to use VP to recruit Pokémon permanently.[System:Color a="255" ]
 Duration: permanent
-[~ 18]
-[~ 19]
-[~ 20]
-[~ 21]
+Special Pokémon Featured in This Roster
+Already Recruited
+Notes
+Special Pokémon can only be recruited once each.\n\nOnce you’ve recruited one, you won’t be able to meet that\nPokémon again in a future lineup, even if you return it to\nRoster Ranch.\n\nSpecial Pokémon you’ll meet in lineups will always have the\nsame stats, appearance, and so on.
 [~ 22]
 M-A
 M-B
 M-C
+M-D
+[~ 27]
+[~ 28]
+[System:Color r="255" g="128" b="128" a="255" ]The Ability of the special Pokémon Greninja will be Battle Bond.[System:Color a="255" ]
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_select
 ~~~~~~~~~~~~~~~
@@ -7945,8 +8061,10 @@ Your Box is now at maximum capacity, so you cannot\nrecruit any more Pokémon. W
 [Digit:7digits Sep="44" ] VP
 How would you like to recruit this Pokémon?
 [Digit:5digits Sep="44" ] VP
-[~ 15]
+[System:Color r="255" g="128" b="128" a="255" ]Note: You can only recruit [Name:PokemonName ] once![System:Color a="255" ]
 How would you like to recruit this Pokémon?\n[System:Color r="255" g="128" b="128" a="255" ]Note: If you want to train a Pokémon, you need[System:Color a="255" ]\n[System:Color r="255" g="128" b="128" a="255" ]to recruit it as a permanent team member.[System:Color a="255" ]
+[Digit:2digits ]
+99+
 ~~~~~~~~~~~~~~~
 Text File : rental_reception
 ~~~~~~~~~~~~~~~
@@ -8103,6 +8221,10 @@ PokéDoko Champion
 [Name:TournamentAbb Idx="10" ] Rising Star
 [Name:TournamentAbb Idx="10" ] Challenger
 [Name:TournamentAbb Idx="10" ] Challenger
+2027 Ruler of Holly
+2027 Ruler of Holly
+2027 Intercompany Battle Champion
+2027 Intercompany Battle Champion
 An honor given to a Trainer who has won\n[Digit:5digits Sep="44" ] [EN:Qty S="battle" P="battles" ] using [Name:PokemonName Idx="4" ].
 An honor given to a great Trainer who has won\n[Digit:5digits Sep="44" ] [EN:Qty S="battle" P="battles" ] using [Name:PokemonName Idx="4" ].
 An honor given to a splendid Trainer who has won\n[Digit:5digits Sep="44" ] [EN:Qty S="battle" P="battles" ] using [Name:PokemonName Idx="4" ].
@@ -8134,11 +8256,13 @@ An honor given to a Trainer who placed No. [Digit:5digits Sep="44" ]\nat the Wor
 An honor given to a Trainer who placed No. [Digit:5digits Sep="44" ]\nat the World Championships.
 An honor given to a Trainer who placed No. [Digit:5digits Sep="44" ] through\nNo. [Digit:5digits Idx="1" Sep="44" ] at the World Championships.
 An honor given to a Trainer who participated\nat the World Championships.
-[~ 177]
+[~ 181]
 An honor given to a Trainer who placed No. [Digit:5digits Idx="2" Sep="44" ] through\nNo. [Digit:5digits Idx="3" Sep="44" ] in the [Name:MonthName Idx="1" ] [Digit:4digits Sep="0" ] [Name:TournamentAbb Idx="10" ] competition.
 An honor given to a Trainer who participated in the\n[Name:MonthName Idx="1" ] [Digit:4digits Sep="0" ] [Name:TournamentAbb Idx="10" ] competition.
 An honor given to a Trainer who placed No. 1 in the\nRuler of Origins Competition.
 An honor given to a Trainer who placed No. 1 in the\nPokéDoko tournament.
+An honor given to a Trainer who placed No. 1 in the\n2027 Ruler of Holly competition.
+An honor given to a Trainer who placed No. 1 in the\n2027 Intercompany Battle event.
 Great Ball
 Ultra Ball
 Master Ball
@@ -8146,7 +8270,7 @@ Trainer Icon
 Badge
 NAIC
 LAIC
-[~ 189]
+EUIC
 PJCS
 PTC
 TWMBL
@@ -8172,6 +8296,8 @@ An honor given to a Trainer who has reached\nthe [Name:Rank Idx="7" ] Tier for t
 An honor given to a Trainer who has won\ntheir first battle in the Champion Tier.
 Title:
 MCS
+[~ 221]
+A Trainer icon that can be set from your profile.
 ~~~~~~~~~~~~~~~
 Text File : seikaku
 ~~~~~~~~~~~~~~~
@@ -8258,6 +8384,7 @@ Pre-Battle Poses
 Throwing Styles
 Victory Poses
 Battle Songs
+Icons
 Are you sure you want this item?\n[System:Color r="255" g="128" b="128" a="255" ]Note: Transactions cannot be undone.[System:Color a="255" ]
 Transaction complete!
 Transaction complete!\nWould you like to change your style now?
@@ -8306,12 +8433,11 @@ No transaction errors were found.
 All transactions successfully restored!
 Failed to restore transactions.
 ・ Product Details and Quantity\nPremium Battle Pass ×1\nPurchasing a Premium Battle Pass lets you receive additional rewards when the level of your\nBattle Pass increases.\nFor more specifics about these rewards, please check the Battle Pass screen, which can be\naccessed from the Gym screen.\n\nA Premium Battle Pass remains valid for the duration of the season.\nAfter the season ends, the pass will expire. You can purchase a new Premium Battle Pass for\nthe next season. To see the specific dates of a season, please check the Battle Pass screen,\nwhich can be accessed from the Gym screen.\n\nNote: Rewards that are identical to items you already have in your inventory may be\nconverted to VP.\n\nAt the time of purchasing a Premium Battle Pass, you’ll receive the Premium Battle Pass\nrewards for all of the Battle Pass levels that you’ve attained up until that point.\n\nNote: Rewards obtained with the Premium Battle Pass may become available to purchase\nfrom the Shop screen or to obtain in some other way at a later date.\n\n\n・ Pricing\nTo see the price of this product, please select [Character2:L_DoubleQuot. ]Back[Character2:R_DoubleQuot. ] to return to the previous screen and\ncheck the information there.\n\n\n・ Sales Period\nYou can purchase a Premium Battle Pass up until the end of the season during which that pass\nis being sold.\nOnly one Premium Battle Pass may be purchased per sales period.\n\nIf you attempt to purchase a Premium Battle Pass right before the end of the sales period, it’s\npossible that the transaction may not go through due to payment issues on the platform.\n\nPlease ensure that you have sufficient time before the end of the sales period when you\npurchase a Premium Battle Pass.\n
-[~ 62]
 [~ 63]
 [~ 64]
 [~ 65]
-1. Membership Benefits (pricing and other details)\nTwo types of membership plans are available: a 1-month plan and a 12-month plan.\nTo see the prices of these products, please select [Character2:L_DoubleQuot. ]Back[Character2:R_DoubleQuot. ] to return to the previous screen and\ncheck the information there.\n\nYou can receive the following benefits by purchasing a membership, depending on the region.\n\n・ The capacity of your Box will increase by 1,000 Pokémon.\n・ The number of Battle Teams you can use will increase by 15.\n・ Membership-exclusive missions will be unlocked (applicable missions can be seen on the\n   Missions screen).\n・ Membership-exclusive battle songs will be unlocked (applicable battle songs will be\n   indicated by a gold label and can be seen on the screen for changing battle songs).\n\nYou can receive these benefits immediately after purchasing a membership.\n\nIf you cancel your membership, you will still be able to receive these benefits until your\nmembership period expires. Please note that you will not receive a refund for canceling\nyour membership.\n\n\n2. Automatic Membership Renewal\nAfter you become a member, your membership will be renewed upon the renewal date of\nyour purchased plan, and you will be charged automatically.\nNote: Please be aware that your membership period may differ depending on your method\nof purchase.\n\n------------------------------------------------------------------------------------\nMembership periods for players using the Nintendo Switch version of the game\nwith automatic renewal active:\n1-month plan: Until the same time on the 30th day after purchase.\n12-month plan: Until the same time on the 365th day after purchase (where permitted).\n\nFor example:\nIf you purchase a 1-month (30-day) plan at 3:00 p.m. on January 1, 2026, the plan will\nautomatically be renewed for 30 more days at 3:00 p.m. on January 31, 2026.\n\nIf you purchase a 12-month (365-day) plan at 5:00 a.m. on January 1, 2026, the plan will\nautomatically be renewed for 12 more months at 5:00 a.m. on January 1, 2027.\n\n\nMembership periods for players using the mobile version of the game with automatic\nrenewal active:\n1-month plan: Until 1 month after purchase (i.e. until the same time on the same day of the\nfollowing month).\n12-month plan: Until 1 year after purchase (i.e. until the same time on the same day of the\nfollowing year). (Where permitted)\nIf you purchase a membership at the end of the month, and the equivalent day does not exist\nduring the following month or year, your membership will instead be renewed at the same\ntime on the final day of the relevant month.\n\nFor example:\nIf you purchase a 1-month plan at 3:00 p.m. on January 1, 2026, the plan will\nautomatically be renewed for 1 more month at 3:00 p.m. on February 1, 2026.\n\nIf you purchase a 12-month plan at 5:00 a.m. on January 1, 2026, the plan will\nautomatically be renewed for 12 more months at 5:00 a.m. on January 1, 2027\n(where permitted).\n------------------------------------------------------------------------------------\n\nAs soon as your membership expires, you will stop being able to receive the benefits from\nyour membership plan.\nNote: Automatic membership renewal may not work in certain regions and locations\ndepending on the age of the player.\nNote: When playing the mobile version, please log in with a device that is compatible with\nthe platform used to purchase your membership. The automatic renewal of your membership\nmay not be reflected properly if you log in with a device that uses a different platform.\n\nIf you do not want your membership to renew automatically, please cancel the automatic\nrenewal on the platform you used to become a member:\n・ at least 48 hours before the end of the current membership period for the Nintendo Switch\n   version, and\n・ at least 24 hours before the end of the current membership period for the mobile version.\n\nFor more guidance on how to cancel automatic renewal, please check the official customer\nsupport site for Pokémon Champions.\n\n\n3. Membership Cancellation Information\nIf you cancel your membership, you will no longer be able to receive the benefits from your\nmembership plan, and certain features of the game will change as below.\n\n・ The capacity of your Box will revert to 30 slots, plus any additional slots earned by\n   other means.\n・ Any Pokémon that can no longer fit in your Box will be locked. You won’t be able to do the\n   following with locked Pokémon.\n     1) Register them to Battle Teams\n     2) Have them take part in battles\n     3) Train them\n     4) Change their battle names\n     5) Change their titles\n     6) Issue or use Team IDs for any teams they are on\n\n・ You can do the following with locked Pokémon.\n     1) Return them to Roster Ranch\n     2) Send them back to Pokémon HOME\n     3) Add them to your favorites or unfavorite them\n     4) Give them labels or remove labels from them\n\n・ Even if you return recruited Pokémon to Roster Ranch or send visiting Pokémon back\n   to Pokémon HOME, your locked Pokémon will not be unlocked to fill the newly-created\n   spaces in your Box.\n・ Pokémon that were permanently recruited in Pokémon Champions and that are currently\n   eligible to take part in Ranked Battles will be the last in line to be locked.\n・ Locked Pokémon will be unlocked as soon as you purchase a membership again.\n\n・ The number of Battle Teams you can use will decrease by 15.\n\n・ You will no longer be able to receive rewards from membership-exclusive missions\n   (applicable missions can be seen on the Missions screen).\n\n・ You will no longer be able to select membership-exclusive battle songs (applicable\n   battle songs will be indicated by a gold label and can be seen on the screen for\n   changing battle songs).\n\n\n4. Platform Used to Enroll in Membership\nIf you are using the same account to play the Nintendo Switch version and the mobile version\nof Pokémon Champions, you can enroll in membership from either version but not both at the\nsame time.\nYou can claim membership benefits regardless of which version of the game you used to\nbecome a member, whether it is the Nintendo Switch version or the mobile version.\n\n\n5. Other Information\n・ If you reinstall the app due to a change of device or other reason, please link your game to\n   the relevant account and log in with the account you want to have associated with your\n   membership before you purchase the membership.\n・ Payment issues on the platform may cause errors in processing your membership enrollment.\n   Please do not close the app while payments are being processed.\n・ If you are playing the mobile version of Pokémon Champions and you are not able to claim\n   your membership benefits despite having purchased a membership, please try selecting the\n   following options, starting from the Gym screen.\n   Shop > Premium Shop > Membership > Restore Past Transactions\n
-[~ 67]
+[~ 66]
+1. Membership Benefits (pricing and other details)\nTwo types of membership plans are available: a 1-month plan and a 12-month plan.\nTo see the prices of these products, please select [Character2:L_DoubleQuot. ]Back[Character2:R_DoubleQuot. ] to return to the previous screen and\ncheck the information there.\n\nYou can receive the following benefits by purchasing a membership, depending on the region.\n\n・ The capacity of your Box will increase by 1,000 Pokémon.\n・ The number of Battle Teams you can use will increase by 15.\n・ Membership-exclusive missions will be unlocked (applicable missions can be seen on the\n   Missions screen).\n・ Membership-exclusive battle songs will be unlocked (applicable battle songs will be\n   indicated by a gold label and can be seen on the screen for changing battle songs).\n\nYou can receive these benefits immediately after purchasing a membership.\n\nIf you cancel your membership, you will still be able to receive these benefits until your\nmembership period expires. Please note that you will not receive a refund for canceling\nyour membership.\n\n\n2. Automatic Membership Renewal\nAfter you become a member, your membership will be renewed upon the renewal date of\nyour purchased plan, and you will be charged automatically.\nNote: Please be aware that your membership period may differ depending on your method\nof purchase.\n\n------------------------------------------------------------------------------------\nMembership periods for players using the Nintendo Switch version of the game\nwith automatic renewal active:\n1-month plan: Until the same time on the 30th day after purchase.\n12-month plan: Until the same time on the 365th day after purchase (where permitted).\n\nFor example:\nIf you purchase a 1-month (30-day) plan at 3:00 p.m. on January 1, 2026, the plan will\nautomatically be renewed for 30 more days at 3:00 p.m. on January 31, 2026.\n\nIf you purchase a 12-month (365-day) plan at 5:00 a.m. on January 1, 2026, the plan will\nautomatically be renewed for 12 more months at 5:00 a.m. on January 1, 2027.\n\n\nMembership periods for players using the mobile version of the game with automatic\nrenewal active:\n1-month plan: Until 1 month after purchase (i.e. until the same time on the same day of the\nfollowing month).\n12-month plan: Until 1 year after purchase (i.e. until the same time on the same day of the\nfollowing year). (Where permitted)\nIf you purchase a membership at the end of the month, and the equivalent day does not exist\nduring the following month or year, your membership will instead be renewed at the same\ntime on the final day of the relevant month.\n\nFor example:\nIf you purchase a 1-month plan at 3:00 p.m. on January 1, 2026, the plan will\nautomatically be renewed for 1 more month at 3:00 p.m. on February 1, 2026.\n\nIf you purchase a 12-month plan at 5:00 a.m. on January 1, 2026, the plan will\nautomatically be renewed for 12 more months at 5:00 a.m. on January 1, 2027\n(where permitted).\n------------------------------------------------------------------------------------\n\nAs soon as your membership expires, you will stop being able to receive the benefits\nfrom your membership plan.\nNote: Automatic membership renewal may not work in certain regions and locations\ndepending on the age of the player.\nNote: When playing the mobile version, please log in with a device that is compatible\nwith the platform used to purchase your membership. The automatic renewal of your\nmembership may not be reflected properly if you log in with a device that uses a\ndifferent platform.\n\nIf you do not want your membership to renew automatically, please refer to the platform\nyou used to become a member for guidance on how to cancel the automatic renewal\nbefore the end of the current membership period.\n\nFor more guidance on how to cancel automatic renewal, please check the official customer\nsupport site for Pokémon Champions. In the mobile version of Pokémon Champions, this can\nbe accessed via the following options, starting from the Gym screen.\nSubmenu > Legal Info & More > Support Webpage\n\n\n3. Membership Cancellation Information\nIf you cancel your membership, you will no longer be able to receive the benefits from your\nmembership plan, and certain features of the game will change as below.\n\n・ The capacity of your Box will revert to 30 slots, plus any additional slots earned by\n   other means.\n・ Any Pokémon that can no longer fit in your Box will be locked. You won’t be able to do the\n   following with locked Pokémon.\n     1) Register them to Battle Teams\n     2) Have them take part in battles\n     3) Train them\n     4) Change their battle names\n     5) Change their titles\n     6) Issue or use Team IDs for any teams they are on\n\n・ You can do the following with locked Pokémon.\n     1) Return them to Roster Ranch\n     2) Send them back to Pokémon HOME\n     3) Add them to your favorites or unfavorite them\n     4) Give them labels or remove labels from them\n\n・ Even if you return recruited Pokémon to Roster Ranch or send visiting Pokémon back\n   to Pokémon HOME, your locked Pokémon will not be unlocked to fill the newly-created\n   spaces in your Box.\n・ Pokémon that were permanently recruited in Pokémon Champions and that are currently\n   eligible to take part in Ranked Battles will be the last in line to be locked.\n・ Locked Pokémon will be unlocked as soon as you purchase a membership again.\n\n・ The number of Battle Teams you can use will decrease by 15.\n\n・ You will no longer be able to receive rewards from membership-exclusive missions\n   (applicable missions can be seen on the Missions screen).\n\n・ You will no longer be able to select membership-exclusive battle songs (applicable\n   battle songs will be indicated by a gold label and can be seen on the screen for\n   changing battle songs).\n\n\n4. Platform Used to Enroll in Membership\nIf you are using the same account to play the Nintendo Switch version and the mobile version\nof Pokémon Champions, you can enroll in membership from either version but not both at the\nsame time.\nYou can claim membership benefits regardless of which version of the game you used to\nbecome a member, whether it is the Nintendo Switch version or the mobile version.\n\n\n5. Other Information\n・ If you reinstall the app due to a change of device or other reason, please link your game to\n   the relevant account and log in with the account you want to have associated with your\n   membership before you purchase the membership.\n・ Payment issues on the platform may cause errors in processing your membership enrollment.\n   Please do not close the app while payments are being processed.\n・ If you are playing the mobile version of Pokémon Champions and you are not able to claim\n   your membership benefits despite having purchased a membership, please try selecting the\n   following options, starting from the Gym screen.\n   Shop > Premium Shop > Membership > Restore Past Transactions\n
 [~ 68]
 [~ 69]
 [~ 70]
@@ -8323,6 +8449,7 @@ Failed to restore transactions.
 [~ 76]
 [~ 77]
 [~ 78]
+[~ 79]
 [Name:SeriesName ]
 [Name:BGMName ]
 Virtual content, including purchased in-game currency or items, is licensed and\nsubject to our Terms. For more information, please check the above Terms of Use.
@@ -8334,6 +8461,9 @@ About Automatic Renewal
 [Name:FreeWord ]
 On Hold
 Please complete the transaction. Your purchase\nwill be available once your payment has been\nconfirmed.
+Value Packs
+About the Beginner Pack
+・ Product Details and Quantity\n     ・ Storage space for 20 more Pokémon in your Box\n     ・ The [Character2:L_DoubleQuot. ]Battle! (People of Hisui)[Character2:R_DoubleQuot. ] song from Pokémon Legends: Arceus\n     ・ 20 Training Tickets\n     ・ 15 Teammate Tickets\n     ・ 5 Rare Poké Ball Guaranteed Tickets\n\n・ Pricing\nTo see the price of this product, please select [Character2:L_DoubleQuot. ]Back[Character2:R_DoubleQuot. ] to return to the previous screen\nand check the information there.
 ~~~~~~~~~~~~~~~
 Text File : sort
 ~~~~~~~~~~~~~~~
@@ -8512,7 +8642,7 @@ Oblivious
 Cloud Nine
 Compound Eyes
 Insomnia
-[~ 16]
+Color Change
 Immunity
 Flash Fire
 Shield Dust
@@ -8537,7 +8667,7 @@ Huge Power
 Poison Point
 Inner Focus
 Magma Armor
-[~ 41]
+Water Veil
 [~ 42]
 Soundproof
 Rain Dish
@@ -8584,7 +8714,7 @@ Unburden
 Heatproof
 Simple
 Dry Skin
-[~ 88]
+Download
 Iron Fist
 Poison Heal
 Adaptability
@@ -8608,9 +8738,9 @@ Forewarn
 Unaware
 [~ 110]
 Filter
-[~ 112]
+Slow Start
 Scrappy
-[~ 114]
+Storm Drain
 Ice Body
 Solid Rock
 Snow Warning
@@ -8633,7 +8763,7 @@ Weak Armor
 Heavy Metal
 Light Metal
 Multiscale
-[~ 137]
+Toxic Boost
 [~ 138]
 Harvest
 Telepathy
@@ -8691,7 +8821,7 @@ Fairy Aura
 Stamina
 [~ 193]
 Emergency Exit
-[~ 195]
+Water Compaction
 Merciless
 [~ 197]
 Stakeout
@@ -8706,7 +8836,7 @@ Liquid Voice
 Surge Surfer
 [~ 208]
 Disguise
-[~ 210]
+Battle Bond
 [~ 211]
 Corrosion
 [~ 213]
@@ -8758,8 +8888,8 @@ Hunger Switch
 Quick Draw
 Unseen Fist
 Curious Medicine
-[~ 262]
-[~ 263]
+Transistor
+Dragon’s Maw
 [~ 264]
 [~ 265]
 [~ 266]
@@ -8775,7 +8905,7 @@ Guard Dog
 [~ 276]
 [~ 277]
 Zero to Hero
-[~ 279]
+Commander
 Electromorphosis
 [~ 281]
 [~ 282]
@@ -8790,7 +8920,7 @@ Opportunist
 Cud Chew
 Sharpness
 Supreme Overlord
-[~ 294]
+Costar
 Toxic Debris
 Armor Tail
 Earth Eater
@@ -8816,6 +8946,7 @@ Fire Mane
 [~ 317]
 Spicy Spray
 Aura Guard
+Special Order
 ~~~~~~~~~~~~~~~
 Text File : tokuseiinfo_syn
 ~~~~~~~~~~~~~~~
@@ -8834,14 +8965,14 @@ The Pokémon cannot gain the Infatuated or Taunted statuses\nand is unaffected b
 Eliminates the effects of weather.
 Boosts the accuracy of the Pokémon’s moves by 30%.
 The Pokémon cannot become drowsy or be put to sleep.
-[~ 15]
+The Pokémon becomes the same type as the move that it\ntook damage from.
 The Pokémon cannot be poisoned or badly poisoned.
-Fire-type moves do not work on the Pokémon. Instead, they\ngive the Pokémon the Flash Fire status.
+Fire-type moves do not work on the Pokémon. Instead, they\ngive the Pokémon the Fire Boost status.
 The Pokémon is immune to additional effects from attacks.
 The Pokémon cannot become confused and is unaffected by\nIntimidate.
 The Pokémon is unaffected by the moves and held items of\nother Pokémon that would force it to switch out of battle.
 When the Pokémon enters a battle, it lowers the Attack stats of\nopponents by 1 stage.
-Opponents cannot be switched out of battle.
+Opponents cannot be switched out of battle. Ghost-type\nPokémon are unaffected.
 When the Pokémon is hit by a contact move, the attacker takes\ndamage equal to 1/8 of its max HP.
 [~ 24]
 The Pokémon floats off the ground, making it immune to\nGround-type moves, as well as the Spikes, Toxic Spikes,\nand Sticky Web statuses.
@@ -8859,7 +8990,7 @@ Doubles the power of the Pokémon’s physical moves.
 When the Pokémon is hit by a contact move, the attacker has a\n30% chance of being poisoned.
 The Pokémon never flinches when attacked and is unaffected\nby Intimidate.
 The Pokémon cannot be frozen.
-[~ 40]
+The Pokémon cannot be burned.
 [~ 41]
 The Pokémon is immune to sound-based moves.
 The Pokémon has 1/16 of its max HP restored at the end of\nevery turn in rain.
@@ -8902,11 +9033,11 @@ When the Pokémon flinches, its Speed stat is boosted by\n1 stage.
 Boosts the Pokémon’s evasiveness by 25% in snow.
 If the Pokémon is holding a Berry to be eaten when its HP drops\nto 1/4 or less of its max, it will instead eat the Berry when its HP\ndrops to 1/2 or less of its max.
 Boosts the Pokémon’s Attack stat to its sixth stage when the\nPokémon takes a critical hit.
-Doubles the Pokémon’s Speed stat when its held item is\nconsumed or lost.
+Doubles the Pokémon’s Speed stat when its held item is\nconsumed or lost. If the Pokémon switches out of battle, its\ndoubled Speed stat returns to its usual value.
 Halves the damage the Pokémon takes from Fire-type moves\nand from being burned.
 Doubles the Pokémon’s stat changes.
 Water-type moves do not work on the Pokémon. Instead, they\nrestore 1/4 of its max HP. However, the Pokémon takes 25%\nmore damage from Fire-type moves. The Pokémon has 1/8 of\nits max HP restored at the end of every turn in rain, but it loses\n1/8 of its max HP at the end of every turn in harsh sunlight.
-[~ 87]
+Boosts the Pokémon’s Sp. Atk stat by 1 stage if opponents’\nDefense stats are higher than their Sp. Def stats. Boosts the\nPokémon’s Attack stat by 1 stage if opponents’ Sp. Def stats\nare higher than their Defense stats.
 Boosts the power of the Pokémon’s punching moves by 20%.
 If poisoned or badly poisoned, the Pokémon has 1/8 of its max\nHP restored at the end of every turn instead of losing HP.
 Boosts the power of moves of the same type as the Pokémon by\n100% instead of 50%.
@@ -8930,9 +9061,9 @@ When the Pokémon enters a battle, it identifies the move with\nthe highest powe
 The Pokémon ignores the target’s stat changes when attacking,\nand ignores the attacker’s stat changes when being attacked.\nIt cannot ignore changes to the Speed stat, however.
 [~ 109]
 Reduces the damage the Pokémon takes from supereffective\nmoves by 25%.
-[~ 111]
+Halves the Pokémon’s Attack and Speed stats for 5 turns when\nthe Pokémon enters a battle.
 The Pokémon can hit Ghost types with Normal- and\nFighting-type moves. It is also unaffected by Intimidate.
-[~ 113]
+The Pokémon draws in all Water-type moves. These moves do\nnot work on the Pokémon. Instead, they boost its Sp. Atk stat by\n1 stage.
 The Pokémon has 1/16 of its max HP restored at the end of\nevery turn in snow.
 Reduces the damage the Pokémon takes from supereffective\nmoves by 25%.
 Summons snow for 5 turns when the Pokémon enters a battle.
@@ -8955,7 +9086,7 @@ When the Pokémon takes damage from a physical move, its\nDefense stat is lowere
 Doubles the Pokémon’s weight.
 Halves the Pokémon’s weight.
 Halves the damage the Pokémon takes while its HP is full.
-[~ 136]
+Doubles the power of the Pokémon’s physical moves if the\nPokémon is poisoned or badly poisoned.
 [~ 137]
 If the Pokémon has used a Berry, it has a 50% chance of creating\nanother one at the end of every turn. In harsh sunlight, the\nPokémon will definitely create a Berry.
 The Pokémon dodges attacks from its allies.
@@ -9013,7 +9144,7 @@ Boosts the power of the Fairy-type moves of all Pokémon on the\nfield by 33%.
 When the Pokémon takes damage from a move, its Defense stat\nis boosted by 1 stage.
 [~ 192]
 The Pokémon switches out of battle when its HP drops to 1/2 or\nless of its max.
-[~ 194]
+When the Pokémon takes damage from a Water-type move, its\nDefense stat is boosted by 2 stages.
 The Pokémon’s attacks become critical hits if the target is\npoisoned or badly poisoned.
 [~ 196]
 Doubles the power of the Pokémon’s moves when it attacks\ntargets that have just switched into battle.
@@ -9028,7 +9159,7 @@ The Pokémon’s sound-based moves become Water-type moves.
 Doubles the Pokémon’s Speed stat on Electric Terrain.
 [~ 207]
 When the Pokémon is in its Disguised Form and would take\ndamage from a move, it loses 1/8 of its max HP instead of\ntaking the damage, then changes into its Busted Form.
-[~ 209]
+When the Pokémon knocks out a target with an attack, its\nAttack, Sp. Atk, and Speed stats are boosted by 1 stage.\nThis Ability is triggered only once per battle.
 [~ 210]
 The Pokémon can poison or badly poison targets even if they’re\nSteel or Poison types.
 [~ 212]
@@ -9040,7 +9171,7 @@ Halves the damage the Pokémon takes from contact moves, but\ndoubles the damage
 [~ 218]
 [~ 219]
 When the Pokémon is hit by a contact move, the attacker’s\nSpeed stat is lowered by 1 stage.
-The Pokémon changes its Ability to match that of a\ndefeated ally.
+When an ally on the field is defeated, the Pokémon changes its\nAbility to match that of its ally.
 [~ 222]
 [~ 223]
 [~ 224]
@@ -9060,7 +9191,7 @@ Changes the Pokémon’s type to the type of the move it’s\nabout to use. This
 [~ 238]
 Instead of being affected by stat-lowering effects, the Pokémon\nbounces them back at whichever Pokémon caused them.
 [~ 240]
-The Pokémon ignores the effects of Abilities and moves that\ndraw in moves.
+The Pokémon ignores the effects of Abilities and moves that\ndraw in moves. When using its moves, the Pokémon ignores the\neffects of targets’ substitutes.
 [~ 242]
 Boosts the power of the Pokémon’s sound-based moves\nby 30% and halves the damage the Pokémon takes from\nsound-based moves.
 Summons a sandstorm for 5 turns when the Pokémon takes\ndamage from moves.
@@ -9080,8 +9211,8 @@ The Pokémon changes its form, alternating between its Full Belly\nMode and Hang
 The Pokémon’s moves have a 30% chance of going first among\nmoves of the same priority.
 When the Pokémon uses contact moves, it can hit even targets\nthat are protecting themselves, dealing 1/4 of the damage that\nthe move would otherwise deal. Everything aside from the\ntarget’s protective effects is still triggered.
 When the Pokémon enters a battle, it removes all stat changes\nfrom its allies.
-[~ 261]
-[~ 262]
+Boosts the power of the Pokémon’s Electric-type moves by 30%.
+Boosts the power of the Pokémon’s Dragon-type moves by 50%.
 [~ 263]
 [~ 264]
 [~ 265]
@@ -9097,7 +9228,7 @@ Intimidate does not work on the Pokémon. Instead, it boosts\nthe Pokémon’s A
 [~ 275]
 [~ 276]
 The Pokémon changes into its Hero Form when it switches out\nof battle.
-[~ 278]
+When the Pokémon enters a battle, it goes inside the mouth of\nan ally Dondozo if one is on the field. The Dondozo’s Attack,\nDefense, Sp. Atk, Sp. Def, and Speed stats are boosted by 2\nstages.
 When the Pokémon takes damage from a move, it gains the\nElectric Boost status.
 [~ 280]
 [~ 281]
@@ -9112,7 +9243,7 @@ When an opponent’s stats are boosted, the Pokémon boosts its\nown stats in th
 If the Pokémon eats a Berry, it will eat that same Berry once\nmore at the end of the next turn.
 Boosts the power of the Pokémon’s slicing moves by 50%.
 When the Pokémon enters a battle, the power of its moves is\nboosted by 10% for each Pokémon in its party that has been\ndefeated in the battle already. The maximum boost is 50%.
-[~ 293]
+When the Pokémon enters a battle, it copies an ally’s stat\nchanges.
 When the Pokémon takes damage from a physical move, it\ngives the opponent’s side the Toxic Spikes status.
 Opponents are unable to use priority moves against the\nPokémon or its allies.
 Ground-type moves do not work on the Pokémon. Instead, they\nrestore 1/4 of its max HP.
@@ -9138,6 +9269,7 @@ Boosts the power of the Pokémon’s Fire-type moves by 50%.
 [~ 316]
 When the Pokémon takes damage from a move, it burns\nthe attacker.
 Halves the damage the Pokémon takes from contact moves.
+When the Pokémon enters a battle, its Sp. Atk stat is boosted\nby 1 stage.
 ~~~~~~~~~~~~~~~
 Text File : tournament_mode
 ~~~~~~~~~~~~~~~
@@ -9303,6 +9435,7 @@ Text File : training_code
 ~~~~~~~~~~~~~~~
 Build Teams Using Team IDs
 Share Your Battle Teams
+[~ 2]
 Replicate This Battle Team?
 Do you want to build a new Replica Team?
 Share This Battle Team?
@@ -9498,14 +9631,14 @@ Paralyzes the target.
 The user’s HP is restored by 1/2 of the damage dealt by\nthis move.
 The user gains the Charging status on the turn this move is used,\nthen attacks on the following turn. This move has a 30% chance\nof making the target flinch, and it has a 1-stage Critical-Hit\nRatio Boost.
 The user transforms into a copy of the target. It also copies all\nof the target’s stats apart from its HP.
-Puts the target to sleep. Grass-type Pokémon are unaffected.
+[~ 65]
 Boosts the user’s Defense stat by 2 stages.
 This move has a 1-stage Critical-Hit Ratio Boost.
 The user faints upon using this move.
 [~ 69]
 Fully restores the user’s HP and cures any status conditions.\nThe user falls asleep for 2 turns. This move fails if the user’s\nHP is full.
-Has a 30% chance of making targets flinch.
-[~ 72]
+Has a 20% chance of making targets flinch.
+The user becomes the same type as the move at the top of the\nlist of moves it knows.
 Has a 20% chance of leaving the target burned, frozen,\nor paralyzed.
 Deals damage to the target equal to 1/2 of its remaining HP.\nDeals 1 HP of damage to a target that has only 1 HP left.
 This move has a 1-stage Critical-Hit Ratio Boost.
@@ -9515,7 +9648,7 @@ Can be used only if the user is asleep. Has a 30% chance of\nmaking the target f
 The user loses 1/2 of its max HP to give the target the\nCursed status.
 Lowers the user’s Speed stat by 1 stage and boosts its Attack\nand Defense stats by 1 stage.
 The less HP the user has left, the greater this move’s power\n(ranging between 20 and 200).
-[~ 82]
+Changes the user’s type so that the type of move last used by\nthe target will either be not very effective or have no effect\non the user.
 [~ 83]
 Lowers targets’ Speed stats by 2 stages. Grass-type Pokémon\nare unaffected.
 The less HP the user has left, the greater this move’s power\n(ranging between 20 and 200).
@@ -9601,8 +9734,8 @@ The user and the target swap their Abilities.
 The user gains the Sealing Off status.
 The user gains the Submerged status on the turn this move is\nused, then attacks on the following turn.
 [~ 167]
-[~ 168]
-[~ 169]
+Has a 50% chance of lowering the target’s Sp. Def stat by\n1 stage.
+Has a 50% chance of lowering the target’s Sp. Atk stat by\n1 stage.
 Lowers the target’s Attack stat by 2 stages.
 Confuses all other Pokémon on the field.
 Has a 10% chance of burning the target. This move has a\n1-stage Critical-Hit Ratio Boost.
@@ -9722,8 +9855,8 @@ The user attacks twice in a row.
 [~ 286]
 [~ 287]
 [~ 288]
-[~ 289]
-[~ 290]
+The more HP the target has left, the greater this move’s power\n(ranging between 1 and 120).
+Gives the target the Bound status.
 [~ 291]
 [~ 292]
 [~ 293]
@@ -10012,8 +10145,8 @@ Has a 30% chance of burning the target. Cures the user and\ntarget of being froz
 [~ 576]
 [~ 577]
 [~ 578]
-[~ 579]
-[~ 580]
+Gives the target the Bound status.
+The less HP the user has left, the lower this move’s power\n(ranging between 1 and 150).
 [~ 581]
 [~ 582]
 [~ 583]
@@ -10050,7 +10183,7 @@ Gives the opponent’s side the Spikes status.
 Has a 30% chance of confusing the target. If this move misses\nor fails, the user takes damage equal to 1/2 of its max HP.
 This move’s power is increased by 50 for each time that a\nPokémon in the user’s party has fainted.
 Lowers the target’s Sp. Def stat by 2 stages.
-[~ 617]
+Boosts the user’s Attack, Defense, or Speed stat by 1 stage.\nWhich stat is boosted depends on the form of the Tatsugiri\nin the user’s mouth.
 Lowers the target’s Defense stat by 2 stages and boosts its\nAttack stat by 2 stages.
 [~ 619]
 The user attacks 1 to 10 times in a row. The attack ends if the\nuser misses.
@@ -10060,7 +10193,7 @@ Revives a Pokémon in the user’s party that has fainted and\nrestores 1/2 of t
 Gives the target the Salt Cured status.
 [~ 625]
 Removes the Bound and Leech Seeded statuses from the user\nand removes the Sticky Web, Stealth Rock, Spikes, and Toxic\nSpikes statuses from the user’s side. Poisons targets.
-[~ 627]
+The Abilities of the user and its ally become the same as\nthe target’s.
 [~ 628]
 This move never misses.
 This move never misses and is always a critical hit.
@@ -10106,7 +10239,7 @@ Confuses the target if its stats were boosted during the turn this\nmove is used
 This move’s power is doubled if the user couldn’t act or its move\nmissed or failed on the previous turn.
 If this move misses or fails, the user takes damage equal to 1/2\nof its max HP. If the target has the Minimized status, this move’s\npower is doubled and it will be sure to hit.
 Gives the target the Healing Prevented status for 2 turns.
-Makes the target flinch. This move fails if the target isn’t about\nto use a priority attack.
+Makes the target flinch. This move fails unless the target has\nchosen a priority attack and has not yet attacked during the turn\nthis move is used.
 ~~~~~~~~~~~~~~~
 Text File : wazaname
 ~~~~~~~~~~~~~~~
@@ -10256,7 +10389,7 @@ Sky Attack
 Transform
 Bubble
 Dizzy Punch
-Spore
+[~ 146]
 Flash
 Psywave
 Splash
@@ -11382,17 +11515,17 @@ Mega Skarmory
 
 
 [~ 334]
-[~ 335]
+
 [~ 336]
 [~ 337]
 [~ 338]
-[~ 339]
+
 [~ 340]
 [~ 341]
 [~ 342]
 
-[~ 344]
-[~ 345]
+
+
 [~ 346]
 [~ 347]
 [~ 348]
@@ -11408,7 +11541,7 @@ Mega Skarmory
 [~ 358]
 
 Normal
-[~ 361]
+
 [~ 362]
 
 [~ 364]
@@ -11435,11 +11568,11 @@ Mega Absol Z
 [~ 385]
 [~ 386]
 
-[~ 388]
-[~ 389]
-[~ 390]
-[~ 391]
-[~ 392]
+
+
+
+
+
 [~ 393]
 [~ 394]
 [~ 395]
@@ -11535,7 +11668,7 @@ Mega Lucario Z
 
 
 
-[~ 488]
+
 
 [~ 490]
 [~ 491]
@@ -11547,9 +11680,9 @@ Rotom
 [~ 497]
 [~ 498]
 [~ 499]
-[~ 500]
-[~ 501]
-[~ 502]
+
+Mega Heatran
+
 [~ 503]
 [~ 504]
 [~ 505]
@@ -11685,7 +11818,7 @@ Mega Chandelure
 [~ 635]
 [~ 636]
 
-[~ 638]
+
 [~ 639]
 [~ 640]
 
@@ -11709,9 +11842,9 @@ Mega Golurk
 
 [~ 660]
 
-[~ 662]
-[~ 663]
-[~ 664]
+
+
+
 [~ 665]
 [~ 666]
 [~ 667]
@@ -11983,8 +12116,8 @@ Full Belly Mode
 [~ 933]
 [~ 934]
 [~ 935]
-[~ 936]
-[~ 937]
+
+
 [~ 938]
 [~ 939]
 [~ 940]
@@ -12020,7 +12153,7 @@ Male
 
 [~ 971]
 [~ 972]
-[~ 973]
+
 [~ 974]
 [~ 975]
 Zero Form
@@ -12043,10 +12176,10 @@ Family of Three
 [~ 993]
 
 Mega Baxcalibur
-[~ 996]
-[~ 997]
-[~ 998]
-[~ 999]
+Curly Form
+Mega Tatsugiri
+Mega Tatsugiri
+Mega Tatsugiri
 [~ 1000]
 [~ 1001]
 [~ 1002]
@@ -12055,7 +12188,7 @@ Mega Baxcalibur
 [~ 1005]
 [~ 1006]
 Green Plumage
-[~ 1008]
+
 [~ 1009]
 [~ 1010]
 [~ 1011]
@@ -12064,7 +12197,7 @@ Green Plumage
 
 Mega Glimmora
 [~ 1016]
-[~ 1017]
+
 [~ 1018]
 [~ 1019]
 [~ 1020]
@@ -12259,8 +12392,8 @@ Mega Absol
 Mega Glalie
 Mega Salamence
 Mega Metagross
-[~ 1212]
-[~ 1213]
+Mega Latias
+Mega Latios
 [~ 1214]
 [~ 1215]
 [~ 1216]
@@ -12343,7 +12476,7 @@ Galarian Form
 [~ 1293]
 [~ 1294]
 [~ 1295]
-[~ 1296]
+Battle Bond
 [~ 1297]
 [~ 1298]
 [~ 1299]
@@ -12547,8 +12680,8 @@ Female
 [~ 1497]
 Hero Form
 Family of Four
-[~ 1500]
-[~ 1501]
+Droopy Form
+Stretchy Form
 Blue Plumage
 Yellow Plumage
 White Plumage
@@ -12886,17 +13019,17 @@ Text File : zkn_weight
 485 lbs.
 177.3 lbs.
 [~ 324]
-[~ 325]
+157.6 lbs.
 [~ 326]
 [~ 327]
 [~ 328]
-[~ 329]
+180.8 lbs.
 [~ 330]
 [~ 331]
 [~ 332]
 45.4 lbs.
-[~ 334]
-[~ 335]
+88.8 lbs.
+115.7 lbs.
 [~ 336]
 [~ 337]
 [~ 338]
@@ -12912,7 +13045,7 @@ Text File : zkn_weight
 [~ 348]
 357.1 lbs.
 1.8 lbs.
-[~ 351]
+48.5 lbs.
 [~ 352]
 27.6 lbs.
 [~ 354]
@@ -12937,11 +13070,11 @@ Text File : zkn_weight
 [~ 373]
 [~ 374]
 1212.5 lbs.
-[~ 376]
-[~ 377]
-[~ 378]
-[~ 379]
-[~ 380]
+507.1 lbs.
+385.8 lbs.
+451.9 lbs.
+88.2 lbs.
+132.3 lbs.
 [~ 381]
 [~ 382]
 [~ 383]
@@ -13034,7 +13167,7 @@ Text File : zkn_weight
 57.1 lbs.
 93.7 lbs.
 641.5 lbs.
-[~ 473]
+75 lbs.
 114.6 lbs.
 [~ 475]
 [~ 476]
@@ -13045,8 +13178,8 @@ Text File : zkn_weight
 [~ 481]
 [~ 482]
 [~ 483]
-[~ 484]
-[~ 485]
+948 lbs.
+925.9 lbs.
 [~ 486]
 [~ 487]
 [~ 488]
@@ -13175,7 +13308,7 @@ Text File : zkn_weight
 [~ 611]
 [~ 612]
 573.2 lbs.
-[~ 614]
+326.3 lbs.
 [~ 615]
 [~ 616]
 24.3 lbs.
@@ -13198,9 +13331,9 @@ Text File : zkn_weight
 352.7 lbs.
 [~ 635]
 101.4 lbs.
-[~ 637]
-[~ 638]
-[~ 639]
+551.2 lbs.
+573.2 lbs.
+440.9 lbs.
 [~ 640]
 [~ 641]
 [~ 642]
@@ -13454,8 +13587,8 @@ Text File : zkn_weight
 [~ 890]
 [~ 891]
 [~ 892]
-[~ 893]
-[~ 894]
+319.7 lbs.
+440.9 lbs.
 [~ 895]
 [~ 896]
 [~ 897]
@@ -13491,7 +13624,7 @@ Text File : zkn_weight
 352.7 lbs.
 [~ 928]
 [~ 929]
-[~ 930]
+485 lbs.
 [~ 931]
 [~ 932]
 132.7 lbs.
@@ -13512,7 +13645,7 @@ Text File : zkn_weight
 [~ 948]
 [~ 949]
 463 lbs.
-[~ 951]
+17.6 lbs.
 [~ 952]
 [~ 953]
 [~ 954]
@@ -13521,7 +13654,7 @@ Text File : zkn_weight
 [~ 957]
 [~ 958]
 5.3 lbs.
-[~ 960]
+81.6 lbs.
 [~ 961]
 [~ 962]
 [~ 963]
@@ -13529,7 +13662,7 @@ Text File : zkn_weight
 [~ 965]
 99.2 lbs.
 [~ 967]
-[~ 968]
+60 lbs.
 [~ 969]
 [~ 970]
 [~ 971]
@@ -13705,8 +13838,8 @@ Text File : zkn_weight
 772.1 lbs.
 248.2 lbs.
 2078.7 lbs.
-[~ 1144]
-[~ 1145]
+114.6 lbs.
+154.3 lbs.
 [~ 1146]
 [~ 1147]
 [~ 1148]
@@ -13738,7 +13871,7 @@ Text File : zkn_weight
 .7 lbs.
 [~ 1175]
 [~ 1176]
-[~ 1177]
+1256.6 lbs.
 [~ 1178]
 [~ 1179]
 [~ 1180]
@@ -13802,7 +13935,7 @@ Text File : zkn_weight
 [~ 1238]
 198.4 lbs.
 86 lbs.
-[~ 1241]
+88.2 lbs.
 [~ 1242]
 88.2 lbs.
 [~ 1244]
@@ -13998,11 +14131,11 @@ Text File : zkn_weight
 48.5 lbs.
 6.2 lbs.
 694.5 lbs.
-[~ 1437]
-[~ 1438]
-[~ 1439]
-[~ 1440]
-[~ 1441]
+17.6 lbs.
+17.6 lbs.
+52.9 lbs.
+52.9 lbs.
+52.9 lbs.
 5.3 lbs.
 5.3 lbs.
 5.3 lbs.

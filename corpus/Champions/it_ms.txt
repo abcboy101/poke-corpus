@@ -30,7 +30,7 @@ Non puoi ricevere tutti i regali perché non hai\nabbastanza spazio.
 Perfezionista delle Lotte in Singolo
 Perfezionista delle Lotte in Doppio
 Collezionista di giacche e felpe
-Ottieni [Digit:3digits ] felpe, giacche o altri capispalla\n(maglie e top non contano).
+Ottieni [Digit:3digits ] giacche, felpe, o capi intermedi\n(maglie e top non contano).
 Collezionista di pantaloni
 Ottieni [Digit:3digits ] pantaloni, pantaloncini\no bermuda.
 Icona delle icone
@@ -322,10 +322,11 @@ Lotta! (Allenatore)
 Lotta! (Allenatore)
 Lotta! (Allenatore)
 Casuale
+[~ 13]
 Sfida! (Palalotte)
 Sfida! (Arena della palestra)
-[~ 15]
 [~ 16]
+[~ 17]
 Questa musica per la lotta richiede un abbonamento.\nVuoi acquistare un abbonamento?
 Richiede un abbonamento a pagamento.
 Non hai nessuna musica di questo gioco o questi giochi.
@@ -349,6 +350,14 @@ Lotta! (Team Flare Nouveau)
 Lotta! (Elisio)
 Lotta! (Team Flare)
 Lotta! (Elisio)
+Lotta! (Pokémon selvatico)
+Lotta! (Regirock/Regice/Registeel)
+Lotta! (Pokémon leggendario)
+Lotta! (Pokémon leggendario)
+Lotta! (Ornella, Erede)
+Lotta! (Pokémon selvatico)
+Lotta! (giganti leggendari)
+Lotta! (gente di Hisui)
 ~~~~~~~~~~~~~~~
 Text File : bgm_series
 ~~~~~~~~~~~~~~~
@@ -366,6 +375,7 @@ Pokémon Sole e Pokémon Luna
 Pokémon: Let’s Go, Pikachu! e Pokémon: Let’s Go, Eevee!
 Pokémon Spada e Pokémon Scudo
 Pokémon Diamante Lucente e Pokémon Perla Splendente
+Leggende Pokémon: Arceus
 Pokémon Scarlatto e Pokémon Violetto
 Pokémon Champions
 Leggende Pokémon: Z-A
@@ -427,11 +437,24 @@ Vuoi eliminare questa Squadra Lotta?
 Vuoi copiare qui la Squadra Lotta?\nNota: la Squadra Lotta salvata in questo slot verrà sovrascritta.
 Scegli dove copiare la Squadra Lotta.
 Seleziona una Squadra Lotta.
+Sostituisci Pokémon
+Sostituisci Pokémon
+Aggiungi Pokémon
+Info
+Allenamento
+Converti in\nstandard
+Scegli un Pokémon.
+[~ 62]
+[~ 63]
+I Pokémon con restrizioni inclusi nella squadra\nsuperano il numero consentito.
 ~~~~~~~~~~~~~~~
 Text File : btl_app
 ~~~~~~~~~~~~~~~
 [Name:TrainerName ]
 Se abbandoni la lotta, conterà come una sconfitta ai fini\ndel risultato. Va bene?
+[~ 2]
+[~ 3]
+[~ 4]
 Omnicerchio
 Indietro
 [Name:Move ]
@@ -477,12 +500,13 @@ Megaevoluzione
 [Name:PokemonNickname ] usa\n[Name:Item Idx="1" ]
 alla fine del turno
 [Name:Effective ]
-[~ 47]
+[~ 50]
 [Digit:3digits ]
 /[Digit:3digits ]
 [Digit:2digits Idx="1" ]
 alla fine della lotta
 Comunicazione in corso...
+[~ 56]
 Vuoi interrompere il tutorial?\n[System:Color r="255" g="128" b="128" a="255" ]Nota: il tutorial non verrà considerato completato.[System:Color a="255" ]
 Vuoi interrompere il tutorial?
 Vuoi saltare il tutorial?\n[System:Color r="255" g="128" b="128" a="255" ]Nota: il tutorial verrà considerato completato.[System:Color a="255" ]
@@ -983,22 +1007,24 @@ L’illusione [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario aumenta al massimo il suo Attacco!
 [~ 198]
 [~ 199]
+[~ 200]
+[~ 201]
 [Name:PokemonNickname ] fa pressione!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario fa pressione!
 [Name:PokemonNickname ] trova [IT:IndArt Ref="1" Force="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario trova\n[IT:IndArt Ref="1" Force="1" ][Name:ItemClassified Idx="1" ]!
 Lo strumento di [Name:PokemonNickname ] non può essere rubato!
 Lo strumento [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname ] avversario non può essere rubato!
-[~ 206]
-[~ 207]
-[~ 208]
-[~ 209]
-[~ 210]
-[~ 211]
+[Name:PokemonNickname ] non ingrana!
+[IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario non ingrana!
+[Name:PokemonNickname ] ritrova lo slancio!
+[IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario ritrova lo slancio!
 [~ 212]
 [~ 213]
 [~ 214]
 [~ 215]
+[~ 216]
+[~ 217]
 [Name:PokemonNickname ] scambia la sua abilità con il bersaglio!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario scambia la sua abilità con il bersaglio!
 [Name:PokemonNickname ] si prepara a ricevere il colpo!
@@ -1097,8 +1123,8 @@ L’effetto dell’elettromagnetismo di [Name:PokemonNickname ] è terminato!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario sta per assopirsi!
 [Name:PokemonNickname ] è al centro dell’attenzione!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è al centro dell’attenzione!
-[~ 314]
-[~ 315]
+[~ 316]
+[~ 317]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] scambia con il bersaglio\nle modifiche ad Attacco e Attacco Speciale!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario scambia con il bersaglio\nle modifiche ad Attacco e Attacco Speciale!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] scambia con il bersaglio\nle modifiche a Difesa e Difesa Speciale!
@@ -1107,8 +1133,8 @@ L’effetto dell’elettromagnetismo di [Name:PokemonNickname ] è terminato!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario scambia il suo strumento\ncon quello del bersaglio!
 [Name:PokemonNickname ] ottiene [IT:IndArt Ref="1" Force="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario ottiene\n[IT:IndArt Ref="1" Force="1" ][Name:ItemClassified Idx="1" ]!
-[~ 324]
-[~ 325]
+[~ 326]
+[~ 327]
 [Name:PokemonNickname ] riceve i benefici effetti di Curardore!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario riceve i benefici effetti di Curardore!
 Il desiderio di [Name:PokemonNickname ] si avvera!
@@ -1135,10 +1161,10 @@ L’effetto della mossa Accumulo [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][N
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario assorbe sostanze nutritive con le radici!
 [Name:PokemonNickname ] è ancorato al suolo grazie alle radici!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è ancorato al suolo grazie alle radici!
-[~ 352]
-[~ 353]
 [~ 354]
 [~ 355]
+[~ 356]
+[~ 357]
 [Name:PokemonNickname ] torna d[IT:A_DefArt Ref="1" ][Name:TrainerName Idx="1" ]!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario torna d[IT:A_DefArt Ref="1" ][Name:TrainerName Idx="1" ]!
 [Name:PokemonNickname ] inverte l’Attacco con la Difesa!
@@ -1173,8 +1199,8 @@ Il sostituto [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname 
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è intrappolato nel mulinello!
 [Name:PokemonNickname ] è intrappolato in un turbine di fuoco!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è intrappolato in un turbine di fuoco!
-[~ 390]
-[~ 391]
+[Name:PokemonNickname ] è intrappolato in un turbine di magma!
+[IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è intrappolato in un turbine di magma!
 [Name:PokemonNickname ] è intrappolato da Sabbiotomba!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è intrappolato da Sabbiotomba!
 [Name:PokemonNickname ] non ha più mosse da sferrare!
@@ -1193,10 +1219,10 @@ Rocce aguzze colpiscono [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonN
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario crea una dimensione distorta!
 Il conto alla rovescia di Ultimocanto per [Name:PokemonNickname ] scende a [Digit:1digit Idx="1" ]!
 [Ctrl1:battle_oneline ]Il conto alla rovescia di Ultimocanto per\n[IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] avversario scende a [Digit:1digit Idx="1" ]!
-[~ 410]
-[~ 411]
 [~ 412]
 [~ 413]
+[~ 414]
+[~ 415]
 [Name:PokemonNickname ] non può più scappare!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario non può più scappare!
 [Name:PokemonNickname ] non può scappare!
@@ -1246,8 +1272,8 @@ Viene prelevata energia d[IT:ForceMasculine ][IT:A_DefArt Force="1" ][Name:Pokem
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario perde qualche PS!
 Ma [Name:PokemonNickname ] non ha strumenti da usare!
 Ma [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] avversario non ha strumenti da usare!
-[~ 463]
-[~ 464]
+[~ 465]
+[~ 466]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] agisce più rapidamente del normale\ngrazie [IT:A_DefArt Ref="1" Force="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario agisce più rapidamente del normale\ngrazie a [IT:IndArt Ref="1" Force="1" ][Name:ItemClassified Idx="1" ]!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] aumenta la precisione della sua\nprossima mossa con [IT:DefArt Ref="1" Force="1" ][Name:ItemClassified Idx="1" ]!
@@ -1274,8 +1300,8 @@ Ma [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] avversario 
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è colpito dalla maledizione!
 [Name:PokemonNickname ] presagisce l’attacco imminente!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario presagisce l’attacco\nimminente!
-[~ 491]
-[~ 492]
+[~ 493]
+[~ 494]
 [Name:PokemonNickname ] subisce [Name:Move Idx="1" ]!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario subisce [Name:Move Idx="1" ]!
 [Name:PokemonNickname ] non riesce a rimanere in aria a causa della gravità alterata!
@@ -1316,14 +1342,14 @@ Aromavelo protegge [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickna
 [Ctrl1:battle_oneline ]La prossima mossa [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname ] avversario\ndiventa di tipo Elettro a causa di Elettrocontagio!
 [Ctrl1:battle_oneline ][IT:DefArtCap Ref="1" Force="1" ][Name:ItemClassified Idx="1" ] protegg[IT:Qty Ref="1" S="e" P="ono" ] [Name:PokemonNickname ]\nda [Name:Move Idx="2" ]!
 [Ctrl1:battle_oneline ][IT:DefArtCap Ref="1" Force="1" ][Name:ItemClassified Idx="1" ] protegg[IT:Qty Ref="1" S="e" P="ono" ] [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ]\navversario da [Name:Move Idx="2" ]!
-[~ 533]
-[~ 534]
+[~ 535]
+[~ 536]
 L’abilità Aurafolletto di [Name:PokemonNickname ] è attiva.
 L’abilità Aurafolletto [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname ] avversario è attiva.
 Il Campo Elettrico protegge [Name:PokemonNickname ]!
 Il Campo Elettrico protegge [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] avversario!
-[~ 539]
-[~ 540]
+[~ 541]
+[~ 542]
 [Name:PokemonNickname ] subisce dei danni!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario subisce dei danni!
 [Name:PokemonNickname ] dà [IT:DefArt Ref="1" Force="1" ][Name:Item Idx="1" ] [IT:Ad Ref="2" Force="1" ][Name:PokemonNickname Idx="2" ]!
@@ -1332,14 +1358,12 @@ Il Campo Elettrico protegge [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:Poke
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario rimane impigliato nella Rete Vischiosa!
 Il Campo Nebbioso protegge [Name:PokemonNickname ]!
 Il Campo Nebbioso protegge [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] avversario!
-[~ 549]
-[~ 550]
+[~ 551]
+[~ 552]
 [Name:PokemonNickname ] subisce l’assillo di [Name:PokemonNickname Idx="1" ]!
 [Name:PokemonNickname ] subisce l’assillo [IT:ForceMasculine ][IT:Di_DefArt Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ] avversario!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario subisce l’assillo di [Name:PokemonNickname Idx="1" ]!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario subisce l’assillo\n[IT:ForceMasculine ][IT:Di_DefArt Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ] bersaglio!
-[~ 555]
-[~ 556]
 [~ 557]
 [~ 558]
 [~ 559]
@@ -1419,70 +1443,72 @@ Il Campo Nebbioso protegge [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:Pokem
 [~ 633]
 [~ 634]
 [~ 635]
+[~ 636]
+[~ 637]
 [Name:PokemonNickname ] scambia la sua Velocità con quella del bersaglio!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario scambia la sua Velocità\ncon quella del bersaglio!
 Le fiamme di [Name:PokemonNickname ] si sono spente!
 Le fiamme [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname ] avversario si sono spente!
 Colpo Infernale impedisce [IT:Ad Force="1" ][Name:PokemonNickname ] di usare la mossa!
 Colpo Infernale impedisce [IT:ForceMasculine ][IT:A_DefArt Force="1" ][Name:PokemonNickname ] avversario di usare la mossa!
-[~ 642]
-[~ 643]
 [~ 644]
 [~ 645]
+[~ 646]
+[~ 647]
 Il Campo Psichico protegge [Name:PokemonNickname ]!
 Il Campo Psichico protegge [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] avversario!
 [Name:PokemonNickname ] inizia a scaldare il becco!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario inizia a scaldare il becco!
-[~ 650]
-[~ 651]
 [~ 652]
 [~ 653]
 [~ 654]
+[~ 655]
+[~ 656]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] costringe [Name:PokemonNickname Idx="1" ]\na ripetere immediatamente la mossa!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] costringe [IT:ForceMasculine ][IT:DefArt Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ]\navversario a ripetere immediatamente la mossa!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario costringe [Name:PokemonNickname Idx="1" ]\na ripetere immediatamente la mossa!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario costringe [IT:ForceMasculine ][IT:DefArt Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ]\nbersaglio a ripetere immediatamente la mossa!
 L’abilità [Name:Ability Idx="1" ] di [Name:PokemonNickname ] è passata all’alleato!
 [Ctrl1:battle_oneline ]L’abilità [Name:Ability Idx="1" ] [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname ]\navversario è passata all’alleato!
-[~ 661]
-[~ 662]
 [~ 663]
+[~ 664]
+[~ 665]
 [Name:PokemonNickname ] è stato smascherato!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è stato smascherato!
-[~ 666]
-[~ 667]
-[~ 668]
-[~ 669]
+[Name:PokemonNickname ] avverte la forza di un legame profondo!
+[IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario avverte la forza di un legame profondo!
+[~ 670]
+[~ 671]
 La protezione fallisce! [Name:PokemonNickname ] subisce dei danni!
 La protezione fallisce! [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario subisce dei danni!
-[~ 672]
-[~ 673]
 [~ 674]
 [~ 675]
 [~ 676]
 [~ 677]
 [~ 678]
 [~ 679]
+[~ 680]
+[~ 681]
 Spalle al Muro impedisce [IT:Ad Force="1" ][Name:PokemonNickname ] di fuggire!
 Spalle al Muro impedisce [IT:ForceMasculine ][IT:A_DefArt Force="1" ][Name:PokemonNickname ] avversario di fuggire!
-[~ 682]
-[~ 683]
 [~ 684]
 [~ 685]
 [~ 686]
 [~ 687]
+[~ 688]
+[~ 689]
 [Name:PokemonNickname ] ha invertito gli effetti attivi nelle due metà del campo!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario ha invertito gli effetti attivi nelle due metà\ndel campo!
 [Name:PokemonNickname ] è rimasto incastrato nella Tagliola!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è rimasto incastrato nella Tagliola!
 Tentacolock impedisce [IT:Ad Force="1" ][Name:PokemonNickname ] di fuggire!
 Tentacolock impedisce [IT:ForceMasculine ][IT:A_DefArt Force="1" ][Name:PokemonNickname ] avversario di fuggire!
-[~ 694]
-[~ 695]
 [~ 696]
 [~ 697]
 [~ 698]
 [~ 699]
+[~ 700]
+[~ 701]
 [Name:PokemonNickname ] è sostituito grazie allo Zainofuga!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è sostituito grazie allo Zainofuga!
 [Name:PokemonNickname ] riacquisisce il suo tipo originario!
@@ -1497,20 +1523,20 @@ La forza dell’universo pervade [IT:ForceMasculine ][IT:DefArt Force="1" ][Name
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] scioglie [IT:DefArt Ref="2" ][Name:Item Idx="2" ]\n[IT:ForceMasculine ][IT:Di_DefArt Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ] avversario!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario scioglie [IT:DefArt Ref="2" ][Name:Item Idx="2" ]\ndi [Name:PokemonNickname Idx="1" ]!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario scioglie [IT:DefArt Ref="2" ][Name:Item Idx="2" ]\n[IT:ForceMasculine ][IT:Di_DefArt Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ] bersaglio!
-[~ 714]
-[~ 715]
 [~ 716]
 [~ 717]
+[~ 718]
+[~ 719]
 L’abilità [Name:Ability Idx="1" ] rende più veloce [Name:PokemonNickname ]!
 [Ctrl1:battle_oneline ]L’abilità [Name:Ability Idx="1" ] rende più veloce\n[IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] avversario!
 Fallisce su [Name:PokemonNickname ]!
 Fallisce [IT:ForceMasculine ][IT:Su_DefArt Force="1" ][Name:PokemonNickname ] avversario!
-[~ 722]
-[~ 723]
-[~ 724]
-[~ 725]
-[~ 726]
-[~ 727]
+[Name:PokemonNickname Idx="1" ] intrappola [Name:PokemonNickname ]!
+[IT:ForceMasculine ][IT:DefArtCap Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ] avversario intrappola [Name:PokemonNickname ]!
+[Name:PokemonNickname Idx="1" ] intrappola [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] avversario!
+[IT:ForceMasculine ][IT:DefArtCap Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ] avversario intrappola [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] bersaglio!
+[~ 728]
+[~ 729]
 [Name:PokemonNickname ] non è più assonnato!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario non è più assonnato!
 [Name:PokemonNickname ] è già assonnato.
@@ -1529,16 +1555,14 @@ Fallisce [IT:ForceMasculine ][IT:Su_DefArt Force="1" ][Name:PokemonNickname ] av
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario sta per fare una battuta!
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] ha usato tutta la sua elettricità!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario ha usato tutta la sua elettricità!
-[~ 746]
-[~ 747]
 [~ 748]
 [~ 749]
+[~ 750]
+[~ 751]
 [Name:PokemonNickname ] torna dopo essersi trasformato!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario torna dopo essersi trasformato!
-[~ 752]
-[~ 753]
-[~ 754]
-[~ 755]
+[Ctrl1:battle_oneline ][Name:PokemonNickname ] è stato inghiottito da [Name:PokemonNickname Idx="1" ] con la funzione\ndi Torre di Comando!
+[Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario è stato inghiottito da [Name:PokemonNickname Idx="1" ]\ncon la funzione di Torre di Comando!
 [~ 756]
 [~ 757]
 [~ 758]
@@ -1561,19 +1585,19 @@ Fallisce [IT:ForceMasculine ][IT:Su_DefArt Force="1" ][Name:PokemonNickname ] av
 [~ 775]
 [~ 776]
 [~ 777]
+[~ 778]
+[~ 779]
 [Name:PokemonNickname ] ha ricevuto vigore dai suoi compagni sconfitti!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario ha ricevuto vigore dai suoi compagni\nsconfitti!
-[~ 780]
-[~ 781]
-[~ 782]
-[~ 783]
+[Name:PokemonNickname ] ha copiato le modifiche alle statistiche del suo alleato!
+[Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario ha copiato le modifiche alle statistiche\ndel suo alleato!
 [~ 784]
 [~ 785]
 [~ 786]
+[~ 787]
+[~ 788]
 [Ctrl1:battle_oneline ][Name:PokemonNickname ] ha copiato le modifiche alle statistiche avversarie\nusando la Foglia carbone!
 [Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario ha copiato le modifiche alle statistiche\navversarie usando la Foglia carbone!
-[~ 789]
-[~ 790]
 [~ 791]
 [~ 792]
 [~ 793]
@@ -1590,16 +1614,18 @@ Fallisce [IT:ForceMasculine ][IT:Su_DefArt Force="1" ][Name:PokemonNickname ] av
 [~ 804]
 [~ 805]
 [~ 806]
+[~ 807]
+[~ 808]
 [Name:PokemonNickname Idx="1" ] beve il tè che [Name:PokemonNickname ] gli ha preparato!
 [Ctrl1:battle_oneline ][Name:PokemonNickname Idx="1" ] beve il tè che [IT:ForceMasculine ][IT:DefArt Force="1" ][Name:PokemonNickname ] avversario gli ha\npreparato!
-[~ 809]
-[~ 810]
 [~ 811]
 [~ 812]
 [~ 813]
 [~ 814]
 [~ 815]
 [~ 816]
+[~ 817]
+[~ 818]
 [Name:PokemonNickname ] è ricoperto di sciroppo!
 [IT:DefArtCap ][IT:ForceMasculine ][Name:PokemonNickname ] avversario è ricoperto di sciroppo!
 Dallo sciroppo di [Name:PokemonNickname ] si leva un dolce profumino!
@@ -1607,9 +1633,9 @@ Dallo sciroppo [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNicknam
 [Name:PokemonNickname ] assorbe elettricità!
 [IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario assorbe elettricità!
 [Name:PokemonNickname ] fa sul serio!
-[~ 824]
-[~ 825]
 [~ 826]
+[~ 827]
+[~ 828]
 [IT:DefArtCap Ref="4" ][Name:Status Idx="4" ] di [Name:PokemonNickname ] aumenta!
 [Ctrl1:battle_oneline ][IT:DefArtCap Ref="4" ][Name:Status Idx="4" ] e [IT:DefArt Ref="5" ][Name:Status Idx="5" ] di [Name:PokemonNickname ]\naumentano!
 [Ctrl1:battle_oneline ][IT:DefArtCap Ref="4" ][Name:Status Idx="4" ], [IT:DefArt Ref="5" ][Name:Status Idx="5" ] e [IT:DefArt Ref="6" ][Name:Status Idx="6" ]\ndi [Name:PokemonNickname ] aumentano!
@@ -1770,6 +1796,8 @@ Dallo sciroppo [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNicknam
 [Ctrl1:battle_oneline ][IT:DefArtCap Ref="4" ][Name:Status Idx="4" ], [IT:DefArt Ref="5" ][Name:Status Idx="5" ] e [IT:DefArt Ref="6" ][Name:Status Idx="6" ]\n[IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname ] e [IT:ForceMasculine ][IT:Di_DefArt Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ] avversari non possono\r\ndiminuire di più!
 [Ctrl1:battle_oneline ][IT:DefArtCap Ref="4" ][Name:Status Idx="4" ], [IT:DefArt Ref="5" ][Name:Status Idx="5" ], [IT:DefArt Ref="6" ][Name:Status Idx="6" ]\ne [IT:DefArt Ref="7" ][Name:Status Idx="7" ] [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname ] e [IT:ForceMasculine ][IT:Di_DefArt Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ]\r\navversari non possono diminuire di più!
 [Ctrl1:battle_oneline ][IT:DefArtCap Ref="4" ][Name:Status Idx="4" ], [IT:DefArt Ref="5" ][Name:Status Idx="5" ], [IT:DefArt Ref="6" ][Name:Status Idx="6" ],\n[IT:DefArt Ref="7" ][Name:Status Idx="7" ] e [IT:DefArt Ref="8" ][Name:Status Idx="8" ] [IT:ForceMasculine ][IT:Di_DefArt Force="1" ][Name:PokemonNickname ]\r\ne [IT:ForceMasculine ][IT:Di_DefArt Ref="1" Force="1" ][Name:PokemonNickname Idx="1" ] avversari non possono diminuire di più!
+[Ctrl1:battle_oneline ][Name:PokemonNickname ] obbedisce agli ordini della Torre di Comando e mantiene\nla posizione!
+[Ctrl1:battle_oneline ][Ctrl1:battle_oneline ][IT:ForceMasculine ][IT:DefArtCap Force="1" ][Name:PokemonNickname ] avversario obbedisce agli ordini della Torre di Comando\ne mantiene la posizione!
 ~~~~~~~~~~~~~~~
 Text File : btl_state_syn
 ~~~~~~~~~~~~~~~
@@ -1806,7 +1834,7 @@ Costringe il Pokémon a usare solamente\nl’ultima mossa sferrata prima di entr
 Ripetizione
 Neutralizza l’effetto dell’abilità del Pokémon.
 Abilità bloccata
-Fa sì che il Pokémon non possa usare la stessa\nmossa più volte di seguito.
+Impedisce al Pokémon di usare la stessa mossa\npiù volte di seguito.
 Ripetizione bloccata
 Raddoppia la Velocità.
 Vento in coda
@@ -1859,7 +1887,7 @@ Rende il Pokémon anche di tipo Erba.
 Malocchio del bosco
 Alla fine di ogni turno, infligge al Pokémon danni\npari a 1/8 dei suoi PS massimi e fa recuperare\nPS in quantità uguale a chi si trova nella\nposizione di chi ha causato lo stato.\nNon ha effetto sui Pokémon di tipo Erba.
 Seme parassita
-Alla fine di ogni turno per 4 o 5 turni, infligge\ndanni al Pokémon pari a 1/8 dei suoi PS massimi\ne impedisce inoltre la sostituzione.
+Alla fine di ogni turno per 4 o 5 turni, infligge\ndanni al Pokémon pari a 1/8 dei suoi PS massimi\ne impedisce inoltre la sostituzione.\nNon ha effetto sui Pokémon di tipo Spettro.
 Imprigionamento
 Costringe il Pokémon ad attaccare per 2 o 3\nturni senza poter eseguire altre azioni.\nAl termine di questo periodo, gli causa inoltre\nlo stato Confusione.
 Collera
@@ -1926,11 +1954,11 @@ Minimizzato
 Inverte l’Attacco con la Difesa.
 Statistiche scambiate
 Aumenta del 50% la potenza delle mosse\ndi tipo Fuoco.
-Fuocardore
-[~ 154]
-[~ 155]
-[~ 156]
-[~ 157]
+Carica infuocata
+Fa sì che il Pokémon entri nella bocca\ndi Dondozo e non venga colpito dalle\nmosse, ma non possa nemmeno agire.
+Torre di comando
+Fa sì che il Pokémon accolga un Tatsugiri\ndentro la sua bocca. Impedisce la sostituzione.
+Torre di comando
 Impedisce la sostituzione sia del Pokémon che ha\ncausato lo stato che del bersaglio.
 Morsostretto
 Aumenta del 20% la precisione della prossima\nmossa usata.
@@ -1953,6 +1981,7 @@ La sfida contro [IT:DefArt ][Name:TrainerName ] si è conclusa in parità!
 La sfida si è conclusa in parità!
 La sfida non è più valida e quindi si conclude qui.
 La sfida non è più valida e quindi si conclude qui.
+[~ 15]
 Ma fallisce!
 È iperefficace!!
 È superefficace!
@@ -2031,9 +2060,9 @@ L’altro giocatore ha esaurito il tempo a sua disposizione!\nLa lotta finisce q
 Hai esaurito il tempo a tua disposizione!\nLa lotta finisce qui!
 Sei rimast[IT:Gen Ref="255" M="o" F="a" ] inattiv[IT:Gen Ref="255" M="o" F="a" ] per troppo tempo. La lotta finisce qui!
 L’altro giocatore è rimasto inattivo per troppo tempo. La lotta finisce qui!
-[~ 93]
 [~ 94]
 [~ 95]
+[~ 96]
 La lotta finisce per abbandono.
 Ai piedi dei Pokémon cresce rigogliosa l’erba.
 L’erba sparisce.
@@ -2047,9 +2076,8 @@ La Rete Vischiosa ai piedi della tua squadra svanisce!
 La Rete Vischiosa ai piedi della squadra avversaria svanisce!
 Il Pokémon non può usare la mossa perché non ha mangiato una bacca!
 [Ctrl1:battle_oneline ]La perquisizione rivela che [Name:PokemonNickname ]\nha [IT:IndArt Ref="1" Force="1" ][Name:Item Idx="1" ]!
-[~ 109]
+[~ 110]
 Nel prossimo turno sarà impossibile scappare!
-[~ 111]
 [~ 112]
 [~ 113]
 [~ 114]
@@ -2081,17 +2109,18 @@ Nel prossimo turno sarà impossibile scappare!
 [~ 140]
 [~ 141]
 [~ 142]
+[~ 143]
 Nel campo si avverte una strana sensazione...
 La strana sensazione nel campo è svanita!
-[~ 145]
 [~ 146]
 [~ 147]
+[~ 148]
 Nessuno dei due Pokémon può più fuggire!
 È l’ora del tè e tutti mangiano la loro bacca!
 Ma non succede nulla!
-[~ 151]
 [~ 152]
 [~ 153]
+[~ 154]
 Non esegue la mossa perché non ha una bacca con sé!
 Questa mossa non si può usare!
 Le pulizie sono terminate!
@@ -2123,7 +2152,7 @@ Hai incluso almeno una mossa non ammessa.
 Hai incluso almeno un Pokémon con ingaggio di prova scaduto.
 Vuoi formare la Squadra Lotta?
 Squadra [Digit:2digits ]
-Hai incluso troppi Pokémon con restrizioni.
+La squadra include un numero di Pokémon con restrizioni\nsuperiore a quello consentito.
 I membri della Squadra Lotta conoscono almeno una mossa non\nammessa. Fagli imparare altre mosse tramite l’allenamento.
 ~~~~~~~~~~~~~~~
 Text File : btl_tutorial
@@ -2482,8 +2511,12 @@ Sono disponibili nuovi dati. Ritornerai alla schermata del titolo.
 Hai effettuato l’ingaggio standard di un Pokémon.\nIl Pokémon ingaggiato è stato inviato al Box.
 Non è possibile utilizzare questa funzione.
 Pass lotta premium (stagione [Name:SeasonName ] [Digit:2digits Idx="1" ])
-[~ 60]
-Al negozio
+[Name:FreeWord ]
+[Name:TransitionShort ]
+Selezione speciale disponibile ora!
+Vai alle gare
+Vai al negozio
+Vai agli ingaggi
 ~~~~~~~~~~~~~~~
 Text File : dressup
 ~~~~~~~~~~~~~~~
@@ -2531,6 +2564,7 @@ Colore rossetto
 Nei
 Lentiggini
 Non puoi cambiare il colore di capelli\ncon questa acconciatura.
+Capi intermedi
 ~~~~~~~~~~~~~~~
 Text File : dressup_main
 ~~~~~~~~~~~~~~~
@@ -2804,6 +2838,33 @@ Posa Canary
 Vittoria Canary
 Stile Canary
 Mascherina di Canary
+Posa Matière
+Vittoria Matière
+Stile Matière
+Posa Gris
+Vittoria Gris
+Stile Gris
+Giacca del rivale
+Borsello del rivale
+Maglietta di Ryon
+Pantaloni di Ryon
+Scarpe di Ryon
+Medio-corti stile Ryon
+Semiraccolti con chignon stile Villy
+Top di Villy
+Pantaloncini di Villy
+Scarpe di Villy
+Pantaloncini con cintura
+Cerchietto stile Muscat
+Copricapo di Imma
+Capelli stile Professor Willow
+Golf del Professor Willow
+Camice del Professor Willow
+Leggings del Professor Willow
+Pantaloni corti del Professor Willow
+Guanti del Professor Willow
+Scarpe del Professor Willow
+Leggings cortissimi
 ~~~~~~~~~~~~~~~
 Text File : dressup_sub
 ~~~~~~~~~~~~~~~
@@ -3062,7 +3123,7 @@ Rosa e verde
 Dragonite
 [~ 253]
 [~ 254]
-[~ 255]
+Feraligatr
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3095,6 +3156,22 @@ Nero e arancione
 Grigio chiaro
 Nero e arancione
 Giallo limone
+Denim indaco
+Rosa shocking
+Nero e beige
+Rosa e blu
+Blu scuro
+Nero e verde
+Pancham e Buneary
+Chandelure
+Blu
+Nero e verde
+Bianco
+Nero e verde
+[~ 300]
+[~ 301]
+[~ 302]
+Nero e grigio
 ~~~~~~~~~~~~~~~
 Text File : first_start
 ~~~~~~~~~~~~~~~
@@ -3178,6 +3255,7 @@ Impostazioni individuali
 Guida
 Vedi descrizione
 Cambia forma
+Nascondi interfaccia
 ~~~~~~~~~~~~~~~
 Text File : friend
 ~~~~~~~~~~~~~~~
@@ -3501,6 +3579,11 @@ I Pokémon di [System:Color r="255" g="128" b="128" a="255" ]tipo Spettro[System
 I Pokémon di [System:Color r="255" g="128" b="128" a="255" ]tipo Buio[System:Color a="255" ]:\n\n ・ sono immuni alle mosse di stato con priorità aumentata\nper effetto dell’abilità Burla.
 I Pokémon di [System:Color r="255" g="128" b="128" a="255" ]tipo Acciaio[System:Color a="255" ]:\n\n ・ sono immuni agli stati Avvelenamento e Iperavvelenamento;\n ・ non subiscono danni dallo stato Tempesta di sabbia.
 I limiti di tempo
+La scelta assistita
+Con questa opzione puoi vedere se i tuoi Pokémon sono in\nvantaggio o in svantaggio rispetto a quelli del tuo avversario.\nTale vantaggio o svantaggio viene stimato in base ai dati di lotta\nglobali delle Lotte Competitive.
+I Pokémon che hanno un vantaggio verranno contrassegnati\nda un [System:Color r="255" g="128" b="128" a="255" ]triangolo con la punta in alto[System:Color a="255" ], mentre quelli che hanno\nuno svantaggio verranno contrassegnati da un [System:Color r="255" g="128" b="128" a="255" ]triangolo[System:Color a="255" ]\n[System:Color r="255" g="128" b="128" a="255" ]con la punta in basso[System:Color a="255" ].
+Quando selezioni i Pokémon per la lotta, i Pokémon del tuo\navversario che hanno un vantaggio contro tutti i tuoi Pokémon\nverranno contrassegnati da un’[System:Color r="255" g="128" b="128" a="255" ]apposita icona di avvertimento[System:Color a="255" ].
+Puoi attivare o disattivare la scelta assistita nelle opzioni.
 Le sfide presentano vari [System:Color r="255" g="128" b="128" a="255" ]limiti di tempo[System:Color a="255" ] da rispettare.\nSe non si effettua una scelta entro i tempi prestabiliti,\nil gioco sceglierà automaticamente in modo da far\nprocedere la lotta.
 [System:Color r="255" g="128" b="128" a="255" ]Il tempo lotta[System:Color a="255" ]\n\nQuesto limite indica la durata massima dell’intera lotta.\nSe il tempo lotta esaurisce la sfida terminerà e, nel caso\ndi Lotte Competitive e Lotte Amichevoli, verrà dichiarato\nun pareggio. Le lotte terminate in pareggio non conferiscono\nPV e Punti Lotta Stagione, e il loro esito non incide sul grado\ndei partecipanti.
 [System:Color r="255" g="128" b="128" a="255" ]Il tuo tempo[System:Color a="255" ]\n\nQuesto limite indica il tempo totale a disposizione\ndi ciascun giocatore durante una lotta.\n\nSe il tuo tempo esaurisce la sfida terminerà in una [System:Color r="255" g="128" b="128" a="255" ]sconfitta[System:Color a="255" ].
@@ -3636,6 +3719,11 @@ Non puoi selezionare un Pokémon aggiunto ai preferiti.
 Seleziona i Pokémon da restituire al Pascolo Ingaggio.
 Seleziona i Pokémon da rimandare a Pokémon HOME.
 Rimanda
+Se restituisci [Name:PokemonNickname ] al Pascolo Ingaggio, non potrai\npiù ingaggiarlo.\nVuoi davvero restituirlo?
+Hai selezionato uno o più Pokémon che non potranno più essere\ningaggiati. Vuoi davvero restituirli?
+Il tuo account di Pokémon HOME è stato eliminato.\n\nSe rimandi il Pokémon a Pokémon HOME, andrà definitivamente\nperduto.\n\nVuoi davvero procedere?
+Il tuo account di Pokémon HOME è stato eliminato.\n\nSe rimandi i Pokémon a Pokémon HOME, andranno\ndefinitivamente perduti.\n\nVuoi davvero procedere?
+Restituisci al Pascolo Ingaggio
 ~~~~~~~~~~~~~~~
 Text File : initial
 ~~~~~~~~~~~~~~~
@@ -3739,7 +3827,7 @@ Riduce del 10% la precisione delle mosse avversarie\nche hanno come bersaglio qu
 Ripristina al valore normale le statistiche ridotte.\nL’effetto si attiva una volta per lotta.
 Conferisce al Pokémon il 20% di probabilità di sferrare\nle mosse prima di altre con la stessa priorità.
 Cura gli stati Infatuazione, Provocazione, Ripetizione\nbloccata, Mossa bloccata, Cura disabilitata e\nRipetizione. L’effetto si attiva una volta per lotta.
-[~ 50]
+Aumenta l’Attacco del 50%, ma, una volta usata\nuna mossa, non permette di utilizzarne altre finché\nil Pokémon non viene sostituito.
 Conferisce al Pokémon il 10% di probabilità di far\ntentennare il bersaglio quando gli infligge danni\ncon una mossa.
 Aumenta del 20% la potenza delle mosse di tipo\nColeottero.
 [~ 53]
@@ -3773,8 +3861,8 @@ Aumenta del 20% la potenza delle mosse superefficaci.
 Aumenta di 3 turni la durata degli stati Schermo di luce,\nRiflesso e Velo dell’aurora provocati da questo\nPokémon, portandola a un totale di 8 turni.
 Aumenta del 30% la potenza delle mosse, ma fa perdere\n1/10 dei PS massimi ogni volta che un attacco va\na segno.
 [~ 83]
-[~ 84]
-[~ 85]
+Causa lo stato Iperavvelenamento alla fine di ogni turno.
+Causa lo stato Scottatura alla fine di ogni turno.
 Quando il Pokémon ha tutti i PS, gli permette di resistere\na una mossa che lo manderebbe KO in un solo colpo,\ne rimanere invece con 1 PS. L’effetto si attiva una volta\nper lotta.
 Aumenta del 20% la precisione delle mosse\ndel Pokémon, se attacca dopo il bersaglio.
 Aumenta la potenza delle mosse usate più volte di fila:\ndel 20% al secondo utilizzo, del 40% al terzo e così via,\nfino a raddoppiare. L’effetto svanisce al cambio\ndi mossa.
@@ -3788,7 +3876,7 @@ Aumenta di 3 turni la durata dello stato Pioggia\nprovocato da mosse o abilità 
 Aumenta la Velocità del 50%, ma, una volta usata\nuna mossa, non permette di utilizzarne altre finché\nil Pokémon non viene sostituito.
 Permette al Pokémon di ignorare gli effetti che ne\nimpediscono la sostituzione.
 Aumenta del 30% la quantità di PS recuperati\ndalle mosse che assorbono PS, come Radicamento\no Assorbiforza.
-[~ 99]
+Aumenta l’Attacco Speciale del 50%, ma, una volta\nusata una mossa, non permette di utilizzarne altre\nfinché il Pokémon non viene sostituito.
 [~ 100]
 [~ 101]
 [~ 102]
@@ -3817,8 +3905,8 @@ Aumenta i danni inflitti dallo stato Imprigionamento\nda 1/8 a 1/6 dei PS massim
 Fa sì che il Pokémon lasci subito il campo quando\nsubisce danni da una mossa. L’effetto si attiva una volta\nper lotta.
 Aumenta del 30% la potenza di una mossa di tipo\nNormale. L’effetto si attiva una volta per lotta.
 [~ 127]
-[~ 128]
-[~ 129]
+Aumenta l’Attacco e l’Attacco Speciale del Pokémon\ndi 2 gradi quando subisce una mossa superefficace.\nL’effetto si attiva una volta per lotta.
+Aumenta la Difesa Speciale del Pokémon del 50%,\nma impedisce l’uso di mosse di stato.
 [~ 130]
 [~ 131]
 [~ 132]
@@ -3851,8 +3939,8 @@ Permette a Heracross di megaevolversi quando l’ha\ncon sé.
 Permette a Mawile di megaevolversi quando l’ha con sé.
 Permette a Manectric di megaevolversi quando l’ha\ncon sé.
 Permette a Garchomp di megaevolversi\nin MegaGarchomp quando l’ha con sé.
-[~ 162]
-[~ 163]
+Permette a Latias di megaevolversi quando l’ha con sé.
+Permette a Latios di megaevolversi quando l’ha con sé.
 Dimezza i danni subiti da una mossa superefficace\ndi tipo Folletto. L’effetto si attiva una volta per lotta.
 [~ 165]
 [~ 166]
@@ -3902,7 +3990,7 @@ Permette a Beedrill di megaevolversi quando l’ha con sé.
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Aumenta di 1 grado la Velocità del Pokémon quando\nsubisce Prepotenza. L’effetto si attiva una volta per lotta.
 Aumenta di 3 turni la durata delle modifiche al campo\nprovocate da mosse o abilità di questo Pokémon,\nportandola a un totale di 8 turni.
 Se lo stato Campo elettrico è attivo, aumenta la Difesa\ndi 1 grado. L’effetto si attiva una volta per lotta.
 Se lo stato Campo psichico è attivo, aumenta\nla Difesa Speciale di 1 grado. L’effetto si attiva\nuna volta per lotta.
@@ -3944,7 +4032,7 @@ Se lo stato Campo erboso è attivo, aumenta la Difesa\ndi 1 grado. L’effetto s
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Permette di copiare l’aumento delle statistiche di\nun Pokémon avversario. L’effetto si attiva una volta\nper lotta.
 [~ 256]
 [~ 257]
 [~ 258]
@@ -3960,7 +4048,7 @@ Permette a Meganium di megaevolversi quando l’ha\ncon sé.
 Permette a Feraligatr di megaevolversi quando l’ha\ncon sé.
 Permette a Skarmory di megaevolversi quando l’ha\ncon sé.
 Permette a Froslass di megaevolversi quando l’ha con sé.
-[~ 271]
+Permette a Heatran di megaevolversi quando l’ha con sé.
 [~ 272]
 Permette a Emboar di megaevolversi quando l’ha con sé.
 Permette a Excadrill di megaevolversi quando l’ha\ncon sé.
@@ -3995,7 +4083,7 @@ Permette a Golisopod di megaevolversi quando l’ha\ncon sé.
 [~ 303]
 Permette a Scovillain di megaevolversi quando l’ha\ncon sé.
 Permette a Baxcalibur di megaevolversi quando l’ha\ncon sé.
-[~ 306]
+Permette a Tatsugiri di megaevolversi quando l’ha con sé.
 Permette a Glimmora di megaevolversi quando l’ha\ncon sé.
 ~~~~~~~~~~~~~~~
 Text File : itemname
@@ -4050,7 +4138,7 @@ Luminpolvere
 Erbachiara
 Rapidartiglio
 Mentalerba
-[~ 50]
+Bendascelta
 Roccia di re
 Argenpolvere
 [~ 53]
@@ -4084,8 +4172,8 @@ Abilcintura
 Creta luce
 Assorbisfera
 [~ 83]
-[~ 84]
-[~ 85]
+Tossicsfera
+Fiammosfera
 Focalnastro
 Zoomlente
 Plessimetro
@@ -4099,7 +4187,7 @@ Rocciaumida
 Stolascelta
 Disfoguscio
 Granradice
-[~ 99]
+Lentiscelta
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4128,8 +4216,8 @@ Legafascia
 Pulsantefuga
 Bijounormale
 [~ 127]
-[~ 128]
-[~ 129]
+Vulneropolizza
+Corpetto assalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4162,8 +4250,8 @@ Heracrossite
 Mawilite
 Manectricite
 Garchompite
-[~ 162]
-[~ 163]
+Latiasite
+Latiosite
 Baccarcadè
 [~ 165]
 [~ 166]
@@ -4213,7 +4301,7 @@ Beedrillite
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Fifasfera
 Fissacampo
 Elettroseme
 Psicoseme
@@ -4255,7 +4343,7 @@ Erbaseme
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Foglia carbone
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4271,7 +4359,7 @@ Meganiumite
 Feraligatrite
 Skarmorite
 Froslassite
-[~ 271]
+Heatranite
 [~ 272]
 Emboarite
 Excadrillite
@@ -4306,7 +4394,7 @@ Golisopodite
 [~ 303]
 Scovillainite
 Baxcaliburite
-[~ 306]
+Tatsugirite
 Glimmorite
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc
@@ -4361,7 +4449,7 @@ Luminpolvere
 Erbachiara
 Rapidartiglio
 Mentalerba
-[~ 50]
+Bendascelta
 Roccia di re
 Argenpolvere
 [~ 53]
@@ -4395,8 +4483,8 @@ Abilcintura
 Creta luce
 Assorbisfera
 [~ 83]
-[~ 84]
-[~ 85]
+Tossicsfera
+Fiammosfera
 Focalnastro
 Zoomlente
 Plessimetro
@@ -4410,7 +4498,7 @@ Rocciaumida
 Stolascelta
 Disfoguscio
 Granradice
-[~ 99]
+Lentiscelta
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4439,8 +4527,8 @@ Legafascia
 Pulsantefuga
 Bijounormale
 [~ 127]
-[~ 128]
-[~ 129]
+Vulneropolizza
+Corpetto assalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4473,8 +4561,8 @@ Heracrossite
 Mawilite
 Manectricite
 Garchompite
-[~ 162]
-[~ 163]
+Latiasite
+Latiosite
 Baccarcadè
 [~ 165]
 [~ 166]
@@ -4524,7 +4612,7 @@ Beedrillite
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Fifasfera
 Fissacampo
 Elettroseme
 Psicoseme
@@ -4566,7 +4654,7 @@ Erbaseme
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Foglia carbone
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4582,7 +4670,7 @@ Meganiumite
 Feraligatrite
 Skarmorite
 Froslassite
-[~ 271]
+Heatranite
 [~ 272]
 Emboarite
 Excadrillite
@@ -4617,7 +4705,7 @@ Golisopodite
 [~ 303]
 Scovillainite
 Baxcaliburite
-[~ 306]
+Tatsugirite
 Glimmorite
 ~~~~~~~~~~~~~~~
 Text File : itemname_acc_classified
@@ -4672,7 +4760,7 @@ sacchetto di Luminpolvere
 Erbachiara
 Rapidartiglio
 Mentalerba
-[~ 50]
+Bendascelta
 Roccia di re
 mucchietto di Argenpolvere
 [~ 53]
@@ -4706,8 +4794,8 @@ Abilcintura
 pezzo di Creta luce
 Assorbisfera
 [~ 83]
-[~ 84]
-[~ 85]
+Tossicsfera
+Fiammosfera
 Focalnastro
 Zoomlente
 Plessimetro
@@ -4721,7 +4809,7 @@ Rocciaumida
 Stolascelta
 Disfoguscio
 Granradice
-[~ 99]
+paio di Lentiscelta
 [~ 100]
 [~ 101]
 [~ 102]
@@ -4750,8 +4838,8 @@ Legafascia
 Pulsantefuga
 Bijounormale
 [~ 127]
-[~ 128]
-[~ 129]
+Vulneropolizza
+Corpetto assalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -4784,8 +4872,8 @@ Heracrossite
 Mawilite
 Manectricite
 Garchompite
-[~ 162]
-[~ 163]
+Latiasite
+Latiosite
 Baccarcadè
 [~ 165]
 [~ 166]
@@ -4835,7 +4923,7 @@ Beedrillite
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Fifasfera
 Fissacampo
 Elettroseme
 Psicoseme
@@ -4877,7 +4965,7 @@ Erbaseme
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Foglia carbone
 [~ 256]
 [~ 257]
 [~ 258]
@@ -4893,7 +4981,7 @@ Meganiumite
 Feraligatrite
 Skarmorite
 Froslassite
-[~ 271]
+Heatranite
 [~ 272]
 Emboarite
 Excadrillite
@@ -4928,7 +5016,7 @@ Golisopodite
 [~ 303]
 Scovillainite
 Baxcaliburite
-[~ 306]
+Tatsugirite
 Glimmorite
 ~~~~~~~~~~~~~~~
 Text File : itemname_classified
@@ -4983,7 +5071,7 @@ sacchetto di Luminpolvere
 Erbachiara
 Rapidartiglio
 Mentalerba
-[~ 50]
+Bendascelta
 Roccia di re
 mucchietto di Argenpolvere
 [~ 53]
@@ -5017,8 +5105,8 @@ Abilcintura
 pezzo di Creta luce
 Assorbisfera
 [~ 83]
-[~ 84]
-[~ 85]
+Tossicsfera
+Fiammosfera
 Focalnastro
 Zoomlente
 Plessimetro
@@ -5032,7 +5120,7 @@ Rocciaumida
 Stolascelta
 Disfoguscio
 Granradice
-[~ 99]
+paio di Lentiscelta
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5061,8 +5149,8 @@ Legafascia
 Pulsantefuga
 Bijounormale
 [~ 127]
-[~ 128]
-[~ 129]
+Vulneropolizza
+Corpetto assalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5095,8 +5183,8 @@ Heracrossite
 Mawilite
 Manectricite
 Garchompite
-[~ 162]
-[~ 163]
+Latiasite
+Latiosite
 Baccarcadè
 [~ 165]
 [~ 166]
@@ -5146,7 +5234,7 @@ Beedrillite
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Fifasfera
 Fissacampo
 Elettroseme
 Psicoseme
@@ -5188,7 +5276,7 @@ Erbaseme
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Foglia carbone
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5204,7 +5292,7 @@ Meganiumite
 Feraligatrite
 Skarmorite
 Froslassite
-[~ 271]
+Heatranite
 [~ 272]
 Emboarite
 Excadrillite
@@ -5239,7 +5327,7 @@ Golisopodite
 [~ 303]
 Scovillainite
 Baxcaliburite
-[~ 306]
+Tatsugirite
 Glimmorite
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural
@@ -5294,7 +5382,7 @@ Luminpolvere
 Erbechiare
 Rapidartigli
 Mentalerbe
-[~ 50]
+Bendescelta
 Rocce di re
 Argenpolvere
 [~ 53]
@@ -5328,8 +5416,8 @@ Abilcinture
 Creta luce
 Assorbisfere
 [~ 83]
-[~ 84]
-[~ 85]
+Tossicsfere
+Fiammosfere
 Focalnastri
 Zoomlenti
 Plessimetri
@@ -5343,7 +5431,7 @@ Rocceumide
 Stolescelta
 Disfogusci
 Granradici
-[~ 99]
+Lentiscelta
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5372,8 +5460,8 @@ Legafasce
 Pulsantifuga
 Bijounormale
 [~ 127]
-[~ 128]
-[~ 129]
+Vulneropolizze
+Corpetti assalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5406,8 +5494,8 @@ Heracrossiti
 Mawiliti
 Manectriciti
 Garchompiti
-[~ 162]
-[~ 163]
+Latiasiti
+Latiositi
 Baccarcadè
 [~ 165]
 [~ 166]
@@ -5457,7 +5545,7 @@ Beedrilliti
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Fifasfere
 Fissacampo
 Elettrosemi
 Psicosemi
@@ -5499,7 +5587,7 @@ Erbasemi
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Foglie carbone
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5515,7 +5603,7 @@ Meganiumiti
 Feraligatriti
 Skarmoriti
 Froslassiti
-[~ 271]
+Heatraniti
 [~ 272]
 Emboariti
 Excadrilliti
@@ -5550,7 +5638,7 @@ Golisopoditi
 [~ 303]
 Scovillainiti
 Baxcaliburiti
-[~ 306]
+Tatsugiriti
 Glimmoriti
 ~~~~~~~~~~~~~~~
 Text File : itemname_plural_classified
@@ -5605,7 +5693,7 @@ sacchetti di Luminpolvere
 Erbechiare
 Rapidartigli
 Mentalerbe
-[~ 50]
+Bendescelta
 Rocce di re
 mucchietti di Argenpolvere
 [~ 53]
@@ -5639,8 +5727,8 @@ Abilcinture
 pezzi di Creta luce
 Assorbisfere
 [~ 83]
-[~ 84]
-[~ 85]
+Tossicsfere
+Fiammosfere
 Focalnastri
 Zoomlenti
 Plessimetri
@@ -5654,7 +5742,7 @@ Rocceumide
 Stolescelta
 Disfogusci
 Granradici
-[~ 99]
+paia di Lentiscelta
 [~ 100]
 [~ 101]
 [~ 102]
@@ -5683,8 +5771,8 @@ Legafasce
 Pulsantifuga
 Bijounormale
 [~ 127]
-[~ 128]
-[~ 129]
+Vulneropolizze
+Corpetti assalto
 [~ 130]
 [~ 131]
 [~ 132]
@@ -5717,8 +5805,8 @@ Heracrossiti
 Mawiliti
 Manectriciti
 Garchompiti
-[~ 162]
-[~ 163]
+Latiasiti
+Latiositi
 Baccarcadè
 [~ 165]
 [~ 166]
@@ -5768,7 +5856,7 @@ Beedrilliti
 [~ 210]
 [~ 211]
 [~ 212]
-[~ 213]
+Fifasfere
 Fissacampo
 Elettrosemi
 Psicosemi
@@ -5810,7 +5898,7 @@ Erbasemi
 [~ 252]
 [~ 253]
 [~ 254]
-[~ 255]
+Foglie carbone
 [~ 256]
 [~ 257]
 [~ 258]
@@ -5826,7 +5914,7 @@ Meganiumiti
 Feraligatriti
 Skarmoriti
 Froslassiti
-[~ 271]
+Heatraniti
 [~ 272]
 Emboariti
 Excadrilliti
@@ -5861,7 +5949,7 @@ Golisopoditi
 [~ 303]
 Scovillainiti
 Baxcaliburiti
-[~ 306]
+Tatsugiriti
 Glimmoriti
 ~~~~~~~~~~~~~~~
 Text File : itemtag_syn
@@ -5941,6 +6029,7 @@ Biglietto selezione celebrativa Mondiali 2026
 Non hai alcun biglietto o coupon.
 Scadenza:
 [Digit:2digits Idx="2" ]/[Digit:2digits Idx="1" ]/[Digit:4digits Sep="0" ] ([Digit:2digits Idx="3" ]:[Digit:2digits Idx="4" ])
+Biglietto garanzia Pokémon speciali
 ~~~~~~~~~~~~~~~
 Text File : item_ticket_info
 ~~~~~~~~~~~~~~~
@@ -5965,20 +6054,20 @@ Un biglietto che permette di incontrare più Pokémon\ndi tipo Drago nel gruppo 
 Un biglietto che permette di incontrare più Pokémon\ndi tipo Buio nel gruppo presentato.
 Un biglietto che permette di incontrare più Pokémon\ndi tipo Folletto nel gruppo presentato.
 [~ 20]
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro un’Ultra Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Mega Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Poké Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro un’Ultra Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Mega Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Poké Ball.
 [~ 24]
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Rete Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Sub Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Minor Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Bis Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Timer Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Chic Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Premier Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Scuro Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Cura Ball.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Velox Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Rete Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Sub Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Minor Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Bis Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Timer Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Chic Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Premier Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Scuro Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Cura Ball.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Velox Ball.
 [~ 35]
 [~ 36]
 [~ 37]
@@ -5990,7 +6079,8 @@ Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro
 [~ 43]
 [~ 44]
 Un biglietto che permette di allenare un Pokémon\nsenza utilizzare PV.
-Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\nsiano dentro una Poké Ball rara.
+Un biglietto che fa sì che tutti i Pokémon nel gruppo presentato\n([System:Color r="255" g="128" b="128" a="255" ]a eccezione di quelli speciali[System:Color a="255" ]) siano dentro una Poké Ball rara.
+Un biglietto che permette di incontrare dei Pokémon speciali\nnel gruppo presentato.
 ~~~~~~~~~~~~~~~
 Text File : language_select
 ~~~~~~~~~~~~~~~
@@ -7238,8 +7328,9 @@ Filtra
 Crescente
 Decrescente
 Azzera
-[~ 14]
-[~ 15]
+Mosse apprendibili
+Abilità disponibili
+[~ 16]
 In trasferta da Pokémon HOME
 Ingaggio standard
 Ingaggio di prova
@@ -7342,6 +7433,16 @@ Per ricevere le notifiche dovrai modificare le relative\nimpostazioni del tuo di
 Ricorda l’ordine di visualizzazione dei Pokémon nel box e nella\nschermata dell’allenamento.
 Indicatori di scelta assistita
 Scegli se visualizzare o meno gli indicatori che ti aiutano\na selezionare i Pokémon in base a vari dati di lotta.
+Preferiti: Pokémon speciali
+Scegli se aggiungere automaticamente ai preferiti, al momento\ndell’ingaggio, i Pokémon speciali che possono essere ingaggiati\nuna volta sola.
+Preferiti: Pokémon cromatici
+Scegli se aggiungere automaticamente ai preferiti, al momento\ndell’ingaggio, i Pokémon cromatici.
+Preferiti: Pokémon con titoli
+Scegli se aggiungere automaticamente ai preferiti, al momento\ndell’ingaggio, i Pokémon con un titolo.
+Preferiti: Pokémon in Poké Ball rare
+Scegli se aggiungere automaticamente ai preferiti, al momento\ndell’ingaggio, i Pokémon dentro una Poké Ball rara.
+Preferiti: ricompense e regali
+Scegli se aggiungere automaticamente ai preferiti i Pokémon\nricevuti tramite il pass lotta o la cassetta della posta.
 ~~~~~~~~~~~~~~~
 Text File : op_event
 ~~~~~~~~~~~~~~~
@@ -7675,12 +7776,17 @@ Hai raggiunto il limite massimo di messaggi nella tua\ncassetta della posta. Per
 Codice 2D
 Link
 Scansiona questo codice 2D per visitare la pagina\nseguente: [Name:FreeWord ]
+In risposta alla tua domanda
+Messaggio da parte degli organizzatori
+Ci scusiamo per eventuali disagi. Speriamo che continuerai a divertirti con\nPokémon Champions. Come compensazione, abbiamo inviato quanto segue:
 [Digit:7digits Sep="default" ] PV
 [Digit:5digits Sep="default" ]
 ×[Digit:5digits Sep="default" ]
 Regali convertiti in PV:
 Vantaggi per l’acquisto del Pacchetto introduttivo
-Divertiti con i vantaggi per l’acquisto di Pokémon Champions + Pacchetto introduttivo!\n・ Spazio per ulteriori 50 Pokémon nel box\n・ Musica [Character2:StraightDoubleQuot. ]Lotta! (Allenatore)[Character2:StraightDoubleQuot. ] di Pokémon: Let’s Go, Pikachu! e\n   Pokémon: Let’s Go, Eevee!\n・ 30 biglietti standard\n・ 50 biglietti allenamento
+Divertiti con i vantaggi per l’acquisto del Pacchetto introduttivo!\n・ Spazio per ulteriori 50 Pokémon nel box\n・ Musica [Character2:StraightDoubleQuot. ]Lotta! (Allenatore)[Character2:StraightDoubleQuot. ] di Pokémon: Let’s Go, Pikachu! e\n   Pokémon: Let’s Go, Eevee!\n・ 30 biglietti standard\n・ 50 biglietti allenamento
+Vantaggi dell’acquisto del Pacchetto nuovi giocatori
+Divertiti con i vantaggi per l’acquisto del Pacchetto nuovi giocatori!\n・ Spazio per ulteriori 20 Pokémon nel box\n・ Musica [Character2:StraightDoubleQuot. ]Lotta! (gente di Hisui)[Character2:StraightDoubleQuot. ] di Pokémon: Leggende Arceus\n・ 15 biglietti standard\n・ 20 biglietti allenamento\n・ 5 biglietti garanzia Poké Ball rare
 ~~~~~~~~~~~~~~~
 Text File : private_lobby
 ~~~~~~~~~~~~~~~
@@ -7859,6 +7965,7 @@ Punteggio finale
 [Name:TrainerName ]
 [Name:BattleTeam ]
 ID Allenatore: [Name:UserInput ]
+Le ricompense verranno inviate alla cassetta\ndella posta.
 ~~~~~~~~~~~~~~~
 Text File : recovery
 ~~~~~~~~~~~~~~~
@@ -7870,7 +7977,9 @@ La comunicazione è stata ristabilita con successo.\nLa lotta potrà riprendere.
 La connessione Internet è instabile.
 Non è stato possibile comunicare la tua scelta al server.\nÈ stata selezionata automaticamente una mossa.
 Non è stato possibile comunicare la tua scelta al server. È stato\nscelto automaticamente un Pokémon da mandare in campo.
+Non è stato possibile comunicare la tua scelta al server. Sono\nstati scelti automaticamente dei Pokémon da mandare in campo.
 Non è stato possibile comunicare la tua scelta al server. Sono\nstati selezionati automaticamente dei Pokémon per la lotta.
+Non è stato possibile comunicare la tua scelta al server.\nÈ stato selezionato automaticamente un Pokémon.
 ~~~~~~~~~~~~~~~
 Text File : rentalclub_select
 ~~~~~~~~~~~~~~~
@@ -7898,6 +8007,9 @@ Prima che ti venga presentato un nuovo gruppo di Pokémon\ndevi effettuare un in
 ×[Digit:4digits Sep="default" ]
 ×[Digit:4digits Sep="default" ]
 Vuoi utilizzare [IT:IndArt ][Name:ProbabilityItem ]\nper incontrare un nuovo gruppo di Pokémon?
+Pokémon speciali
+Pokémon nella selezione
+Non puoi utilizzare il biglietto perché hai già ingaggiato\ntutti i Pokémon speciali inclusi in questa selezione.
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_appear
 ~~~~~~~~~~~~~~~
@@ -7919,14 +8031,18 @@ Scadenza: 7 giorni\n[System:Color r="255" g="128" b="128" a="255" ]Nota: i Poké
 Ingaggio standard
 Scadenza: nessuna\n[System:Color r="255" g="128" b="128" a="255" ]Nota: per l’ingaggio standard sono necessari dei PV.[System:Color a="255" ]
 Scadenza: nessuna
-[~ 18]
-[~ 19]
-[~ 20]
-[~ 21]
+Lista dei Pokémon speciali di questa selezione
+Già ingaggiati
+Note
+Ciascun Pokémon speciale può essere ingaggiato una sola volta.\n\nUna volta ingaggiato un Pokémon speciale, non potrai più\ntrovarlo in gruppi futuri, nemmeno se restituito al Pascolo\nIngaggio.\n\nLe statistiche, l’aspetto e gli altri dati dei Pokémon speciali\npresentati saranno sempre gli stessi.
 [~ 22]
 M-A
 M-B
 M-C
+M-D
+[~ 27]
+[~ 28]
+[System:Color r="255" g="128" b="128" a="255" ]L’abilità del Pokémon speciale Greninja è Morfosintonia.[System:Color a="255" ]
 ~~~~~~~~~~~~~~~
 Text File : rental_poke_select
 ~~~~~~~~~~~~~~~
@@ -7945,8 +8061,10 @@ Non puoi ingaggiare altri Pokémon perché il tuo box è pieno.\nVuoi restituire
 [Digit:7digits Sep="default" ] PV
 Quale tipo di ingaggio vuoi effettuare?
 [Digit:5digits Sep="default" ] PV
-[~ 15]
+[System:Color r="255" g="128" b="128" a="255" ]Nota: [Name:PokemonName ] può essere ingaggiato una volta sola![System:Color a="255" ]
 Quale tipo di ingaggio vuoi effettuare?\n[System:Color r="255" g="128" b="128" a="255" ]Nota: per poter essere allenato, un Pokémon deve essere sotto\ningaggio standard.[System:Color a="255" ]
+[Digit:2digits ]
+99+
 ~~~~~~~~~~~~~~~
 Text File : rental_reception
 ~~~~~~~~~~~~~~~
@@ -8103,6 +8221,10 @@ Debuttante [Name:TournamentAbb Idx="10" ]
 Debuttante [Name:TournamentAbb Idx="10" ]
 Sfidante [Name:TournamentAbb Idx="10" ]
 Sfidante [Name:TournamentAbb Idx="10" ]
+Re dell’agrifoglio 2027
+Regina dell’agrifoglio 2027
+Campione del Torneo fra aziende 2027
+Campionessa del Torneo fra aziende 2027
 Un riconoscimento per chi ha vinto [Digit:5digits Sep="default" ] lott[IT:Qty S="a" P="e" ] mandando\nin campo [Name:PokemonName Idx="4" ].
 Un prestigioso riconoscimento per chi ha vinto [Digit:5digits Sep="default" ] lott[IT:Qty S="a" P="e" ]\nmandando in campo [Name:PokemonName Idx="4" ].
 Uno straordinario riconoscimento per chi ha vinto [Digit:5digits Sep="default" ] lott[IT:Qty S="a" P="e" ]\nmandando in campo [Name:PokemonName Idx="4" ].
@@ -8134,11 +8256,13 @@ Un riconoscimento per chi ha raggiunto il [Digit:5digits Sep="default" ]º posto
 Un riconoscimento per chi ha raggiunto il [Digit:5digits Sep="default" ]º posto\nnei Campionati Mondiali.
 Un riconoscimento per chi ha raggiunto un posto tra [IT:DateIT V="l'" C="il " ][Digit:5digits Sep="default" ]º\ne [IT:DateIT Ref="1" V="l'" C="il " ][Digit:5digits Idx="1" Sep="default" ]º nei Campionati Mondiali.
 Un riconoscimento per chi ha partecipato ai Campionati\nMondiali.
-[~ 177]
+[~ 181]
 Un riconoscimento per chi ha raggiunto un posto tra [IT:DateIT Ref="2" V="l'" C="il " ][Digit:5digits Idx="2" Sep="default" ]º e\n[IT:DateIT Ref="3" V="l'" C="il " ][Digit:5digits Idx="3" Sep="default" ]º nella gara [Name:TournamentAbb Idx="10" ] ([Name:MonthName Idx="1" ] [Digit:4digits Sep="0" ]).
 [Ctrl1:battle_oneline ]Un riconoscimento per chi ha partecipato alla gara\n[Name:TournamentAbb Idx="10" ] ([Name:MonthName Idx="1" ] [Digit:4digits Sep="0" ]).
 Un riconoscimento per chi ha raggiunto il 1º posto\nin una gara del Regno delle origini.
 Un riconoscimento per chi ha raggiunto il 1º posto\nin una gara di Pokédoko.
+Un riconoscimento per chi ha raggiunto il 1º posto\nnella gara Regno dell’agrifoglio 2027.
+Un riconoscimento per chi ha raggiunto il 1º posto\nal Torneo fra aziende 2027.
 Mega Ball
 Ultra Ball
 Master Ball
@@ -8146,7 +8270,7 @@ Icona Allenatore
 Emblema
 NAIC
 LAIC
-[~ 189]
+EUIC
 PJCS
 PTC
 TWMBL
@@ -8172,6 +8296,8 @@ Un riconoscimento per chi ha raggiunto per la prima volta\nla Classe [Name:Rank 
 Un riconoscimento per chi ha vinto la sua prima lotta\nnella Classe Champions.
 Titolo
 MCS
+[~ 221]
+Un’icona Allenatore che puoi impostare nel tuo profilo.
 ~~~~~~~~~~~~~~~
 Text File : seikaku
 ~~~~~~~~~~~~~~~
@@ -8258,6 +8384,7 @@ Pose di sfida
 Stili di lancio
 Pose di vittoria
 Musica per la lotta
+Icone
 Vuoi davvero questo articolo?\n[System:Color r="255" g="128" b="128" a="255" ]Nota: le transazioni completate non possono essere annullate.[System:Color a="255" ]
 Acquisto completato.
 Acquisto completato. Vuoi cambiare subito il tuo look?
@@ -8306,12 +8433,11 @@ Nessun errore rilevato nelle transazioni.
 Tutte le transazioni sono state ripristinate!
 Non è stato possibile ripristinare le transazioni.
  ◆ Dettagli e quantità\nPass lotta premium ×1\nQuando acquisti un pass lotta premium, potrai ottenere delle ricompense aggiuntive ogni\nvolta che aumenterà il livello del pass lotta.\nConsulta la schermata del pass lotta, accessibile tramite la schermata principale della palestra,\nper ulteriori dettagli relativi alle ricompense.\n\nOgni pass lotta premium è valido solo per la durata della stagione in corso e scadrà\nal termine della stessa. Potrai acquistarne uno nuovo per la stagione successiva.\nConsulta la schermata del pass lotta, accessibile tramite la schermata principale\ndella palestra, per scoprire il calendario delle varie stagioni.\n\nNota: le ricompense che consistono in oggetti che già possiedi potrebbero essere\nconvertite in PV.\nNel momento in cui acquisti un pass lotta premium, ne riceverai le ricompense relative\na tutti i livelli del pass lotta già raggiunti.\nNota: in futuro, le ricompense del pass lotta premium potrebbero essere rese disponibili\nper l’acquisto nel negozio o ottenibili in altri modi.\n\n\n ◆ Prezzo\nPer controllare il prezzo di questo articolo, torna alla schermata precedente\nselezionando [Character2:StraightDoubleQuot. ]Indietro[Character2:StraightDoubleQuot. ] e consulta le informazioni lì presenti.\n\n\n ◆ Periodo di vendita\nPuoi acquistare un pass lotta premium fino alla fine della stagione durante cui\nquel pass viene venduto.\nÈ possibile acquistare un solo pass lotta premium per ogni periodo di vendita.\n\nSe provi ad acquistare un pass lotta premium subito prima della fine del suo periodo\ndi vendita, l’operazione potrebbe non andare a buon fine a causa di problemi\ndi pagamento sulla piattaforma.\n\nQuando acquisti un pass lotta premium, assicurati che ci sia abbastanza tempo prima\ndel termine del suo periodo di vendita.\n
-[~ 62]
 [~ 63]
 [~ 64]
 [~ 65]
-1. Vantaggi dell’abbonamento (prezzo e altri dettagli)\nSono disponibili due modalità diverse di abbonamento: in piani da 1 mese o 12 mesi.\nPer controllare il prezzo di questi articoli, torna alla schermata precedente\nselezionando [Character2:StraightDoubleQuot. ]Indietro[Character2:StraightDoubleQuot. ] e consulta le informazioni lì presenti.\nAcquistando un abbonamento, avrai accesso ai seguenti vantaggi in base alla regione:\n\n ・ il numero di Pokémon che potrai depositare nel box aumenterà di 1.000;\n ・ il numero di Squadre Lotta utilizzabili aumenterà di 15;\n ・ verranno sbloccate missioni esclusive (consultabili tramite la schermata delle missioni);\n ・ verrà sbloccata musica per la lotta esclusiva (evidenziata da un bordo dorato\n    nella schermata di selezione della musica per la lotta).\n\nAcquistando un abbonamento, avrai accesso immediato ai suddetti vantaggi.\n\nSe deciderai di cancellare il tuo abbonamento non potrai riceverne il rimborso, ma i vantaggi\nrimarranno attivi fino alla scadenza dell’abbonamento.\n\n2. Rinnovo automatico dell’abbonamento\n\nUna volta acquistato, l’abbonamento si rinnoverà automaticamente al termine del periodo\ndi validità e il costo ti verrà addebitato automaticamente.\nAttenzione: a seconda della modalità di acquisto selezionata, il periodo di validità\ndell’abbonamento potrebbe cambiare.\n\n------------------------------------------------------------------------------------\nPeriodo di validità dell’abbonamento per i giocatori che utilizzano la versione\nper Nintendo Switch con il rinnovo automatico attivo:\nPiano da 1 mese: 30 giorni, fino alla stessa ora in cui è stato acquistato.\nPiano da 12 mesi: 365 giorni, fino alla stessa ora in cui è stato acquistato (dove possibile).\n\nEsempi\nUn abbonamento da 1 mese (30 giorni) acquistato alle 15:00 del 01/01/2026\nsi rinnoverà automaticamente per altri 30 giorni alle 15:00 del 31/01/2026.\n\nUn abbonamento da 12 mesi (365 giorni) acquistato alle 05:00 del 01/01/2026\nsi rinnoverà automaticamente per altri 12 mesi alle 05:00 del 01/01/2027.\n\n\nPeriodo di validità dell’abbonamento per i giocatori che utilizzano la versione\nper dispositivi mobili con il rinnovo automatico attivo:\nPiano da 1 mese: 1 mese dall’acquisto, ovvero fino alla stessa ora dello stesso giorno\ndel mese successivo.\nPiano da 12 mesi: 1 anno dall’acquisto, ovvero fino alla stessa ora dello stesso giorno\ndell’anno successivo (dove possibile).\nSe acquisti un abbonamento a fine mese, in un giorno di cui non esiste un corrispettivo\nnel mese o nell’anno successivo, l’abbonamento si rinnoverà alla stessa ora nell’ultimo giorno\ndi tale mese.\n\nEsempi\nUn piano da 1 mese acquistato alle 15:00 del 01/01/2026 si rinnoverà\nautomaticamente per un altro mese alle 15:00 del 01/02/2026.\n\nUn piano da 12 mesi acquistato alle 05:00 del 01/01/2026 si rinnoverà\nautomaticamente per altri 12 mesi alle 05:00 del 01/01/2027 (dove possibile).\n------------------------------------------------------------------------------------\n\nUna volta scaduto l’abbonamento, smetterai di ricevere i relativi vantaggi.\nNote: in alcuni paesi e in alcune aree, la funzione di rinnovo automatico dell’abbonamento\npotrebbe non essere disponibile a seconda dell’età dell’utente.\nSe stai utilizzando la versione per dispositivi mobili, ricorda di effettuare l’accesso\nda un dispositivo compatibile con la piattaforma utilizzata per acquistare l’abbonamento.\nEffettuando l’accesso tramite un dispositivo che utilizza una piattaforma diversa,\nil rinnovo automatico dell’abbonamento potrebbe non andare a buon fine.\n\nSe non desideri che il tuo abbonamento si rinnovi automaticamente, dovrai cancellarne\nil rinnovo automatico tramite la piattaforma da cui l’hai acquistato, e dovrai farlo:\n・ almeno 48 ore prima della fine del periodo di validità in corso nel caso della versione\n   per Nintendo Switch\n・ almeno 24 ore prima della fine del periodo di validità in corso nel caso della versione\n   per dispositivi mobili.\n\nPer ulteriori informazioni su come cancellare il rinnovo automatico, ti invitiamo\na consultare la pagina ufficiale del servizio clienti di Pokémon Champions.\n\n\n3. Informazioni relative alla cancellazione dell’abbonamento\nCancellando l’abbonamento, non potrai più beneficiare dei vantaggi associati a esso\ne verranno effettuate le modifiche di funzionalità riportate di seguito.\n\n ・ Il numero di Pokémon che potrai depositare nel box tornerà a essere 30, più eventuali slot\naggiuntivi sbloccati in altri modi;\n ・ I Pokémon che supereranno il limite del box verranno bloccati e non potrai più:\n	1. registrarli in una Squadra Lotta;\n	2. farli partecipare a una lotta;\n	3. allenarli;\n	4. modificare il loro soprannome lotta;\n	5. modificare il loro titolo;\n	6. generare o utilizzare ID squadra per squadre che li contengono.\n ・ Potrai tuttavia:\n	1. restituirli al Pascolo Ingaggio;\n	2. rimandarli a Pokémon HOME;\n	3. aggiungerli e rimuoverli dai preferiti;\n	4. aggiungere e rimuovere le loro etichette.\n\n ・ Anche se restituisci dei Pokémon al Pascolo Ingaggio o rimandi dei Pokémon in trasferta\n    a Pokémon HOME, i Pokémon bloccati non verranno sbloccati per riempire lo spazio\n    che hai fatto nel box.\n ・ I Pokémon al momento utilizzabili nelle Lotte Competitive e sotto ingaggio\n    standard verranno bloccati per ultimi.\n ・ Acquistando nuovamente un abbonamento, i Pokémon bloccati verranno sbloccati.\n\n ・ Il numero di Squadre Lotta utilizzabili diminuirà di 15.\n\n ・ Non potrai più ricevere le ricompense per le missioni esclusive\n    dell’abbonamento (consultabili tramite la schermata delle missioni).\n\n ・ Non avrai più accesso alla musica per la lotta esclusiva dell’abbonamento\n    (evidenziata da un bordo dorato nella schermata di selezione della musica per la lotta).\n\n4. Piattaforme su cui acquistare l’abbonamento\nSe utilizzi lo stesso account per giocare a Pokémon Champions sia su Nintendo Switch\nsia su dispositivi mobili, puoi acquistare un abbonamento su una versione o l’altra,\nma non su entrambe contemporaneamente.\nTuttavia, beneficerai comunque dei vantaggi dell’abbonamento su entrambe le versioni.\n\n\n5. Altro\n ・ Se reinstalli Pokémon Champions in seguito a un cambio di dispositivo o per altre\n    ragioni, prima di acquistare un abbonamento assicurati di aver collegato il gioco\n    all’account desiderato ed effettuato l’accesso con l’account di Pokémon Champions\n    che vuoi associare all’abbonamento.\n ・ Problemi della piattaforma relativi al pagamento potrebbero causare errori\n    nell’elaborazione dell’abbonamento. Ricorda di non chiudere Pokémon Champions\n    mentre effettui un pagamento.\n ・ Se stai utilizzando la versione per dispositivi mobili e non riesci a ottenere i vantaggi\n    dell’abbonamento anche dopo averlo acquistato, prova a selezionare le seguenti\n    opzioni partendo dalla schermata principale della palestra:\n    Negozio > Negozio premium > Abbonamento > Ripristina transazioni precedenti.\n
-[~ 67]
+[~ 66]
+1. Vantaggi dell’abbonamento (prezzo e altri dettagli)\nSono disponibili due modalità diverse di abbonamento: in piani da 1 mese o 12 mesi.\nPer controllare il prezzo di questi articoli, torna alla schermata precedente\nselezionando [Character2:StraightDoubleQuot. ]Indietro[Character2:StraightDoubleQuot. ] e consulta le informazioni lì presenti.\nAcquistando un abbonamento, avrai accesso ai seguenti vantaggi in base alla regione:\n\n ・ il numero di Pokémon che potrai depositare nel box aumenterà di 1.000;\n ・ il numero di Squadre Lotta utilizzabili aumenterà di 15;\n ・ verranno sbloccate missioni esclusive (consultabili tramite la schermata delle missioni);\n ・ verrà sbloccata musica per la lotta esclusiva (evidenziata da un bordo dorato\n    nella schermata di selezione della musica per la lotta).\n\nAcquistando un abbonamento, avrai accesso immediato ai suddetti vantaggi.\n\nSe deciderai di cancellare il tuo abbonamento non potrai riceverne il rimborso, ma i vantaggi\nrimarranno attivi fino alla scadenza dell’abbonamento.\n\n2. Rinnovo automatico dell’abbonamento\n\nUna volta acquistato, l’abbonamento si rinnoverà automaticamente al termine del periodo\ndi validità e il costo ti verrà addebitato automaticamente.\nAttenzione: a seconda della modalità di acquisto selezionata, il periodo di validità\ndell’abbonamento potrebbe cambiare.\n\n------------------------------------------------------------------------------------\nPeriodo di validità dell’abbonamento per i giocatori che utilizzano la versione\nper Nintendo Switch con il rinnovo automatico attivo:\nPiano da 1 mese: 30 giorni, fino alla stessa ora in cui è stato acquistato.\nPiano da 12 mesi: 365 giorni, fino alla stessa ora in cui è stato acquistato (dove possibile).\n\nEsempi\nUn abbonamento da 1 mese (30 giorni) acquistato alle 15:00 del 01/01/2026\nsi rinnoverà automaticamente per altri 30 giorni alle 15:00 del 31/01/2026.\n\nUn abbonamento da 12 mesi (365 giorni) acquistato alle 05:00 del 01/01/2026\nsi rinnoverà automaticamente per altri 12 mesi alle 05:00 del 01/01/2027.\n\n\nPeriodo di validità dell’abbonamento per i giocatori che utilizzano la versione\nper dispositivi mobili con il rinnovo automatico attivo:\nPiano da 1 mese: 1 mese dall’acquisto, ovvero fino alla stessa ora dello stesso giorno\ndel mese successivo.\nPiano da 12 mesi: 1 anno dall’acquisto, ovvero fino alla stessa ora dello stesso giorno\ndell’anno successivo (dove possibile).\nSe acquisti un abbonamento a fine mese, in un giorno di cui non esiste un corrispettivo\nnel mese o nell’anno successivo, l’abbonamento si rinnoverà alla stessa ora nell’ultimo giorno\ndi tale mese.\n\nEsempi\nUn piano da 1 mese acquistato alle 15:00 del 01/01/2026 si rinnoverà\nautomaticamente per un altro mese alle 15:00 del 01/02/2026.\n\nUn piano da 12 mesi acquistato alle 05:00 del 01/01/2026 si rinnoverà\nautomaticamente per altri 12 mesi alle 05:00 del 01/01/2027 (dove possibile).\n------------------------------------------------------------------------------------\n\nUna volta scaduto l’abbonamento, non potrai più ricevere i relativi vantaggi.\nNote: in alcuni paesi e in alcune aree, la funzione di rinnovo automatico dell’abbonamento\npotrebbe non essere disponibile a seconda dell’età del giocatore.\nSe stai giocando con la versione per dispositivi mobili, ricorda di effettuare l’accesso\nda un dispositivo compatibile con la piattaforma utilizzata per acquistare l’abbonamento.\nEffettuando l’accesso tramite un dispositivo che utilizza una piattaforma diversa,\nil rinnovo automatico dell’abbonamento potrebbe non andare a buon fine.\n\nSe non desideri che il tuo abbonamento si rinnovi automaticamente, consulta la piattaforma\nche hai utilizzato per abbonarti per informazioni su come cancellare il rinnovo automatico\nprima della fine del periodo di validità in corso.\n\nPer ulteriori indicazioni su come cancellare il rinnovo automatico, consulta la pagina ufficiale\ndel servizio clienti di Pokémon Champions. Nella versione per dispositivi mobili, puoi\naccedervi tramite le seguenti opzioni partendo dalla schermata principale della palestra:\nAltri menu > Informazioni legali e altro > Centro assistenza.\n\n\n3. Informazioni relative alla cancellazione dell’abbonamento\nCancellando l’abbonamento, non potrai più beneficiare dei vantaggi associati a esso\ne verranno effettuate le modifiche di funzionalità riportate di seguito.\n\n ・ Il numero di Pokémon che potrai depositare nel box tornerà a essere 30, più eventuali slot\naggiuntivi sbloccati in altri modi;\n ・ I Pokémon che supereranno il limite del box verranno bloccati e non potrai più:\n	1. registrarli in una Squadra Lotta;\n	2. farli partecipare a una lotta;\n	3. allenarli;\n	4. modificare il loro soprannome lotta;\n	5. modificare il loro titolo;\n	6. generare o utilizzare ID squadra per squadre che li contengono.\n ・ Potrai tuttavia:\n	1. restituirli al Pascolo Ingaggio;\n	2. rimandarli a Pokémon HOME;\n	3. aggiungerli e rimuoverli dai preferiti;\n	4. aggiungere e rimuovere le loro etichette.\n\n ・ Anche se restituisci dei Pokémon al Pascolo Ingaggio o rimandi dei Pokémon in trasferta\n    a Pokémon HOME, i Pokémon bloccati non verranno sbloccati per riempire lo spazio\n    che hai fatto nel box.\n ・ I Pokémon al momento utilizzabili nelle Lotte Competitive e sotto ingaggio\n    standard verranno bloccati per ultimi.\n ・ Acquistando nuovamente un abbonamento, i Pokémon bloccati verranno sbloccati.\n\n ・ Il numero di Squadre Lotta utilizzabili diminuirà di 15.\n\n ・ Non potrai più ricevere le ricompense per le missioni esclusive\n    dell’abbonamento (consultabili tramite la schermata delle missioni).\n\n ・ Non avrai più accesso alla musica per la lotta esclusiva dell’abbonamento\n    (evidenziata da un bordo dorato nella schermata di selezione della musica per la lotta).\n\n4. Piattaforme su cui acquistare l’abbonamento\nSe utilizzi lo stesso account per giocare a Pokémon Champions sia su Nintendo Switch\nsia su dispositivi mobili, puoi acquistare un abbonamento su una versione o l’altra,\nma non su entrambe contemporaneamente.\nTuttavia, beneficerai comunque dei vantaggi dell’abbonamento su entrambe le versioni.\n\n\n5. Altro\n ・ Se reinstalli Pokémon Champions in seguito a un cambio di dispositivo o per altre\n    ragioni, prima di acquistare un abbonamento assicurati di aver collegato il gioco\n    all’account desiderato ed effettuato l’accesso con l’account di Pokémon Champions\n    che vuoi associare all’abbonamento.\n ・ Problemi della piattaforma relativi al pagamento potrebbero causare errori\n    nell’elaborazione dell’abbonamento. Ricorda di non chiudere Pokémon Champions\n    mentre effettui un pagamento.\n ・ Se stai utilizzando la versione per dispositivi mobili e non riesci a ottenere i vantaggi\n    dell’abbonamento anche dopo averlo acquistato, prova a selezionare le seguenti\n    opzioni partendo dalla schermata principale della palestra:\n    Negozio > Negozio premium > Abbonamento > Ripristina transazioni precedenti.\n
 [~ 68]
 [~ 69]
 [~ 70]
@@ -8323,6 +8449,7 @@ Non è stato possibile ripristinare le transazioni.
 [~ 76]
 [~ 77]
 [~ 78]
+[~ 79]
 [Name:SeriesName ]
 [Name:BGMName ]
 I contenuti virtuali, incluse le valute e gli oggetti acquistati all’interno del gioco, sono coperti da licenza e sono soggetti ai nostri\ntermini di utilizzo. Per ulteriori informazioni consultare i termini di utilizzo qui sopra.
@@ -8334,6 +8461,9 @@ Il rinnovo automatico
 [Name:FreeWord ]
 In sospeso
 Completa la transazione. Gli acquisti saranno\ndisponibili una volta confermato il pagamento.
+Pacchetti convenienza
+Informazioni sul Pacchetto nuovi giocatori
+ ◆ Dettagli sul prodotto e quantità\n・ Spazio per ulteriori 20 Pokémon nel box\n・ Musica [Character2:StraightDoubleQuot. ]Lotta! (gente di Hisui)[Character2:StraightDoubleQuot. ] di Pokémon: Leggende Arceus\n・ 20 biglietti allenamento\n・ 15 biglietti standard\n・ 5 biglietti garanzia Poké Ball rare\n\n◆ Prezzo\nPer controllare il prezzo di questo articolo, torna alla schermata precedente\nselezionando [Character2:StraightDoubleQuot. ]Indietro[Character2:StraightDoubleQuot. ] e consulta le informazioni lì presenti.
 ~~~~~~~~~~~~~~~
 Text File : sort
 ~~~~~~~~~~~~~~~
@@ -8512,7 +8642,7 @@ Indifferenza
 Antimeteo
 Insettocchi
 Insonnia
-[~ 16]
+Cambiacolore
 Immunità
 Fuocardore
 Polvoscudo
@@ -8537,7 +8667,7 @@ Macroforza
 Velenopunte
 Forza Interiore
 Magmascudo
-[~ 41]
+Idrovelo
 [~ 42]
 Antisuono
 Copripioggia
@@ -8584,7 +8714,7 @@ Agiltecnica
 Antifuoco
 Disinvoltura
 Pellearsa
-[~ 88]
+Download
 Ferropugno
 Velencura
 Adattabilità
@@ -8608,9 +8738,9 @@ Premonizione
 Imprudenza
 [~ 110]
 Filtro
-[~ 112]
+Lentoinizio
 Nervisaldi
-[~ 114]
+Acquascolo
 Corpogelo
 Solidroccia
 Scendineve
@@ -8633,7 +8763,7 @@ Sottilguscio
 Metalpesante
 Metalleggero
 Multisquame
-[~ 137]
+Velenimpeto
 [~ 138]
 Coglibacche
 Telepatia
@@ -8691,7 +8821,7 @@ Aurafolletto
 Sopportazione
 [~ 193]
 Passoindietro
-[~ 195]
+Idrorinforzo
 Spietatezza
 [~ 197]
 Sorveglianza
@@ -8706,7 +8836,7 @@ Idrovoce
 Codasurf
 [~ 208]
 Fantasmanto
-[~ 210]
+Morfosintonia
 [~ 211]
 Corrosione
 [~ 213]
@@ -8758,8 +8888,8 @@ Pancialterna
 Colpolesto
 Pugni Invisibili
 Stranofarmaco
-[~ 262]
-[~ 263]
+Transistor
+Dragomascelle
 [~ 264]
 [~ 265]
 [~ 266]
@@ -8775,7 +8905,7 @@ Cane da Guardia
 [~ 276]
 [~ 277]
 Supercambio
-[~ 279]
+Torre di Comando
 Convertivolt
 [~ 281]
 [~ 282]
@@ -8790,7 +8920,7 @@ Scrocco
 Ruminante
 Affilama
 Generale Supremo
-[~ 294]
+Coprotagonismo
 Mantossina
 Codarmatura
 Mangiaterra
@@ -8816,6 +8946,7 @@ Pirocriniera
 [~ 317]
 Spargipiccante
 Ondascudo
+Primascelta
 ~~~~~~~~~~~~~~~
 Text File : tokuseiinfo_syn
 ~~~~~~~~~~~~~~~
@@ -8834,14 +8965,14 @@ Rende il Pokémon immune agli stati Infatuazione, Provocazione,\ne all’effetto
 Neutralizza gli effetti di tutte le condizioni atmosferiche.
 Aumenta del 30% la precisione delle mosse.
 Rende il Pokémon immune agli stati Sonno e Sonnolenza.
-[~ 15]
+Permette al Pokémon di cambiare il proprio tipo in quello\ndella mossa che gli ha inflitto danni.
 Rende il Pokémon immune agli stati Avvelenamento\ne Iperavvelenamento.
-Rende il Pokémon immune alle mosse di tipo Fuoco e fa sì che\nentri nello stato Fuocardore se ne subisce una.
+Rende il Pokémon immune alle mosse di tipo Fuoco e fa sì che\nentri nello stato Carica infuocata se ne subisce una.
 Rende il Pokémon immune agli effetti aggiuntivi degli attacchi.
 Rende il Pokémon immune allo stato Confusione e all’effetto\ndi Prepotenza.
 Rende il Pokémon immune a strumenti e mosse altrui\nche causano la sostituzione.
 Diminuisce l’Attacco degli avversari di 1 grado quando\nil Pokémon entra in campo.
-Impedisce la sostituzione agli avversari.
+Impedisce la sostituzione agli avversari. Non ha effetto\nsui Pokémon di tipo Spettro.
 Permette al Pokémon di causare a chi lo colpisce con una mossa\nda contatto danni pari a 1/8 dei PS massimi di quest’ultimo.
 [~ 24]
 Fa sì che il Pokémon non sia più a contatto con il terreno,\nrendendolo così immune alle mosse di tipo Terra e agli stati\nPunte, Punte velenose e Rete vischiosa.
@@ -8859,7 +8990,7 @@ Raddoppia la potenza delle mosse fisiche.
 Conferisce al Pokémon il 30% di probabilità di causare lo stato\nAvvelenamento a chi lo colpisce con una mossa da contatto.
 Rende il Pokémon immune al tentennamento causato da\nun attacco altrui e all’effetto di Prepotenza.
 Rende il Pokémon immune allo stato Congelamento.
-[~ 40]
+Rende il Pokémon immune allo stato Scottatura.
 [~ 41]
 Rende il Pokémon immune alle mosse della classe Suono.
 Restituisce 1/16 dei PS massimi alla fine di ogni turno in cui\nlo stato Pioggia è attivo.
@@ -8902,11 +9033,11 @@ Aumenta di 1 grado la Velocità quando il Pokémon tentenna.
 Aumenta l’elusione del 25% se lo stato Neve è attivo.
 Permette al Pokémon di mangiare la sua bacca quando i suoi\nPS scendono a metà o meno, senza attendere che siano 1/4\no meno.
 Aumenta l’Attacco fino al 6º grado se il Pokémon subisce\nun brutto colpo.
-Raddoppia la Velocità del Pokémon se usa o perde\nuno strumento.
+Raddoppia la Velocità del Pokémon se usa o perde\nuno strumento. Quando il Pokémon lascia il campo,\nl’aumento viene azzerato.
 Dimezza i danni subiti dalle mosse di tipo Fuoco e\ndallo stato Scottatura.
 Raddoppia le modifiche alle statistiche.
 Rende il Pokémon immune alle mosse di tipo Acqua e gli\npermette di recuperare 1/4 dei suoi PS massimi se ne subisce\nuna. Tuttavia, fa sì che le mosse di tipo Fuoco gli infliggano\nil 25% dei danni in più.\nPermette anche di recuperare 1/8 dei PS massimi alla fine\ndi ogni turno se lo stato Pioggia è attivo, ma ne fa perdere\n1/8 se lo stato attivo è Sole intenso.
-[~ 87]
+Confronta la Difesa e la Difesa Speciale degli avversari.\nSe la loro Difesa è più alta della Difesa Speciale,\naumenta di 1 grado l’Attacco Speciale del Pokémon.\nViceversa, aumenta di 1 grado il suo Attacco.
 Aumenta del 20% la potenza delle mosse della classe Pugno.
 Permette al Pokémon di recuperare, piuttosto che perdere,\n1/8 dei PS massimi alla fine di ogni turno in cui è affetto\ndallo stato Avvelenamento o Iperavvelenamento.
 Raddoppia la potenza delle mosse dello stesso tipo\ndel Pokémon anziché aumentarla del 50%.
@@ -8930,15 +9061,15 @@ Rivela una mossa con potenza alta tra quelle degli avversari\nquando il Pokémon
 Permette al Pokémon di attaccare e subire attacchi ignorando\nle modifiche alle statistiche dell’altro Pokémon, tranne quelle\nalla Velocità.
 [~ 109]
 Riduce del 25% i danni subiti dalle mosse superefficaci.
-[~ 111]
+Dimezza l’Attacco e la Velocità del Pokémon per 5 turni\nquando entra in campo.
 Permette di colpire Pokémon di tipo Spettro con mosse\ndi tipo Normale e Lotta. Inoltre, rende il Pokémon immune\nall’effetto di Prepotenza.
-[~ 113]
+Attira verso il Pokémon le mosse di tipo Acqua e le neutralizza,\naumentando invece l’Attacco Speciale di 1 grado.
 Restituisce 1/16 dei PS massimi alla fine di ogni turno in cui\nlo stato Neve è attivo.
 Riduce del 25% i danni subiti dalle mosse superefficaci.
 Causa lo stato Neve per 5 turni quando il Pokémon entra\nin campo.
 [~ 117]
 Rivela lo strumento che un avversario ha con sé quando\nil Pokémon entra in campo.
-Potenzia del 20% le mosse che infliggono danni a chi le usa.
+Potenzia del 20% le mosse che, quando vanno a segno o\nquando falliscono, infliggono danni a chi le usa.
 [~ 120]
 [~ 121]
 [~ 122]
@@ -8955,7 +9086,7 @@ Riduce di 1 grado la Difesa del Pokémon e aumenta di 2 gradi\nla sua Velocità 
 Raddoppia il peso del Pokémon.
 Dimezza il peso del Pokémon.
 Dimezza i danni subiti dal Pokémon quando ha tutti i PS.
-[~ 136]
+Raddoppia la potenza delle mosse fisiche se il Pokémon\nè affetto dallo stato Avvelenamento o Iperavvelenamento.
 [~ 137]
 Conferisce al Pokémon il 50% di probabilità di rigenerare\nla bacca utilizzata alla fine di ogni turno. La percentuale sale\nal 100% se lo stato Sole intenso è attivo.
 Permette al Pokémon di evitare gli attacchi degli alleati.
@@ -9013,7 +9144,7 @@ Aumenta del 33% la potenza delle mosse di tipo Folletto\ndi tutti i Pokémon.
 Aumenta di 1 grado la Difesa del Pokémon quando subisce\ndanni da una mossa.
 [~ 192]
 Fa sì che il Pokémon lasci subito il campo quando\ni suoi PS scendono a metà o meno.
-[~ 194]
+Aumenta di 2 gradi la Difesa del Pokémon quando subisce\ndanni da una mossa di tipo Acqua.
 Fa sì che gli attacchi sferrati su un bersaglio affetto dallo stato\nAvvelenamento o Iperavvelenamento risultino sempre\nin brutti colpi.
 [~ 196]
 Raddoppia la potenza delle mosse usate dal Pokémon contro\ni bersagli appena entrati in campo con una sostituzione.
@@ -9028,7 +9159,7 @@ Rende tutte le mosse di classe Suono del Pokémon\ndi tipo Acqua.
 Raddoppia la Velocità se lo stato Campo elettrico è attivo.
 [~ 207]
 Fa sì che il Pokémon, anziché subire danni normali quando viene\nattaccato in Forma Mascherata, perda 1/8 dei suoi PS massimi\ne assuma la Forma Smascherata.
-[~ 209]
+Aumenta di 1 grado l’Attacco, l’Attacco Speciale e la Velocità\nquando il Pokémon causa un KO con un attacco.\nL’effetto si attiva una volta per lotta.
 [~ 210]
 Permette al Pokémon di causare gli stati Avvelenamento e\nIperavvelenamento anche a bersagli di tipo Acciaio o Veleno.
 [~ 212]
@@ -9040,7 +9171,7 @@ Dimezza i danni subiti dalle mosse da contatto, ma raddoppia\nquelli subiti dall
 [~ 218]
 [~ 219]
 Riduce di 1 grado la Velocità di chi colpisce il Pokémon\ncon una mossa da contatto.
-Cambia l’abilità del Pokémon in quella di un alleato andato KO.
+Cambia l’abilità del Pokémon in quella di un alleato in campo\nquando quest’ultimo va KO.
 [~ 222]
 [~ 223]
 [~ 224]
@@ -9060,7 +9191,7 @@ Cambia il tipo del Pokémon in quello della prima mossa che\nusa ogni volta che 
 [~ 238]
 Permette al Pokémon di rimandare al mittente le diminuzioni\nalle statistiche, senza subirne gli effetti.
 [~ 240]
-Permette di ignorare gli effetti di mosse e abilità avversarie\nche attirano le mosse.
+Permette di ignorare gli effetti di mosse e abilità che attirano\nle mosse. Permette inoltre di attaccare ignorando l’effetto\ndi Sostituto.
 [~ 242]
 Aumenta del 30% la potenza delle mosse della classe Suono\ne dimezza i danni subiti dalle stesse.
 Causa lo stato Tempesta di sabbia per 5 turni quando\nil Pokémon subisce danni da una mossa.
@@ -9080,8 +9211,8 @@ Cambia la forma del Pokémon alla fine di ogni turno,\nalternando tra Motivo Pan
 Conferisce al Pokémon il 30% di probabilità di sferrare le mosse\nprima di altre con la stessa priorità.
 Ignora gli effetti protettivi del bersaglio quando il Pokémon\nutilizza una mossa da contatto e infligge 1/4 dei danni originari.\nPermette comunque di attivare eventuali altri effetti applicabili\nal bersaglio.
 Annulla le modifiche alle statistiche degli alleati del Pokémon\nquando entra in campo.
-[~ 261]
-[~ 262]
+Aumenta del 30% la potenza delle mosse di tipo Elettro.
+Aumenta del 50% la potenza delle mosse di tipo Drago.
 [~ 263]
 [~ 264]
 [~ 265]
@@ -9097,7 +9228,7 @@ Rende il Pokémon immune al normale effetto di Prepotenza,\nfacendo sì che il s
 [~ 275]
 [~ 276]
 Permette al Pokémon di assumere la Forma Possente quando\nlascia il campo.
-[~ 278]
+Permette al Pokémon, quando entra in campo e c’è un Dondozo\nalleato, di infilarglisi in bocca e aumentarne di 2 gradi l’Attacco,\nla Difesa, l’Attacco Speciale, la Difesa Speciale e la Velocità.
 Fa entrare il Pokémon nello stato Carica elettrica quando\nsubisce danni da una mossa.
 [~ 280]
 [~ 281]
@@ -9112,7 +9243,7 @@ Permette al Pokémon, quando un avversario aumenta\nuna statistica, di aumentare
 Permette al Pokémon, alla fine del turno successivo a quello\nin cui ha usato una bacca, di usarla una seconda volta.
 Potenzia del 50% le mosse della classe Tagliente.
 Aumenta la potenza delle mosse del Pokémon del 10% per\nciascun alleato andato KO durante la lotta, fino a un massimo\ndi 50%. L’effetto si attiva quando il Pokémon entra in campo.
-[~ 293]
+Copia le modifiche alle statistiche dell’alleato quando\nil Pokémon entra in campo.
 Causa lo stato Punte velenose nel campo avversario quando\nil Pokémon subisce danni da una mossa fisica.
 Impedisce agli avversari di usare mosse che hanno priorità alta\ncontro il Pokémon o i suoi alleati.
 Rende il Pokémon immune alle mosse di tipo Terra e\ngli permette di recuperare 1/4 dei suoi PS massimi se\nne subisce una.
@@ -9138,6 +9269,7 @@ Aumenta del 50% la potenza delle mosse di tipo Fuoco.
 [~ 316]
 Causa lo stato Scottatura a chi sferra una mossa che infligge\ndanni contro il Pokémon.
 Dimezza i danni subiti dalle mosse da contatto.
+Aumenta di 1 grado l’Attacco Speciale del Pokémon\nquando entra in campo.
 ~~~~~~~~~~~~~~~
 Text File : tournament_mode
 ~~~~~~~~~~~~~~~
@@ -9303,6 +9435,7 @@ Text File : training_code
 ~~~~~~~~~~~~~~~
 Formazione tramite ID squadra
 Condivisione Squadre Lotta
+[~ 2]
 Vuoi replicare questa Squadra Lotta?
 Vuoi formare una nuova Squadra Lotta?
 Vuoi condividere questa Squadra Lotta?
@@ -9498,14 +9631,14 @@ Il Pokémon causa lo stato Paralisi al bersaglio.
 Il Pokémon recupera PS pari alla metà dei danni inflitti\nal bersaglio.
 Il Pokémon entra nello stato Carica nel turno in cui usa la mossa\ne attacca in quello seguente con lo stato Brutto colpo+1.\nQuesta mossa ha il 30% di probabilità di far tentennare\nil bersaglio.
 Il Pokémon si trasforma nel bersaglio, copiandone le statistiche\nma non i PS.
-Il Pokémon causa lo stato Sonno al bersaglio.\nNon ha effetto sui Pokémon di tipo Erba.
+[~ 65]
 Il Pokémon aumenta di 2 gradi la sua Difesa.
 Il Pokémon attacca con lo stato Brutto colpo+1.
 Il Pokémon va KO.
 [~ 69]
 Il Pokémon recupera tutti i PS e guarisce dai problemi di stato,\nma entra nello stato Sonno per 2 turni. Se il Pokémon ha tutti\ni PS, la mossa fallisce.
-Il Pokémon ha il 30% di probabilità di far tentennare\nil bersaglio.
-[~ 72]
+Il Pokémon ha il 20% di probabilità di far tentennare\nil bersaglio.
+Il Pokémon cambia il proprio tipo in quello della prima mossa\nche ha nella sua lista.
 Il Pokémon ha il 20% di probabilità di causare lo stato Paralisi,\nScottatura o Congelamento al bersaglio.
 Il Pokémon dimezza i PS residui del bersaglio. Infligge danni\npari a 1 PS se è quanto resta al bersaglio.
 Il Pokémon attacca con lo stato Brutto colpo+1.
@@ -9515,7 +9648,7 @@ Il Pokémon ha il 30% di probabilità di far tentennare\nil bersaglio. Questa mo
 Il Pokémon perde metà dei suoi PS massimi e causa lo stato\nMaledizione al bersaglio.
 Il Pokémon riduce di 1 grado la sua Velocità, ma aumenta\ndi 1 grado il suo Attacco e la sua Difesa.
 Più bassi sono i PS residui del Pokémon, maggiore è la potenza\ndella mossa, da un minimo di 20 a un massimo di 200.
-[~ 82]
+Il Pokémon cambia il proprio tipo in uno che lo rende\nresistente o immune all’ultima mossa usata dall’avversario.
 [~ 83]
 Il Pokémon riduce di 2 gradi la Velocità del bersaglio.\nNon ha effetto sui Pokémon di tipo Erba.
 Più bassi sono i PS residui del Pokémon, maggiore è la potenza\ndella mossa, da un minimo di 20 a un massimo di 200.
@@ -9601,8 +9734,8 @@ Il Pokémon scambia la propria abilità con quella del bersaglio.
 Il Pokémon entra nello stato Esclusiva.
 Il Pokémon entra nello stato Sott’acqua nel turno in cui usa\nla mossa e attacca in quello seguente.
 [~ 167]
-[~ 168]
-[~ 169]
+Il Pokémon ha il 50% di probabilità di ridurre di 1 grado\nla Difesa Speciale del bersaglio.
+Il Pokémon ha il 50% di probabilità di ridurre di 1 grado\nl’Attacco Speciale del bersaglio.
 Il Pokémon riduce di 2 gradi l’Attacco del bersaglio.
 Il Pokémon causa lo stato Confusione a tutti gli altri Pokémon.
 Il Pokémon attacca con lo stato Brutto colpo+1, e ha il 10%\ndi probabilità di causare lo stato Scottatura al bersaglio.
@@ -9722,8 +9855,8 @@ Il Pokémon colpisce 2 volte di fila.
 [~ 286]
 [~ 287]
 [~ 288]
-[~ 289]
-[~ 290]
+Più alti sono i PS residui del bersaglio, maggiore è la potenza\ndella mossa, da un minimo di 1 a un massimo di 120.
+Il Pokémon causa lo stato Imprigionamento al bersaglio.
 [~ 291]
 [~ 292]
 [~ 293]
@@ -10012,8 +10145,8 @@ Il Pokémon ha il 30% di probabilità di causare lo stato\nScottatura al bersagl
 [~ 576]
 [~ 577]
 [~ 578]
-[~ 579]
-[~ 580]
+Il Pokémon causa lo stato Imprigionamento al bersaglio.
+Più bassi sono i PS residui del Pokémon, minore è la potenza\ndella mossa, da un minimo di 1 a un massimo di 150.
 [~ 581]
 [~ 582]
 [~ 583]
@@ -10050,7 +10183,7 @@ Il Pokémon causa lo stato Punte sul campo di lotta avversario.
 Il Pokémon ha il 30% di probabilità di causare lo stato\nConfusione al bersaglio. Se questa mossa non va a segno\no fallisce, il Pokémon subisce danni pari alla metà\ndei suoi PS massimi.
 Ogni volta che un compagno di squadra va KO, la potenza\ndi questa mossa aumenta di 50.
 Il Pokémon riduce di 2 gradi la Difesa Speciale del bersaglio.
-[~ 617]
+Il Pokémon aumenta di 1 grado l’Attacco, la Difesa o la Velocità\na seconda della forma del Tatsugiri che ha in bocca.
 Il Pokémon riduce di 2 gradi la Difesa del bersaglio\nma ne aumenta l’Attacco di 2 gradi.
 [~ 619]
 Il Pokémon colpisce da 1 a 10 volte di fila. L’attacco termina\nappena un colpo non va a segno.
@@ -10060,7 +10193,7 @@ Il Pokémon rimette in sesto un compagno di squadra andato KO,\nfacendogli recup
 Il Pokémon causa lo stato Sotto sale al bersaglio.
 [~ 625]
 Il Pokémon si libera dagli stati Imprigionamento e\nSeme parassita, e rimuove gli stati Punte, Punte velenose,\nRete vischiosa e Rocce levitanti dal suo campo di lotta.\nCausa inoltre lo stato Avvelenamento al bersaglio.
-[~ 627]
+Il Pokémon cambia la propria abilità e quella dell’alleato\nin quella del bersaglio.
 [~ 628]
 Questa mossa va sempre a segno.
 Questa mossa va sempre a segno e risulta sempre in\nun brutto colpo.
@@ -10106,7 +10239,7 @@ Se una delle statistiche del bersaglio è stata aumentata durante\nil turno in c
 La potenza della mossa raddoppia se nel turno precedente\nil Pokémon non ha potuto agire, se la sua mossa ha fallito\no se non è andata a segno.
 Se questa mossa non va a segno o fallisce, il Pokémon subisce\ndanni pari alla metà dei suoi PS massimi. Se il bersaglio è\naffetto dallo stato Minimizzato, la mossa va sempre a segno\ne la sua potenza raddoppia.
 Il Pokémon causa lo stato Cura disabilitata al bersaglio\nper 2 turni.
-Il Pokémon fa tentennare il bersaglio. Questa mossa fallisce\nse il bersaglio non ha scelto di usare un attacco ad alta priorità.
+Il Pokémon fa tentennare il bersaglio. Questa mossa va a segno\nsolo se nel turno in corso il bersaglio ha scelto di usare\nun attacco con priorità alta e non l’ha ancora sferrato.
 ~~~~~~~~~~~~~~~
 Text File : wazaname
 ~~~~~~~~~~~~~~~
@@ -10256,7 +10389,7 @@ Aeroattacco
 Trasformazione
 Bolla
 Stordipugno
-Spora
+[~ 146]
 Flash
 Psiconda
 Splash
@@ -11382,17 +11515,17 @@ MegaSkarmory
 [Character2:null ]
 [Character2:null ]
 [~ 334]
-[~ 335]
+[Character2:null ]
 [~ 336]
 [~ 337]
 [~ 338]
-[~ 339]
+[Character2:null ]
 [~ 340]
 [~ 341]
 [~ 342]
 [Character2:null ]
-[~ 344]
-[~ 345]
+[Character2:null ]
+[Character2:null ]
 [~ 346]
 [~ 347]
 [~ 348]
@@ -11408,7 +11541,7 @@ MegaSkarmory
 [~ 358]
 [Character2:null ]
 Forma Castform
-[~ 361]
+[Character2:null ]
 [~ 362]
 [Character2:null ]
 [~ 364]
@@ -11435,11 +11568,11 @@ MegaAbsol Z
 [~ 385]
 [~ 386]
 [Character2:null ]
-[~ 388]
-[~ 389]
-[~ 390]
-[~ 391]
-[~ 392]
+[Character2:null ]
+[Character2:null ]
+[Character2:null ]
+[Character2:null ]
+[Character2:null ]
 [~ 393]
 [~ 394]
 [~ 395]
@@ -11535,7 +11668,7 @@ MegaLucario Z
 [Character2:null ]
 [Character2:null ]
 [Character2:null ]
-[~ 488]
+[Character2:null ]
 [Character2:null ]
 [~ 490]
 [~ 491]
@@ -11547,9 +11680,9 @@ Forma Rotom
 [~ 497]
 [~ 498]
 [~ 499]
-[~ 500]
-[~ 501]
-[~ 502]
+[Character2:null ]
+MegaHeatran
+[Character2:null ]
 [~ 503]
 [~ 504]
 [~ 505]
@@ -11685,7 +11818,7 @@ MegaChandelure
 [~ 635]
 [~ 636]
 [Character2:null ]
-[~ 638]
+[Character2:null ]
 [~ 639]
 [~ 640]
 [Character2:null ]
@@ -11709,9 +11842,9 @@ MegaGolurk
 [Character2:null ]
 [~ 660]
 [Character2:null ]
-[~ 662]
-[~ 663]
-[~ 664]
+[Character2:null ]
+[Character2:null ]
+[Character2:null ]
 [~ 665]
 [~ 666]
 [~ 667]
@@ -11983,8 +12116,8 @@ Motivo Panciapiena
 [~ 933]
 [~ 934]
 [~ 935]
-[~ 936]
-[~ 937]
+
+
 [~ 938]
 [~ 939]
 [~ 940]
@@ -12020,7 +12153,7 @@ Maschio
 
 [~ 971]
 [~ 972]
-[~ 973]
+
 [~ 974]
 [~ 975]
 Forma Ingenua
@@ -12043,10 +12176,10 @@ Trifamiglia
 [~ 993]
 
 MegaBaxcalibur
-[~ 996]
-[~ 997]
-[~ 998]
-[~ 999]
+Forma Arcuata
+MegaTatsugiri
+MegaTatsugiri
+MegaTatsugiri
 [~ 1000]
 [~ 1001]
 [~ 1002]
@@ -12055,7 +12188,7 @@ MegaBaxcalibur
 [~ 1005]
 [~ 1006]
 Piume Verdi
-[~ 1008]
+
 [~ 1009]
 [~ 1010]
 [~ 1011]
@@ -12064,7 +12197,7 @@ Piume Verdi
 
 MegaGlimmora
 [~ 1016]
-[~ 1017]
+
 [~ 1018]
 [~ 1019]
 [~ 1020]
@@ -12259,8 +12392,8 @@ MegaAbsol
 MegaGlalie
 MegaSalamence
 MegaMetagross
-[~ 1212]
-[~ 1213]
+MegaLatias
+MegaLatios
 [~ 1214]
 [~ 1215]
 [~ 1216]
@@ -12343,7 +12476,7 @@ Forma di Galar
 [~ 1293]
 [~ 1294]
 [~ 1295]
-[~ 1296]
+Morfosintonia
 [~ 1297]
 [~ 1298]
 [~ 1299]
@@ -12547,8 +12680,8 @@ Femmina
 [~ 1497]
 Forma Possente
 Quadrifamiglia
-[~ 1500]
-[~ 1501]
+Forma Adagiata
+Forma Tesa
 Piume Azzurre
 Piume Gialle
 Piume Bianche
@@ -12886,17 +13019,17 @@ Text File : zkn_weight
 220,0 kg
 80,4 kg
 [~ 324]
-[~ 325]
+71,5 kg
 [~ 326]
 [~ 327]
 [~ 328]
-[~ 329]
+82,0 kg
 [~ 330]
 [~ 331]
 [~ 332]
 20,6 kg
-[~ 334]
-[~ 335]
+40,3 kg
+52,5 kg
 [~ 336]
 [~ 337]
 [~ 338]
@@ -12912,7 +13045,7 @@ Text File : zkn_weight
 [~ 348]
 162,0 kg
 0,8 kg
-[~ 351]
+22,0 kg
 [~ 352]
 12,5 kg
 [~ 354]
@@ -12937,11 +13070,11 @@ Text File : zkn_weight
 [~ 373]
 [~ 374]
 550,0 kg
-[~ 376]
-[~ 377]
-[~ 378]
-[~ 379]
-[~ 380]
+230,0 kg
+175,0 kg
+205,0 kg
+40,0 kg
+60,0 kg
 [~ 381]
 [~ 382]
 [~ 383]
@@ -13034,7 +13167,7 @@ Text File : zkn_weight
 25,9 kg
 42,5 kg
 291,0 kg
-[~ 473]
+34,0 kg
 52,0 kg
 [~ 475]
 [~ 476]
@@ -13045,8 +13178,8 @@ Text File : zkn_weight
 [~ 481]
 [~ 482]
 [~ 483]
-[~ 484]
-[~ 485]
+430,0 kg
+420,0 kg
 [~ 486]
 [~ 487]
 [~ 488]
@@ -13175,7 +13308,7 @@ Text File : zkn_weight
 [~ 611]
 [~ 612]
 260,0 kg
-[~ 614]
+148,0 kg
 [~ 615]
 [~ 616]
 11,0 kg
@@ -13198,9 +13331,9 @@ Text File : zkn_weight
 160,0 kg
 [~ 635]
 46,0 kg
-[~ 637]
-[~ 638]
-[~ 639]
+250,0 kg
+260,0 kg
+200,0 kg
 [~ 640]
 [~ 641]
 [~ 642]
@@ -13454,8 +13587,8 @@ Text File : zkn_weight
 [~ 890]
 [~ 891]
 [~ 892]
-[~ 893]
-[~ 894]
+145,0 kg
+200,0 kg
 [~ 895]
 [~ 896]
 [~ 897]
@@ -13491,7 +13624,7 @@ Text File : zkn_weight
 160,0 kg
 [~ 928]
 [~ 929]
-[~ 930]
+220,0 kg
 [~ 931]
 [~ 932]
 60,2 kg
@@ -13512,7 +13645,7 @@ Text File : zkn_weight
 [~ 948]
 [~ 949]
 210,0 kg
-[~ 951]
+8,0 kg
 [~ 952]
 [~ 953]
 [~ 954]
@@ -13521,7 +13654,7 @@ Text File : zkn_weight
 [~ 957]
 [~ 958]
 2,4 kg
-[~ 960]
+37,0 kg
 [~ 961]
 [~ 962]
 [~ 963]
@@ -13529,7 +13662,7 @@ Text File : zkn_weight
 [~ 965]
 45,0 kg
 [~ 967]
-[~ 968]
+27,2 kg
 [~ 969]
 [~ 970]
 [~ 971]
@@ -13705,8 +13838,8 @@ Text File : zkn_weight
 350,2 kg
 112,6 kg
 942,9 kg
-[~ 1144]
-[~ 1145]
+52,0 kg
+70,0 kg
 [~ 1146]
 [~ 1147]
 [~ 1148]
@@ -13738,7 +13871,7 @@ Text File : zkn_weight
 0,3 kg
 [~ 1175]
 [~ 1176]
-[~ 1177]
+570,0 kg
 [~ 1178]
 [~ 1179]
 [~ 1180]
@@ -13802,7 +13935,7 @@ Text File : zkn_weight
 [~ 1238]
 90,0 kg
 39,0 kg
-[~ 1241]
+40,0 kg
 [~ 1242]
 40,0 kg
 [~ 1244]
@@ -13998,11 +14131,11 @@ Text File : zkn_weight
 22,0 kg
 2,8 kg
 315,0 kg
-[~ 1437]
-[~ 1438]
-[~ 1439]
-[~ 1440]
-[~ 1441]
+8,0 kg
+8,0 kg
+24,0 kg
+24,0 kg
+24,0 kg
 2,4 kg
 2,4 kg
 2,4 kg
