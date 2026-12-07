@@ -301,7 +301,7 @@ Utilisations
 pour vous !
 L'effet de votre [Name:Item idx="1" ] est toujours actif.
 L'effet de votre [Name:Item idx="1" ] est actif !
-Objet obtenu : [Name:Item idx="1" ]\nQuantité : × [Digit:Digit4 idx="2" separator="Default" ]
+Objet obtenu :\n[Name:Item idx="1" ] × [Digit:Digit4 idx="2" separator="Default" ]
 [Name:PokemonName ] a récupéré de l'énergie !
 Ingrédients obtenus
 Le niveau de la compétence principale\nde [Name:PokemonName ] augmente !
@@ -489,10 +489,12 @@ ON
 Confirmer
 Terminé
 Aucun
+× [Digit:Digit6 separator="Default" ]
 [Digit:Digit2 0fill="1" ]
 [Digit:Digit2 0fill="1" ]
 × [Digit:Digit6 separator="Default" ]
 + [Digit:Digit6 separator="Default" ]
+× [Digit:Digit6 separator="Default" ]
 [Name:Item idx="1" ] × [Digit:Digit10 idx="2" separator="Default" ]
 ~~~~~~~~~~~~~~~
 Text File : CommonWord
@@ -506,10 +508,39 @@ Vous
 ~~~~~~~~~~~~~~~
 Text File : Common_GROUP
 ~~~~~~~~~~~~~~~
+Détails
+Tour d'avantage de mile d'amitié Nº [Digit:Digit3 ]
+[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] mile[FR:Qty P="s" ][System:Color a="255" ] avant le prochain avantage
+[Digit:Digit3 ]
+Miles d'amitié
+Vous pouvez obtenir\nle même avantage\ntous les [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] mile[FR:Qty P="s" ][System:Color a="255" ].
+Bonus de mile d'amitié
+Votre nombre de tours a été réinitialisé le [Date:Date label="yyyyyMMMddd_hh:mm" ]
+Confirmation
+Accumuler des miles
+Accumuler des miles en utilisant des biscuits
+Avantages de mile d'amitié
+Transférer les miles
+Quand les points d'amitié d'un Pokémon dépassent leur maximum
+Lorsque vous obtenez un « Trop bon »
+Lorsque vous obtenez un « Délicieux »
+Lorsque vous donnez un Master Biscuit
+Lorsque les [System:Color r="255" g="107" b="55" a="255" ]points d'amitié[System:Color a="255" ] d'un Pokémon augmentent, vous accumulez des miles d'amitié. Vous pouvez obtenir des [System:Color r="255" g="107" b="55" a="255" ]avantages de mile d'amitié[System:Color a="255" ] en fonction du nombre de miles que vous avez accumulés.
+Vous accumulerez des miles même si [System:Color r="255" g="107" b="55" a="255" ]vous dépassez le maximum des points d'amitié[System:Color a="255" ].
+Le nombre de miles que vous accumulerez sera égal à [System:Color r="255" g="107" b="55" a="255" ]trois fois le nombre de points d'amitié octroyé par le biscuit[System:Color a="255" ].
+Le nombre de miles que vous accumulerez sera égal à la [System:Color r="255" g="107" b="55" a="255" ]quantité maximale possible de points d'amitié du Pokémon[System:Color a="255" ], ainsi qu'à [System:Color r="255" g="107" b="55" a="255" ]trois fois le nombre de points d'amitié octroyé par le biscuit[System:Color a="255" ].
+Vous accumulerez un total garanti de [System:Color r="255" g="107" b="55" a="255" ]30 miles[System:Color a="255" ].
+Vous pouvez obtenir différents [System:Color r="255" g="107" b="55" a="255" ]avantages de mile[System:Color a="255" ] en accumulant des miles. Accumuler [System:Color r="255" g="107" b="55" a="255" ]900 miles[System:Color a="255" ] termine un tour et lance le prochain. À partir du [System:Color r="255" g="107" b="55" a="255" ]onzième tour[System:Color a="255" ], vous accumulerez des [System:Color r="255" g="107" b="55" a="255" ]bonus de mile d'amitié[System:Color a="255" ] à la place des avantages.
+À chaque fois que vous accumulez 150 bonus de mile d'amitié, vous obtenez le même avantage de mile d'amitié.
+Le nombre de tours que vous aurez terminés sera réinitialisé [System:Color r="255" g="107" b="55" a="255" ]chaque année le premier lundi de décembre à 04:00[System:Color a="255" ], et vous recommencerez à partir du premier tour.
+Si la réinitialisation se produit avant que vous ayez terminé 10 tours, vous recommencerez votre premier tour avec les mêmes miles accumulés et les mêmes avantages de mile d'amitié à obtenir que pendant le dernier tour avant la réinitialisation.
+Si la réinitialisation se produit pendant ou après le onzième tour, les bonus de mile d'amitié accumulés pendant le dernier tour seront transférés lorsque vous recommencerez le onzième tour après la réinitialisation.
+Informations sur les miles d'amitié
 [Name:Item idx="1" ] × [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
 Récompense
 Récompenses reçues
 Pokémon concernés
+[Name:PokemonName type="Full" ]
 Liste des Pokémon concernés
 Détails
 Vous ne pouvez pas posséder plus de\n[Digit:Digit1 ] exemplaire[FR:Qty P="s" ] de cet objet.\nL'échange est impossible, car il vous\nferait dépasser cette limite.\n\nVeuillez essayer à nouveau lorsque\nvous aurez utilisé les exemplaires\nen votre possession.
@@ -714,10 +745,13 @@ sam.
 ~~~~~~~~~~~~~~~
 Text File : EventBonusList
 ~~~~~~~~~~~~~~~
+Possibilité d'utiliser la [System:Color r="255" g="107" b="55" a="255" ]fonctionnalité Boost Bonbon[System:Color a="255" ] pour augmenter le niveau de vos Pokémon de soutien
 Vous pouvez utiliser la [System:Color r="255" g="107" b="55" a="255" ]fonctionnalité Mini Boost Bonbon[System:Color a="255" ] pour augmenter le niveau de vos Pokémon de soutien.
 Le [System:Color r="255" g="107" b="55" a="255" ]NigoMix 3000 à Bonbons[System:Color a="255" ] est disponible.
+Possibilité d'obtenir des objets une fois par jour en ouvrant le [System:Color r="255" g="107" b="55" a="255" ]Cadeau de Rêve[System:Color a="255" ] situé à côté de Ronflex
 Vous pouvez cultiver le contenu du Panier Floral.
 Vos Pokémon de soutien récolteront parfois d'[System:Color r="255" g="107" b="55" a="255" ]Énormes Baies Mago[System:Color a="255" ] en plus de vous apporter leur soutien.
+[System:Color r="255" g="107" b="55" a="255" ]Échange de l'évènement[System:Color a="255" ] disponible
 [System:Color r="255" g="107" b="55" a="255" ]Probabilité de déclenchement[System:Color a="255" ] de la compétence principale [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ][System:Color a="255" ]
 La [System:Color r="255" g="107" b="55" a="255" ]compétence principale [System:Color a="255" ]des Pokémon de soutien dotés de la spécialité « Compétences » [System:Color r="255" g="107" b="55" a="255" ]aura [Digit:Digit3 ] fois plus de chances de s'activer[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Gain de niveau des compétences principales[System:Color a="255" ] de tous les Pokémon de soutien [System:Color r="255" g="107" b="55" a="255" ]lorsqu'elles se déclenchent + [Digit:Digit3 ][System:Color a="255" ]
@@ -736,6 +770,7 @@ Chaque fois qu'un Pokémon de soutien doté de la spécialité « Compétences�
 Chaque fois qu'un Pokémon de soutien de type [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ] [System:Color a="255" ]ou[System:Color r="255" g="107" b="55" a="255" ] [Name:PokemonType idx="1" ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]vous rapporte des ingrédients, vous en recevez [Digit:Digit3 idx="2" ] de plus[System:Color a="255" ].
 Chaque fois qu'un Pokémon de soutien de type [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ] vous rapportera des ingrédients, vous en obtiendrez [Digit:Digit3 idx="1" ] de plus[System:Color a="255" ].
 Vous pouvez obtenir [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ] durant vos recherches sur le sommeil (une fois par jour). 
+Possibilité d'obtenir la récompense suivante lors de la première session de recherches sur le sommeil du jour : [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ]Fragments de Rêve obtenus[System:Color a="255" ] grâce aux compétences principales [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ][System:Color a="255" ]
 Le [System:Color r="255" g="107" b="55" a="255" ]nombre d'ingrédients[System:Color a="255" ] récoltés par les compétences principales sera [System:Color r="255" g="107" b="55" a="255" ]multiplié par[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Baies obtenues[System:Color a="255" ] grâce aux compétences principales [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ][System:Color a="255" ]
@@ -745,6 +780,7 @@ Votre dodoforce sera multipliée par [System:Color r="255" g="107" b="55" a="255
 Votre dodoforce sera multipliée par [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ][System:Color a="255" ] si [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ] et [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] font partie de votre équipe quand vous dormez.
 [System:Color r="255" g="107" b="55" a="255" ]Capacité maximale[System:Color a="255" ] des Pokémon de soutien [System:Color r="255" g="107" b="55" a="255" ]+ [Digit:Digit3 ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ]Nombre maximal de Baies et ingrédients[System:Color a="255" ] portés par un Pokémon de soutien doté de la spécialité « Ingrédients »[System:Color r="255" g="107" b="55" a="255" ] + [Digit:Digit3 ][System:Color a="255" ]
+Dodoforce [System:Color r="255" g="107" b="55" a="255" ]× [Digit:Digit3 ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ]La compétence principale[System:Color a="255" ] des Pokémon de soutien de type [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ] gagnera [Digit:Digit3 idx="1" ] niveau[FR:Qty P="x" ] quand elle se déclenchera[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]La compétence principale[System:Color a="255" ] des Pokémon de soutien de type [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ] [System:Color a="255" ]et [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]gagne [Digit:Digit3 idx="2" ] niveau[FR:Qty P="x" idx="2" ] lorsqu'elle se déclenche[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]La compétence principale[System:Color a="255" ] des Pokémon de soutien de type [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] et [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]gagne [Digit:Digit3 idx="3" ] niveau[FR:Qty P="x" idx="3" ] quand elle se déclenche[System:Color a="255" ].
@@ -767,6 +803,7 @@ L'un des Pokémon apparaissant à l'heure du goûter [System:Color r="255" g="10
 Les Pokémon [System:Color r="255" g="107" b="55" a="255" ]seront plus difficiles\nà rassasier[System:Color a="255" ] lors du premier goûter.
 Certaines espèces de Pokémon [System:Color r="255" g="107" b="55" a="255" ]seront plus difficiles à rassasier[System:Color a="255" ] lors du premier goûter.
 Les Pokémon suivants [System:Color r="255" g="107" b="55" a="255" ]seront plus difficiles à rassasier[System:Color a="255" ] lors du premier goûter :
+[System:Color r="255" g="107" b="55" a="255" ]Augmentation des chances d'apparition de certains Pokémon[System:Color a="255" ]
 Les [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ] sont à l'honneur au cours de cet évènement.
 La [System:Color r="255" g="107" b="55" a="255" ]puissance[System:Color a="255" ] obtenue en cuisinant sera [System:Color r="255" g="107" b="55" a="255" ]multipliée par[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 separator="Default" ][System:Color a="255" ].
 Les Pokémon [System:Color r="255" g="107" b="55" a="255" ]récupéreront [Digit:Digit3 ] points d'énergie supplémentaires[System:Color a="255" ] grâce aux préparations culinaires.
@@ -822,7 +859,6 @@ Liste des zones
 Zones disponibles pour vos recherches
 Mode expert
 Vous débloquerez de [System:Color r="255" g="107" b="55" a="255" ]nouvelles zones[System:Color a="255" ] en\nrecherchant des styles de dodo et en\natteignant certains objectifs du Dododex.
-[System:Color r="255" g="107" b="55" a="255" ]Les Baies préférées de Ronflex[System:Color a="255" ] seront\ndifférentes dans chaque zone. Tentez de\nrenforcer des Pokémon de types différents\net d'étudier plein de styles de dodo !
 [System:Color r="255" g="107" b="55" a="255" ]Les Baies préférées de Ronflex[System:Color a="255" ] seront\ndifférentes dans chaque zone. Tentez de\nrenforcer des Pokémon de types différents\net d'étudier plein de styles de dodo !
 À propos des zones
 Le mode expert sera débloqué\nle [Date:Date label="yyyyyMMMddd_hh:mm" ]
@@ -2027,6 +2063,14 @@ Effets de zone actifs
 Puissance des Baies Mago : [System:Color r="255" g="107" b="55" a="255" ]+ [Digit:Digit4 separator="Default" ] %[System:Color a="255" ]
 Remarque : changer de zone réinitialise\nles effets.
 Effets de zone
+Pour activer la compétence principale :
+Impossible d'activer [Name:MainSkill ]
+Remarque : vos chances de cuisiner un plat super bon sont déjà au maximum ([Digit:Digit3 ] %).
+Remarque : la capacité de la marmite a déjà atteint son maximum de [Digit:Digit3 ].
+[System:Color r="255" g="107" b="55" a="255" ]Cuisinez un plat super bon.[System:Color a="255" ]
+[System:Color r="255" g="107" b="55" a="255" ]Changez de zone.[System:Color a="255" ]
+[System:Color r="255" g="107" b="55" a="255" ]Cuisinez un plat.[System:Color a="255" ]
+Impossible d'activer la compétence principale
 Un [System:Color r="254" g="101" b="119" a="255" ]cadeau spécial [System:Color a="255" ]vous attend si vous reprenez\nles recherches sur le sommeil ! Recherches au\ncours desquelles vous bénéficierez de certains\n[System:Color r="254" g="101" b="119" a="255" ]avantages[System:Color a="255" ] afin de progresser rapidement !
 ● Contenu du cadeau
 • [Name:Item idx="1" ]\n[System:Color r="254" g="101" b="119" a="255" ]× [Digit:Digit5 idx="2" separator="Default" ][System:Color a="255" ]
@@ -2516,7 +2560,6 @@ Taux de Pokémon chromatique\naccru.
 Vous pouvez obtenir des objets de\nl'évènement durant vos recherches\nsur le sommeil (une fois par jour).
 [System:Color r="255" g="107" b="55" a="255" ]Des styles de dodo[System:Color a="255" ] que vous n'avez\npas encore découverts sont [System:Color r="255" g="107" b="55" a="255" ]plus\nsusceptibles d'apparaître.[System:Color a="255" ]
 Après une semaine de\nrecherches, votre bonus de\nzone augmentera de [Digit:Digit2 ] %.
-Vous pouvez obtenir ceci une fois\npar jour grâce à vos recherches\nsur le sommeil :\n[System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]
 Vous obtiendrez [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ][System:Color a="255" ] tampons\npour chaque jour où vous vous\ncoucherez à l'heure.
 Votre dodoforce sera\nmultipliée par [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="1" ]\n[System:Color a="255" ]si [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName type="Full" ]\n[System:Color a="255" ]fait partie de votre équipe\nquand vous dormez.
 Une fois par jour, les Pokémon\nseront plus difficilement\nrassasiés à l'heure du goûter.
@@ -4046,7 +4089,7 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
 • <strong>Apparition plus probable des Pokémon aux styles de dodo n'ayant pas encore été découverts</strong> pendant vos recherches sur le sommeil
 • Pokémon bénéficiant du taux d'apparition spécial <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 —&nbsp;Jour&nbsp;2 (la nuit de la pleine lune)&nbsp;—
 • Dodoforce <strong>×&nbsp;[News:Num_Count ]</strong>
 • Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
@@ -4071,7 +4114,32 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
 • <strong>Apparition plus probable des Pokémon aux styles de dodo n'ayant pas encore été découverts</strong> pendant vos recherches sur le sommeil
 • Pokémon bénéficiant du taux d'apparition spécial <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+—&nbsp;Jour&nbsp;2 (la nuit de la pleine lune)&nbsp;—
+• Dodoforce <strong>×&nbsp;[News:Num_Count ]</strong>
+• Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
+• Dodopoints bonus <strong>+&nbsp;[News:Num_Count ]</strong>
+—&nbsp;Jours&nbsp;1 et&nbsp;3&nbsp;—
+• Dodoforce <strong>×&nbsp;[News:Num_Count ]</strong>
+• Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
+• Dodopoints bonus <strong>+&nbsp;[News:Num_Count ]</strong>
+Profitez de la pleine lune pour faire le plein de sommeil&nbsp;!
+Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la pleine lune, la veille, ainsi que le lendemain. Au cours de celui-ci, vous pouvez profiter d'une dodoforce renforcée.
+Profitez donc de cet évènement pour trouver votre meilleur sommeil et découvrir de nombreux styles de dodo&nbsp;!
+Cet évènement est également l'occasion d'obtenir des dodopoints bonus et de bénéficier du Bonus Dodo&nbsp;!
+De plus, vous pourriez rencontrer <strong>[News:PokemonName ]</strong> avec un taux d'apparition spécial&nbsp;!
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Remarque&nbsp;: la nuit de la pleine lune aura lieu le <strong>[News:Date_mda ]</strong>.
+Zones de l'évènement&nbsp;:
+• Toutes
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• <strong>Apparition spéciale</strong> des Pokémon fabuleux
+• <strong>Apparition plus probable des Pokémon aux styles de dodo n'ayant pas encore été découverts</strong> pendant vos recherches sur le sommeil
+• Pokémon bénéficiant du taux d'apparition spécial <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 —&nbsp;Jour&nbsp;2 (la nuit de la pleine lune)&nbsp;—
 • Dodoforce <strong>×&nbsp;[News:Num_Count ]</strong>
 • Bonus Dodo pour les Pokémon de soutien <strong>×&nbsp;[News:Num_Count ]</strong>
@@ -4310,7 +4378,7 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition plus probable de certains Pokémon</strong> pendant vos recherches sur le sommeil
 • [News:PokemonName ] <strong>sera plus difficilement rassasié</strong> lors de la <strong>première heure du goûter de la journée</strong>.
 • <strong>Échange de l'évènement</strong> disponible pendant une durée limitée
-• Vous pourrez obtenir des objets liés à l'évènement lors de la première session de recherches sur le sommeil du jour.
+• Obtention d'objets liés à l'évènement lors de la première session de recherches sur le sommeil du jour
 • <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
 —&nbsp;Semaine&nbsp;1 (du&nbsp;[News:Date_md ] au&nbsp;[News:Date_md idx="1" ])&nbsp;—
 • La <strong>capacité maximale</strong> de tous les Pokémon de soutien sera <strong>augmenté de&nbsp;[News:Num_Count ]</strong>.
@@ -4467,7 +4535,7 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
 • Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
 • Possibilité de rencontrer des Pokémon chromatiques
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 Rencontres spéciales la nuit de la nouvelle lune&nbsp;!
 Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, vous pouvez profiter de taux d'apparition spéciaux et <strong>les Pokémon sont plus difficilement rassasiés</strong>.
 Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
@@ -4482,7 +4550,7 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
 • Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
 • Possibilité de rencontrer des Pokémon chromatiques
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 Rencontres spéciales la nuit de la nouvelle lune&nbsp;!
 Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, vous pouvez profiter de taux d'apparition spéciaux et <strong>les Pokémon sont plus difficilement rassasiés</strong>.
 Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
@@ -4498,7 +4566,7 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
 • Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
 • Possibilité de rencontrer des Pokémon chromatiques
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 Rencontres spéciales la nuit de la nouvelle lune&nbsp;!
 Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, vous pouvez profiter de taux d'apparition spéciaux et <strong>les Pokémon sont plus difficilement rassasiés</strong>.
 Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
@@ -4513,7 +4581,7 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
 • Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
 • Possibilité de rencontrer des Pokémon chromatiques
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 Rencontres spéciales la nuit de la nouvelle lune&nbsp;!
 Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, vous pouvez profiter de taux d'apparition spéciaux et <strong>les Pokémon sont plus difficilement rassasiés</strong>.
 Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
@@ -4528,7 +4596,7 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
 • Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
 • Possibilité de rencontrer des Pokémon chromatiques
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 Rencontres spéciales la nuit de la nouvelle lune&nbsp;!
 Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, vous pouvez profiter de taux d'apparition spéciaux et <strong>les Pokémon sont plus difficilement rassasiés</strong>.
 Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
@@ -4543,7 +4611,7 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
 • Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
 • Possibilité de rencontrer des Pokémon chromatiques
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 Rencontres spéciales la nuit de la nouvelle lune&nbsp;!
 Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, vous pouvez profiter de taux d'apparition spéciaux et <strong>les Pokémon sont plus difficilement rassasiés</strong>.
 Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
@@ -4558,7 +4626,7 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
 • Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
 • Possibilité de rencontrer des Pokémon chromatiques
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 Rencontres merveilleuses la nuit de la nouvelle lune&nbsp;!
 Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, <strong>les Pokémon sont plus difficilement rassasiés</strong>.
 Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
@@ -4574,7 +4642,39 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
 • Possibilité de rencontrer des Pokémon chromatiques
 • <strong>Apparition spéciale</strong> des Pokémon fabuleux
-• Chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil renforce les liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+Rencontres merveilleuses la nuit de la nouvelle lune&nbsp;!
+Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, <strong>les Pokémon sont plus difficilement rassasiés</strong>.
+Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
+De plus, vous pourriez rencontrer <strong>[News:PokemonName ]</strong> avec un taux d'apparition spécial&nbsp;!
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Remarque&nbsp;: la nuit de la nouvelle lune a lieu le&nbsp;[News:Date_mda ].
+Zones de l'évènement&nbsp;:
+• Toutes
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
+• Possibilité de rencontrer des Pokémon chromatiques
+• <strong>Apparition spéciale</strong> des Pokémon fabuleux
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
+Rencontres merveilleuses la nuit de la nouvelle lune&nbsp;!
+Cet évènement a lieu une fois par mois pendant trois jours&nbsp;: le jour de la nouvelle lune, la veille, ainsi que le lendemain. Au cours de celui-ci, <strong>les Pokémon sont plus difficilement rassasiés</strong>.
+Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong>&nbsp;!
+De plus, vous pourriez rencontrer <strong>[News:PokemonName ]</strong> avec un taux d'apparition spécial&nbsp;!
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Remarque&nbsp;: la nuit de la nouvelle lune a lieu le&nbsp;[News:Date_mda ].
+Zones de l'évènement&nbsp;:
+• Toutes
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• Pokémon <strong>plus difficilement rassasiés</strong> lors de la <strong>première heure du goûter de la journée</strong>
+• Possibilité de rencontrer des Pokémon chromatiques
+• <strong>Apparition spéciale</strong> des Pokémon fabuleux
+• À chaque rencontre avec un Pokémon bénéficiant du taux d'apparition spécial lors de vos recherches sur le sommeil → renforcement des liens avec ce Pokémon de <strong>[News:Num_Count ]</strong>&nbsp;points d'amitié
 Rencontres spéciales la nuit de la nouvelle lune !
 Cet évènement se tient une fois par mois pendant trois jours : le jour de la nouvelle lune, ainsi que la veille et le lendemain. Celui-ci jouit d'un taux d'apparition spécial et <strong>les Pokémon se rassasient moins facilement</strong>.
 Il est même possible que vous croisiez des <strong>Pokémon chromatiques</strong> !
@@ -4775,6 +4875,24 @@ Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherch
 • Fonctionnalité à durée limitée <strong>Mini Boost Bonbon</strong> disponible
 • <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
 • <strong>Apparition plus probable de certains Pokémon</strong> pendant vos recherches sur le sommeil
+Tirez le meilleur des spécialités de vos Pokémon durant la Semaine des Compétences&nbsp;!
+Cet évènement spécial d'une semaine met à l'honneur les <strong>Pokémon de soutien dotés de la spécialité «&nbsp;Compétences&nbsp;»</strong>.
+En effet, les Pokémon dotés de la spécialité «&nbsp;Compétences&nbsp;» sont plus susceptibles d'apparaître&nbsp;!
+En outre, la fonctionnalité à durée limitée <strong>Mini Boost Bonbon</strong> sera également disponible.
+Nous espérons que ce contenu vous plaira&nbsp;!
+Période de l'évènement&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Zones de l'évènement&nbsp;:
+• Toutes
+Période des missions&nbsp;:
+• Du&nbsp;[News:Date_mdahm ] au&nbsp;[News:Date_mdahm idx="1" ]
+Vous trouverez ci-dessous la liste des effets s'appliquant aux zones de recherche concernées par l'évènement.
+—&nbsp;Tous les jours&nbsp;—
+• Probabilité de déclenchement de <strong>la compétence principale des Pokémon de soutien dotés de la <b>spécialité «&nbsp;Compétences&nbsp;»</b>&nbsp;×&nbsp;[News:Num_Count ]</strong>
+• <strong>Niveau de la compétence principale</strong> des Pokémon de soutien dotés de la <b>spécialité «&nbsp;Compétences&nbsp;»</b>&nbsp;<strong>+&nbsp;[News:Num_Count ]</strong> lorsque celle-ci se déclenche
+• <strong>Apparition plus probable de certains Pokémon</strong> pendant vos recherches sur le sommeil
+• <strong>Apparition de quelques Pokémon aux types de dodo variés</strong> pendant vos recherches sur le sommeil (quel que soit le vôtre ce jour-là)
+• Fonctionnalité à durée limitée <strong>Mini Boost Bonbon</strong> disponible
 Tirez le meilleur des spécialités de vos Pokémon durant la Semaine des Compétences !
 Durant cet évènement d'une semaine, <strong>les Pokémon de soutien dotés de la spécialité « Compétences » seront mis à l'honneur</strong> !
 Des Pokémon dotés de la spécialité « Compétences » seront également plus susceptibles de faire leur apparition.
@@ -6044,7 +6162,6 @@ Une pierre étrange qui fait évoluer\ncertaines espèces de Pokémon.\nElle est
 Un aromate d'un blanc immaculé.\nSi un Pokémon hume cet aromate,\ntous les effets que sa nature a sur\nses stats seront neutralisés.
 Un ticket nécessaire pour visiter\nles zones du mode expert.
 Une friandise spéciale réservée\nà certains Pokémon qui renforcera\nénormément vos liens avec eux en\naugmentant de 6 leurs points d'amitié.
-À la fin de la période d'échange\nde l'évènement, cet objet sera\nautomatiquement converti en\nSuper Biscuit. Veuillez consulter\nles dates de la période d'échange\ndans les annonces liées à l'évènement.
 Après la fin de la période d'échange\nde l'évènement, cet objet sera\nautomatiquement converti en\nSuper Biscuit après un certain temps.\nVeuillez consulter les dates de la\npériode d'échange et les horaires\nde conversion de biscuit dans les\nannonces liées à l'évènement.
 Pendant cet évènement, vous pouvez\nuniquement le donner aux Pokémon\nindiqués ci-dessous.
 Un jus spécialement préparé afin de\nrestaurer 20 points d'énergie\nà un Pokémon de soutien.
@@ -6602,6 +6719,8 @@ Pokémon Baleinapied
 Pokémon Poissépine
 Pokémon Renard
 Pokémon Renard
+Pokémon Espion
+Pokémon Légendaire
 Pokémon Poizzon
 Pokémon Punk
 Il reste toujours au soleil, immobile, comme\ns'il faisait la sieste. Il semble chercher à absorber\nles nutriments contenus dans le bulbe sur son dos\npour grandir même quand il dort.
@@ -6843,6 +6962,8 @@ En plus de pouvoir geler ses environs grâce à\nla corne située sur sa mâchoi
 Terraiste vit dans les étangs et les marais. Il porte\ndes Axoloto sur son dos et nage jusqu'à la rive\nopposée pour les aider à traverser. En de rares\noccasions, on peut le voir endormi dans la boue.\nSans doute qu'il s'est assoupi au beau milieu\nde ses fonctions de batelier.
 Ce Pokémon préfère dormir dans les zones où règne\nun froid glacial. Son souffle, dont la température\npeut être inférieure à -50 °C, lui permet de refroidir\nl'endroit où il se repose si celui-ci devient trop chaud\nà son goût, le rendant ainsi plus agréable pour lui.
 Il vit dans les montagnes recouvertes de neige\néternelle et peut créer des particules de glace avec\nsa fourrure. En l'observant de près pendant qu'il\ndort, on peut le voir scintiller tandis qu'il drape\nles alentours d'un duvet neigeux.
+Il dispose d'un pelage volumineux composé\nde roches magmatiques. Son épaisse fourrure,\nqui recouvre la quasi-totalité de sa tête,\nempêche ses ennemis de savoir\ns'il est endormi ou éveillé.
+Malgré sa grande taille, il est si agile qu'on\npourrait comparer ses mouvements à une danse.\nGrâce à sa méfiance, on ne le voit presque jamais\nen position vulnérable, comme lorsqu'il dort\nle ventre à l'air.
 Il vivait autrefois dans l'eau mais vit désormais\naussi sur la terre ferme. Il protège son corps\nen le recouvrant d'un fluide toxique et s'établit\ngénéralement dans les marais. On peut parfois\nl'apercevoir couvert de boue, en train de se reposer.
 Lorsque ce Pokémon génère de l'électricité\nà l'intérieur de son corps, cela crée des vibrations\nsemblables à celles d'une basse. On dirait parfois\nqu'il joue un instrument lorsqu'il dort.\nPeut-être rêve-t-il qu'il est en train\nde se produire en concert ?
 ~~~~~~~~~~~~~~~
@@ -7090,6 +7211,10 @@ Goupix
 Goupix (Forme d'Alola)
 Feunard
 Feunard (Forme d'Alola)
+Caninos
+Caninos (Forme de Hisui)
+Arcanin
+Arcanin (Forme de Hisui)
 Axoloto
 Axoloto (Forme de Paldea)
 Salarsen
@@ -7287,6 +7412,8 @@ Encens Pohmarmotte
 Encens Terraiste
 Encens Goupix (Forme d'Alola)
 Encens Feunard (Forme d'Alola)
+Encens Caninos (Forme de Hisui)
+Encens Arcanin (Forme de Hisui)
 Encens Axoloto (Forme de Paldea)
 Encens Salarsen (Forme Grave)
 Encens Pikachu (Halloween)
@@ -7344,6 +7471,7 @@ Octroie les Baies collectées par toute l'équipe.\nEffet renforcé sous certain
 Permet d'obtenir [Digit:Digit7 separator="Default" ] Fragment[FR:Qty P="s" ] de Rêve.\nAugmente la puissance de Ronflex de [Digit:Digit4 idx="1" separator="Default" ].
 Augmente la puissance de Ronflex de [Digit:Digit7 separator="Default" ].\nActive également Baies en folie dans la zone\nde recherche.
 Augmente de [Digit:Digit7 separator="Default" ] les ingrédients utilisables\npour votre prochain plat. Augmente également\nde [Digit:Digit3 idx="1" ] % les chances que vos plats obtiennent\nla mention « Super bon ! ».
+Octroie immédiatement l'équivalent\nde [Digit:Digit3 ] utilisation[FR:Qty P="s" ] d'un Pokémon de soutien\net octroie parfois un bonus de déclenchement\nà sa compétence principale.
 Charge de Puissance S
 Charge de Puissance M
 Aimant à Fragment de Rêve S
@@ -7394,6 +7522,7 @@ Draco-Météore (Baies à gogo)
 Aurasphère (Aimant à Fragment de Rêve S)
 Frappe Psy (Baies en folie)
 Feu Ensorcelé (Cordon-bleu S)
+Soutien Encourageant S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7421,6 +7550,7 @@ Moins
 Aide de Cuisine S
 Baies en folie
 Cordon-bleu S
+Soutien Encourageant S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7542,6 +7672,7 @@ Pass premium (6 mois)
 Text File : MD_region_type_names
 ~~~~~~~~~~~~~~~
 Forme d'Alola
+Forme de Hisui
 Forme de Paldea
 Forme Aigüe
 Forme Grave
@@ -8276,6 +8407,12 @@ Dodo Poudreuse
 Dodo Étiré
 Dodo Queues\nFlottantes
 Dodo Queues\nEnveloppantes
+Dodo Étiré
+Dodo Assis
+Dodo Bidou en l'Air
+Dodo Couché
+Dodo Assis
+Dodo Bidou en l'Air
 Dodo Souriant
 Dodo\nGros Bâilleur
 Dodo\nVautre-Boue
@@ -9428,6 +9565,7 @@ Remarque : même si vous retirez [Name:PokemonName ]\nde votre équipe de souti
 Remarque : l'effet de Baies en folie atteint\nson maximum à [Digit:Digit4 separator="Default" ] %.\nChaque fois que cette compétence principale\nest activée, l'effet de Baies en folie continue\nà s'accumuler jusqu'à atteindre son maximum.
 Remarque : lorsque cette compétence principale\ns'active, toutes les Baies de la boîte à Baies\nseront immédiatement converties en puissance.
 Augmente de [Digit:Digit7 separator="Default" ] les ingrédients\nutilisables pour le prochain plat.\nAugmente aussi de [Digit:Digit3 idx="1" ] % les chances que\nvos préparations culinaires obtiennent\nla mention « Super bon ! » jusqu'à ce que\nvous y parveniez ou changiez de zone.
+Augmente de [Digit:Digit7 separator="Default" ] les ingrédients\nutilisables pour le prochain plat.\nAugmente aussi de [Digit:Digit3 idx="1" ] % les chances que\nvos préparations culinaires obtiennent\nla mention « Super bon ! » jusqu'à ce que\nvous y parveniez ou changiez de zone.
 À propos de la compétence Polyvalent
 Compétences principales disponibles
 Compétences principales disponibles
@@ -9866,6 +10004,8 @@ Text File : PokemonHeight
 1,8 m
 0,6 m
 1,1 m
+0,8 m
+2,0 m
 0,4 m
 1,6 m
 ~~~~~~~~~~~~~~~
@@ -10236,6 +10376,8 @@ Text File : PokemonWeight
 223,0 kg
 9,9 kg
 19,9 kg
+22,7 kg
+168,0 kg
 11,0 kg
 40,0 kg
 ~~~~~~~~~~~~~~~
@@ -10293,6 +10435,7 @@ Bonus de recherche\nGarmin
 Cadeau de collaboration
 Cadeau de renforcement\nde Mew : jour [Digit:Digit2 ]
 Cadeau spécial\nde la Journée Évoli
+Avantage de mile d'amitié
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10336,6 +10479,8 @@ Boîte à cadeaux
 ~~~~~~~~~~~~~~~
 Text File : Profile_SCENE
 ~~~~~~~~~~~~~~~
+Miles d'amitié
+[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] mile[FR:Qty P="s" ][System:Color a="255" ] avant le prochain avantage de mile d'amitié
 Impossible d'obtenir l'ID de recherche.\n\nCode d'erreur : [Digit:Digit10 ]
 Vous n'avez pas pu récupérer\nla récompense pour votre succès.\n\nCode d'erreur : [Digit:Digit10 ]
 Échec de réception de récompense
@@ -10477,7 +10622,9 @@ Diamants possédés
 Diamants payants : [Digit:Digit8 separator="Default" ]\nDiamants non payants : [Digit:Digit8 idx="1" separator="Default" ]\n\n(Diamants payants utilisés en priorité)
 Contenu
 [Digit:Digit4 separator="Default" ] Diamant[FR:Qty P="s" ] payant[FR:Qty P="s" ]
+Diamants (payants)
 [Digit:Digit4 separator="Default" ] Diamant[FR:Qty P="s" ] non payants
+Diamants (non payants)
 [Digit:Digit2 ] %
 de réduction
 Boutiques
@@ -10510,6 +10657,7 @@ Bonus restant[FR:Qty P="s" ] : [Digit:Digit1 ]
 Contenu du lot
 [Name:Item idx="1" ] × [Digit:Digit3 idx="2" ]
 [Name:Item idx="1" ] × [Digit:Digit3 idx="2" ] (bonus)
+[Name:Item idx="1" ] (bonus)
 × [Digit:Digit4 separator="Default" ]
 Confirmation
 Terminé
@@ -11111,6 +11259,7 @@ Durée de sommeil
 ~~~~~~~~~~~~~~~
 Text File : SleepResearchSummary_SCENE
 ~~~~~~~~~~~~~~~
+Avantage de mile d'amitié
 Résultats des recherches
 Photo
 + bonus
@@ -12041,6 +12190,7 @@ Les Bonbons [Name:PokemonName ] excédant la limite maximale n'ont pas été con
 Ronflex gagne une puissance de [Digit:Digit5 separator="Default" ] ! De plus, Baies en folie est activé ! La puissance obtenue avec des Baies Mago augmente de [Digit:Digit3 idx="1" ] % !
 Ronflex gagne une puissance de [Digit:Digit5 separator="Default" ] ! Comme les effets de Baies en folie ont atteint leur maximum, Baies en folie ne peut pas être activé.
 La marmite peut contenir [Digit:Digit3 ] ingrédient[FR:Qty P="s" ] supplémentaire[FR:Qty P="s" ], et les chances que vos préparations culinaires obtiennent la mention « Super bon ! » ont augmenté de [Digit:Digit3 idx="1" ] % !
+Aide supplémentaire de la part de [Name:PokemonNickname ] (× [Digit:Digit3 idx="1" ]) ! De plus, [Name:PokemonNickname idx="2" ] peut désormais utiliser sa compétence principale !
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~

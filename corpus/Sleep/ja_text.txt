@@ -489,10 +489,12 @@ ON
 確認
 完了
 なし
+x[Digit:Digit6 separator="Default" ]
 [Digit:Digit2 ]
 [Digit:Digit2 0fill="1" ]
 x [Digit:Digit6 separator="Default" ]
 + [Digit:Digit6 separator="Default" ]
+x[Digit:Digit6 separator="Default" ]
 [Name:Item idx="1" ] x[Digit:Digit10 idx="2" separator="Default" ]
 ~~~~~~~~~~~~~~~
 Text File : CommonWord
@@ -506,10 +508,39 @@ Pokémon GO Plus +
 ~~~~~~~~~~~~~~~
 Text File : Common_GROUP
 ~~~~~~~~~~~~~~~
+詳細
+マイル特典　[Digit:Digit3 ]周目
+次の特典まであと [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]マイル[System:Color a="255" ]
+[Digit:Digit3 ]
+なかよしマイル
+[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]マイル[System:Color a="255" ] ごとに\n同じ特典がもらえます
+ボーナスなかよしマイル
+[Date:Date label="yyyyyMMMddd_hh:mm" ]に\n周数がリセットされました
+確認
+マイルの貯まり方について
+サブレをあげた時の貯まり方
+マイル特典について
+マイルの引継ぎについて
+フレンドポイントがMAXを超えた時
+大成功した時
+超成功した時
+マスターサブレをあげた時
+[System:Color r="255" g="107" b="55" a="255" ]フレンドポイント[System:Color a="255" ] が上がった時、なかよしマイルが貯まり、貯まったマイルに応じて [System:Color r="255" g="107" b="55" a="255" ]マイル特典[System:Color a="255" ] がもらえます。
+[System:Color r="255" g="107" b="55" a="255" ]超えた分[System:Color a="255" ] のマイルも貯まります。
+[System:Color r="255" g="107" b="55" a="255" ]あげたサブレの3倍[System:Color a="255" ] のマイルが貯まります。
+[System:Color r="255" g="107" b="55" a="255" ]フレンドポイントの最大値[System:Color a="255" ] に加えて、 [System:Color r="255" g="107" b="55" a="255" ]あげたサブレの3倍[System:Color a="255" ] のマイルが貯まります。
+必ず [System:Color r="255" g="107" b="55" a="255" ]30マイル[System:Color a="255" ] が貯まります。
+マイルが貯まると、様々な [System:Color r="255" g="107" b="55" a="255" ]マイル特典[System:Color a="255" ] がもらえます。 [System:Color r="255" g="107" b="55" a="255" ]900マイル[System:Color a="255" ] で1周目達成となり、2周目がはじまります。\nそして [System:Color r="255" g="107" b="55" a="255" ]11周目[System:Color a="255" ] からは [System:Color r="255" g="107" b="55" a="255" ]ボーナスなかよしマイル[System:Color a="255" ] に変わります。
+ボーナスなかよしマイルは、150マイルが貯まるごとに同じマイル特典がもらえます。
+達成した周数は [System:Color r="255" g="107" b="55" a="255" ]毎年12月の第1月曜日 午前4時 [System:Color a="255" ] にリセットされ、1周目からはじまります。
+10周以内でリセットされた場合、周内のマイルとマイル特典の獲得状況は引き継がれた状態で1周目がはじまります。
+11周以降でリセットされた場合、貯まっていたボーナスなかよしマイルは、リセット後に再び11周目がはじまった時に引き継がれます。
+なかよしマイル詳細
 [Name:Item idx="1" ] x[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
 報酬を受け取りました
 受け取った報酬
 対象のポケモン
+[Name:PokemonName type="Full" ]
 対象のポケモン一覧
 詳細
 このアイテムの所持上限は最大[Digit:Digit1 ]個です\n所持上限を超えてしまうため交換できません\n消費した後に再度、交換をお試しください
@@ -714,10 +745,13 @@ Text File : DayOfWeek
 ~~~~~~~~~~~~~~~
 Text File : EventBonusList
 ~~~~~~~~~~~~~~~
+おてつだいポケモンのレベルアップで[System:Color r="255" g="107" b="55" a="255" ]アメブースト機能[System:Color a="255" ]が使える
 おてつだいポケモンのレベルアップで[System:Color r="255" g="107" b="55" a="255" ]ミニアメブースト機能[System:Color a="255" ]が使える
 [System:Color r="255" g="107" b="55" a="255" ]アメウッウロボ [System:Color a="255" ]が使用可能
+カビゴンのそばの[System:Color r="255" g="107" b="55" a="255" ]ドリームギフト[System:Color a="255" ]で1日1回アイテムがもらえる
 おいわいフラワー を育成できる
 おてつだいポケモンが、通常のおてつだいで「[System:Color r="255" g="107" b="55" a="255" ]とてもおおきなマゴのみ[System:Color a="255" ]」を追加で拾ってくることがある
+[System:Color r="255" g="107" b="55" a="255" ]イベント交換所[System:Color a="255" ]が使用可能
 すべてのおてつだいポケモンの[System:Color r="255" g="107" b="55" a="255" ]メインスキル発生確率が[Digit:Digit3 ]倍[System:Color a="255" ]
 とくいなもの：スキルのおてつだいポケモンの[System:Color r="255" g="107" b="55" a="255" ]メインスキル発生確率が[Digit:Digit3 ]倍[System:Color a="255" ]
 すべてのおてつだいポケモンの[System:Color r="255" g="107" b="55" a="255" ]発動時のメインスキルレベルが+[Digit:Digit3 ][System:Color a="255" ]
@@ -736,6 +770,7 @@ Text File : EventBonusList
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ] / [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] タイプのおてつだいポケモンが[System:Color r="255" g="107" b="55" a="255" ]通常のおてつだいで食材を拾ってきた場合、食材+[Digit:Digit3 idx="2" ]個[System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]タイプのおてつだいポケモンが[System:Color r="255" g="107" b="55" a="255" ]通常のおてつだいで食材を拾ってきた場合、食材+[Digit:Digit3 idx="1" ]個[System:Color a="255" ]
 睡眠リサーチで[System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]を獲得できます(1日1回のみ)
+1日1回目の睡眠リサーチで[System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]を獲得できる
 メインスキルで獲得する[System:Color r="255" g="107" b="55" a="255" ]ゆめのかけらの量が[Digit:Digit3 ]倍[System:Color a="255" ]
 メインスキルで獲得する[System:Color r="255" g="107" b="55" a="255" ]食材の数が[Digit:Digit3 ]倍[System:Color a="255" ]
 メインスキルで獲得する[System:Color r="255" g="107" b="55" a="255" ]きのみの数が[Digit:Digit3 ]倍[System:Color a="255" ]
@@ -745,6 +780,7 @@ Text File : EventBonusList
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ]と[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ]の2匹をチームに編成して一緒に眠ると、ねむけパワー[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ]倍[System:Color a="255" ]
 おてつだいポケモンの[System:Color r="255" g="107" b="55" a="255" ]最大所持数+[Digit:Digit3 ]個[System:Color a="255" ]
 とくいなもの：食材のおてつだいポケモンの[System:Color r="255" g="107" b="55" a="255" ]きのみ・食材の最大所持数+[Digit:Digit3 ]個[System:Color a="255" ]
+ねむけパワーが[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]倍[System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]タイプのおてつだいポケモンの[System:Color r="255" g="107" b="55" a="255" ]発動時のメインスキルレベルが+[Digit:Digit3 idx="1" ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ] / [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ] [System:Color a="255" ]タイプのおてつだいポケモンの[System:Color r="255" g="107" b="55" a="255" ]発動時のメインスキルレベルが+[Digit:Digit3 idx="2" ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ] / [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] / [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ] タイプのおてつだいポケモンの [System:Color r="255" g="107" b="55" a="255" ]発動時のメインスキルレベルが +[Digit:Digit3 idx="3" ][System:Color a="255" ]
@@ -767,6 +803,7 @@ Text File : EventBonusList
 1日1回目の おやつタイム中のポケモンが\n[System:Color r="255" g="107" b="55" a="255" ]満腹になりづらくなる[System:Color a="255" ]
 1日1回目のおやつタイム中、特定のポケモンが[System:Color r="255" g="107" b="55" a="255" ]満腹になりづらくなる[System:Color a="255" ]
 【1日1回目のおやつタイムで[System:Color r="255" g="107" b="55" a="255" ]満腹になりづらくなる[System:Color a="255" ]】
+[System:Color r="255" g="107" b="55" a="255" ]特定のポケモンの出現確率UP[System:Color a="255" ]
 イベント期間中の料理は [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ] [System:Color a="255" ]になる
 料理で獲得できる [System:Color r="255" g="107" b="55" a="255" ]エナジーが[Digit:Digit4 separator="Default" ]倍[System:Color a="255" ] になる
 料理によるポケモンの[System:Color r="255" g="107" b="55" a="255" ]げんき回復量+[Digit:Digit3 ][System:Color a="255" ]
@@ -822,7 +859,6 @@ EXモード
 リサーチできるフィールド
 EXモード
 ポケモンの寝顔をリサーチし、\n寝顔図鑑の目標を一定まで達成することで\n[System:Color r="255" g="107" b="55" a="255" ]新しいフィールド [System:Color a="255" ]が解放されます
-フィールドごとに [System:Color r="255" g="107" b="55" a="255" ]カビゴンの好みなきのみ[System:Color a="255" ]\nが変わります。様々なタイプのポケモンを育成し、\nたくさんの寝顔をリサーチしましょう
 フィールドごとに [System:Color r="255" g="107" b="55" a="255" ]カビゴンの好きなきのみ[System:Color a="255" ]\nが変わります。様々なタイプのポケモンを育成し、\nたくさんの寝顔をリサーチしましょう
 フィールドについて
 EXモードは\n[Date:Date label="yyyyyMMMddd_hh:mm" ]に\n解放されます
@@ -2027,6 +2063,14 @@ Text File : Home_SCENE
 マゴのみのエナジー量： [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ]
 ※効果は、フィールド移動を行うと\nリセットされます
 ゾーン効果
+発動するためには
+「[Name:MainSkill ]」\nを発動できません
+※料理の大成功確率アップが\nすでに最大の[Digit:Digit3 ]％に達しています
+※なべの容量アップが\nすでに最大の[Digit:Digit3 ]に達しています
+[System:Color r="255" g="107" b="55" a="255" ]料理が大成功[System:Color a="255" ] する
+[System:Color r="255" g="107" b="55" a="255" ]フィールドを移動[System:Color a="255" ] する
+[System:Color r="255" g="107" b="55" a="255" ]料理[System:Color a="255" ] をする
+メインスキルを発動できません
 リサーチャーに復帰した皆様へ [System:Color r="254" g="101" b="119" a="255" ]特別なプレゼント！[System:Color a="255" ]\nさらに、睡眠リサーチでの [System:Color r="254" g="101" b="119" a="255" ]特典も得られます。\n[System:Color a="255" ]プレゼントと特典を活用してリサーチを\nどんどん進めましょう！
 ●プレゼント内容
 ・[Name:Item idx="1" ] [System:Color r="254" g="101" b="119" a="255" ]x[Digit:Digit5 idx="2" separator="Default" ][System:Color a="255" ]
@@ -2516,7 +2560,6 @@ OPEN
 睡眠リサーチでイベントアイテムを\n獲得できます(1日1回のみ)
 未発見の [System:Color r="255" g="107" b="55" a="255" ]ポケモンの寝顔発見確率UP[System:Color a="255" ]
 1週間のリサーチを終えたあとに\n得られるフィールドボーナスが\n[Digit:Digit2 ]%になる
-睡眠リサーチで\n[System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ] [System:Color a="255" ]を\n獲得できます(1日1回のみ)
 「ねむりの約束」達成時に\nごほうびスタンプが1日[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ][System:Color a="255" ]個押される
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName type="Full" ][System:Color a="255" ]を\nチームに編成して一緒に眠ると、\nねむけパワー[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="1" ][System:Color a="255" ]倍
 おやつタイムでポケモンが\n満腹になりづらい(1日1回のみ)
@@ -4080,6 +4123,31 @@ Text File : MD_BannerPopupText
 ・ねむけパワー <strong>[News:Num_Count ]倍</strong>
 ・おてつだいポケモンの睡眠EXP <strong>[News:Num_Count ]倍</strong>
 ・ボーナススリープポイント <strong>+[News:Num_Count ]pt</strong>
+満月の夜により良い睡眠を！
+毎月開催されるこのイベントは、「満月の日」とその前後の計3日間、「ねむけパワー」が大きくなる特別な期間です！
+期間中にたくさん寝て、たくさんポケモンの寝顔をリサーチしましょう！
+また、ボーナススリープポイントやポケモンの睡眠EXP上昇のボーナスも掛かります。
+さらに、特別ピックアップで <strong>[News:PokemonName ]</strong> にも出会えるかもしれません。
+お楽しみに！
+【開催期間】
+・[News:Date_mdahm ] ～ [News:Date_mdahm idx="1" ]
+※満月の日 : <strong>[News:Date_mda ]</strong>
+【開催フィールド】
+・すべてのフィールド
+期間中、開催フィールドで以下の効果が発生します。
+【全日程】
+・幻のポケモンの<strong>特別ピックアップ</strong>
+・睡眠リサーチにて、<strong>未発見のポケモンの寝顔の出現確率UP</strong>
+・1日1回目のおやつタイム中、特別ピックアップのポケモンが<strong>満腹になりづらくなる</strong>
+・特別ピックアップのポケモンに睡眠リサーチで出会うたび、フレンドポイントが<strong>[News:Num_Count ]</strong>上がる
+【2日目(満月の日)】
+・ねむけパワー <strong>[News:Num_Count ]倍</strong>
+・おてつだいポケモンの睡眠EXP <strong>[News:Num_Count ]倍</strong>
+・ボーナススリープポイント <strong>+[News:Num_Count ]pt</strong>
+【1日目, 3日目】
+・ねむけパワー <strong>[News:Num_Count ]倍</strong>
+・おてつだいポケモンの睡眠EXP <strong>[News:Num_Count ]倍</strong>
+・ボーナススリープポイント <strong>+[News:Num_Count ]pt</strong>
 トリック・オア・トリート！
 1週間続くこのイベントは、 <strong>ゴーストタイプのポケモン</strong> がピックアップされる、ハロウィンならではの特別な期間です！
 期間中は、 新登場の <strong>[News:PokemonName idx="1" ]や[News:PokemonName idx="2" ]、ハロウィン帽子をかぶった「[News:PokemonName idx="3" ]」</strong> とも出会えるかもしれません。
@@ -4575,6 +4643,38 @@ Text File : MD_BannerPopupText
 ・運が良ければ色違いのポケモンとも出会えるかもしれません
 ・幻のポケモンの<strong>特別ピックアップ</strong>
 ・特別ピックアップのポケモンに睡眠リサーチで出会うたび、フレンドポイントが<strong>[News:Num_Count ]</strong>上がる
+新月の夜に素敵な出会いを！
+毎月開催されるこのイベントは、「新月の日」とその前後の計3日間、ポケモンが <strong> 満腹になりづらく</strong> なる特別な期間です。
+運が良ければ <strong>色違いのポケモン</strong> にも出会えるかもしれません。
+また、特別ピックアップで <strong>[News:PokemonName ]</strong> に出会えるチャンスです！
+お楽しみに！
+【開催期間】
+・[News:Date_mdahm ] ～ [News:Date_mdahm idx="1" ]
+※新月の日：[News:Date_mda ]
+【開催フィールド】
+・すべてのフィールド
+期間中、開催フィールドで以下の効果が発生します。
+【全日程】
+・<strong>1日1回目</strong>のおやつタイムにて、 <strong>満腹になりづらく</strong> なる
+・運が良ければ色違いのポケモンとも出会えるかもしれません
+・幻のポケモンの<strong>特別ピックアップ</strong>
+・特別ピックアップのポケモンに睡眠リサーチで出会うたび、フレンドポイントが<strong>[News:Num_Count ]</strong>上がる
+新月の夜に素敵な出会いを！
+毎月開催されるこのイベントは、「新月の日」とその前後の計3日間、ポケモンが <strong> 満腹になりづらく</strong> なる特別な期間です。
+運が良ければ <strong>色違いのポケモン</strong> にも出会えるかもしれません。
+また、特別ピックアップで <strong>[News:PokemonName ]</strong> に出会えるチャンスです！
+お楽しみに！
+【開催期間】
+・[News:Date_mdahm ] ～ [News:Date_mdahm idx="1" ]
+※新月の日：[News:Date_mda ]
+【開催フィールド】
+・すべてのフィールド
+期間中、開催フィールドで以下の効果が発生します。
+【全日程】
+・<strong>1日1回目</strong>のおやつタイムにて、 <strong>満腹になりづらく</strong> なる
+・運が良ければ色違いのポケモンとも出会えるかもしれません
+・幻のポケモンの<strong>特別ピックアップ</strong>
+・特別ピックアップのポケモンに睡眠リサーチで出会うたび、フレンドポイントが<strong>[News:Num_Count ]</strong>上がる
 新月の夜に特別な出会いを！
 毎月開催されるこのイベントは、「新月の日」とその前後の計3日間、特別ピックアップがあり、ポケモンが <strong> 満腹になりづらく</strong> なる期間です。
 さらに、運が良ければ <strong>色違いのポケモン</strong> にも出会えるかもしれません。
@@ -4775,6 +4875,24 @@ Text File : MD_BannerPopupText
 ・期間限定「 <strong>ミニアメブースト</strong> 」が使用可能
 ・その日のリサーチャーの睡眠タイプに限らず、 <strong>他の睡眠タイプのポケモンも出現</strong>
 ・睡眠リサーチにて、 <strong>特定のポケモンの出現確率UP</strong>
+とくいを活かして大活躍！ 連発！ スキルウィーク！
+1週間続くこのキャンペーンは、 <strong>「とくいなもの：スキル」のおてつだいポケモン達が大活躍</strong> する特別な期間です。
+期間中は「とくいなもの：スキル」のポケモン達に出会いやすくなります。
+さらに期間限定「 <strong>ミニアメブースト</strong> 」が使用可能です。
+お楽しみに！
+【開催期間】
+・[News:Date_mdahm ] ～ [News:Date_mdahm idx="1" ]
+【開催フィールド】
+・すべてのフィールド
+【ミッションの実施期間】
+・[News:Date_mdahm ] ～ [News:Date_mdahm idx="1" ]
+期間中、開催フィールドで以下の効果が発生します。
+【全日程】
+・<b>「とくいなもの：スキル」</b>のおてつだいポケモンの <strong>メインスキル発生確率[News:Num_Count ]倍</strong>
+・<b>「とくいなもの：スキル」</b>のおてつだいポケモンのメインスキル発動時に <strong>メインスキルのレベル+[News:Num_Count ]</strong>
+・睡眠リサーチにて、 <strong>特定のポケモンの出現確率UP</strong>
+・その日のリサーチャーの睡眠タイプに限らず、 <strong>他の睡眠タイプのポケモンも出現</strong>
+・期間限定「 <strong>ミニアメブースト</strong> 」が使用可能
 とくいを活かして大活躍！ 連発！ スキルウィーク！
 1週間続くこのキャンペーンは、 <strong>「とくいなもの：スキル」のおてつだいポケモン達が大活躍</strong> する特別な期間です。
 期間中は「とくいなもの：スキル」のポケモン達に出会いやすくなります。
@@ -6044,7 +6162,6 @@ Text File : MD_item_name_data
 まっしろなミント\nポケモンにかがせると\nせいかくによる能力の特徴がなくなる
 EXモードのフィールドに挑戦するために\n必要なチケット
 特定のポケモンと\nすごく仲良くなれる特別なおやつ。\nフレンドポイントが6上がる。
-イベント交換所の\n交換期間が終了すると、このどうぐは\n自動でスーパーサブレに変わります。\n交換期間はイベントのお知らせより\nご確認ください。
 イベント交換所の交換期間終了後、\nこのどうぐは一定の期間で\n自動的にスーパーサブレへ変わります。\n交換期間やサブレ変換のタイミングは\nイベントのお知らせよりご確認ください。
 今回のイベントでは以下のポケモンにのみ\n使うことができます
 おてつだいポケモン1匹の\nげんきを20回復する特製ジュース。
@@ -6602,6 +6719,8 @@ Text File : MD_pokedex_data
 とげうおポケモン
 きつねポケモン
 きつねポケモン
+みはりポケモン
+でんせつポケモン
 どくうおポケモン
 パンクポケモン
 日なたで　昼寝しているのか　\nじっと　太陽の光を　浴びている。\n寝ている間にも　背中のタネから　栄養をもらって\n大きく育とうと　しているのかもしれないね。
@@ -6843,6 +6962,8 @@ Text File : MD_pokedex_data
 池や沼で暮らし　背中にウパーを乗せて\n対岸まで運んであげる　ドオー。まれに　泥の中で\n寝ている姿が見られるが　もしかすると　\n運んでいる途中で　眠くなってしまったのかもしれないね。
 凍えるほど寒い場所を　好んで選び　眠るポケモン。\n眠っている場所の　温度が高くなると　\nマイナス50度の　冷たい息を吐いて\n周囲を　快適な気温に下げてしまうことも　あるようだ。
 万年雪に覆われた　山で暮らし　自身の体毛からも　\n氷の粒を生む。　じっくり観察していると　\n眠っている間でも　周囲に粉雪を振りまき\nキラキラと輝いている姿を　見ることができるよ。
+毛量が　とても多く　その毛には　マグマが\n固まってできた　成分が　含まれているよ。\n顔のほとんどが　毛で　隠れているため\n敵にとっても　眠っているかが　分かりづらいんだ。
+大柄な身体を　機敏に動かすことが　得意で\nその動きは　演舞のようだと　昔から言われているよ。\n警戒心が　とても強いため　お腹を見せて眠るといった\n無防備な姿は　めったに発見されていないんだ。
 もともとは水中にいたが　毒の粘膜で　体を保護しながら\n陸の上でも　暮らすようになった。\n普段は　泥地にすみかがあるので　\n全身泥まみれになって眠る姿を　見ることができるよ。
 体内で電気を生みだすとき　ベースのようなビートが響く。\n楽器を弾いているように　眠っていることがあるけれど\n大きなステージに立って　演奏している姿を\n夢に見ているのかもしれないね。
 ~~~~~~~~~~~~~~~
@@ -7090,6 +7211,10 @@ Text File : MD_pokemons
 ロコン(アローラのすがた)
 キュウコン
 キュウコン(アローラのすがた)
+ガーディ
+ガーディ(ヒスイのすがた)
+ウインディ
+ウインディ(ヒスイのすがた)
 ウパー
 ウパー(パルデアのすがた)
 ストリンダー
@@ -7287,6 +7412,8 @@ Text File : MD_pokemon_incense
 ドオーのおこう
 ロコン(アローラのすがた)のおこう
 キュウコン(アローラのすがた)のおこう
+ガーディ(ヒスイのすがた)のおこう
+ウインディ(ヒスイのすがた)のおこう
 ウパー(パルデアのすがた)のおこう
 ストリンダー(ローなすがた)のおこう
 ピカチュウ(ハロウィン)のおこう
@@ -7344,6 +7471,7 @@ Text File : MD_pokemon_main_skills
 ゆめのかけら x[Digit:Digit7 separator="Default" ]をゲットする\nさらに、カビゴンのエナジーを[Digit:Digit4 idx="1" separator="Default" ]増やす
 カビゴンのエナジーを[Digit:Digit7 separator="Default" ]増やす\nさらに、フィールドにきのみゾーンを展開する
 次回の料理でなべの容量を\n[Digit:Digit7 separator="Default" ]個増やす\nさらに、料理の大成功確率が[Digit:Digit3 idx="1" ]%上がる
+おてつだいポケモンのだれか1匹の\nおてつだいが[Digit:Digit3 ]回分すぐに完了する\n運が良ければそのポケモンが\nメインスキル発動可能ボーナスを得る
 エナジーチャージS
 エナジーチャージM
 ゆめのかけらゲットS
@@ -7394,6 +7522,7 @@ Text File : MD_pokemon_main_skills
 はどうだん(ゆめのかけらゲットS)
 サイコブレイク(きのみゾーン)
 マジカルフレイム(料理アドバンスS)
+おてつだいカバーS
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7421,6 +7550,7 @@ Text File : MD_pokemon_main_skill_filters
 料理アシストS
 きのみゾーン
 料理アドバンスS
+おてつだいカバーS
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7542,6 +7672,7 @@ Pokémon Sleep\nサブスクリプション
 Text File : MD_region_type_names
 ~~~~~~~~~~~~~~~
 アローラのすがた
+ヒスイのすがた
 パルデアのすがた
 ハイなすがた
 ローなすがた
@@ -8276,6 +8407,12 @@ Text File : MD_sleeping_faces
 のび寝
 しっぽふわり寝
 しっぽつつまれ寝
+のび寝
+おすわり寝
+へそてん寝
+ふせ寝
+おすわり寝
+へそてん寝
 にこにこ寝
 おおあくび寝
 どろにうまり寝
@@ -9428,6 +9565,7 @@ Lv. [Digit:Digit3 ]
 ※「きのみゾーン」の効果の上限は[Digit:Digit4 separator="Default" ]%です\nメインスキルが発動するたびに、「きのみゾーン」の\n効果は、上限に達するまで重ねがけされます
 ※メインスキル発動時、\nきのみの箱に入っているすべてのきのみが\n即座にエナジーとして消費されます
 次回の料理でなべの容量を\n[Digit:Digit7 separator="Default" ]個増やす\nさらに、料理の大成功確率が[Digit:Digit3 idx="1" ]%上がる\n効果は料理が大成功するか、\nフィールドを移動するまで持続する
+次回の料理でなべの容量を\n[Digit:Digit7 separator="Default" ]個増やす\nさらに、料理の大成功確率が[Digit:Digit3 idx="1" ]%上がる\n大成功確率が上がる効果は\n料理が大成功するか、\nフィールドを移動するまで持続する
 オールマイティーについて
 習得できるメインスキル一覧
 セットできるメインスキル一覧
@@ -9866,6 +10004,8 @@ Text File : PokemonHeight
 1.8m
 0.6m
 1.1m
+0.8m
+2.0m
 0.4m
 1.6m
 ~~~~~~~~~~~~~~~
@@ -10236,6 +10376,8 @@ Text File : PokemonWeight
 223.0kg
 9.9kg
 19.9kg
+22.7kg
+168.0kg
 11.0kg
 40.0kg
 ~~~~~~~~~~~~~~~
@@ -10293,6 +10435,7 @@ Garmin\n睡眠リサーチ特典
 コラボ記念プレゼント
 ミュウ育成プレゼント\n[Digit:Digit2 ]日目
 イーブイの日\nスペシャルプレゼント
+なかよしマイルの特典
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10336,6 +10479,8 @@ x[Digit:Digit5 separator="Default" ]
 ~~~~~~~~~~~~~~~
 Text File : Profile_SCENE
 ~~~~~~~~~~~~~~~
+なかよしマイル
+次のマイル特典まで\nあと [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]マイル[System:Color a="255" ]
 リサーチャーコードの取得に失敗しました\n\nエラーコード：[Digit:Digit10 ]
 アチーブメント報酬の受け取りに\n失敗しました\n\nエラーコード：[Digit:Digit10 ]
 報酬受け取りエラー
@@ -10477,7 +10622,9 @@ Text File : Shop_SCENE
 有償ダイヤ：[Digit:Digit8 separator="Default" ]個\nボーナスダイヤ：[Digit:Digit8 idx="1" separator="Default" ]個\n\n※ダイヤは有償分から先に消費されます
 内訳
 ダイヤ ( 有償 ) x[Digit:Digit4 separator="Default" ]
+ダイヤ ( 有償 )
 ダイヤ ( ボーナス ) x[Digit:Digit4 separator="Default" ]
+ダイヤ ( ボーナス )
 [Digit:Digit2 ]%
 OFF
 ショップ
@@ -10510,6 +10657,7 @@ OFF
 パック内容
 [Name:Item idx="1" ] x[Digit:Digit3 idx="2" ]
 [Name:Item idx="1" ] x[Digit:Digit3 idx="2" ] （ オマケ ）
+[Name:Item idx="1" ] （ オマケ ）
 x[Digit:Digit4 separator="Default" ]
 確認
 完了
@@ -11111,6 +11259,7 @@ Text File : SleepRegularityList_SCENE
 ~~~~~~~~~~~~~~~
 Text File : SleepResearchSummary_SCENE
 ~~~~~~~~~~~~~~~
+なかよしマイル特典
 睡眠リサーチ結果
 写真を変更
 +ボーナス
@@ -12041,6 +12190,7 @@ Text File : SupportPokemonSkill_GROUP
 エナジーを[Digit:Digit5 separator="Default" ]ゲット！\nさらに、きのみゾーンを展開！\nマゴのみのエナジーを[Digit:Digit3 idx="1" ]％UP！
 エナジーを[Digit:Digit5 separator="Default" ]ゲット！\nきのみゾーンの効果上限で\nきのみゾーンは展開されなかった！
 料理のなべの容量が[Digit:Digit3 ]個増えた！\nさらに、料理の大成功確率が[Digit:Digit3 idx="1" ]％上がった！
+[Name:PokemonNickname ]のおてつだいが[Digit:Digit3 idx="1" ]回進んだ！\nさらに、[Name:PokemonNickname idx="2" ]はメインスキルの準備が整った！
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~

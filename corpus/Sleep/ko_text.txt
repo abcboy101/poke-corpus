@@ -489,10 +489,12 @@ ON
 확인
 완료
 없음
+x[Digit:Digit6 separator="Default" ]
 [Digit:Digit2 ]
 [Digit:Digit2 0fill="1" ]
 x[Digit:Digit6 separator="Default" ]
 + [Digit:Digit6 separator="Default" ]
+x[Digit:Digit6 separator="Default" ]
 [Name:Item idx="1" ] x[Digit:Digit10 idx="2" separator="Default" ]
 ~~~~~~~~~~~~~~~
 Text File : CommonWord
@@ -506,10 +508,39 @@ Pokémon GO Plus +
 ~~~~~~~~~~~~~~~
 Text File : Common_GROUP
 ~~~~~~~~~~~~~~~
+상세
+마일 특전 [Digit:Digit3 ]회차
+다음 특전까지 앞으로 [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]마일[System:Color a="255" ]
+[Digit:Digit3 ]
+절친마일
+[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]마일[System:Color a="255" ]마다\n동일한 특전을 받습니다
+보너스 절친마일
+[Date:Date label="yyyyyMMMddd_hh:mm" ]에\n횟수가 리셋되었습니다.
+확인
+마일을 모으는 방법
+사블레를 줄 때 모이는 마일
+마일 특전에 대하여
+마일 이어받기에 대하여
+프렌드 포인트가 MAX를 초과했을 때
+대성공했을 때
+슈퍼 성공했을 때
+마스터 사블레를 줬을 때
+[System:Color r="255" g="107" b="55" a="255" ]프렌드 포인트[System:Color a="255" ]가 오르면 절친마일이 모이며, 모인 마일에 따라 [System:Color r="255" g="107" b="55" a="255" ]마일 특전[System:Color a="255" ]을 받을 수 있습니다.
+[System:Color r="255" g="107" b="55" a="255" ]초과한 만큼[System:Color a="255" ]의 마일도 모입니다.
+[System:Color r="255" g="107" b="55" a="255" ]준 사블레에서 모을 수 있는 마일의 3배[System:Color a="255" ]가 모입니다.
+[System:Color r="255" g="107" b="55" a="255" ]대상 포켓몬의 총 프렌드 포인트[System:Color a="255" ]에 [System:Color r="255" g="107" b="55" a="255" ]준 사블레에서 모을 수 있는 마일의 3배[System:Color a="255" ]를 더한 만큼 모입니다.
+반드시 [System:Color r="255" g="107" b="55" a="255" ]30마일[System:Color a="255" ]이 모입니다.
+마일이 모이면 다양한 [System:Color r="255" g="107" b="55" a="255" ]마일 특전[System:Color a="255" ]을 받을 수 있습니다. [System:Color r="255" g="107" b="55" a="255" ]900마일[System:Color a="255" ]을 모으면 1회차가 달성되며, 2회차가 시작됩니다.\n그리고 [System:Color r="255" g="107" b="55" a="255" ]11회차[System:Color a="255" ]부터는 [System:Color r="255" g="107" b="55" a="255" ]보너스 절친마일[System:Color a="255" ]로 변경됩니다.
+보너스 절친마일에서는 150마일이 모일 때마다 동일한 마일 특전을 받을 수 있습니다.
+달성 횟수는 [System:Color r="255" g="107" b="55" a="255" ]매년 12월 첫 번째 월요일 오전 4시[System:Color a="255" ]에 리셋되어 1회차부터 다시 시작됩니다.
+달성 횟수가 10회 이내일 때 리셋된 경우, 해당 회차에 남아 있던 마일과 마일 특전의 획득 상황을 이어받은 채로 1회차가 시작됩니다.
+달성 횟수가 11회 이상이었을 경우, 모은 보너스 절친마일은 리셋 후 다시 11회차가 시작될 때 이어받아집니다.
+절친마일 상세
 [Name:Item idx="1" ] x[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
 보상을 받았습니다
 수령한 보상
 대상 포켓몬
+[Name:PokemonName type="Full" ]
 대상 포켓몬 일람
 상세
 이 아이템은 최대 [Digit:Digit1 ]개까지 소지할 수 있습니다\n소지 상한을 넘으므로 교환할 수 없습니다\n아이템을 소비한 뒤에 다시 교환해 주십시오
@@ -714,10 +745,13 @@ Text File : DayOfWeek
 ~~~~~~~~~~~~~~~
 Text File : EventBonusList
 ~~~~~~~~~~~~~~~
+도우미 포켓몬의 레벨을 올릴 때 [System:Color r="255" g="107" b="55" a="255" ]사탕 부스트 기능[System:Color a="255" ]을 사용할 수 있다
 도우미 포켓몬의 레벨을 올릴 때 [System:Color r="255" g="107" b="55" a="255" ]미니 사탕 부스트 기능[System:Color a="255" ] 사용 가능
 [System:Color r="255" g="107" b="55" a="255" ]사탕 윽우지로봇 [System:Color a="255" ]사용 가능
+잠만보 옆의 [System:Color r="255" g="107" b="55" a="255" ]드림 기프트[System:Color a="255" ]에서 하루에 1번 아이템을 받을 수 있다
 축하 플라워를 키울 수 있다
 도우미 포켓몬이 일반적으로 도와주면서 가끔 「[System:Color r="255" g="107" b="55" a="255" ]엄청 큰 마고열매[System:Color a="255" ]」를 추가로 습득
+[System:Color r="255" g="107" b="55" a="255" ]이벤트 교환소[System:Color a="255" ] 사용 가능
 모든 도우미 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동률 [Digit:Digit3 ]배[System:Color a="255" ]
 특기: 스킬인 도우미 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동률 [Digit:Digit3 ]배[System:Color a="255" ]
 모든 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동 시, 메인 스킬 레벨 +[Digit:Digit3 ][System:Color a="255" ]
@@ -736,6 +770,7 @@ Text File : EventBonusList
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ]타입 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]일반적으로 도와주면서 식재료를 주워 올 때, 식재료 +[Digit:Digit3 idx="2" ]개[System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]타입 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]일반적으로 도와주면서 식재료를 주워 올 때, 식재료 +[Digit:Digit3 idx="1" ]개[System:Color a="255" ]
 수면 리서치에서 [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ] 획득 가능(1일 1회 한정)
+하루의 첫 번째 수면 리서치에서 [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ] 획득 가능
 메인 스킬로 획득하는 [System:Color r="255" g="107" b="55" a="255" ]꿈의조각의 양[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]배[System:Color a="255" ]
 메인 스킬로 획득하는 [System:Color r="255" g="107" b="55" a="255" ]식재료의 수[System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]배[System:Color a="255" ]
 메인 스킬로 획득하는 [System:Color r="255" g="107" b="55" a="255" ]나무열매의 수 [Digit:Digit3 ]배[System:Color a="255" ]
@@ -745,6 +780,7 @@ Text File : EventBonusList
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ][Kor:Particle type="4" ] [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] 2마리를 팀에 편성하고 함께 잠을 자면 졸음 파워 [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ]배[System:Color a="255" ]
 도우미 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]최대 소지 수 +[Digit:Digit3 ]배[System:Color a="255" ]
 특기: 식재료인 도우미 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]나무열매와 식재료의 최대 소지 수 +[Digit:Digit3 ]개[System:Color a="255" ]
+졸음 파워가 [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]배[System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]타입 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동 시, 메인 스킬 레벨 +[Digit:Digit3 idx="1" ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ]타입 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동 시, 메인 스킬 레벨 +[Digit:Digit3 idx="2" ][System:Color a="255" ]
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ], [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ]타입 도우미 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]메인 스킬 발동 시, 메인 스킬 레벨 +[Digit:Digit3 idx="3" ][System:Color a="255" ]
@@ -767,6 +803,7 @@ Text File : EventBonusList
 하루의 첫 번째 간식 타임 중인 포켓몬이\n[System:Color r="255" g="107" b="55" a="255" ]쉽게 배불러하지 않게[System:Color a="255" ] 된다
 하루의 첫 번째 간식 타임 중에 특정 포켓몬이 [System:Color r="255" g="107" b="55" a="255" ]쉽게 배불러하지 않게[System:Color a="255" ] 된다
 【하루의 첫 번째 간식 타임에서 [System:Color r="255" g="107" b="55" a="255" ]쉽게 배불러하지 않게[System:Color a="255" ] 된다】
+[System:Color r="255" g="107" b="55" a="255" ]특정 포켓몬의 출현 확률 UP[System:Color a="255" ]
 이벤트 기간 중 요리는 [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ][Kor:Particle type="3" ] 된다
 요리로 획득할 수 있는 [System:Color r="255" g="107" b="55" a="255" ]에너지가 [Digit:Digit4 separator="Default" ]배[System:Color a="255" ]가 된다
 요리로 인한 포켓몬의 [System:Color r="255" g="107" b="55" a="255" ]기력 회복량 +[Digit:Digit3 ][System:Color a="255" ]
@@ -822,7 +859,6 @@ EX 모드
 리서치 가능 필드
 EX 모드
 포켓몬의 잠자는 모습을 리서치하고\n잠자는 모습 도감 목표를 일정 목표까지 달성하면\n새로운 필드가 개방됩니다.
-필드마다 [System:Color r="255" g="107" b="55" a="255" ]잠만보가 좋아하는 나무열매[System:Color a="255" ]가 다릅니다.\n다양한 타입의 포켓몬을 육성하고\n잠자는 모습을 많이 리서치해 봅시다
 필드마다 [System:Color r="255" g="107" b="55" a="255" ]잠만보가 좋아하는 나무열매[System:Color a="255" ]가 다릅니다.\n다양한 타입의 포켓몬을 육성하고\n잠자는 모습을 많이 리서치해 봅시다
 필드에 대하여
 EX 모드는\n[Date:Date label="yyyyyMMMddd_hh:mm" ]에\n개방됩니다
@@ -2027,6 +2063,14 @@ Text File : Home_SCENE
 마고열매의 에너지양: [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ]
 ※효과는 필드를 이동하면 리셋됩니다.
 존 효과
+발동시키는 방법
+[Name:MainSkill ][Kor:Particle type="2" ]\n발동할 수 없습니다
+※요리 대성공 확률이\n이미 최대인 [Digit:Digit3 ]%에 도달했습니다
+※냄비의 용량이\n이미 최대인 [Digit:Digit3 ]에 도달했습니다
+[System:Color r="255" g="107" b="55" a="255" ]요리가 대성공[System:Color a="255" ]한다
+[System:Color r="255" g="107" b="55" a="255" ]필드를 이동[System:Color a="255" ]한다
+[System:Color r="255" g="107" b="55" a="255" ]요리[System:Color a="255" ]를 한다
+메인 스킬을 발동할 수 없습니다
 리서처로 복귀하신 여러분께 [System:Color r="254" g="101" b="119" a="255" ]특별한 선물![System:Color a="255" ]\n또한 수면 리서치에서의 [System:Color r="254" g="101" b="119" a="255" ]특전도 받을 수 있습니다.[System:Color a="255" ]\n선물과 특전을 활용해서 계속 리서치를 진행해 봅시다!
 ●선물 내용
 ・[Name:Item idx="1" ] [System:Color r="254" g="101" b="119" a="255" ]x[Digit:Digit5 idx="2" separator="Default" ][System:Color a="255" ]
@@ -2516,7 +2560,6 @@ OPEN
 수면 리서치에서 이벤트 아이템을\n획득할 수 있습니다(1일 1회 한정)
 아직 발견한 적 없는\n[System:Color r="255" g="107" b="55" a="255" ]포켓몬의 잠자는 모습 발견 확률 UP[System:Color a="255" ]
 일주일간의 리서치를 마친 뒤에\n얻을 수 있는 필드 보너스가\n[Digit:Digit2 ]%가 된다
-수면 리서치에서\n[System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ][Kor:Particle type="2" ]\n획득할 수 있습니다(1일 1회 한정)
 [잠자기 약속] 달성 시\n보상 스탬프를 하루에 [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ][System:Color a="255" ]개 받을 수 있다
 [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName type="Full" ][System:Color a="255" ][Kor:Particle type="2" ]\n팀에 편성하고 함께 잠을 자면\n졸음 파워 [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="1" ][System:Color a="255" ]배\n
 간식 타임에서 포켓몬이\n쉽게 배불러하지 않게 됩니다(1일 1회 한정)
@@ -4080,6 +4123,31 @@ Text File : MD_BannerPopupText
 ・졸음 파워 <strong>[News:Num_Count ]배</strong>
 ・도우미 포켓몬의 수면 EXP <strong>[News:Num_Count ]배</strong>
 ・보너스 슬립 포인트 <strong>+[News:Num_Count ]pt</strong>
+보름달이 뜨는 밤에 더 좋은 수면을!
+매월 개최되는 본 이벤트는 「보름달의 날」과 그 전후, 총 3일간 「졸음 파워」가 커지는 특별한 이벤트입니다!
+이벤트 기간 동안 많이 자고 포켓몬의 잠자는 모습을 잔뜩 리서치해 봅시다!
+또한 보너스 슬립 포인트와 포켓몬의 수면 EXP 상승 보너스도 적용됩니다.
+그리고 특별 픽업에서 <strong>[News:PokemonName ]</strong>(와)과도 만날 수 있을지도 모릅니다.
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+※보름달의 날: <strong>[News:Date_mda ]</strong>
+【개최 필드】
+・모든 필드
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・환상의 포켓몬의 <strong>특별 픽업</strong>
+・수면 리서치에서 <strong>아직 발견되지 않은 포켓몬의 잠자는 모습 출현 확률 UP</strong>
+・하루의 첫 번째 간식 타임에서 특별 픽업 포켓몬이 <strong>쉽게 배불러하지 않게 된다</strong>
+・특별 픽업 포켓몬과 수면 리서치에서 만날 때마다 프렌드 포인트 <strong>[News:Num_Count ]</strong> 상승
+【2일 차(보름달의 날)】
+・졸음 파워 <strong>[News:Num_Count ]배</strong>
+・도우미 포켓몬의 수면 EXP <strong>[News:Num_Count ]배</strong>
+・보너스 슬립 포인트 <strong>+[News:Num_Count ]pt</strong>
+【1일 차, 3일 차】
+・졸음 파워 <strong>[News:Num_Count ]배</strong>
+・도우미 포켓몬의 수면 EXP <strong>[News:Num_Count ]배</strong>
+・보너스 슬립 포인트 <strong>+[News:Num_Count ]pt</strong>
 트릭 오어 트릿!
 일주일간 진행되는 이 이벤트는 <strong>고스트타입 포켓몬</strong>이 픽업되는 핼러윈만의 특별한 이벤트입니다!
 기간 중에는 새로 등장하는 <strong>[News:PokemonName idx="1" ], [News:PokemonName idx="2" ], 핼러윈 모자를 쓴 「[News:PokemonName idx="3" ]」</strong>(와)과도 만날 수 있을지도 모릅니다.
@@ -4575,6 +4643,38 @@ Text File : MD_BannerPopupText
 ・운이 좋으면 색이 다른 포켓몬과도 만날 수 있다
 ・환상의 포켓몬의 <strong>특별 픽업</strong>
 ・특별 픽업 포켓몬과 수면 리서치에서 만날 때마다 프렌드 포인트 <strong>[News:Num_Count ]</strong> 상승
+신월이 뜨는 밤에 멋진 만남을!
+매월 개최되는 이 이벤트는 「신월의 날」과 그 전후, 총 3일간 포켓몬이 <strong>쉽게 배불러하지 않게</strong> 됩니다.
+운이 좋으면 <strong>색이 다른 포켓몬</strong>을 만날 수 있을지도 모릅니다.
+또한 특별 픽업에서 <strong>[News:PokemonName ]</strong>(와)과도 만날 수 있습니다!
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+※신월의 날: [News:Date_mda ]
+【개최 필드】
+・모든 필드
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・<strong>하루의 첫 번째</strong> 간식 타임에서 <strong>쉽게 배불러하지 않게</strong> 된다
+・운이 좋으면 색이 다른 포켓몬과도 만날 수 있다
+・환상의 포켓몬의 <strong>특별 픽업</strong>
+・특별 픽업 포켓몬과 수면 리서치에서 만날 때마다 프렌드 포인트 <strong>[News:Num_Count ]</strong> 상승
+신월이 뜨는 밤에 멋진 만남을!
+매월 개최되는 이 이벤트는 「신월의 날」과 그 전후, 총 3일간 포켓몬이 <strong>쉽게 배불러하지 않게</strong> 됩니다.
+운이 좋으면 <strong>색이 다른 포켓몬</strong>을 만날 수 있을지도 모릅니다.
+또한 특별 픽업에서 <strong>[News:PokemonName ]</strong>(와)과도 만날 수 있습니다!
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+※신월의 날: [News:Date_mda ]
+【개최 필드】
+・모든 필드
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・<strong>하루의 첫 번째</strong> 간식 타임에서 <strong>쉽게 배불러하지 않게</strong> 된다
+・운이 좋으면 색이 다른 포켓몬과도 만날 수 있다
+・환상의 포켓몬의 <strong>특별 픽업</strong>
+・특별 픽업 포켓몬과 수면 리서치에서 만날 때마다 프렌드 포인트 <strong>[News:Num_Count ]</strong> 상승
 신월이 뜨는 밤에 특별한 만남을!
 매월 개최되는 이 이벤트는 「신월의 날」과 그 전후, 총 3일간 특별 픽업이 진행되며, 기간 동안 포켓몬이 <strong>쉽게 배불러하지 않게</strong> 됩니다.
 게다가 운이 좋으면 <strong>색이 다른 포켓몬</strong>을 만날 수 있을지도 모릅니다.
@@ -4775,6 +4875,24 @@ Text File : MD_BannerPopupText
 ・기간 한정 「<strong>미니 사탕 부스트</strong>」 사용 가능
 ・수면 리서치에서 그날 리서처의 수면 타입에 상관없이 <strong>다른 수면 타입의 포켓몬도 출현</strong>
 ・수면 리서치에서 <strong>특정 포켓몬의 출현 확률 UP</strong>
+특기를 살려서 대활약! 연발! 스킬 위크!
+일주일간 진행되는 이 캠페인은 <strong>「특기: 스킬」인 도우미 포켓몬들이 대활약</strong>합니다.
+기간 중에는 「특기: 스킬」인 포켓몬들을 만나기 쉬워집니다.
+또한 기간 한정 「<strong>미니 사탕 부스트</strong>」를 사용할 수 있습니다.
+기대해 주세요!
+【개최 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+【개최 필드】
+・모든 필드
+【미션 실시 기간】
+・[News:Date_mdahm ] ~ [News:Date_mdahm idx="1" ] 
+기간 동안 개최 필드에서 아래의 효과가 발생합니다.
+【모든 일정】
+・<b>「특기: 스킬」</b>인 도우미 포켓몬의 <strong>메인 스킬 발동률 [News:Num_Count ]배</strong>
+・<b>「특기: 스킬」</b>인 도우미 포켓몬이 메인 스킬 발동 시 <strong>메인 스킬 레벨 +[News:Num_Count ]</strong>
+・수면 리서치에서 <strong>특정 포켓몬의 출현 확률 UP</strong>
+・수면 리서치에서 그날 리서처의 수면 타입에 상관없이 <strong>다른 수면 타입의 포켓몬도 출현</strong>
+・기간 한정 「<strong>미니 사탕 부스트</strong>」 사용 가능
 특기를 살려서 대활약! 연발! 스킬 위크!
 일주일간 진행되는 이 캠페인은 <strong>「특기: 스킬」인 도우미 포켓몬들이 대활약</strong>합니다.
 기간 중에는 「특기: 스킬」인 포켓몬들을 만나기 쉬워집니다.
@@ -6044,7 +6162,6 @@ Text File : MD_item_name_data
 순백의 민트.\n포켓몬에게 맡게 하면\n도우미 능력에 성격의 영향이 사라진다.
 EX 모드 필드에 도전할 때\n필요한 티켓.
 특정 포켓몬과\n매우 친밀해질 수 있는 특별한 간식.\n프렌드 포인트가 6 오른다.
-이벤트 교환소의\n교환 기간이 종료되면 이 도구는\n자동으로 슈퍼 사블레로 바뀝니다.\n교환 기간은 이벤트 알림에서\n확인해 주십시오.
 이벤트 교환소의 교환 기간 종료 후,\n이 도구는 일정 기간이 지나면\n슈퍼 사블레로 자동으로 바뀝니다.\n교환 기간 및 사블레로 바뀌는 시점은\n이벤트 알림을 확인해 주십시오.
 이번 이벤트에서는 \n아래 포켓몬에게만 사용할 수 있습니다.
 도우미 포켓몬 1마리의 기력을\n20 회복하는 특제 주스.
@@ -6602,6 +6719,8 @@ Text File : MD_pokedex_data
 가시물고기포켓몬
 여우포켓몬
 여우포켓몬
+망보기포켓몬
+전설포켓몬
 독물고기포켓몬
 펑크포켓몬
 양지에서 낮잠을 자는지 가만히 태양 빛을 받고 있다.\n자는 동안에도 등의 씨앗에서 영양분을 받아\n무럭무럭 자라려는 걸지도 모른다.
@@ -6843,6 +6962,8 @@ Text File : MD_pokedex_data
 연못이나 늪에서 지내며 등에 우파를 태우고\n건너편까지 옮겨다 주는 토오. 가끔 진흙 속에서\n자는 모습을 볼 수 있는데, 우파를 옮겨다 주다가\n잠이 온 걸지도 모른다.
 얼어붙을 정도로 추운 장소에서 자는 것을 선호하는 포켓몬.\n잠자는 장소의 온도가 높아지면\n마이너스 50도의 차가운 숨결을 내뱉어\n주위를 쾌적한 온도로 낮춰버리기도 한다.
 만년설에 뒤덮인 산에 살며 자신의 털에서도\n얼음 알맹이를 만든다. 가만히 관찰하다 보면\n자는 동안에도 주위에 가랑눈을 흩뿌리며\n반짝반짝 빛나는 모습을 볼 수 있다.
+털의 양이 매우 많고, 그 털에는 마그마가\n굳어져 만들어진 성분이 포함되어 있다.\n얼굴이 대부분 털에 가려져 있어서\n적도 자고 있는지 알기 어렵다.
+큰 체구를 기민하게 움직이는 것이 특기로\n예로부터 그 움직임이 마치 춤추는 것 같다고 일컬어진다.\n경계심이 매우 강해서 배를 보이고 자는 것처럼\n무방비한 모습은 거의 발견되지 않는다.
 원래는 물속에서 살았으나 독성을 띠는 점막으로\n몸을 보호하면서 육지에서도 지내게 되었다.\n평소에는 진흙 속에 거주하기 때문에\n온몸이 진흙투성이가 되어 자는 모습을 볼 수 있다.
 체내에서 전기가 만들어질 때 베이스 기타 같은 소리가 울린다.\n악기를 연주하는 것처럼 잠들 때가 있는데\n큰 무대에 서서 연주하는 모습을 꿈꾸고 있는 걸지도 모른다.
 ~~~~~~~~~~~~~~~
@@ -7090,6 +7211,10 @@ Text File : MD_pokemons
 식스테일(알로라의 모습)
 나인테일
 나인테일(알로라의 모습)
+가디
+가디(히스이의 모습)
+윈디
+윈디(히스이의 모습)
 우파
 우파(팔데아의 모습)
 스트린더
@@ -7287,6 +7412,8 @@ Text File : MD_pokemon_incense
 토오의향로
 식스테일(알로라의 모습)의향로
 나인테일(알로라의 모습)의향로
+가디(히스이의 모습)의향로
+윈디(히스이의 모습)의향로
 우파(팔데아의 모습)의향로
 스트린더(로우한 모습)의향로
 피카츄(핼러윈)의향로
@@ -7344,6 +7471,7 @@ Text File : MD_pokemon_main_skills
 꿈의조각 x[Digit:Digit7 separator="Default" ]개를 획득한다\n그리고 잠만보의 에너지를 [Digit:Digit4 idx="1" separator="Default" ] 증가시킨다
 잠만보의 에너지를 [Digit:Digit7 separator="Default" ] 늘린다\n그리고 필드에 나무열매 존을 펼친다
 다음 요리에서 냄비의 용량을 [Digit:Digit7 separator="Default" ]개 늘린다\n그리고 요리의 대성공 확률이 [Digit:Digit3 idx="1" ]% 오른다
+도우미 포켓몬 중 1마리로부터\n즉시 [Digit:Digit3 ]회만큼 도움받을 수 있다\n운이 좋으면 해당 포켓몬이\n메인 스킬 활성화 보너스를 받을 수 있다
 에너지 차지S
 에너지 차지M
 꿈의조각 획득S
@@ -7394,6 +7522,7 @@ Text File : MD_pokemon_main_skills
 파동탄(꿈의조각 획득S)
 사이코브레이크(나무열매 존)
 매지컬플레임(요리 어드밴스S)
+도우미 커버S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7421,6 +7550,7 @@ Text File : MD_pokemon_main_skill_filters
 요리 어시스트S
 나무열매 존
 요리 어드밴스S
+도우미 커버S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7542,6 +7672,7 @@ Pokémon Sleep\n구독형 서비스
 Text File : MD_region_type_names
 ~~~~~~~~~~~~~~~
 알로라의 모습
+히스이의 모습
 팔데아의 모습
 하이한 모습
 로우한 모습
@@ -8276,6 +8407,12 @@ Text File : MD_sleeping_faces
 쭉뻗은잠
 꼬리둥실잠
 꼬리둘러싸여잠
+쭉뻗은잠
+앉아서잠
+발라당잠
+엎드려잠
+앉아서잠
+발라당잠
 방긋방긋잠
 왕하품잠
 진흙파묻혀잠
@@ -9428,6 +9565,7 @@ Lv.[Digit:Digit3 ]
 ※[나무열매 존] 효과의 상한은 [Digit:Digit4 separator="Default" ]%입니다\n메인 스킬이 발동할 때마다 [나무열매 존]의 효과는\n상한에 도달할 때까지 중첩됩니다
 ※메인 스킬 발동 시\n나무열매 상자에 들어 있는 모든 나무열매가\n즉시 에너지로 바뀝니다
 다음 요리에서 냄비의 용량을 [Digit:Digit7 separator="Default" ]개 늘린다\n그리고 요리의 대성공 확률이 [Digit:Digit3 idx="1" ]% 오른다\n효과는 요리를 대성공하거나\n필드를 이동할 때까지 지속된다
+다음 요리에서 냄비의 용량을 [Digit:Digit7 separator="Default" ]개 늘린다\n그리고 요리의 대성공 확률이 [Digit:Digit3 idx="1" ]% 오른다\n대성공 확률 상승 효과는 요리를 대성공하거나\n필드를 이동할 때까지 지속된다
 올마이티에 대하여
 습득할 수 있는 메인 스킬 일람
 세팅할 수 있는 메인 스킬 일람
@@ -9866,6 +10004,8 @@ Text File : PokemonHeight
 1.8m
 0.6m
 1.1m
+0.8m
+2.0m
 0.4m
 1.6m
 ~~~~~~~~~~~~~~~
@@ -10236,6 +10376,8 @@ Text File : PokemonWeight
 223.0kg
 9.9kg
 19.9kg
+22.7kg
+168.0kg
 11.0kg
 40.0kg
 ~~~~~~~~~~~~~~~
@@ -10293,6 +10435,7 @@ Garmin\n수면 리서치 특전
 콜라보 기념 선물
 뮤 육성 선물\n[Digit:Digit2 ]일차
 이브이의 날\n스페셜 선물
+절친마일 특전
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10336,6 +10479,8 @@ x[Digit:Digit5 separator="Default" ]
 ~~~~~~~~~~~~~~~
 Text File : Profile_SCENE
 ~~~~~~~~~~~~~~~
+절친마일
+다음 마일 특전까지\n앞으로 [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ]마일[System:Color a="255" ]
 리서처 코드를 취득하지 못했습니다\n\n에러 코드: [Digit:Digit10 ]
 업적 보상을 수령하지 못했습니다\n\n\n에러 코드: [Digit:Digit10 ]
 보상 수령 에러
@@ -10477,7 +10622,9 @@ Text File : Shop_SCENE
 유료 다이아: [Digit:Digit8 separator="Default" ]개\n보너스 다이아: [Digit:Digit8 idx="1" separator="Default" ]개\n\n※유료 다이아가 먼저 소비됩니다
 내역
 다이아(유료) x[Digit:Digit4 separator="Default" ]
+다이아(유료)
 다이아(보너스) x[Digit:Digit4 separator="Default" ]
+다이아(보너스)
 [Digit:Digit2 ]%
 OFF
 숍
@@ -10510,6 +10657,7 @@ OFF
 팩 내용
 [Name:Item idx="1" ] x[Digit:Digit3 idx="2" ]
 [Name:Item idx="1" ] x[Digit:Digit3 idx="2" ] (보너스)
+[Name:Item idx="1" ] (보너스)
 x[Digit:Digit4 separator="Default" ]
 확인
 완료
@@ -11111,6 +11259,7 @@ Text File : SleepRegularityList_SCENE
 ~~~~~~~~~~~~~~~
 Text File : SleepResearchSummary_SCENE
 ~~~~~~~~~~~~~~~
+절친마일 특전
 수면 리서치 결과
 사진 변경
 +보너스
@@ -12041,6 +12190,7 @@ Text File : SupportPokemonSkill_GROUP
 에너지 [Digit:Digit5 separator="Default" ] 획득!\n그리고 나무열매 존 전개!\n마고열매의 에너지가 [Digit:Digit3 idx="1" ]％ 상승!
 에너지 [Digit:Digit5 separator="Default" ] 획득!\n나무열매 존의 효과가 상한에 도달하여\n나무열매 존은 펼쳐지지 않았다!
 요리 냄비의 용량이 [Digit:Digit3 ]개 늘었다!\n그리고 요리의 대성공 확률이 [Digit:Digit3 idx="1" ]% 올랐다!
+[Name:PokemonNickname ][Kor:Particle type="3" ] [Digit:Digit5 idx="1" separator="Default" ]회 도와주었다!\n그리고 [Name:PokemonNickname idx="2" ][Kor:Particle type="1" ] 메인 스킬을 발동할 준비를 마쳤다!
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~

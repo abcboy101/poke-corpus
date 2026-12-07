@@ -489,10 +489,12 @@ ON
 Confirm
 Done
 None
+×[Digit:Digit6 separator="Comma" ]
 [Digit:Digit2 ]
 [Digit:Digit2 0fill="1" ]
 ×[Digit:Digit6 separator="Comma" ]
 + [Digit:Digit6 separator="Default" ]
+×[Digit:Digit6 separator="Comma" ]
 [Name:Item idx="1" ] ×[Digit:Digit10 idx="2" separator="Default" ]
 ~~~~~~~~~~~~~~~
 Text File : CommonWord
@@ -506,10 +508,39 @@ You
 ~~~~~~~~~~~~~~~
 Text File : Common_GROUP
 ~~~~~~~~~~~~~~~
+Details
+Mile Benefits Lap No. [Digit:Digit3 ]
+[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] [EN:Qty S="mile" P="miles" ] [System:Color a="255" ]until next benefit
+[Digit:Digit3 ]
+Friendship Miles
+You can get the same\nbenefit every [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] [EN:Qty S="mile" P="miles" ][System:Color a="255" ].
+Bonus Friendship Miles
+Your number of laps was reset on [Date:Date label="yyyyyMMMddd_hh:mm" ]
+Confirmation
+Accumulating Miles
+Accumulating Miles When Using Biscuits
+Mile Benefits
+Carrying Miles Over
+When you exceed a Pokémon’s max friendship points
+When you get a big hit
+When you get a mega hit
+When you give a Master Biscuit
+When a Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]friendship points[System:Color a="255" ] increase, you accumulate friendship miles, and you can obtain [System:Color r="255" g="107" b="55" a="255" ]mile benefits[System:Color a="255" ] based on the amount of miles you have accumulated.
+You will accumulate miles even for [System:Color r="255" g="107" b="55" a="255" ]the portion of friendship points that goes over the limit[System:Color a="255" ].
+You will accumulate miles equivalent to [System:Color r="255" g="107" b="55" a="255" ]three times the amount of friendship points the biscuit gives[System:Color a="255" ].
+You will accumulate miles equivalent to [System:Color r="255" g="107" b="55" a="255" ]the Pokémon’s maximum friendship point capacity[System:Color a="255" ], plus[System:Color r="255" g="107" b="55" a="255" ] three times the amount of friendship points the biscuit gives[System:Color a="255" ].
+You will accumulate a guaranteed [System:Color r="255" g="107" b="55" a="255" ]30 miles[System:Color a="255" ].
+You can get various [System:Color r="255" g="107" b="55" a="255" ]mile benefits [System:Color a="255" ]by accumulating miles. When you accumulate [System:Color r="255" g="107" b="55" a="255" ]900 miles[System:Color a="255" ], you finish one lap, then the second lap begins. From[System:Color r="255" g="107" b="55" a="255" ] lap 11[System:Color a="255" ], you accumulate [System:Color r="255" g="107" b="55" a="255" ]bonus friendship miles[System:Color a="255" ] instead.
+Each time you accumulate 150 bonus friendship miles, you get the same mile benefit.
+The number of laps you have finished will reset on [System:Color r="255" g="107" b="55" a="255" ]the first Monday of December every year at 4 a.m.[System:Color a="255" ], and you will start from lap one again.
+If the reset happens before you have finished 10 laps, you will start your first lap with the same miles accumulated and same mile benefits left to obtain as the last lap before the reset.
+If the reset happens after you have reached 11 or more laps, any accumulated bonus friendship miles for the last lap will be carried over when you reach lap 11 again after the reset.
+Friendship Mile Details
 [Name:Item idx="1" ] ×[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
 Rewards
 Rewards Received
 Applicable Pokémon
+[Name:PokemonName type="Full" ]
 List of Applicable Pokémon
 Details
 The maximum number of this item\nthat you can hold is [Digit:Digit1 ].\nYou can’t make this exchange because\nit would bring you over this limit.\n\nPlease try exchanging again after you\nhave used what you already have.
@@ -714,10 +745,13 @@ Sat
 ~~~~~~~~~~~~~~~
 Text File : EventBonusList
 ~~~~~~~~~~~~~~~
+You can use the [System:Color r="255" g="107" b="55" a="255" ]Candy Boost function[System:Color a="255" ] to level up your helper Pokémon.
 You can use the [System:Color r="255" g="107" b="55" a="255" ]Mini Candy Boost function [System:Color a="255" ]to level up your helper Pokémon.
 The [System:Color r="255" g="107" b="55" a="255" ]Candy Cram-o-matic[System:Color a="255" ] is available.
+You can get items once per day from the [System:Color r="255" g="107" b="55" a="255" ]Dream Gift[System:Color a="255" ] next to Snorlax.
 You can grow Festive Flowers.
 Your helper Pokémon may occasionally gather [System:Color r="255" g="107" b="55" a="255" ]Very Big Mago Berries[System:Color a="255" ] in addition to their usual help.
+The [System:Color r="255" g="107" b="55" a="255" ]Event Exchange[System:Color a="255" ] is available.
 The chance of each helper Pokémon’s[System:Color r="255" g="107" b="55" a="255" ] main skill triggering will be multiplied by [Digit:Digit3 ][System:Color a="255" ].
 The [System:Color r="255" g="107" b="55" a="255" ]chance of triggering[System:Color a="255" ] the main skill of helper Pokémon with the Skills specialty will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit3 ][System:Color a="255" ].
 Every helper Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]main skill level will be boosted by [Digit:Digit3 ] when it triggers[System:Color a="255" ].
@@ -736,6 +770,7 @@ Each time a helper Pokémon with the Skills specialty [System:Color r="255" g="1
 Each time any [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]- or [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ]-type helper Pokémon [System:Color r="255" g="107" b="55" a="255" ]brings you ingredients as it regularly would, it will have [Digit:Digit3 idx="2" ] extra[System:Color a="255" ].
 Each time any [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]-type helper Pokémon [System:Color r="255" g="107" b="55" a="255" ]brings you ingredients as it regularly would, it will have [Digit:Digit3 idx="1" ] extra[System:Color a="255" ].
 Once per day, you can get [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ] from sleep research.
+During the first sleep research of the day, you can get a [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ] [System:Color a="255" ]reward.
 The [System:Color r="255" g="107" b="55" a="255" ]number of Dream Shards obtained[System:Color a="255" ] through main skills will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit3 ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Number of ingredients[System:Color a="255" ] gathered by main skills will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit3 ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Number of Berries[System:Color a="255" ] gathered by main skills will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit3 ][System:Color a="255" ].
@@ -745,6 +780,7 @@ Your Drowsy Power will be multiplied by [System:Color r="255" g="107" b="55" a="
 Your Drowsy Power will be multiplied by [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ][System:Color a="255" ] if you have both [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ] and [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] on your team when you sleep.
 The [System:Color r="255" g="107" b="55" a="255" ]carry limit[System:Color a="255" ] of helper Pokémon is [System:Color r="255" g="107" b="55" a="255" ]increased by [Digit:Digit3 ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]The max number of Berries and ingredients[System:Color a="255" ] that helper Pokémon with the Ingredients specialty can have will be [System:Color r="255" g="107" b="55" a="255" ]increased by [Digit:Digit3 ][System:Color a="255" ].
+Drowsy Power [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit3 ][System:Color a="255" ].
 Every [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]-type helper Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]main skill level will be boosted by [Digit:Digit3 idx="1" ] when it triggers[System:Color a="255" ].
 Every [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]- and [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ]-type helper Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]main skill level will be boosted by [Digit:Digit3 idx="2" ] when it triggers[System:Color a="255" ].
 Every [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ]-,[System:Color r="255" g="107" b="55" a="255" ] [Name:PokemonType idx="1" ][System:Color a="255" ]-, and [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ]-type helper Pokémon’s [System:Color r="255" g="107" b="55" a="255" ]main skill level will be boosted by [Digit:Digit3 idx="3" ] when it triggers[System:Color a="255" ].
@@ -767,6 +803,7 @@ Once per day, one Pokémon will [System:Color r="255" g="107" b="55" a="255" ]fo
 Pokémon [System:Color r="255" g="107" b="55" a="255" ]won’t get full easily[System:Color a="255" ] during\nthe first snack time of the day.
 Certain species of Pokémon [System:Color r="255" g="107" b="55" a="255" ]won’t get full easily[System:Color a="255" ] during the first snack time of the day.
 [System:Color r="255" g="107" b="55" a="255" ]Won’t get full easily[System:Color a="255" ] during the first snack time of the day:
+[System:Color r="255" g="107" b="55" a="255" ]Certain Pokémon have a greater chance of appearing.[System:Color a="255" ]
 Dishes during the event are set to the [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName ][System:Color a="255" ] category.
 [System:Color r="255" g="107" b="55" a="255" ]Strength[System:Color a="255" ] gains from dishes will be [System:Color r="255" g="107" b="55" a="255" ]multiplied by [Digit:Digit4 separator="Default" ][System:Color a="255" ].
 Pokémon will [System:Color r="255" g="107" b="55" a="255" ]recover [Digit:Digit3 ] additional Energy[System:Color a="255" ] from dishes.
@@ -822,7 +859,6 @@ Area List
 Areas Where You Can Research
 Expert Mode
 [System:Color r="255" g="107" b="55" a="255" ]New areas[System:Color a="255" ] will unlock as you research\nPokémon sleep styles and reach certain\nSleep Style Dex goals.
-[System:Color r="255" g="107" b="55" a="255" ]The Berries Snorlax prefers[System:Color a="255" ] are\ndifferent in each area. Try to raise\nmany different types of Pokémon\nand research lots of sleep styles!
 [System:Color r="255" g="107" b="55" a="255" ]Snorlax’s favorite Berries[System:Color a="255" ] are\ndifferent in each area. Try to raise\nmany different types of Pokémon\nand research lots of sleep styles!
 About the Areas
 Expert mode will unlock on\n[Date:Date label="yyyyyMMMddd_hh:mm" ]
@@ -2027,6 +2063,14 @@ Active Zone Effects
 Mago Berry Strength: [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ]%[System:Color a="255" ]
 Note: Changing sites will reset\nthese effects.
 Zone Effects
+To make the main skill activable:
+[Name:MainSkill ] cannot activate.
+Note: Your higher Extra Tasty rate has already reached its max of [Digit:Digit3 ]%.
+Note: Your cooking pot is already at its max capacity of [Digit:Digit3 ].
+[System:Color r="255" g="107" b="55" a="255" ]Cook an Extra Tasty dish.[System:Color a="255" ]
+[System:Color r="255" g="107" b="55" a="255" ]Move to a new site.[System:Color a="255" ]
+[System:Color r="255" g="107" b="55" a="255" ]Cook a dish.[System:Color a="255" ]
+Main Skill Can’t Activate
 We’re giving out [System:Color r="254" g="101" b="119" a="255" ]special gifts[System:Color a="255" ] to returning\nresearchers—and they’ll also [System:Color r="254" g="101" b="119" a="255" ]get perks[System:Color a="255" ] during\nsleep research. We hope these gifts and perks\nhelp you progress quickly in your research!
 ● Gift Contents
 • [Name:Item idx="1" ] [System:Color r="254" g="101" b="119" a="255" ]×[Digit:Digit5 idx="2" separator="Default" ][System:Color a="255" ]
@@ -2516,7 +2560,6 @@ Greater Shiny appearance rate.
 Once per day, you can get event\nitems from sleep research.
 [System:Color r="255" g="107" b="55" a="255" ]Pokémon sleep styles[System:Color a="255" ] you\nhaven’t discovered yet are[System:Color r="255" g="107" b="55" a="255" ]\nmore likely to appear[System:Color a="255" ].
 After you finish a week of\nresearch, your area bonus will\nincrease by [Digit:Digit2 ]%.
-Once per day, you can get the\nfollowing from sleep research:\n[System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]
 You’ll receive [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] [System:Color a="255" ]reward\nstamps for each day you stick\nto your bedtime.
 Your Drowsy Power will be\nmultiplied by [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="1" ][System:Color a="255" ] if you have\n[System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName type="Full" ][System:Color a="255" ] on your\nteam when you sleep.
 Once per day, Pokémon won’t get\nfull easily during snack time.
@@ -4080,6 +4123,31 @@ The following effects will trigger in the applicable areas during this event.
 • Drowsy Power <strong>×[News:Num_Count ]</strong>
 • Helper Pokémon Sleep EXP <strong>×[News:Num_Count ]</strong>
 • Bonus sleep points <strong>+[News:Num_Count ]</strong>
+Rest your very best on the night of the full moon!
+This event is held once a month for a total of three days—on the day of the full moon and the days before and after it—and provides a boost to Drowsy Power!
+Let’s try to get lots of good sleep during this time and research loads of Pokémon sleep styles!
+The event also includes bonus sleep points and bonuses to Pokémon’s Sleep EXP gains.
+Additionally, you might be able to encounter <strong>[News:PokemonName ]</strong> as a special appearance!
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Note: The day of the full moon is <strong>[News:Date_mda ]</strong>.
+Event Areas:
+• All areas
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• Mythical Pokémon will have a <strong>special appearance rate</strong>.
+• <strong>Pokémon sleep styles you haven’t discovered yet are more likely to appear</strong> during sleep research.
+• Pokémon with a special appearance rate <strong>won’t get full easily</strong> during the first snack time of the day.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+— Day 2 (Night of the Full Moon) —
+• Drowsy Power <strong>×[News:Num_Count ]</strong>
+• Helper Pokémon Sleep EXP <strong>×[News:Num_Count ]</strong>
+• Bonus sleep points <strong>+[News:Num_Count ]</strong>
+— Day 1 and Day 3 —
+• Drowsy Power <strong>×[News:Num_Count ]</strong>
+• Helper Pokémon Sleep EXP <strong>×[News:Num_Count ]</strong>
+• Bonus sleep points <strong>+[News:Num_Count ]</strong>
 Trick or treat!
 This week-long event is a special time when <strong>Ghost-type Pokémon</strong> are more likely to appear!
 During this event, you may even meet the new arrivals, <strong>[News:PokemonName idx="1" ] and [News:PokemonName idx="2" ], and an [News:PokemonName idx="3" ] wearing a Halloween hat</strong>.
@@ -4575,6 +4643,38 @@ The following effects will trigger in the applicable areas during this event.
 • You may even meet Shiny Pokémon!
 • Mythical Pokémon will have a <strong>special appearance rate</strong>.
 • Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+Delightful encounters take place on the night of a new moon!
+This event is held once a month for a total of three days—on the day of the new moon and the days before and after it. During this event it will <strong>be harder for Pokémon to become full</strong>.
+You may even meet <strong>Shiny Pokémon</strong>!
+Additionally, you might be able to encounter <strong>[News:PokemonName ]</strong> as a special appearance!
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Note: The day of the new moon is [News:Date_mda ].
+Event Areas:
+• All areas
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• Pokémon <strong>won’t get full easily</strong> during the <strong>first snack time of the day</strong>.
+• You may even meet Shiny Pokémon!
+• Mythical Pokémon will have a <strong>special appearance rate</strong>.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
+Delightful encounters take place on the night of a new moon!
+This event is held once a month for a total of three days—on the day of the new moon and the days before and after it. During this event it will <strong>be harder for Pokémon to become full</strong>.
+You may even meet <strong>Shiny Pokémon</strong>!
+Additionally, you might be able to encounter <strong>[News:PokemonName ]</strong> as a special appearance!
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Note: The day of the new moon is [News:Date_mda ].
+Event Areas:
+• All areas
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• Pokémon <strong>won’t get full easily</strong> during the <strong>first snack time of the day</strong>.
+• You may even meet Shiny Pokémon!
+• Mythical Pokémon will have a <strong>special appearance rate</strong>.
+• Every time you encounter a Pokémon with a special appearance rate during your sleep research, its friendship points will increase by <strong>[News:Num_Count ]</strong>.
 Possibilities shine on the night of the new moon!
 This event is held once a month for a total of three days—on the day of the new moon and the days before and after it. This event will have special appearance rates and it will <strong>be harder for Pokémon to become full</strong>.
 You may even meet <strong>Shiny Pokémon</strong>!
@@ -4775,6 +4875,24 @@ The following effects will trigger in the applicable areas during this event.
 • The limited-time <strong>Mini Candy Boost</strong> function will be available.
 • <strong>A few Pokémon of different sleep types will appear</strong> during sleep research regardless of your sleep type for that day.
 • <strong>Certain Pokémon will be more likely to appear</strong> during sleep research.
+Get the most out of your Pokémon’s specialties during Super Skill Week!
+During this one-week event, <strong>helper Pokémon with the Skills specialty can really shine</strong>!
+Pokémon with the Skills specialty will also be more likely to appear.
+Plus, the limited-time <strong>Mini Candy Boost</strong> function will be available.
+We hope you’re looking forward to this!
+Event Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+Event Areas:
+• All areas
+Mission Period:
+• [News:Date_mdahm ] to [News:Date_mdahm idx="1" ]
+The following effects will trigger in the applicable areas during this event.
+— All Days —
+• The <strong>chance of triggering</strong> the main skill of helper Pokémon with the <b>Skills specialty</b> will be <strong>multiplied by [News:Num_Count ]</strong>.
+• <strong>Main skill levels</strong> of helper Pokémon with the <b>Skills specialty</b> will be <strong>boosted by [News:Num_Count ]</strong> when they trigger.
+• <strong>Certain Pokémon will be more likely to appear</strong> during sleep research.
+• <strong>A few Pokémon of different sleep types will appear</strong> during sleep research regardless of your sleep type for that day.
+• The limited-time <strong>Mini Candy Boost</strong> function will be available.
 Get the most out of your Pokémon’s specialties during Super Skill Week!
 During this one-week event, <strong>helper Pokémon with the Skills specialty can really shine</strong>!
 Pokémon with the Skills specialty will also be more likely to appear.
@@ -6044,7 +6162,6 @@ A peculiar stone that can make\ncertain species of Pokémon evolve.\nIt holds sh
 A perfectly white mint. Having a\nPokémon smell it will remove all\neffects a Pokémon’s Nature has\non its stats.
 A ticket needed to visit\nexpert mode areas.
 A special treat for certain Pokémon\nthat will make them a lot more\nfriendly toward you. This biscuit\nincreases their friendship points by 6.
-When the Event Exchange’s exchange\nperiod ends, this item will be\nautomatically converted into a\nGreat Biscuit. Please check the dates\nof the exchange period in the event\nnews.
 After the Event Exchange’s exchange\nperiod ends, this item will be\nautomatically converted into a\nGreat Biscuit after a certain amount\nof time. Please check the dates of the\nexchange period and the timing of the\nbiscuit’s conversion in the event\nnews.
 This can only be used with the\nfollowing Pokémon during this event.
 A specially made juice that restores\n20 Energy to a single helper Pokémon.
@@ -6602,6 +6719,8 @@ Terra Whale Pokémon
 Spiny Fish Pokémon
 Fox Pokémon
 Fox Pokémon
+Scout Pokémon
+Legendary Pokémon
 Poison Fish Pokémon
 Punk Pokémon
 It sits still and basks in sunny spots, possibly\ntaking a nap. Perhaps it’s trying to absorb nutrients\nfrom the seed on its back in order to grow up big,\neven while sleeping.
@@ -6843,6 +6962,8 @@ Not only can the horn on its upper jaw freeze its\nsurroundings, but it can also
 Clodsire lives in ponds and swamps. It will carry\nWooper on its back and ferry them from one shore to\nthe other. On rare occasions, it can be seen sleeping\nin the mud; this may be because it got sleepy\nwhile ferrying Wooper.
 This Pokémon prefers to sleep in freezing cold\nplaces. Sometimes if its resting spot gets too warm,\nit exhales air colder than −58 degrees Fahrenheit to\nbring its surroundings down to a more comfortable\ntemperature.
 It lives on mountains perpetually covered in snow,\nand it can create ice particles in its coat. If you\nwatch carefully, you may see it sparkling in its sleep\nas it bathes the area around it with powdery snow.
+It has a lot of fur, and its fur contains\ncomponents made of hardened magma. Most of its\nface is hidden by fur, so it’s hard for enemies to\ntell if it’s asleep or not.
+It’s very good at moving its bulky body very\nquickly, and since the olden days, its movements\nhave been described as looking like dancing. It’s\nvery cautious, so it is almost never caught in a\ndefenseless state, such as being asleep with\nits belly exposed.
 It used to live in the water but now Wooper also live\non land. A poisonous film protects its body. It\nusually makes its home in muddy wetlands, so you\ncan sometimes see it sleeping with its whole body\ncovered in mud.
 When this Pokémon generates electricity in\nits body, a sound like a rhythm played by a bass\nguitar reverberates all around. It sometimes\nseems as though it’s playing a musical instrument\nwhile it sleeps. Perhaps it’s dreaming of\nstanding on stage and performing.
 ~~~~~~~~~~~~~~~
@@ -7090,6 +7211,10 @@ Vulpix
 Vulpix (Alolan Form)
 Ninetales
 Ninetales (Alolan Form)
+Growlithe
+Growlithe (Hisuian Form)
+Arcanine
+Arcanine (Hisuian Form)
 Wooper
 Wooper (Paldean Form)
 Toxtricity
@@ -7287,6 +7412,8 @@ Pawmot Incense
 Clodsire Incense
 Vulpix (Alolan Form) Incense
 Ninetales (Alolan Form) Incense
+Growlithe (Hisuian Form) Incense
+Arcanine (Hisuian Form) Incense
 Wooper (Paldean Form) Incense
 Toxtricity (Low Key Form) Incense
 Pikachu (Halloween) Incense
@@ -7344,6 +7471,7 @@ Gets the Berries the Pokémon on your team\n(including itself) collect. Meet cer
 Obtain [Digit:Digit7 separator="Default" ] Dream [EN:Qty S="Shard" P="Shards" ]. Also increases\nSnorlax’s Strength by [Digit:Digit4 idx="1" separator="Default" ].
 Increases Snorlax’s Strength by [Digit:Digit7 separator="Default" ].\nAlso creates a Berry Zone in the research site.
 Gives your pot room for [Digit:Digit7 separator="Default" ]\nmore ingredients the next time you cook.\nAlso raises your Extra Tasty rate by [Digit:Digit3 idx="1" ]%.
+Instantly gets you ×[Digit:Digit3 ] the usual help from a\nhelper Pokémon. If you’re lucky, that Pokémon\nwill also gain a main skill activation bonus.
 Charge Strength S
 Charge Strength M
 Dream Shard Magnet S
@@ -7394,6 +7522,7 @@ Draco Meteor (Berry Burst)
 Aura Sphere (Dream Shard Magnet S)
 Psystrike (Berry Zone)
 Mystical Fire (Cooking Advance S)
+Skillful Help S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7421,6 +7550,7 @@ Minus
 Cooking Assist S
 Berry Zone
 Cooking Advance S
+Skillful Help S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7542,6 +7672,7 @@ Premium Pass (6 months)
 Text File : MD_region_type_names
 ~~~~~~~~~~~~~~~
 Alolan Form
+Hisuian Form
 Paldean Form
 Amped Form
 Low Key Form
@@ -8276,6 +8407,12 @@ Powder Snow Sleep
 Stretching Sleep
 Floaty-Tail Sleep
 Tail-Tucked Sleep
+Stretching Sleep
+Sitting Sleep
+Belly-Up Sleep
+Lying-Down Sleep
+Sitting Sleep
+Belly-Up Sleep
 Smiling Sleep
 Big-Yawn Sleep
 Mud-Bath Sleep
@@ -9428,6 +9565,7 @@ Note: Berry Zone effects will remain even if\nyou remove [Name:PokemonName ] fro
 Note: The Berry Zone effect maxes out at\n[Digit:Digit4 separator="Default" ]%. Each time this main skill triggers, the\nBerry Zone effect continues to stack until the\nlimit is reached.
 Note: When this main skill activates, any\nBerries inside the box for Berries will be\nconverted into Strength immediately.
 Gives your cooking pot room for [Digit:Digit7 separator="Default" ]\nmore [EN:Qty S="ingredient" P="ingredients" ] next time you cook.\nAlso raises your Extra Tasty rate by\n[Digit:Digit3 idx="1" ]%. The effect lasts until you cook an\nExtra Tasty dish or change sites.
+Gives your cooking pot room for\n[Digit:Digit7 separator="Default" ] more [EN:Qty S="ingredient" P="ingredients" ] next time you\ncook. Also raises your Extra Tasty rate\nby [Digit:Digit3 idx="1" ]%. The Extra Tasty rate increase\neffect lasts until you cook an Extra\nTasty dish or change sites.
 About Versatile
 Available Main Skills
 Available Main Skills
@@ -9866,6 +10004,8 @@ Text File : PokemonHeight
 5'11"
 2'
 3'7"
+2'7"
+6'7"
 1'4"
 5'3"
 ~~~~~~~~~~~~~~~
@@ -10236,6 +10376,8 @@ Text File : PokemonWeight
 491.6 lbs.
 21.8 lbs.
 43.9 lbs.
+50 lbs.
+370.4 lbs.
 24.3 lbs.
 88.2 lbs.
 ~~~~~~~~~~~~~~~
@@ -10293,6 +10435,7 @@ Garmin\nSleep Research Bonus
 Collab Gift
 Mew Raising Gift – Day [Digit:Digit2 ]
 Eevee Day Special Gift
+Friendship Mile Benefit
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10336,6 +10479,8 @@ Gift Box
 ~~~~~~~~~~~~~~~
 Text File : Profile_SCENE
 ~~~~~~~~~~~~~~~
+Friendship Miles
+[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] [EN:Qty S="mile" P="miles" ][System:Color a="255" ] until your next mile benefit
 The Researcher ID\ncouldn’t be obtained.\n\nError Code: [Digit:Digit10 ]
 Your achievement reward\ncouldn’t be claimed.\n\nError Code: [Digit:Digit10 ]
 Error Claiming Reward
@@ -10477,7 +10622,9 @@ Diamond Balance
 Paid diamonds: [Digit:Digit8 separator="Default" ]\nNon-paid diamonds: [Digit:Digit8 idx="1" separator="Default" ]\n\n(Paid diamonds will be used first.)
 Contents
 [Digit:Digit4 separator="Default" ] [EN:Qty S="diamond" P="diamonds" ] (paid)
+Diamonds (paid)
 [Digit:Digit4 separator="Default" ] [EN:Qty S="diamond" P="diamonds" ] (non-paid)
+Diamonds (non-paid)
 [Digit:Digit2 ]%
 OFF
 General Store
@@ -10510,6 +10657,7 @@ Bonuses Left: [Digit:Digit1 ]
 Bundle Contents
 [Name:Item idx="1" ] ×[Digit:Digit3 idx="2" ]
 [Name:Item idx="1" ] ×[Digit:Digit3 idx="2" ] (bonus)
+[Name:Item idx="1" ] (bonus)
 ×[Digit:Digit4 separator="Default" ]
 Confirmation
 Complete
@@ -11111,6 +11259,7 @@ Sleep Duration
 ~~~~~~~~~~~~~~~
 Text File : SleepResearchSummary_SCENE
 ~~~~~~~~~~~~~~~
+Friendship Mile Benefit
 Sleep Research Results
 Change Photo
 + Bonus
@@ -12041,6 +12190,7 @@ Obtained [Digit:Digit4 separator="Default" ] Dream [EN:Qty S="Shard" P="Shards" 
 Snorlax got [Digit:Digit5 separator="Default" ] Strength! Also, a Berry Zone was created! Strength gained from Mago Berries raised by [Digit:Digit3 idx="1" ]%!
 Snorlax got [Digit:Digit5 separator="Default" ] Strength! A Berry Zone was not created, because the Berry Zone effect was at its limit.
 The pot can hold [Digit:Digit3 ] more [EN:Qty S="ingredient" P="ingredients" ]! Also, Extra Tasty rate raised by [Digit:Digit3 idx="1" ]%!
+Bonus help from [Name:PokemonNickname ] (×[Digit:Digit3 idx="1" ])! Also, [Name:PokemonNickname idx="2" ]’s main skill is ready to use!
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~

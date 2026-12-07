@@ -489,10 +489,12 @@ Sí
 Confirmar
 Completado
 No
+×[Digit:Digit6 separator="Default" ]
 [Digit:Digit2 0fill="1" ]
 [Digit:Digit2 0fill="1" ]
 ×[Digit:Digit6 separator="Default" ]
 +[Digit:Digit6 separator="Default" ]
+×[Digit:Digit6 separator="Default" ]
 [Name:Item idx="1" ] ×[Digit:Digit10 idx="2" separator="Default" ]
 ~~~~~~~~~~~~~~~
 Text File : CommonWord
@@ -506,10 +508,39 @@ Tú
 ~~~~~~~~~~~~~~~
 Text File : Common_GROUP
 ~~~~~~~~~~~~~~~
+Detalles
+Premio por cotas (vuelta n.º [Digit:Digit3 ])
+Siguiente premio: [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] [ES:Qty S="cota" P="cotas" ][System:Color a="255" ]
+[Digit:Digit3 ]
+Cotas de amistad
+Obtendrás el mismo premio\ncada [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] [ES:Qty S="cota" P="cotas" ][System:Color a="255" ].
+Cotas de amistad extra
+Tu número de vueltas se reinició el [Date:Date label="yyyyyMMMddd_hh:mm" ].
+Confirmación
+Acumulación de cotas
+Acumulación de cotas al usar galletas
+Premios por cotas
+Conservar las cotas acumuladas
+Cuando superas el máximo de puntos de amistad\nde un Pokémon
+Cuando obtienes un éxito
+Cuando obtienes un exitazo
+Cuando entregas una Megagalleta
+Cuando aumentan los [System:Color r="255" g="107" b="55" a="255" ]puntos de amistad[System:Color a="255" ] de un Pokémon, acumulas cotas de amistad y puedes obtener [System:Color r="255" g="107" b="55" a="255" ]premios por cotas [System:Color a="255" ]según la cantidad de cotas acumuladas.
+También acumularás cotas por los [System:Color r="255" g="107" b="55" a="255" ]puntos de amistad que superen el límite[System:Color a="255" ].
+Acumularás cotas equivalentes al [System:Color r="255" g="107" b="55" a="255" ]triple de los puntos de amistad que otorga la galleta[System:Color a="255" ].
+Acumularás cotas equivalentes al [System:Color r="255" g="107" b="55" a="255" ]máximo de puntos de amistad del Pokémon[System:Color a="255" ], más el [System:Color r="255" g="107" b="55" a="255" ]triple de los puntos de amistad que otorga la galleta[System:Color a="255" ].
+Acumularás un mínimo garantizado de [System:Color r="255" g="107" b="55" a="255" ]30 cotas[System:Color a="255" ].
+Puedes obtener varios [System:Color r="255" g="107" b="55" a="255" ]premios por cotas[System:Color a="255" ] a medida que las acumulas. Al acumular [System:Color r="255" g="107" b="55" a="255" ]900 cotas[System:Color a="255" ], completas una vuelta y comienza la segunda. A partir de la [System:Color r="255" g="107" b="55" a="255" ]vuelta 11[System:Color a="255" ], acumularás [System:Color r="255" g="107" b="55" a="255" ]cotas de amistad extra[System:Color a="255" ].
+Cada vez que acumules 150 cotas de amistad extra, obtendrás el mismo premio por cotas.
+El número de vueltas completadas se reiniciará el [System:Color r="255" g="107" b="55" a="255" ]primer lunes de diciembre de cada año a las 04:00 [System:Color a="255" ]y volverás a empezar desde la primera vuelta.
+Si el reinicio ocurre antes de que hayas completado 10 vueltas, comenzarás la primera con las mismas cotas acumuladas y los mismos premios por cotas pendientes de obtener que tenías en la última vuelta antes del reinicio.
+Si el reinicio ocurre después de alcanzar la vuelta 11 o posterior, las cotas de amistad extra acumuladas en la última vuelta se conservarán hasta que vuelvas a alcanzar la vuelta 11 tras el reinicio.
+Detalles sobre las cotas de amistad
 [Name:Item idx="1" toUpper="ON" ] ×[System:Color r="255" g="107" b="55" a="255" ][Digit:Digit4 idx="2" separator="Default" ][System:Color a="255" ]
 Premios
 Premios recibidos
 Pokémon compatibles
+[Name:PokemonName type="Full" ]
 Lista de Pokémon compatibles
 Detalles
 El máximo de unidades permitidas para\neste objeto es de [Digit:Digit1 ].\nNo puedes realizar el intercambio\nporque superarías este límite.\n\nVuelve a intentarlo cuando hayas\nhecho hueco en tu inventario.
@@ -714,10 +745,13 @@ sáb.
 ~~~~~~~~~~~~~~~
 Text File : EventBonusList
 ~~~~~~~~~~~~~~~
+Puedes usar la [System:Color r="255" g="107" b="55" a="255" ]función Endulzador[System:Color a="255" ] para subir el nivel de tus Pokémon ayudantes.
 Puedes usar [System:Color r="255" g="107" b="55" a="255" ]la función Miniendulzador[System:Color a="255" ] para subir el nivel de tus Pokémon ayudantes.
 Puedes usar el [System:Color r="255" g="107" b="55" a="255" ]Cramobot de Caramelos[System:Color a="255" ].
+Puedes obtener objetos una vez al día si abres el [System:Color r="255" g="107" b="55" a="255" ]regalo de ensueño [System:Color a="255" ]que hay junto a Snorlax.
 Puedes cultivar flores en la cesta floral.
 Tus Pokémon ayudantes recolectarán [System:Color r="255" g="107" b="55" a="255" ]Bayas Ango Enormes[System:Color a="255" ] de vez en cuando, además de brindarte ayuda de manera normal.
+El [System:Color r="255" g="107" b="55" a="255" ]rincón de intercambio del evento[System:Color a="255" ] está disponible.
 La [System:Color r="255" g="107" b="55" a="255" ]probabilidad de activación de la habilidad principal[System:Color a="255" ] de todos los Pokémon ayudantes [System:Color r="255" g="107" b="55" a="255" ]se multiplicará por [Digit:Digit3 ][System:Color a="255" ].
 La [System:Color r="255" g="107" b="55" a="255" ]probabilidad de activación[System:Color a="255" ] de la habilidad principal de los Pokémon ayudantes con la especialidad "Habilidades" [System:Color r="255" g="107" b="55" a="255" ]se multiplicará por [Digit:Digit3 ][System:Color a="255" ].
 La [System:Color r="255" g="107" b="55" a="255" ]habilidad principal [System:Color a="255" ]de todos los Pokémon ayudantes [System:Color r="255" g="107" b="55" a="255" ]subirá [Digit:Digit3 ] nivel[ES:Qty P="es" ] al activarse.[System:Color a="255" ]
@@ -736,6 +770,7 @@ Cada vez que un Pokémon ayudante con la especialidad "Habilidades" [System:Colo
 Cada vez que un Pokémon ayudante de tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ] o tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ] te traiga ingredientes al ayudarte de manera normal, tendrá [Digit:Digit3 idx="2" ] más[System:Color a="255" ].
 Cada vez que un Pokémon ayudante de tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ] te traiga ingredientes al ayudarte de manera normal, tendrá [Digit:Digit3 idx="1" ] más[System:Color a="255" ].
 Puedes obtener [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ] una vez al día tras el estudio del sueño.
+Durante el primer estudio del sueño del día, podrás obtener una [System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ] como premio.
 Los [System:Color r="255" g="107" b="55" a="255" ]fragmentos de sueños obtenidos[System:Color a="255" ] gracias a las habilidades principales [System:Color r="255" g="107" b="55" a="255" ]se multiplicarán por [Digit:Digit3 ][System:Color a="255" ].
 El [System:Color r="255" g="107" b="55" a="255" ]número de ingredientes[System:Color a="255" ] que otorgan las habilidades principales se [System:Color r="255" g="107" b="55" a="255" ]multiplicará por [Digit:Digit3 ][System:Color a="255" ].
 El [System:Color r="255" g="107" b="55" a="255" ]número de bayas [System:Color a="255" ]que otorgan las habilidades principales se [System:Color r="255" g="107" b="55" a="255" ]multiplicará por [Digit:Digit3 ][System:Color a="255" ].
@@ -745,6 +780,7 @@ El poder Zzz se multiplicará por [System:Color r="255" g="107" b="55" a="255" 
 El poder Zzz se multiplicará por [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="2" ][System:Color a="255" ] si [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName ][System:Color a="255" ] y [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName idx="1" ][System:Color a="255" ] están en tu equipo mientras duermes.
 El [System:Color r="255" g="107" b="55" a="255" ]límite de objetos[System:Color a="255" ] de los Pokémon ayudantes [System:Color r="255" g="107" b="55" a="255" ]aumentará en [Digit:Digit3 ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]El número máximo de bayas e ingredientes[System:Color a="255" ] que puede tener un Pokémon con la especialidad "Ingredientes" [System:Color r="255" g="107" b="55" a="255" ]aumenta en [Digit:Digit3 ][System:Color a="255" ].
+Poder Zzz [System:Color r="255" g="107" b="55" a="255" ]×[Digit:Digit3 ][System:Color a="255" ]
 La [System:Color r="255" g="107" b="55" a="255" ]habilidad principal[System:Color a="255" ] de los Pokémon ayudantes de tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ] subirá [Digit:Digit3 idx="1" ] nivel[ES:Qty P="es" idx="1" ] al activarse[System:Color a="255" ].
 La [System:Color r="255" g="107" b="55" a="255" ]habilidad principal[System:Color a="255" ] de los Pokémon ayudantes de tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ] o tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="1" ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]subirá [Digit:Digit3 idx="2" ] nivel[ES:Qty P="es" idx="2" ] al activarse[System:Color a="255" ].
 La [System:Color r="255" g="107" b="55" a="255" ]habilidad principal[System:Color a="255" ] de los Pokémon ayudantes de tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType ][System:Color a="255" ], tipo[System:Color r="255" g="107" b="55" a="255" ] [Name:PokemonType idx="1" ][System:Color a="255" ] y tipo [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonType idx="2" ][System:Color a="255" ] [System:Color r="255" g="107" b="55" a="255" ]subirá [Digit:Digit3 idx="3" ] nivel[ES:Qty P="es" idx="3" ] al activarse[System:Color a="255" ].
@@ -767,6 +803,7 @@ Tendrás una probabilidad ligeramente mayor de encontrarte con [System:Color r="
 [System:Color r="255" g="107" b="55" a="255" ]Saciar[System:Color a="255" ] a tus Pokémon a la 1.ª hora\ndel picoteo del día [System:Color r="255" g="107" b="55" a="255" ]será más difícil[System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Será más difícil saciar[System:Color a="255" ] a determinadas especies de Pokémon durante la primera hora del picoteo del día.
 Pokémon a los que [System:Color r="255" g="107" b="55" a="255" ]será más difícil saciar[System:Color a="255" ] durante la primera hora de picoteo del día:
+[System:Color r="255" g="107" b="55" a="255" ]Mayor probabilidad de aparición de algunos Pokémon.[System:Color a="255" ]
 Durante el evento, todos los platos serán [System:Color r="255" g="107" b="55" a="255" ][Name:CookingGenreName toUpper="OFF" ][System:Color a="255" ].
 El [System:Color r="255" g="107" b="55" a="255" ]vigor[System:Color a="255" ] obtenido por los platos [System:Color r="255" g="107" b="55" a="255" ]se multiplicará por [Digit:Digit4 separator="Default" ][System:Color a="255" ].
 [System:Color r="255" g="107" b="55" a="255" ]Energía recobrada [System:Color a="255" ]por tus Pokémon al comer [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit3 ][System:Color a="255" ].
@@ -822,7 +859,6 @@ Lista de zonas
 Zonas de estudio disponibles
 Modo experto
 Se desbloquearán [System:Color r="255" g="107" b="55" a="255" ]nuevas zonas[System:Color a="255" ] al estudiar\nposturas de Pokémon y alcanzar ciertos\nobjetivos de la DormiDex.
-Las bayas preferidas de Snorlax cambiarán\nen cada zona, así que intenta cuidar de\nPokémon de varios tipos y estudiar muchas\nposturas.
 [System:Color r="255" g="107" b="55" a="255" ]Las bayas favoritas de Snorlax[System:Color a="255" ] cambiarán\nen cada zona, así que intenta cuidar de\nPokémon de varios tipos y estudiar muchas\nposturas.
 Zonas
 El modo experto se desbloqueará el\n[Date:Date label="yyyyyMMMddd_hh:mm" ]
@@ -2027,6 +2063,14 @@ Efectos de zona activos
 Vigor de las Bayas Ango: [System:Color r="255" g="107" b="55" a="255" ]+[Digit:Digit4 separator="Default" ] %[System:Color a="255" ]
 Ten en cuenta que cambiar de zona\nreiniciará estos efectos.
 Efectos de zona
+Para poder activar la habilidad principal:
+[Name:MainSkill ] no se puede activar.
+Nota: Tus probabilidades de cocinar un plato riquísimo han alcanzado el máximo del [Digit:Digit3 ] %.
+Nota: El puchero ya ha alcanzado la capacidad máxima de [Digit:Digit3 ] ingredientes.
+Prepara un [System:Color r="255" g="107" b="55" a="255" ]plato riquísimo[System:Color a="255" ].
+Múdate a una [System:Color r="255" g="107" b="55" a="255" ]nueva zona[System:Color a="255" ].
+Cocina [System:Color r="255" g="107" b="55" a="255" ]un plato[System:Color a="255" ].
+La habilidad principal no se puede activar
 Estamos entregando [System:Color r="254" g="101" b="119" a="255" ]regalos especiales[System:Color a="255" ] a los\nusuarios que retomen Pokémon Sleep, así como\n[System:Color r="254" g="101" b="119" a="255" ]una serie de ventajas[System:Color a="255" ] durante el estudio del\nsueño. ¡Esperamos que te sean de utilidad!
 • Contenido del regalo
 - [Name:Item idx="1" ] [System:Color r="254" g="101" b="119" a="255" ] ×[Digit:Digit5 idx="2" separator="Default" ][System:Color a="255" ]
@@ -2516,7 +2560,6 @@ Mayor probabilidad de encontrarse\ncon Pokémon variocolor.
 Puedes obtener objetos de evento\ntras el estudio (una vez al día).
 Existe una [System:Color r="255" g="107" b="55" a="255" ]mayor probabilidad de\navistar posturas de sueño[System:Color a="255" ] que\naún no has descubierto.
 Tras completar una semana \nde estudio, tu bonus de zona\naumentará un [Digit:Digit2 ] %.
-Puedes obtener este objeto una vez\nal día tras el estudio del sueño:\n[System:Color r="255" g="107" b="55" a="255" ][Name:Item idx="1" ][System:Color a="255" ]
 Recibirás [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ][System:Color a="255" ] sello[ES:Qty P="s" ] de premios\npor cada día que cumplas con tu\nhora de dormir.
 Si [System:Color r="255" g="107" b="55" a="255" ][Name:PokemonName type="Full" ][System:Color a="255" ] está\nen tu equipo mientras duermes,\nel poder Zzz se multiplicará\npor [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 idx="1" ][System:Color a="255" ].
 Una vez al día, tus Pokémon no se\nsaciarán tan fácilmente a la hora\ndel picoteo.
@@ -4080,6 +4123,31 @@ Los siguientes efectos se aplicarán en la zona correspondiente durante el event
 • Poder&nbsp;Zzz&nbsp;<strong>×[News:Num_Count ]</strong>.
 • EXP al dormir de los Pokémon ayudantes&nbsp;<strong>×[News:Num_Count ]</strong>.
 • Puntos de sueño adicionales&nbsp;<strong>+[News:Num_Count ]</strong>.
+¡Descansa como los campeones durante la luna llena!
+Este evento se celebra una vez al mes y dura tres días: el correspondiente a la noche de luna llena y los días inmediatamente anterior y posterior. Durante este período, obtendrás más poder&nbsp;Zzz de lo normal.
+¡Todos a dormir a pierna suelta durante el evento y a estudiar muchas posturas de Pokémon!
+Durante el evento también podrás conseguir puntos de sueño adicionales y multiplicar tu EXP al dormir.
+Además, ¡podrás toparte con <strong>[News:PokemonName ]</strong>, que tendrá probabilidades de encuentro especiales!
+¡Esperamos veros a todos!
+Período del evento:
+• Del [News:Date_mdahm ] al [News:Date_mdahm idx="1" ].
+La noche de luna nueva será el <strong>[News:Date_mda ]</strong>.
+Zona:
+• Todas las zonas.
+Los siguientes efectos se aplicarán en la zona correspondiente durante el evento.
+- Todos los días:
+• Los Pokémon singulares tendrán <strong>probabilidades de encuentro especiales</strong> durante el estudio.
+• <strong>Mayor probabilidad de avistar posturas de sueño que aún no has descubierto</strong> durante el estudio.
+• <strong>Será más difícil saciar</strong> a tus Pokémon con probabilidades de encuentro especiales durante la primera hora del picoteo del día.
+• Los Pokémon con probabilidades de encuentro especiales que aparezcan durante el estudio del sueño recibirán <strong>[News:Num_Count ]</strong> puntos de amistad.
+- Día 2 (noche de luna llena):
+• Poder&nbsp;Zzz&nbsp;<strong>×[News:Num_Count ]</strong>.
+• EXP al dormir de los Pokémon ayudantes&nbsp;<strong>×[News:Num_Count ]</strong>.
+• Puntos de sueño adicionales&nbsp;<strong>+[News:Num_Count ]</strong>.
+- Día 1 y día 3:
+• Poder&nbsp;Zzz&nbsp;<strong>×[News:Num_Count ]</strong>.
+• EXP al dormir de los Pokémon ayudantes&nbsp;<strong>×[News:Num_Count ]</strong>.
+• Puntos de sueño adicionales&nbsp;<strong>+[News:Num_Count ]</strong>.
 ¡Truco o trato!
 ¡Este evento dura una semana y es una ocasión especial de encontrarte con más <strong>Pokémon de tipo Fantasma</strong>!
 Durante el evento, podrías toparte con los recién llegados, <strong>[News:PokemonName idx="1" ] y [News:PokemonName idx="2" ], y con un [News:PokemonName idx="3" ] con sombrero de Halloween</strong>.
@@ -4575,6 +4643,38 @@ Los siguientes efectos se aplicarán en la zona correspondiente durante el event
 • Podrías encontrarte con un Pokémon variocolor.
 • Los Pokémon singulares tendrán <strong>probabilidades de encuentro especiales</strong> durante el estudio.
 • Los Pokémon con probabilidades de encuentro especiales que aparezcan durante el estudio del sueño recibirán <strong>[News:Num_Count ]</strong> puntos de amistad.
+¡Noche de luna nueva con encuentros maravillosos!
+Este evento se celebra una vez al mes y dura tres días: el correspondiente a la noche de luna nueva y los días inmediatamente anterior y posterior. Durante el evento, <strong>será más difícil saciar a tus Pokémon</strong>.
+¡Hasta podrías toparte con <strong>Pokémon variocolor</strong>!
+Además, ¡podrás toparte con <strong>[News:PokemonName ]</strong>, que tendrá probabilidades de encuentro especiales!
+¡Esperamos veros a todos!
+Período del evento:
+• Del [News:Date_mdahm ] al [News:Date_mdahm idx="1" ].
+La noche de luna nueva será el [News:Date_mda ].
+Zona:
+• Todas las zonas.
+Los siguientes efectos se aplicarán en la zona correspondiente durante el evento.
+- Todos los días:
+• <strong>Será más difícil saciar</strong> a tus Pokémon durante la primera hora del picoteo del día.
+• Podrías encontrarte con un Pokémon variocolor.
+• Los Pokémon singulares tendrán <strong>probabilidades de encuentro especiales</strong> durante el estudio.
+• Los Pokémon con probabilidades de encuentro especiales que aparezcan durante el estudio del sueño recibirán <strong>[News:Num_Count ]</strong> puntos de amistad.
+¡Noche de luna nueva con encuentros maravillosos!
+Este evento se celebra una vez al mes y dura tres días: el correspondiente a la noche de luna nueva y los días inmediatamente anterior y posterior. Durante el evento, <strong>será más difícil saciar a tus Pokémon</strong>.
+¡Hasta podrías toparte con <strong>Pokémon variocolor</strong>!
+Además, ¡podrás toparte con <strong>[News:PokemonName ]</strong>, que tendrá probabilidades de encuentro especiales!
+¡Esperamos veros a todos!
+Período del evento:
+• Del [News:Date_mdahm ] al [News:Date_mdahm idx="1" ].
+La noche de luna nueva será el [News:Date_mda ].
+Zona:
+• Todas las zonas.
+Los siguientes efectos se aplicarán en la zona correspondiente durante el evento.
+- Todos los días:
+• <strong>Será más difícil saciar</strong> a tus Pokémon durante la primera hora del picoteo del día.
+• Podrías encontrarte con un Pokémon variocolor.
+• Los Pokémon singulares tendrán <strong>probabilidades de encuentro especiales</strong> durante el estudio.
+• Los Pokémon con probabilidades de encuentro especiales que aparezcan durante el estudio del sueño recibirán <strong>[News:Num_Count ]</strong> puntos de amistad.
 ¡Noche de luna nueva con encuentros especiales!
 Este evento se celebra una vez al mes y dura tres días: el correspondiente a la noche de luna nueva y los días inmediatamente anterior y posterior. Durante el evento, habrá probabilidades de encuentro especiales y <strong>será más difícil saciar a tus Pokémon</strong>.
 ¡Hasta podrías toparte con <strong>Pokémon variocolor</strong>!
@@ -4775,6 +4875,24 @@ La <strong>probabilidad de activación</strong> de la habilidad principal de los
 • Estará disponible la función <strong>Miniendulzador</strong> por tiempo limitado.
 • <strong>Algunos Pokémon con distintos tipos de sueño se dejarán ver</strong> durante el estudio, sin importar cuál sea el tuyo.
 • <strong>Ciertos Pokémon tendrán más probabilidades de aparecer</strong> durante el estudio.
+¡Aprovecha al máximo las especialidades de tus Pokémon durante la Semana de las habilidades!
+Durante este evento de una semana, ¡<strong>los Pokémon ayudantes con la especialidad "Habilidades" destacarán más que nunca</strong>!
+Además, tendrás más probabilidades de encontrarte a Pokémon con la especialidad "Habilidades".
+También estará disponible la función <strong>Miniendulzador</strong> por tiempo limitado.
+¡Esperamos veros a todos!
+Período del evento:
+• Del [News:Date_mdahm ] al [News:Date_mdahm idx="1" ].
+Zona:
+• Todas las zonas.
+Período de las misiones:
+• Del [News:Date_mdahm ] al [News:Date_mdahm idx="1" ].
+Los siguientes efectos se aplicarán en la zona correspondiente durante el evento.
+- Todos los días:
+La <strong>probabilidad de activación</strong> de la habilidad principal de los Pokémon ayudantes con la <b>especialidad "Habilidades"</b> <strong>se multiplicará por&nbsp;[News:Num_Count ]</strong>.
+• La <strong>habilidad principal</strong> de los Pokémon ayudantes con la <b>especialidad "Habilidades"</b> <strong>subirá [News:Num_Count ]&nbsp;niveles</strong> al activarse.
+• <strong>Ciertos Pokémon tendrán más probabilidades de aparecer</strong> durante el estudio.
+• <strong>Algunos Pokémon con distintos tipos de sueño se dejarán ver</strong> durante el estudio, sin importar cuál sea el tuyo.
+• Estará disponible la función <strong>Miniendulzador</strong> por tiempo limitado.
 ¡Aprovecha al máximo las especialidades de tus Pokémon durante la Semana de las habilidades!
 Durante este evento de una semana, ¡<strong>los Pokémon ayudantes con la especialidad "Habilidades" destacarán más que nunca</strong>!
 Además, tendrás más probabilidades de encontrarte a Pokémon con la especialidad "Habilidades".
@@ -6044,7 +6162,6 @@ Curiosa piedra que hace evolucionar\na determinadas especies de\nPokémon. Es os
 Una menta de un blanco níveo. Cuando\nun Pokémon percibe su aroma, se\neliminan los efectos de su naturaleza\nen sus características.
 Cupón necesario para visitar las zonas\ndel modo experto.
 Dulce especial que aumenta mucho el\nnivel de amistad de ciertos Pokémon.\nProporciona seis puntos de amistad.
-Una vez finalizado el período de\nintercambio en el rincón de\nintercambio del evento, se convertirá\nautomáticamente en una Supergalleta.\nConsulta la sección Noticias para\nconocer más detalles.
 Una vez finalizado el período de\nintercambio en el rincón de\nintercambio del evento y transcurrido\ncierto tiempo, se convertirá\nautomáticamente en una Supergalleta.\nConsulta la sección Noticias para\nconocer más detalles.
 Durante el evento, solo se podrá usar\ncon los siguientes Pokémon:
 Zumo especial que restablece\n20 puntos de energía a un Pokémon\nayudante.
@@ -6602,6 +6719,8 @@ Pokémon Geoballena
 Pokémon Pez Púas
 Pokémon Zorro
 Pokémon Zorro
+Pokémon Explorador
+Pokémon Leyenda
 Pokémon Pez Veneno
 Pokémon Punki
 A menudo se lo ve echando una siesta a pleno sol.\nQuizás aprovecha el sueño para absorber nutrientes\nde la semilla que tiene en el lomo y así seguir\ncreciendo.
@@ -6843,6 +6962,8 @@ No solo acumula energía gélida en el cuerno del\nmaxilar superior, sino que ta
 Vive en estanques y pantanos. Nada con Wooper\nsobre el lomo para ayudarlos a cruzar de una orilla\na otra. En raras ocasiones, se lo puede ver durmiendo\nen el barro. Tal vez se quedara dormido mientras\ntransportaba algún Wooper.
 Prefiere reposar en lugares gélidos. Si su lugar de\ndescanso se templa en exceso, en ocasiones expulsa\naire gélido a -50 °C para rebajar la temperatura\nambiente a niveles más de su agrado.
 Vive en montañas de nieves perpetuas y puede crear\ncristales de hielo en su pelaje. En ocasiones se lo\npuede ver relucir cuando duerme, mientras cubre\ntodo a su alrededor con un manto de fina nieve.
+Tiene mucho pelo, el cual contiene componentes de\nmagma endurecido. La mayor parte de su cara está\noculta bajo el pelaje, por lo que a sus enemigos les\ncuesta saber si está dormido o no.
+Se le da muy bien mover su corpulento cuerpo con\ngran rapidez y sus movimientos siempre se han\ndescrito como una especie de baile. Es muy\nprecavido, por lo que casi nunca se encuentra en\nuna situación vulnerable, como cuando duerme con\nla barriga al descubierto.
 Antes vivía en el agua, pero ahora también lo hace\nen tierra firme. Una membrana mucosa tóxica que\nle protege el cuerpo. Suele asentarse en pantanos,\npor lo que a menudo se lo ve durmiendo con el cuerpo\ntotalmente cubierto de fango.
 Cuando produce electricidad en su cuerpo, emite\nun sonido rítmico similar al de un bajo que\nresuena a su alrededor. A veces da la impresión de\nque toca un instrumento musical mientras\nduerme. A lo mejor sueña con que toca frente a un\nestadio abarrotado de gente, quién sabe.
 ~~~~~~~~~~~~~~~
@@ -7090,6 +7211,10 @@ Vulpix
 Vulpix (Forma de Alola)
 Ninetales
 Ninetales (Forma de Alola)
+Growlithe
+Growlithe (Forma de Hisui)
+Arcanine
+Arcanine (Forma de Hisui)
 Wooper
 Wooper (Forma de Paldea)
 Toxtricity
@@ -7287,6 +7412,8 @@ Incienso Pawmot
 Incienso Clodsire
 Incienso Vulpix (Forma de Alola)
 Incienso Ninetales (Forma de Alola)
+Incienso Growlithe (Forma de Hisui)
+Incienso Arcanine (Forma de Hisui)
 Incienso Wooper (Forma de Paldea)
 Incienso Toxtricity (Forma Grave)
 Incienso Pikachu (Halloween)
@@ -7344,6 +7471,7 @@ Otorga bayas que recolecten los Pokémon del\nequipo. Ciertas condiciones potenc
 Otorga [Digit:Digit7 separator="Default" ] fragmentos de sueños\ny aumenta el vigor de Snorlax en [Digit:Digit4 idx="1" separator="Default" ].
 Aumenta [Digit:Digit7 separator="Default" ] [ES:Qty S="punto" P="puntos" ] el vigor de Snorlax.\nTambién activa Furor bayas en la zona de\nestudio.
 Hace que la próxima vez quepa[ES:Qty P="n" ] en el puchero\n[Digit:Digit7 separator="Default" ] ingrediente[ES:Qty P="s" ] más. Aumenta un [Digit:Digit3 idx="1" ] % la\nprobabilidad de preparar un plato riquísimo.
+Otorga [Digit:Digit3 ] ve[ES:Qty S="z" P="ces" ] la ayuda que proporciona un\nPokémon ayudante. Si tienes suerte, otorga\ntambién un bonus de activación de la habilidad\nprincipal a ese mismo Pokémon.
 Carga vigor S
 Carga vigor M
 Imán fragmentos S
@@ -7394,6 +7522,7 @@ Cometa Draco (Bayamanía)
 Esfera Aural (Imán fragmentos S)
 Onda Mental (Furor bayas)
 Llama Embrujada (Cocinitas con sustancia S)
+Ayudita hábil S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_main_skills_ShortName
 ~~~~~~~~~~~~~~~
@@ -7421,6 +7550,7 @@ Menos
 Imán Cocinitas S
 Furor bayas
 Cocinitas con sustancia S
+Ayudita hábil S
 ~~~~~~~~~~~~~~~
 Text File : MD_pokemon_nature
 ~~~~~~~~~~~~~~~
@@ -7542,6 +7672,7 @@ Pase prémium (6 meses)
 Text File : MD_region_type_names
 ~~~~~~~~~~~~~~~
 Forma de Alola
+Forma de Hisui
 Forma de Paldea
 Forma Aguda
 Forma Grave
@@ -8276,6 +8407,12 @@ Nevisca
 Estirada
 Cola liviana
 Colamanta
+Estirada
+Sentada
+Panza arriba
+Tumbada
+Sentada
+Panza arriba
 Risitas
 Gran bostezo
 Enlodada
@@ -9428,6 +9565,7 @@ Los efectos de Furor bayas durarán aunque\nquites a [Name:PokemonName ] de tu e
 Furor bayas alcanza el máximo al [Digit:Digit4 separator="Default" ] %.\nCada vez que se active esta habilidad principal,\nel efecto de Furor bayas se acumulará hasta\nllegar al límite.
 Cuando se active esta habilidad principal,\nlas bayas que queden en la caja de bayas\nse convertirán inmediatamente en vigor.
 Hace que la próxima vez [ES:Qty S="quepa" P="quepan" ] en el\npuchero [Digit:Digit7 separator="Default" ] [ES:Qty S="ingrediente" P="ingredientes" ] más.\nTambién aumenta un [Digit:Digit3 idx="1" ] % la\nprobabilidad de preparar un plato\nriquísimo hasta conseguirlo o cambiar de\nubicación.
+Hace que la próxima vez quepan en el\npuchero [Digit:Digit7 separator="Default" ] [ES:Qty S="ingrediente" P="ingredientes" ] más.\nTambién aumenta un [Digit:Digit3 idx="1" ] %\nla probabilidad de preparar un plato\nriquísimo, pero solo hasta que lo\nprepares o cambies de zona.
 Versátil
 Habilidades principales disponibles
 Habilidades principales disponibles
@@ -9866,6 +10004,8 @@ Text File : PokemonHeight
 1,8 m
 0,6 m
 1,1 m
+0,8 m
+2,0 m
 0,4 m
 1,6 m
 ~~~~~~~~~~~~~~~
@@ -10236,6 +10376,8 @@ Text File : PokemonWeight
 223,0 kg
 9,9 kg
 19,9 kg
+22,7 kg
+168,0 kg
 11,0 kg
 40,0 kg
 ~~~~~~~~~~~~~~~
@@ -10293,6 +10435,7 @@ Bonus de estudio del sueño\nGarmin
 Regalo de la colaboración
 Regalo por los cuidados de\nMew: día [Digit:Digit2 ]
 Regalo especial por el día\nde Eevee
+Premio por\ncotas de amistad
 ~~~~~~~~~~~~~~~
 Text File : PresentBox_SCENE
 ~~~~~~~~~~~~~~~
@@ -10336,6 +10479,8 @@ Caja de regalos
 ~~~~~~~~~~~~~~~
 Text File : Profile_SCENE
 ~~~~~~~~~~~~~~~
+Cotas de amistad
+Siguiente premio por\ncotas: [System:Color r="255" g="107" b="55" a="255" ][Digit:Digit3 ] [ES:Qty S="cota" P="cotas" ][System:Color a="255" ]
 No se ha podido obtener el ID\nde estudio.\n\nCódigo de error: [Digit:Digit10 ]
 No se ha podido recoger el premio\npor tu logro.\n\nCódigo de error: [Digit:Digit10 ]
 Error al recoger el premio
@@ -10477,7 +10622,9 @@ Saldo de diamantes
 Diamantes de pago: [Digit:Digit8 separator="Default" ]\nDiamantes sin coste: [Digit:Digit8 idx="1" separator="Default" ]\n\nLos diamantes de pago se usarán\nprimero.
 Contenido
 [Digit:Digit4 separator="Default" ] diamante[ES:Qty P="s" ] de pago
+Diamantes de pago
 [Digit:Digit4 separator="Default" ] diamante[ES:Qty P="s" ] sin coste
+Diamantes sin coste
 [Digit:Digit2 ] %
 de descuento
 Tienda
@@ -10510,6 +10657,7 @@ Queda[ES:Qty P="n" ] [Digit:Digit1 ] lote[ES:Qty P="s" ] con extras
 Contenido del lote
 [Name:Item idx="1" toUpper="ON" ] ×[Digit:Digit3 idx="2" ]
 [Name:Item idx="1" toUpper="ON" ] ×[Digit:Digit3 idx="2" ] (extra)
+[Name:Item idx="1" ] (bonus)
 ×[Digit:Digit4 separator="Default" ]
 Confirmación
 Operación completada
@@ -11111,6 +11259,7 @@ Duración
 ~~~~~~~~~~~~~~~
 Text File : SleepResearchSummary_SCENE
 ~~~~~~~~~~~~~~~
+Premio por cota de amistad
 Resultados del estudio
 Cambiar foto
 + Bonus
@@ -12041,6 +12190,7 @@ No tienes espacio suficiente, así que no has podido obtener Caramelos [Name:Pok
 ¡El vigor de Snorlax ha aumentado [Digit:Digit5 separator="Default" ] [ES:Qty S="punto" P="puntos" ] y se ha activado Furor bayas!\n¡El vigor obtenido de las Bayas Ango ha aumentado un [Digit:Digit3 idx="1" ] %!
 ¡El vigor de Snorlax ha aumentado [Digit:Digit5 separator="Default" ] [ES:Qty S="punto" P="puntos" ]!\nNo se ha activado Furor bayas porque su efecto ha alcanzado el límite.
 ¡Aún cabría[ES:Qty P="n" ] [Digit:Digit3 ] ingrediente[ES:Qty P="s" ] más en el puchero! ¡La probabilidad de elaborar un plato riquísimo ha aumentado un [Digit:Digit3 idx="1" ] %!
+¡Ayuda extra de [Name:PokemonNickname ] (×[Digit:Digit3 idx="1" ])! ¡Y la habilidad principal de [Name:PokemonNickname idx="2" ] está lista para usar!\n
 ~~~~~~~~~~~~~~~
 Text File : TagSet
 ~~~~~~~~~~~~~~~
