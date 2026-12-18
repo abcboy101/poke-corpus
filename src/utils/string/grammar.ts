@@ -88,3 +88,4 @@ export const particlesKO = [
   ['이에', '예'], // 이에요/예요, informal polite copula
 ];
 export const particlesKONames = ["none", "ha", "wo", "ga", "to", "ni", "ya", "san", "desu"];
+export const particlesKONamesK = ["none", "eun_neun", "eul_reul", "i_ga", "gwa_wa", "eu_", "i_", "a_ya"]; // TCG Pocket, UNITE

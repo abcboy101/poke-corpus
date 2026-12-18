@@ -1,5 +1,5 @@
 import { grammarBranch, numberBranch } from './branches';
-import { particlesKO } from './grammar';
+import { particlesKO, particlesKONamesK } from './grammar';
 import { TextInfo } from './TextInfo';
 
 export function preprocessStringTCGPocket(s: string) {
@@ -28,8 +28,6 @@ export function preprocessStringTCGPocket(s: string) {
   );
 }
 
-const particlesKONames = ["", "eun_neun", "eul_reul", "i_ga", "gwa_wa", "eu_", "i_"];
-
 export function postprocessStringTCGPocket(s: string, ti: TextInfo) {
   return (s
     // Variables
@@ -54,7 +52,7 @@ export function postprocessStringTCGPocket(s: string, ti: TextInfo) {
       return ti.asBranch(code, numberBranch(args.s ?? args.one ?? '', args.p ?? '', '', args.two ?? ''));
     })
     .replaceAll(/\[Gr:Patchim v="([^"]*)" ?\]/g, (code, v: string) => {
-      const index = particlesKONames.indexOf(v);
+      const index = particlesKONamesK.indexOf(v);
       const particles = index === -1 ? v.split('/') : particlesKO[index];
       return ti.asBranch(code, grammarBranch(...particles));
     })

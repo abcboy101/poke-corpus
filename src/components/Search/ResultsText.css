@@ -246,8 +246,8 @@ td[lang="zxx"] wbr {
 /* Hidden branches based on toggles */
 .gender-0 .female:not(.male), .gender-0 .gender, .gender-0 .neuter,
 .gender-1 .male:not(.female), .gender-1 .gender, .gender-1 .neuter,
-.number-1 .plural, .number-1 .zero, .number-1 .number,
-.number-2 .singular, .number-2 .zero, .number-2 .number {
+.number-1 .plural, .number-1 .zero, .number-1 .dual, .number-1 .number,
+.number-2 .singular, .number-2 .zero, .number-2 .dual, .number-2 .number {
   display: none;
 }
 

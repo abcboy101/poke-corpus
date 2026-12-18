@@ -10,6 +10,7 @@ import { preprocessStringMasters } from './cleanStringMasters';
 import { preprocessStringPokopia } from './cleanStringPokopia';
 import { preprocessStringSleep } from './cleanStringSleep';
 import { preprocessStringTCGPocket } from './cleanStringTCGPocket';
+import { preprocessStringUNITE } from './cleanStringUNITE';
 import { variables3DS } from './variableNames';
 
 //#region Pre-processing helper functions
@@ -452,7 +453,7 @@ export function preprocessString(s: string, collectionKey: CollectionKey, langua
   const {
     isGen3,
     isPBR, isRanch, isDreamRadar,
-    isGO, isMasters, isSleep, isTCGPocket, isPokopia,
+    isGO, isMasters, isUNITE, isSleep, isTCGPocket, isPokopia,
     isGB, isNDS, is3DS, isSwitch, isN64, isGCN,
   } = getCorpusGroups(collectionKey);
 
@@ -498,6 +499,9 @@ export function preprocessString(s: string, collectionKey: CollectionKey, langua
   }
   else if (isMasters) {
     s = preprocessStringMasters(s);
+  }
+  else if (isUNITE) {
+    s = preprocessStringUNITE(s);
   }
   else if (isSleep) {
     s = preprocessStringSleep(s);

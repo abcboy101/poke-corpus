@@ -17,6 +17,7 @@ export function getCorpusGroups(collectionKey: string) {
   const isMasters = collectionKey === "Masters";
   const isSleep = collectionKey === "Sleep";
   const isTCGPocket = collectionKey === "TCGPocket";
+  const isUNITE = collectionKey === "UNITE";
   const isPokopia = collectionKey === "Pokopia";
 
   const isGB = isGen1 || isGen2;
@@ -30,7 +31,7 @@ export function getCorpusGroups(collectionKey: string) {
   return {
     isGen1, isGen2, isGen3, isGen4, isGen5, isBDSP,
     isPBR, isRanch, isDreamRadar, isHOME, isChampions,
-    isGO, isMasters, isSleep, isTCGPocket, isPokopia,
+    isGO, isMasters, isUNITE, isSleep, isTCGPocket, isPokopia,
     isGB, isNDS, is3DS, isSwitch, isN64, isGCN, isModern,
   };
 }
