@@ -144,6 +144,10 @@ Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Nimm [Num:Int
 Solange dieses Pokémon im Spiel ist, wirf [Num:Int id="1" max_length="2" ][C:Nbsp ][Gr:Count s="Münze" p="Münzen" ref="1" ] mehr, wenn deine Pokémon die Attacke [Text:AttackName id="0" ] einsetzen.
 Einmal während deines Zuges, wenn du diese Karte von deiner Hand spielst, um 1 deiner Pokémon zu entwickeln, kannst du diese Fähigkeit einsetzen. Lege [Num:Int id="1" max_length="1" ][C:Nbsp ][Gr:Count s="zufälliges" p="zufällige" ref="1" ] [Text:CardName id="0" ] aus deinem Deck auf deine Bank.
 Solange dieses Pokémon im Spiel ist, werden allen deinen [Img:Element id="0" ][C:Nbh ]Pokémon −[C:Nbsp ][Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte durch Attacken von Pokémon deines Gegners zugefügt. Der Effekt stapelt sich nicht.
+Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Füge jedem Pokémon deines Gegners, dem bereits Schaden zugefügt wurde, [Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Solange dieses Pokémon im Spiel ist, fügen die Attacken deiner Basis-Pokémon dem Aktiven Pokémon deines Gegners +[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Solange dieses Pokémon im Spiel ist, kann kein Spieler Pokémon-Ausrüstungen aus seiner Hand anlegen.
+Einmal während deines Zuges kannst du diese Fähigkeit einsetzen. Ziehe [Num:Int id="0" max_length="2" ][C:Nbsp ][Gr:Count s="Karte" p="Karten" ].
 Puderheilung
 Aromafalle
 Gegenangriff
@@ -320,6 +324,11 @@ Stromerzeugung
 Reflex-Vergeltung
 Metallgedränge
 Immunität
+Stechende Schuppen
+Fallenkörper
+Motivierender Rückenwind
+Lehmsiegel
+Tempoziehen
 Morgenschwingen-
 Alola-
 Regenform
@@ -682,6 +691,14 @@ Das Aktive Pokémon deines Gegners [Text:SpecialCondition v0="ist jetzt {}" v1="
 Während deines nächsten Zuges fügt die Attacke [Text:AttackName id="0" ] von diesem Pokémon −[C:Nbsp ][Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 Verschiebe alle Energien von diesem Pokémon beliebig auf die Pokémon auf deiner Bank.
 Diese Attacke fügt für jeden von dir erhaltenen Punkt [Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte mehr zu.
+Wirf 1 Münze. Nimm bei Kopf [Num:Int id="0" max_length="2" ] zufällige [Gr:Count s="Karte" p="Karten" ] aus deinem Ablagestapel auf deine Hand.
+Diese Attacke fügt für jede an dieses Pokémon angelegte [Img:Element id="0" ][C:Nbh ]Energie [Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Wenn dieses Pokémon während dieses Zuges von deiner Bank in die Aktive Position gewechselt ist, [Text:SpecialCondition v0="ist das Aktive Pokémon deines Gegners jetzt {}" v1="{} das Aktive Pokémon deines Gegners jetzt" ].
+Jeder Spieler zieht [Num:Int id="0" max_length="2" ][C:Nbsp ][Gr:Count s="Karte" p="Karten" ].
+Schau dir die Hand deines Gegners an. Diese Attacke fügt für jede Trainerkarte, die du dort findest, [Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Während des nächsten Zuges deines Gegners kann dieser keine Punkte erhalten.
+Lege alle Energien von diesem Pokémon ab. Mache das Verteidigende Pokémon am Ende des nächsten Zuges deines Gegners kampfunfähig.
+Diese Attacke fügt [Num:Int id="0" max_length="1" ][C:Nbsp ]Pokémon deines Gegners [Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 Rankenhieb
 Rasierblatt
 Megasauger
@@ -1833,6 +1850,39 @@ Angetriebener Ball
 Hyperlasso
 Psycho-Blaster
 Perplex
+Toxische Säure
+Flackerschuss
+Folge dem Duft
+Doppelpeitsche
+Panzerpresse
+Runterdrücken
+Verlockender Feuerball
+Mystische Flamme
+Hitzekrabbler
+Schneidige Flosse
+Aquasalve
+Galaxienhieb
+Neckischer Blubber
+Schockwellensurfer
+Aquafunke
+Donnerwelle
+Donnerkanone
+Dreifachstoß
+Kraftumleitung
+Teufelshände
+Doppelzug
+Poltergeist
+Niederprügler
+Rettungshieb
+Spuksand
+Schlitzender Schlag
+Giftspucke
+Kratzekrallen
+Kismetwunsch
+Drachen-Kopfnuss
+Drachenpfeile
+Sturm des Meereswächters
+Verdreschen
 schläft
 Lege [Num:Int id="0" max_length="2" ][C:Nbsp ][Gr:Count s="Energie" p="Energien" ] an deine Pokémon an.
 Pikachu-Silhouetten (Kampf)
@@ -1968,6 +2018,8 @@ Emblem-Event (Deluxepack: Mega)
 Emblem-Event ([Mst:CommonGroupName v="COMMON_GROUP_NAME_1" ]s Pläne)
 Emblem-Event (Duale Fusion)
 Limitierte Kämpfe: Duale Fusion (C1)
+Emblem-Event (Legende des Silbernen Meeres)
+Limitierte Kämpfe: Legende des Silbernen Meeres (C2) & C1
 Schillok-Deck (Unschlagbare Gene)
 Bisaknosp-Deck (Unschlagbare Gene)
 Glutexo-Deck (Unschlagbare Gene)
@@ -2523,6 +2575,15 @@ Letzte Ehre-Deck (Wundervolles Paldea)
 [Text:CardName v="MEGAGEKKOUGA_EX" ]-Deck
 [Text:CardName v="MEGABANGIRAS_EX" ]-Deck
 [Text:CardName v="GIRATINA_EX" ]-Deck
+[Text:CardName v="MARUYAKUDE" ]-Deck
+[Text:CardName v="TAIRENAR" ]-Deck
+[Text:CardName v="KINGDRA" ]-Deck
+[Text:CardName v="MEGAMAHOXY_EX" ]-Deck
+[Text:CardName v="MEGASHIBIRUDON_EX" ]-Deck
+[Text:CardName v="LUGIA_EX" ]-Deck
+[Text:CardName v="MEGASTARMIE_EX" ]-Deck
+[Text:CardName v="ALOLARAICHU" ]-Deck
+[Text:CardName v="GALARNYAIKING_EX" ]-Deck
 Bisaflor-ex-Deck (Unschlagbare Gene)
 Glurak-ex-Deck (Unschlagbare Gene)
 Turtok-ex-Deck (Unschlagbare Gene)
@@ -2721,6 +2782,9 @@ Elite-Deck ([Text:CardName v="MEGALUCARIO_EX" lang="de_DE" ])
 [Text:CardName v="MEGABANGIRAS_EX" ]-Deck
 Honigmaul-Deck
 Hasensprung-Deck
+[Text:CardName v="LUGIA_EX" ]-Deck
+[Text:CardName v="MEGAMAHOXY_EX" ]-Deck
+[Text:CardName v="GIMA" ]-Deck
 Ein Leihdeck, das du in Kämpfen einsetzen kannst.\nDieses Deck kannst du verwenden, auch wenn du\nnicht alle Karten daraus besitzt.
 Bisaflor-ex-Deck (Unschlagbare[C:Nbsp ]Gene)
 Glurak-ex-Deck (Unschlagbare[C:Nbsp ]Gene)
@@ -3000,6 +3064,7 @@ Zufallskampf (B4)
 Zufallskampf (B4a)
 Zufallskampf (B4b)
 Zufallskampf (C1)
+Zufallskampf (C2)
 verbrannt
 Goldrahmen
 Ein Goldrahmen, der in deinen Alben, Galerien\nund im Kampf angezeigt wird.
@@ -4420,6 +4485,23 @@ Trainerhoffnung
 Verlassene Raststätte
 Mega-Mewtu Y-ex
 Genom-Konverter Y
+Mega-Sarzenia-ex
+Lauro
+Mega-Fennexis-ex
+Seedraking
+Mega-Starmie-ex
+Plinfa-ex
+Mega-Zapplarang-ex
+[Text:AdditionalName v="ADDITIONAL_NAME_Galar" type="region" ]Mauzinger-ex
+Grolldra
+Phandra
+Katapuldra
+Silberflügel
+Giga-Bombe
+Canary
+Astor
+Abenteurer-Jungspund
+Versunkener Tempel
 Bei einer Aktion
 Bei der Wunderwahl
 Bei Missionen
@@ -4448,6 +4530,9 @@ Mega-Dragoran
 Suelord
 Mega-Despotar
 Mega-Glurak
+Mega-Fennexis
+Mega-Starmie
+Mauzinger
 Anfänger-Rang-1
 Anfänger-Rang-2
 Anfänger-Rang-3
@@ -4933,14 +5018,17 @@ Ein Anfänger-Rang-3-Emblem, das bei\nRangmatches der Saison A3a erhalten\nwerde
 Anfänger-Rang-3 (Saison A3a)
 Ein Anfänger-Rang-4-Emblem, das bei\nRangmatches der Saison A3a erhalten\nwerden kann.
 Anfänger-Rang-4 (Saison A3a)
+[Text:CardName v="POCHAMA" ] (Emblem)
 Ein Meisterball-Rang-Emblem, das bei\nRangmatches der Saison A3b erhalten\nwerden kann.
 Meisterball-Rang (Saison A3b)
 Ein Teilnahme-Emblem, das beim\nEmblem-Event (Traumhafte Parade)\nerhalten werden kann.
 Teilnahme-Emblem für Emblem-Event (Traumhafte Parade)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (Emblem)
 Ein Meisterball-Rang-Emblem, das erhalten werden\nkann, wenn man bei Rangmatches der Saison A3b\ndie Top 10[C:Nnbsp ]000 erreicht.
 Meisterball-Rang – Top[C:Nbsp ]10[C:Nnbsp ]000 (Saison A3b)
 Ein Bronze-Emblem, das beim\nEmblem-Event (Traumhafte Parade)\nerhalten werden kann.
 Bronze-Emblem für Emblem-Event (Traumhafte Parade)
+[Text:CardName v="LUGIA" ] Ver.[C:Nbsp ]2 (Emblem)
 Ein Meisterball-Rang-Emblem, das erhalten werden\nkann, wenn man bei Rangmatches der Saison A3b\ndie Top 5000 erreicht.
 Meisterball-Rang – Top[C:Nbsp ]5000 (Saison A3b)
 Ein Silber-Emblem, das beim\nEmblem-Event (Traumhafte Parade)\nerhalten werden kann.
@@ -5167,12 +5255,20 @@ Ein Gold-Emblem, das beim Emblem-Event\n([Mst:ExpansionNameLong v="EXPANSION_NAM
 Gold-Emblem für Emblem-Event ([Mst:ExpansionNameLong v="EXPANSION_NAME_LONG_25"])
 Ein Anfänger-Rang-1-Emblem, das bei\nRangmatches der Saison A4b erhalten\nwerden kann.
 Anfänger-Rang-1 (Saison A4b)
+Ein Teilnahme-Emblem, das beim Emblem-Event\n([Mst:PackName v="PACK_NAME_C2_1" ]) erhalten werden kann.
+Teilnahme-Emblem für Emblem-Event ([Mst:PackName v="PACK_NAME_C2_1" ])
 Ein Anfänger-Rang-2-Emblem, das bei\nRangmatches der Saison A4b erhalten\nwerden kann.
 Anfänger-Rang-2 (Saison A4b)
+Ein Bronze-Emblem, das beim Emblem-Event\n([Mst:PackName v="PACK_NAME_C2_1" ]) erhalten werden kann.
+Bronze-Emblem für Emblem-Event ([Mst:PackName v="PACK_NAME_C2_1" ])
 Ein Anfänger-Rang-3-Emblem, das bei\nRangmatches der Saison A4b erhalten\nwerden kann.
 Anfänger-Rang-3 (Saison A4b)
+Ein Silber-Emblem, das beim Emblem-Event\n([Mst:PackName v="PACK_NAME_C2_1" ]) erhalten werden kann.
+Silber-Emblem für Emblem-Event ([Mst:PackName v="PACK_NAME_C2_1" ])
 Ein Anfänger-Rang-4-Emblem, das bei\nRangmatches der Saison A4b erhalten\nwerden kann.
 Anfänger-Rang-4 (Saison A4b)
+Ein Gold-Emblem, das beim Emblem-Event\n([Mst:PackName v="PACK_NAME_C2_1" ]) erhalten werden kann.
+Gold-Emblem für Emblem-Event ([Mst:PackName v="PACK_NAME_C2_1" ])
 Ein Meisterball-Rang-Emblem, das bei\nRangmatches der Saison B1 erhalten\nwerden kann.
 Meisterball-Rang (Saison B1)
 Ein Meisterball-Rang-Emblem, das erhalten werden\nkann, wenn man bei Rangmatches der Saison B1\ndie Top 10[C:Nnbsp ]000 erreicht.
@@ -5433,6 +5529,26 @@ Meisterball-Rang – [Mst:CommonEventLabel v="COMMON_Master_TOP1000"] (Saison [M
 [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"])
 [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"])
 [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"])
+[Mst:MainRankName v="MAIN_RANK_NAME_MASTERBALL" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+Meisterball-Rang – [Mst:CommonEventLabel v="COMMON_Master_TOP10000" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+Meisterball-Rang – [Mst:CommonEventLabel v="COMMON_Master_TOP5000" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+Meisterball-Rang – [Mst:CommonEventLabel v="COMMON_Master_TOP1000" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_01" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_02" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_03" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_04" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Super_01" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Super_02" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Super_03" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Super_04" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_01" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_02" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_03" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_04" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_01" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04" ] (Saison [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210" ])
 1.\nJub.
 Ein Emblem zur Feier des Spezial-Events 2025.
 Spezial-Event 2025 (Emblem)
@@ -5502,6 +5618,7 @@ B4a
 B4b
 C1
 SP1
+C2
 Unschlagbare Gene
 Mysteriöse Insel
 Kollision von Raum und Zeit
@@ -5526,6 +5643,7 @@ Herrscher der Lüfte
 Deluxepack: Mega
 Duale Fusion
 Spezialpack: Erste Partner
+Legende des Silbernen Meeres
 #MeineSammlung
 #LieblingsPokémon
 #Lieblingsillustrationen
@@ -7087,12 +7205,53 @@ Die Mega-Entwicklung erhitzt seinen ganzen Körper.\nDer gewaltige feurige Atem,
 Es ist wütender und brutaler als vor der\nMega-Entwicklung. Mit seinen sichelartigen\nArmfortsätzen zerfetzt es seine Gegner.
 Es schützt sich vor starken Feinden, indem es\ndie Punkte auf seinem Körper blinken lässt\nund Gegnern so den Kampfeswillen raubt.
 Seine hypnotischen Kräfte sind unfassbar stark.\nHat es sich ein Opfer gefügig gemacht, verliert\ndieses jegliche Erinnerung an den Vorfall.
+Bewegt sich etwas in seinem Umfeld, reagiert\nes sofort und streckt seine dünnen Ranken aus.
+Da es auch eine Flüssigkeit absondert, die es gegen\nSäure resistent macht, verätzt es sich nicht selbst.
+Es regt sich sehr schnell auf. Da dabei auch\nsein Körper überhitzt, gibt es Wärme über\nseine Ohren ab, um sich zu beruhigen.
+Es verfügt über einen fantastischen Geruchssinn,\nnutzt diesen aber ausschließlich zur Futtersuche,\nder es sich den lieben langen Tag widmet.
+Es ist auch als „Oddium Wanderus“ bekannt.\nNachts kann es knapp 300 m auf seinen zwei\nWurzeln zurücklegen.
+Was aus seinem Mund sickert, ist kein\nSpeichel, sondern eine Art Nektar,\nmit dem es seine Beute anlockt.
+Durch den Einfluss des Sonnensteins ist es\nnun tagaktiv. Es tanzt gern in der Sonne.
+Es sammelt Beeren in seiner Schale. Um sich\nvor Attacken zu schützen, versteckt es sich\nunter Steinen und verharrt dort regungslos.
+Sie sind natürliche Reinigungskräfte und fressen\nalles, inklusive vergammeltem Essen und Müll.\nIn der Nähe ihrer Nester ist es immer sauber.
+Es schreckt vor nichts zurück, um zu gewinnen.\nSieht es eine Chance, schlägt es zu und gibt dem\nOpfer mit seinen Klauen schließlich den Rest.
+Dieses Geister-Pokémon entstand, als sich\nvom Meeresgrund stammendes Seegras auf\nBruchstücken eines Schiffswracks ablagerte.
+Es entzündet den Zweig aus seinem Schweif und\nschwenkt ihn, um seinen Artgenossen Signale\nzu geben. Bei Gefahr lässt es ihn kreisen.
+Mit dem entzündlichen Gas in seinem Körper\nerzeugt es Hitze. Die gelben Stellen an seinem\nBauch werden besonders heiß.
+Wenn es Hitze erzeugt, beträgt seine Temperatur\netwa 800 °C. Es bewegt seinen Körper wie eine\nPeitsche, um dann den Gegner anzuspringen.
+Auch bei Angriffen durch größere Gegner kann\nes mühelos davonschwimmen, indem es seine\ngut ausgebildete Rückenflosse einsetzt.
+Das Männchen zieht den Nachwuchs auf. Nähert\nsich in dieser Zeit ein Störenfried, setzt es\nhochgiftige Stacheln ein, um ihn zu vertreiben.
+Es soll tief unten am Meeresboden schlafen,\num Kraft zu sammeln. Man sagt, wenn es\naufwacht, löse es einen Tornado aus.
+Es prustet Meerwasser aus den Nasenlöchern,\ndie über seinen Augen liegen. Außerdem frisst\nes täglich eine Tonne Lusardin.
+Springt es mit seinem gewaltigen Körper von\neiner Welle ab, kann es Gegner allein mit der\nWucht des Aufpralls besiegen.
+Weil es alleine unheimlich schwach ist, hat es die\nFähigkeit erworben, einen Schwarm zu formen.\nSo kann es sich seinen Gegnern stellen.
+Man vermutet, das Wetter, das Klima und\ndie Nahrungsmittel der Alola-Region seien\nder Grund für diese Entwicklung.
+Es lebt in den Tiefen des Meeres, zu denen kein\nLicht durchdringt. Es kommuniziert mit anderen\nLampi, indem es seine Antennen aufblitzen lässt.
+Die grell leuchtenden Fortsätze, mit denen\ndieses Pokémon Beute anlockt, haben sich\naus seiner Rückenflosse entwickelt.
+Es frisst immerzu Samen, um seinen Hunger zu\nstillen. Wird dieser jedoch zu groß, verliert es\ndie Nerven und verfällt in rasende Wut.
+Es hält seine Beute mit seinen schleierartigen\nArmen fest und zerrt sie 8000 m tief ins Meer.
+Sein Körper besteht zum größten Teil aus den\ngleichen Elementen wie Meerwasser. Es nutzt\nversunkene Schiffe als Basis.
+Mittels seiner Ringe, die Raumkrümmungen\nverursachen, verfrachtet dieser Unruhestifter\nalles und jeden an die entlegensten Orte.
+Die Seele eines einsam Verstorbenen hat von\nhalb ausgetrunkenem Schwarztee Besitz ergriffen.\nFatalitee zeigt sich in Hotels und Wohnhäusern.
+Sein aus Schwarztee bestehender Körper hat\nein markantes, doch angenehmes Aroma.\nÜbermäßiger Genuss kann aber zum Tod führen.
+Es bewegt sich, indem es auf seinem\nFuß kreiselt. Vereinzelt sieht man auch\nPuppance, die dies kopfüber tun.
+Dieses rätselhafte Pokémon ist aus einer\nLehmpuppe entstanden, die vor 20 000 Jahren\nvon einem uralten Volk angefertigt wurde.
+Das Leben bei einem kriegerischen Seefahrervolk\nhat es stärker gemacht. Manche Stellen an seinem\nKörper wandelten sich dabei zu Eisen.
+Mit seinem friedlichen Gesicht wiegt es Gegner\nin Sicherheit und beißt dann mit seinem riesigen\nKiefer zu. Danach gibt es kein Entkommen mehr.
+Gruppen von ihnen fliegen abends in hohem\nTempo übers Meer und machen sich einen Spaß\ndaraus, nach Pokémon im Wasser zu schnappen.
+Beim Fliegen ist es bis zu 200 km/h schnell.\nVerliert es im Kampf, macht sich sein Grolldra\nohne zu zögern aus dem Staub.
+Konzentriert es sich stark, kann es sich unsichtbar\nmachen. Selbst die Grolldra in seinen Hörnern\nsind dann nicht mehr zu sehen.
+Durch den Klang einer reinen Singstimme kann es\nein Mal alle 1000 Jahre für genau sieben Tage\naus seinem Schlaf erwachen.
 Es heftet sich kopfüber an einen riesigen Wurfstern,\nden es so schnell dreht, dass er in der Luft schwebt,\nund überrumpelt so seine Gegner.
 Seine Psycho-Kräfte haben seine Muskeln stärker\nwerden lassen. Es hat eine Greifkraft von einer\nTonne und legt in zwei Sekunden 100 m zurück.
 Die Mega-Entwicklung macht es noch rasender,\nals es ohnehin schon ist. Es ist ungewiss, ob es\ndie Befehle seines Trainers hören kann.
 Es fliegt schneller als der Schall. Feinde bläst es\nmit einer Druckwelle davon und bringt sie dann\nmit seinen Krallen zur Strecke.
 Die Mega-Entwicklung ließ seine Gutmütigkeit\nüber alle Maßen wachsen. Mit Mitleid im Herzen\nversetzt es seinen Gegnern den Gnadenstoß.
 Obwohl sein Körper geschrumpft ist, verfügt es\nüber gewaltige Stärke. Mit bloßer Willenskraft\nkann es ein ganzes Hochhaus zertrümmern.
+Die Mega-Entwicklung führte zur Zunahme\nder Säure, die nun sein Maul ausfüllt. Wenn\nes unachtsam ist, schwappt diese über.
+Seine Bewegungen wirken nun menschlicher.\nEs ist unklar, ob es mit Menschen kommunizieren\noder an ihre Stelle treten will.
+Es erzeugt zehnmal mehr Elektrizität als vor der\nMega-Entwicklung und entlädt diese über seine\naus Schleim bestehenden Zapplalek-Imitate.
+Es zieht den Gegner in seinen Bann, indem es\nlodernde Zweige schwingt, und verbrennt ihn\ndann mit einem großen Feuerball.
 Partikel in der Atmosphäre sind seine Nahrung.\nMan sagt, die Farbe seines Kerns hänge von den\nInhaltsstoffen dieser Partikel ab.
 Seine kräftigen, stark entwickelten Kiefer können\nalles zermalmen. Selbst sein Trainer muss sich vor\nihm in Acht nehmen.
 Mit den kleinen Haken unter seinen Füßen kann Geckarbor\nan Wänden hochklettern. Dieses Pokémon greift Feinde an,\nindem es mit seinem mächtigen Schweif zuschlägt.
@@ -7364,6 +7523,7 @@ Bun Toujo
 TOMATO MARKET
 ORBITALLINK Inc.
 Yoshiyuki Sadamoto
+Yoichi Takahashi
 Coming Soon
 Verkürzt die Zeit bis zur nächsten Wunderwahl\num eine Stunde. Unter anderem erhältlich\nals Missionsbelohnung.
 Wird eingesetzt, um in bestimmten CPU-Kämpfen\noder Events anzutreten und kann die Zeit\nverkürzen, in der diese wieder verfügbar werden.
@@ -7469,6 +7629,7 @@ Promokarten-Tausch-Tickets (Promopack aus Serie C, Vol. 1)󱀀Promokarten-Tausch
 Promokarten-Tausch-Ticket (PROMO-Neuauflagen-Drop-Event 2026)󱀀Promokarten-Tausch-Tickets (PROMO-Neuauflagen-Drop-Event 2026)
 Promokarten-Tausch-Tickets (PROMO-Neuauflagen-Wunderwahl-Event 2026)󱀀Promokarten-Tausch-Ticket (PROMO-Neuauflagen-Wunderwahl-Event 2026)
 Boosterpack-Tausch-Ticket mit 1 garantierten Karte der Seltenheit [Mst:Rarity v="RARITY_MSID_SSASR" ]󱀀Boosterpack-Tausch-Tickets mit 1 garantierten Karte der Seltenheit [Mst:Rarity v="RARITY_MSID_SSASR" ]
+Promokarten-Tausch-Ticket (Promopack aus Serie C, Vol. 2)
 Vorabticket
 Blubberblasen: Hellblau (Deko)
 Blubberblasen: Rosa (Deko)
@@ -7599,6 +7760,11 @@ Hyperball-Rang
 Meisterball-Rang
 Pokéball-Rang
 Superball-Rang
+Schließe Spezial-Mission (C2) 1 ab
+Schließe Spezial-Missionen (C2) 1-3 ab
+Schließe Spezial-Missionen (C2) 1-5 ab
+Schließe Spezial-Missionen (C2) 1-7 ab
+Schließe Spezial-Missionen (C2) 1-10 ab
 Nutze Pack-Ausdauer, um [Num:Int id="0" max_length="3" ][C:Nbsp ][Gr:Count s="Boosterpack" p="Boosterpacks" ] zu öffnen
 Führe [Num:Int id="0" max_length="3" ] [Gr:Count s="Wunderwahl" p="Wunderwahlen" ] durch
 Verknüpfe deinen Nintendo-Account oder das Konto deines Stores
@@ -7635,6 +7801,11 @@ Auftrag: Schließe [Num:Int id="0" max_length="3" ] [Gr:Count s="Kampf" p="Kämp
 Auftrag: Führe [Num:Int id="0" max_length="3" ] [Gr:Count s="Wunderwahl" p="Wunderwahlen" ] durch!
 Gib [Num:Int id="0" max_length="3" ] Mal eine Karte ab, die dein Abgabepartner haben will oder noch nicht registriert hat
 Woche 2: Melde dich an\n(Tag [Num:Int id="0" max_length="3" ])
+Wir haben die Insel erreicht! Hier soll [Text:CardName v="LUGIA" ]\ngesichtet worden sein. Ich bin gespannt, was uns\nhier erwartet!\n\n[C:Lsb ]Schließe die nachfolgenden Missionen ab,\num die Geschichte fortzusetzen![C:Rsb ]
+Wie süß! Die Pokémon scheinen eine Menge\nSpaß zu haben!\nAber... Moment mal... Irgendwas stimmt doch\nmit den Wolken da bei der Insel nicht...?
+Wir sind gerade erst auf dieser Insel\nangekommen und haben schon die erste\nfantastische Entdeckung gemacht!\nDieser wunderschöne [Text:CardName v="GINIRONOHANE" ]...\nIst es möglich...? Schnell, gehen wir zum\nMeer und suchen weitere Hinweise!
+Hier muss ein gewaltiger Sturm gewütet haben!\nMir fällt nur ein Pokémon ein, das so etwas\nverursacht haben könnte...\nIch hab zwar ziemlich Bammel, aber jetzt gibt's\nkein Zurück mehr! Los!
+[Text:CardName v="LUGIA" ] wirkt so friedlich und majestätisch im\nMeer. Hat es wirklich den Sturm ausgelöst?\nEs ist wie ein Traum... Ich hätte nie geglaubt,\ndass ich mal ein Legendäres Pokémon treffe!\nTja, damit ist unsere Expedition wohl zu Ende.\nEs war so schön, dich dabei zu haben!
 Erste Wahl
 Elektek und Magmar
 Vertania-Wald
@@ -8073,7 +8244,7 @@ Museum (Deluxepack: Mega)
 Sammle 1 besondere Karte der Seltenheit[C:Nbsp ][Mst:Rarity v="RARITY_MSID_SSASR" ]
 Eine Menge\nMega-Entwicklungs-\nPokémon-ex
 Erhalte [Num:Int id="1" max_length="3" ] [Gr:Count s="Exemplar" p="Exemplare" ref="1" ] der Karte [Text:CardNameWithSubName id="0" ]
-Erhalte [Num:Int id="1" max_length="3" ] [Gr:Count s="Exemplar" p="Exemplare" ref="1" ] von [Text:CardNameWithSubName id="0" ] aus [Mst:CommonGroupName v="COMMON_GROUP_NAME_1" ]s Pläne
+Erhalte [Num:Int id="1" max_length="3" ] [Mst:CommonGroupName v="COMMON_GROUP_NAME_1" ]-[Gr:Count s="Karte" p="Karten" ref="1" ] aus [Mst:CommonGroupName v="COMMON_GROUP_NAME_1" ]s Pläne
 Ein modisches Rudel [Text:CardName v="TRIMMIEN" ]
 [Text:CardName v="PIKACHU" ]s Abenteuer
 Männliches und weibliches [Text:CardName v="NYAONIX" ]
@@ -8106,17 +8277,38 @@ Partner aus Kalos
 Partner aus Alola
 Partner aus Galar
 Partner aus Paldea
-Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 5/5
-Der Pfad zu [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 5/5
-Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 1/5
-Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 2/5
-Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 3/5
-Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 4/5
-Der Pfad zu [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 1/5
-Der Pfad zu [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 2/5
-Der Pfad zu [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 3/5
-Der Pfad zu [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) 4/5
+Spezial-Mission (C2) 1\nSammle 5 Karten der Erweiterung „Legende des Silbernen Meeres“
+Auf zur Expedition
+Spezial-Mission (C2) 2\nDer Strand, an dem alles beginnt
+Spezial-Mission (C2) 3\nAuf das [Text:CardName v="LAPLACE" ], fertig, los!
+Lebhafter Strand
+Spezial-Mission (C2) 4\nDer überwucherte Dschungel
+Spezial-Mission (C2) 5\nDie Ruinen hinter dem Urwald
+Verborgene Inselruinen
+Spezial-Mission (C2) 6\nPokémon, die die raue See überqueren
+Spezial-Mission (C2) 7\nSchatten im Schiffswrack
+Nach dem Sturm
+Spezial-Mission (C2) 8\nDer stille, versunkene Tempel
+Spezial-Mission (C2) 9\nTiefseetaucher
+Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 5/5
+Der Pfad zu [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 5/5
+Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 1/5
+Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 2/5
+Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 3/5
+Der Pfad zu\n[Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 4/5
+Der Pfad zu [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 1/5
+Der Pfad zu [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 2/5
+Der Pfad zu [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 3/5
+Der Pfad zu [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] 4/5
 Der stärkste Dualtyp (Psycho/Kampf)
+Spezial-Mission (C2) 10\nSchimmernde [Text:CardName v="GINIRONOHANE" ] im Meer 1
+Schimmernde [Text:CardName v="GINIRONOHANE" ] im Meer 2
+Tiefsee der Legenden
+Im Bann der Flammen
+Museum 1 (Legende des Silbernen Meeres)
+Museum 2 (Legende des Silbernen Meeres)
+[Text:CardName v="POCHAMA" ]s großes Abenteuer
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] greift an!
 Deck-Missionen
 Deck-Missionen
 Emblem-Event 1\n(Unschlagbare Gene)
@@ -8232,6 +8424,12 @@ Boosterpack-Missionen:\n1 [Mst:Rarity v="RARITY_MSID_SSASR" ]-Karte garantiert
 Boosterp.-Miss.:\n1 [Mst:Rarity v="RARITY_MSID_SSASR" ]-Karte gar.
 Evoli-Missionen: Voli Voli!
 Evoli-Missionen:\nVoli Voli!
+Fokus-Promokarten-\nEvent (Leuchtende Staffel)
+Fokus-Promok.-\nEvent (Leuchtende Staffel)
+Kampfansporn-Missionen:\nLegende des Silbernen Meeres
+Kampfansporn-\nMiss.: Legende des Silbernen Meeres
+Geschenk-Missionen zum\nNeujahr
+Geschenk-Miss.\nzum Neujahr
 Anfänger
 Profi
 Täglich
@@ -8340,6 +8538,7 @@ Besonderes Boosterpack:\n[Mst:PackName v="PACK_NAME_B4a_1" ]\n(1 Karte der Selte
 „Deluxepack: Mega“-Boosterpack
 Duale Fusion: [Mst:CommonCharacterName v="COMMON_CARD_NAME_19" ]-Boosterpack
 Duale Fusion: [Text:CardName v="PIKACHU" ]-Boosterpack
+Legende des Silbernen Meeres-Boosterpack
 Ein besonderes Boosterpack, das durch das\nAbschließen von „Pikachu-Missionen: Pika Pika!“\nerhalten werden kann.
 Ein ganz besonderes Boosterpack, das durch das\nAbschließen von „Pikachu-Missionen: Pika Pika!“\nerhalten werden kann.
 Ein besonderes Boosterpack, das durch das\nAbschließen von „Evoli-Missionen: Voli Voli!“\nerhalten werden kann.
@@ -8370,6 +8569,7 @@ Ein Promopack aus Serie B, Vol. 11
 Ein Promopack aus Serie B, Vol. 12
 Ein Promopack aus Serie B, Vol. 13
 Ein Promopack aus Serie C, Vol. 1
+Ein Promopack aus Serie C, Vol. 2
 Besonderes Boosterpack:\n„Spezialpack: Erste Partner“
 1 Karte mit\nSeltenheit [Mst:Rarity v="RARITY_MSID_RR" ] oder\nseltener garantiert.
 1 Pokémon-ex-Karte\ngarantiert
@@ -8434,6 +8634,7 @@ Herrscher der Lüfte
 Deluxepack: Mega
 Duale Fusion: [Mst:CommonCharacterName v="COMMON_CARD_NAME_19" ]
 Duale Fusion: [Text:CardName v="PIKACHU" ]
+Legende des Silbernen Meeres
 Pikachu-Packs: Pika Pika!󱀀Pikachu-Pack: Pika Pika!
 Pikachu-Pack-ex: Pika Pika!󱀀Pikachu-Packs-ex: Pika Pika!
 Evoli-Packs: Voli Voli!󱀀Evoli-Pack: Voli Voli!
@@ -8464,6 +8665,7 @@ Promopack aus Serie B, Vol. 11
 Promopack aus Serie B, Vol. 12
 Promopack Serie [Mst:SeriesName v="SERIES_NAME_2"], [Mst:CommonPackLabel v="COMMON_PACK_LABEL_013"]
 Promopack Serie [Mst:SeriesName v="SERIES_NAME_3"], [Mst:CommonPackLabel v="COMMON_PACK_LABEL_001"]
+Promopack Serie [Mst:SeriesName v="SERIES_NAME_3" ], [Mst:CommonPackLabel v="COMMON_PACK_LABEL_002" ]
 Spezialpack: Erste Partner󱀀Spezialpacks: Erste Partner
 [Mst:Rarity v="RARITY_MSID_RR" ] o. seltener garant.
 Normales Pack
@@ -8558,6 +8760,7 @@ Nr. 0068 Kraftprotz-Pokémon Größe: 1,6 m Gewicht: 130,0 kg
 Nr. 0069 Blumen-Pokémon Größe: 0,7 m Gewicht: 4,0 kg
 Nr. 0070 Fliegentod-Pokémon Größe: 1,0 m Gewicht: 6,4 kg
 Nr. 0071 Fliegentod-Pokémon Größe: 1,7 m Gewicht: 15,5 kg
+Nr. 0071 Fliegentod-Pokémon Größe: 4,5 m Gewicht: 125,5 kg
 Nr. 0072 Quallen-Pokémon Größe: 0,9 m Gewicht: 45,5 kg
 Nr. 0073 Quallen-Pokémon Größe: 1,6 m Gewicht: 55,0 kg
 Nr. 0074 Gesteins-Pokémon Größe: 0,4 m Gewicht: 20,0 kg
@@ -8620,6 +8823,7 @@ Nr. 0118 Goldfisch-Pokémon Größe: 0,6 m Gewicht: 15,0 kg
 Nr. 0119 Goldfisch-Pokémon Größe: 1,3 m Gewicht: 39,0 kg
 Nr. 0120 Sternform-Pokémon Größe: 0,8 m Gewicht: 34,5 kg
 Nr. 0121 Mysteriös-Pokémon Größe: 1,1 m Gewicht: 80,0 kg
+Nr. 0121 Mysteriös-Pokémon Größe: 2,3 m Gewicht: 80,0 kg
 Nr. 0122 Sperren-Pokémon Größe: 1,3 m Gewicht: 54,5 kg
 Nr. 0122 Tanz-Pokémon Größe: 1,4 m Gewicht: 56,8 kg
 Nr. 0123 Mantis-Pokémon Größe: 1,5 m Gewicht: 56,0 kg
@@ -8745,6 +8949,7 @@ Nr. 0227 Flugstahl-Pokémon Größe: 1,7 m Gewicht: 40,4 kg
 Nr. 0228 Hades-Pokémon Größe: 0,6 m Gewicht: 10,8 kg
 Nr. 0229 Hades-Pokémon Größe: 1,4 m Gewicht: 35,0 kg
 Nr. 0229 Hades-Pokémon Größe: 1,9 m Gewicht: 49,5 kg
+Nr. 0230 Drachen-Pokémon Größe: 1,8 m Gewicht: 152,0 kg
 Nr. 0231 Langrüssel-Pokémon Größe: 0,5 m Gewicht: 33,5 kg
 Nr. 0232 Panzer-Pokémon Größe: 1,1 m Gewicht: 120,0 kg
 Nr. 0233 Virtuell-Pokémon Größe: 0,6 m Gewicht: 32,5 kg
@@ -9154,6 +9359,7 @@ Nr. 0601 Getriebe-Pokémon Größe: 0,6 m Gewicht: 81,0 kg
 Nr. 0602 Stromfisch-Pokémon Größe: 0,2 m Gewicht: 0,3 kg
 Nr. 0603 Stromfisch-Pokémon Größe: 1,2 m Gewicht: 22,0 kg
 Nr. 0604 Stromfisch-Pokémon Größe: 2,1 m Gewicht: 80,5 kg
+Nr. 0604 Stromfisch-Pokémon Größe: 3,0 m Gewicht: 180,0 kg
 Nr. 0605 Grips-Pokémon Größe: 0,5 m Gewicht: 9,0 kg
 Nr. 0606 Grips-Pokémon Größe: 1,0 m Gewicht: 34,5 kg
 Nr. 0607 Kerzen-Pokémon Größe: 0,3 m Gewicht: 3,1 kg
@@ -9205,6 +9411,7 @@ Nr. 0651 Spitzpanzer-Pokémon Größe: 0,7 m Gewicht: 29,0 kg
 Nr. 0652 Spitzpanzer-Pokémon Größe: 1,6 m Gewicht: 90,0 kg
 Nr. 0653 Fuchs-Pokémon Größe: 0,4 m Gewicht: 9,4 kg
 Nr. 0654 Fuchs-Pokémon Größe: 1,0 m Gewicht: 14,5 kg
+Nr. 0655 Fuchs-Pokémon Größe: 1,5 m Gewicht: 39,0 kg
 Nr. 0655 Fuchs-Pokémon Größe: 1,5 m Gewicht: 39,0 kg
 Nr. 0656 Blubbfrosch-Pokémon Größe: 0,3 m Gewicht: 7,0 kg
 Nr. 0657 Blubbfrosch-Pokémon Größe: 0,6 m Gewicht: 10,9 kg
@@ -9287,6 +9494,7 @@ Nr. 0718 Ordnungs-Pokémon Größe: 1,2 m Gewicht: 33,5 kg
 Nr. 0719 Edelstein-Pokémon Größe: 0,7 m Gewicht: 8,8 kg
 Nr. 0719 Edelstein-Pokémon Größe: 1,1 m Gewicht: 27,8 kg
 Nr. 0720 Schabernack-Pokémon Größe: 0,5 m Gewicht: 9,0 kg
+Nr. 0720 Plagegeist-Pokémon Größe: 6,5 m Gewicht: 490,0 kg
 Nr. 0721 Dampf-Pokémon Größe: 1,7 m Gewicht: 195,0 kg
 Nr. 0722 Laubflügel-Pokémon Größe: 0,3 m Gewicht: 1,5 kg
 Nr. 0723 Flügelklingen-Pokémon Größe: 0,7 m Gewicht: 16,0 kg
@@ -9450,6 +9658,9 @@ Nr. 0877 Alter Ego-Pokémon Größe: 0,3 m Gewicht: 3,0 kg
 Nr. 0878 Kupferfant-Pokémon Größe: 1,2 m Gewicht: 100,0 kg
 Nr. 0879 Kupferfant-Pokémon Größe: 3,0 m Gewicht: 650,0 kg
 Nr. 0884 Legierungs-Pokémon Größe: 1,8 m Gewicht: 40,0 kg
+Nr. 0885 Missgunst-Pokémon Größe: 0,5 m Gewicht: 2,0 kg
+Nr. 0886 Betreuer-Pokémon Größe: 1,4 m Gewicht: 11,0 kg
+Nr. 0887 Tarnkünstler-Pokémon Größe: 3,0 m Gewicht: 50,0 kg
 Nr. 0891 Kung-Fu-Pokémon Größe: 0,6 m Gewicht: 12,0 kg
 Nr. 0892 Kung-Fu-Pokémon Größe: 1,9 m Gewicht: 105,0 kg
 Nr. 0892 Kung-Fu-Pokémon Größe: 1,9 m Gewicht: 105,0 kg
@@ -9736,6 +9947,16 @@ Herrscher der Lüfte: [Mst:CommonCharacterName v="COMMON_CARD_NAME_14" ] (Icon)
 [Text:CardName v="TRIMMIEN" ] Fräuleinschnitt (Icon)
 [Text:CardName v="TRIMMIEN" ] Kavaliersschnitt (Icon)
 [Text:CardName v="TRIMMIEN" ] Königinnenschnitt (Icon)
+[Text:CardName v="LEPARDAS" ] (Icon)
+[Text:CardName v="KIREIHANA" ] (Icon)
+[Text:CardName v="DORAPULT" ] (Icon)
+[Text:CardName v="POCHAMA" ] Ver.[C:Nbsp ]2 (Icon)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_31" ] (Icon)
+[Text:CardName v="CANARI" ] (Icon)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (Icon)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (Icon)
+[Text:CardName v="HOERUKO" ] (Icon)
+[Text:CardName v="LANTERN" ] (Icon)
 Schön, dich kennenzulernen!
 Ich bin Anfänger!
 Ich mag niedliche Pokémon!
@@ -10062,6 +10283,20 @@ Leuchtende Stadtkulisse (Hintergrund)
 3-Karten-Set-Hintergrund (C1): Festtage (vertikal)
 3-Karten-Set-Hintergrund (C1): Festtage (Horizontaler Hintergrund)
 3-Karten-Set-Hintergrund (C1): Festtage (horizontal)
+3-Karten-Set-Hintergrund (C2): Goldener Wandschirm (Vertikaler Hintergrund)
+3-Karten-Set-Hintergrund (C2): Goldener Wandschirm (vertikal)
+3-Karten-Set-Hintergrund (C2): Goldener Wandschirm (Horizontaler Hintergrund)
+3-Karten-Set-Hintergrund (C2): Goldener Wandschirm (horizontal)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] & [Text:CardName v="ALOLARAICHU" ] & [Text:CardName v="SURFUGO" ] (Hintergrund)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] & [Text:CardName v="ALOLARAICHU" ] & [Text:CardName v="SURFUGO" ]
+Funkelnder Nachthimmel (Hintergrund)
+Funkelnder Nachthimmel
+Häkelei (Hintergrund)
+Häkelei
+[Text:CardName v="LUGIA" ] (Hintergrund)
+[Text:CardName v="LUGIA" ]
+[Text:CardName v="EIEVUI" ] 2027 (Hintergrund)
+[Text:CardName v="EIEVUI" ] 2027
 Ein Hintergrund für das Ausstellen von Karten in\ndeinen Galerien.
 Evoli (Münze)
 Evoli
@@ -10173,6 +10408,11 @@ Spezial-Set 3 (Münze)
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"] (Münze)
 [Text:CardName v="CHILI" ] (Münze)
 [Text:CardName v="GANGAR" ] (Münze)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (Münze)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (Münze)
+[Text:CardName v="LUGIA" ] (Münze)
+[Text:CardName v="POCHAMA" ] Ver.[C:Nbsp ]2 (Münze)
+[Text:CardName v="EIEVUI" ] Ver.[C:Nbsp ]3 (Münze)
 Eine Münze, die im Kampf verwendet werden\nkann. Du kannst sie auswählen, wenn du auf deine\nDecks zugreifst.
 Evoli (Kartenhüllen)
 Evoli
@@ -10281,6 +10521,15 @@ Meisterball-Rang (Saison[C:Nbsp ]C1) (Kartenhüllen)
 Meisterball-Rang – Top[C:Nbsp ]10[C:Nbsp ]000 (Saison[C:Nbsp ]C1) (Kartenhüllen)
 Meisterball-Rang – Top[C:Nbsp ]5000 (Saison[C:Nbsp ]C1) (Kartenhüllen)
 Meisterball-Rang – Top[C:Nbsp ]1000 (Saison[C:Nbsp ]C1) (Kartenhüllen)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (Kartenhüllen)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (Kartenhüllen)
+[Text:CardName v="LUGIA" ] (Kartenhüllen)
+Meisterball-Rang (Saison[C:Nbsp ]C2) (Kartenhüllen)
+Meisterball-Rang – Top[C:Nbsp ]10[C:Nbsp ]000 (Saison[C:Nbsp ]C2) (Kartenhüllen)
+Meisterball-Rang – Top[C:Nbsp ]5000 (Saison[C:Nbsp ]C2) (Kartenhüllen)
+Meisterball-Rang – Top[C:Nbsp ]1000 (Saison[C:Nbsp ]C2) (Kartenhüllen)
+[Text:CardName v="POCHAMA" ] Ver.[C:Nbsp ]2 (Kartenhüllen)
+[Text:CardName v="EIEVUI" ] 2027 (Kartenhüllen)
 Dieses Zubehör kann an Karten angebracht\nwerden. Du kannst es auswählen, wenn du auf\ndeine Decks zugreifst.
 Dieses Cover für Alben kannst du nutzen,\nwenn du auf deine Alben zugreifst.
 Evoli (Cover)
@@ -10437,6 +10686,15 @@ Deluxepack: Mega (Cover)
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"] (Cover)
 [Text:CardName v="CHILI" ] & [Mst:CommonCharacterName v="COMMON_CARD_NAME_22"] (Cover)
 Spezial-Set 3 (Cover)
+Legende des Silbernen Meeres: [Text:CardName v="LUGIA" ] (Cover)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (Cover)
+[Text:CardName v="LUGIA" ] (Cover)
+[Text:CardName v="EIEVUI" ] 2027 (Cover)
+Lebhafter Strand (Cover)
+Verborgene Inselruinen (Cover)
+Nach dem Sturm (Cover)
+Tiefsee der Legenden (Cover)
+Vorsicht: Giftig! (Cover)
 Evoli (Spielunterlage)
 Evoli
 Mauzi (Spielunterlage)
@@ -10541,6 +10799,11 @@ Pokémon im Wald (Spielunterlage)
 [Text:CardName v="CHILI" ] & [Mst:CommonCharacterName v="COMMON_CARD_NAME_22"] (Spielunterlage)
 Spezial-Set 3 (Spielunterlage)
 [Text:CardName v="GANGAR" ] (Spielunterlage)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (Spielunterlage)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (Spielunterlage)
+[Text:CardName v="LUGIA" ] (Spielunterlage)
+[Text:CardName v="POCHAMA" ] (Spielunterlage)
+[Text:CardName v="EIEVUI" ] 2027 (Spielunterlage)
 Dieses Zubehör wird im Kampf auf das Spielfeld\ngelegt. Du kannst es auswählen, wenn du auf deine\nDecks zugreifst.
 Bringe [Num:Int max_length="2" plural_only=" " ][Gr:Count s="ein Basis-Pokémon" p="Basis-Pokémon" ] ins Spiel.
 Bringe [Num:Int max_length="2" plural_only=" " ][Gr:Count s="ein Pokémon-ex" p="Pokémon-ex" ] ins Spiel.
@@ -10581,6 +10844,7 @@ B4
 B4a
 B4b SP
 C1
+C2
 Erhalte [Num:Int id="0" max_length="3" ] oder mehr Punkte.
 Füge [Num:Int id="0" max_length="5" ] oder mehr Schadenspunkte zu.
 Gewinne [Num:Int id="0" max_length="3" ] oder mehr Kämpfe.
@@ -11202,6 +11466,21 @@ Socken eines Rüpels von Team Rocket
 [Mst:CardCharacterName v="CARD_NAME_1183" ] (094/P-B)
 [Mst:CardCharacterName v="CARD_NAME_33" ] (101/P-B)
 [Mst:CardCharacterName v="CARD_NAME_583" ] (102/P-B)
+[Mst:PeripheralGoodsName v="PeripheralGoods_COIN_101180_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_PLAYMAT_100980_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_DECKSHIELD_101050_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_BOARD_101810_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_FILE_101440_LUGIA" ]
+[Mst:CardCharacterName v="CARD_NAME_1424" ] (017/P-C)
+[Mst:CardCharacterName v="CARD_NAME_17" ] (014/P-C)
+[Mst:CardCharacterName v="CARD_NAME_242" ] (019/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1425" ] (023/P-C)
+[Mst:CardCharacterName v="CARD_NAME_18" ] (015/P-C)
+[Mst:CardCharacterName v="CARD_NAME_19" ] (016/P-C)
+[Mst:CardCharacterName v="CARD_NAME_411" ] (018/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1345" ] (020/P-C)
+[Mst:CardCharacterName v="CARD_NAME_772" ] (021/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1122" ] (022/P-C)
 [Mst:CardCharacterName v="CARD_NAME_21" ] (060/P-A)
 [Mst:CardCharacterName v="CARD_NAME_87" ] (061/P-A)
 [Mst:CardCharacterName v="CARD_NAME_198" ] (062/P-A)
@@ -11271,6 +11550,8 @@ PokéGold (gekauft) ×[C:Nbsp ]115 + Zubehör ([Text:CardName v="THUNDER" ] & [T
 2. Jubiläumsfeier: Ang. für PokéGold (gekauft) × 100
 2. Jubiläumsfeier: Ang. für PokéGold (gekauft) × 200
 PokéGold (gekauft) × 115 + Zubehör ([Text:CardName v="PIKACHU" ] & Freunde)
+PokéGold (gekauft) ×[C:Nbsp ]115 + Zubehör ([Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ])
+PokéGold (gekauft) ×[C:Nbsp ]50 + Zubehör ([Text:CardName v="EIEVUI" ] 2027)
 Super-Angebot für PokéGold (gekauft) ×[C:Nbsp ]5 + Bonus-PokéGold (kostenlos) ×[C:Nbsp ]55!
 Starthilfe für das neue Boosterpack: Ang. für PokéGold (gekauft) ×[C:Nbsp ]35
 PokéGold (gekauft) ×[C:Nbsp ]35
@@ -11482,6 +11763,13 @@ Generiere [Num:Int id="1" max_length="2" ][C:Nbsp ][Img:Element id="0" ][C:Nbh ]
 Du kannst diese Karte nur einsetzen, wenn du [Num:Int id="0" max_length="1" ] oder mehr Pokémon verschiedenen Typs im Spiel hast.\n\nTausche dein Aktives Pokémon gegen 1[C:Nbsp ]Pokémon auf deiner Bank aus.
 Einmal während des Zuges jedes Spielers kann jener Spieler diesen Effekt nutzen. Wirf 1[C:Nbsp ]Münze. Ziehe bei Kopf [Num:Int id="0" max_length="2" ][C:Nbsp ][Gr:Count s="Karte" p="Karten" ].
 Verschiebe alle [Img:Element id="1" ][C:Nbh ]Energien von 1[C:Nbsp ][Img:Element id="0" ][C:Nbh ]Pokémon auf deiner Bank auf dein [Text:CardName id="2" ] in der Aktiven Position.
+Während dieses Zuges verringern sich die Kosten der eingesetzten Attacken von deinem [Text:CardName id="0" ] und [Text:CardName id="1" ] um [Num:Int id="3" max_length="2" ][C:Nbsp ][Img:Element id="2" ][C:Nbh ][Gr:Count s="Energie" p="Energien" ref="3" ].
+Lege [Num:Int id="1" max_length="2" ][C:Nbsp ][Img:Element id="0" ][C:Nbh ][Gr:Count s="Energie" p="Energien" ref="1" ] aus deinem Ablagestapel an dein [Text:CardName id="2" ] in der Aktiven Position an.
+Wenn diese Karte an ein Pokémon angelegt ist, lege sie am Ende des Zuges deines Gegners auf deinen Ablagestapel.\n\nWenn das Pokémon, an das diese Karte angelegt ist, in der Aktiven Position ist und durch eine Attacke von Pokémon deines Gegners [Num:Int id="0" max_length="3" ] oder mehr Schadenspunkte erhält, füge dem Angreifenden Pokémon [Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Nimm [Num:Int id="1" max_length="2" ] [Gr:Count s="zufälliges" p="zufällige" ref="1" ] Basis[C:Nbh ][Img:Element id="0" ][C:Nbh ]Pokémon aus deinem Deck auf deine Hand.
+Wirf 1 Münze. Bei Kopf fügen die Attacken deines [Text:CardName id="0" ] oder [Text:CardName id="1" ] dem Aktiven Pokémon deines Gegners während dieses Zuges +[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Während des nächsten Zuges deines Gegners werden allen deinen Basis-Pokémon durch Attacken von Pokémon deines Gegners −[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zugefügt.
+Verhindere allen Schaden, der Pokémon auf der Bank [Ctrl:Italic](deine und die deines Gegners)[/Ctrl:Italic] durch Attacken oder Fähigkeiten des Gegners zugefügt wird.
 Pokémon-Ausrüstung
 Item (Fossil)
 Item
@@ -11531,6 +11819,8 @@ Gewinne in maximal 14 Zügen.
 Gewinne, ohne dass dein Gegner Punkte erhält.
 [Mst:ActivityMissionsDescription]
 [Mst:AdditionalName]
+[Mst:ArtworkMissionsClearConditionText]
+[Mst:ArtworkMissionsFlavor]
 [Mst:BotNameNoTranslation]
 [Mst:CardAbilityDescription]
 [Mst:CardAbilityName]
@@ -12154,7 +12444,7 @@ Durch Attacken werden\n−[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]Scha
 Unterstützerkarten können nicht gespielt\nwerden
 An [Mst:EnergyTypeNamePokemon id="0" ] angelegte Energie vom\nTyp [Mst:EnergyTypeName id="1" ] liefert 2 Energien.
 Es kann kein Pokémon von der Hand\ngespielt werden, um das Aktive Pokémon\nzu entwickeln.
-Attacken von [Text:CardName id="0" ], [Text:CardName id="1" ]\nund [Text:CardName id="2" ] fügen dem Aktiven Pokémon\ndes Gegners +[C:Nbsp ][Num:Int id="3" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Attacken von [Text:CardName id="0" ], [Text:CardName id="1" ]\noder [Text:CardName id="2" ] fügen dem Aktiven Pokémon\ndes Gegners +[C:Nbsp ][Num:Int id="3" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 Attacken fügen dem Aktiven Pokémon des\nGegners +[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 Rückzugskosten sind um [Num:Int id="0" max_length="2" ] verringert
 Verhindere Schaden und Effekte von\nAttacken
@@ -12232,7 +12522,7 @@ Wenn Energie aus dem Energiebereich\nangelegt wird, [Text:SpecialCondition v0="w
 Keine Schwäche
 Durch Attacken werden\n−[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zugefügt und das \nPokémon hat keine Schwäche.
 Es können keine Punkte erhalten werden.
-Attacken von [Text:CardName id="0" ]\nund [Text:CardName id="1" ] fügen den Pokémon\ndes Gegners +[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Attacken von [Text:CardName id="0" ]\noder [Text:CardName id="1" ] fügen den Pokémon\ndes Gegners +[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 Wenn [Text:CardName id="0" ] oder [Text:CardName id="1" ]\ndurch Schaden einer Attacke kampfunfähig würde,\nsind seine verbleibenden KP stattdessen gleich [Num:Int id="2" max_length="3" ].
 Rückzugskosten sind um [Num:Int id="0" max_length="2" ] erhöht
 Es werden −[C:Nbsp ][Num:Int id="0" max_length="3"][C:Nbsp ]Schadenspunkte durch\nAttacken von Pokémon des Gegners zugefügt.
@@ -12299,12 +12589,19 @@ Es gibt keine Pokémon, die für das\nVerschieben von Energie in Frage kommen.
 Bitte wähle das Pokémon, an das Energie\nangelegt ist, die du verschieben möchtest.
 Bist du fertig damit, Energie zu verschieben?
 Verhindert allen Schaden und alle Effekte der\nvon Pokémon des Gegners eingesetzten\nAttacken.
-Attacken von [Text:CardName id="0" ], [Text:CardName id="1" ]\nund [Text:CardName id="2" ] fügen den Pokémon\ndes Gegners +[C:Nbsp ][Num:Int id="3" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Die Kosten der Attacken von [Text:CardName id="0" ]\nund [Text:CardName id="1" ] verringern sich um\n[Num:Int id="3" max_length="2" ][C:Nbsp ][Mst:EnergyTypeName id="2" ][C:Nbh ][Gr:Count s="Energie" p="Energien" ref="3" ].
+Attacken von [Text:CardName id="0" ], [Text:CardName id="1" ]\noder [Text:CardName id="2" ] fügen den Pokémon\ndes Gegners +[C:Nbsp ][Num:Int id="3" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Keine Karten im Ablagestapel
 [Text:AttackName id="0" ] fügt\n−[C:Nbsp ][Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Kann keine Punkte erhalten.
+Wird am Ende des nächsten Zuges des\nGegners kampfunfähig gemacht.
 Wirf beim Einsatz von [Text:AttackName id="0" ]\n[Num:Int id="1" max_length="2" ][C:Nbsp ][Gr:Count s="Münze" p="Münzen" ref="1" ] mehr.
+Pokémon-Ausrüstung kann nicht von der\nHand gespielt werden.
 Bitte wähle [Gr:Count s="das Pokémon" p="die Pokémon" ref="1" ][Num:Int id="1" visible="0" max_length="1" ] aus, an [Gr:Count s="das" p="die" ref="1" ] du\n[Gr:Count s="Energie" p="Energien" ref="0" ][Num:Int id="0" visible="0" max_length="1" ] anlegen möchtest.
 Wirf eine Münze, wenn dein Pokémon\nkampfunfähig wird. Bei Kopf erhält dein\nGegner dafür keine Punkte.
+Den Basis-Pokémon des Spielers werden\ndurch Attacken von Pokémon des Gegners\n−[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zugefügt.
 Attacken von [Text:CardName id="0" ] fügen dem\nAktiven Pokémon des Gegners\n+[C:Nbsp ][Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Verhindere allen Schaden, der Pokémon auf\nder Bank durch Attacken oder Fähigkeiten des\nGegners zugefügt wird.
 Lege ein Basis-Pokémon in die Aktive\nPosition.
 Es können nur Basis-Pokémon ausgewählt\nwerden.
 Bringe ein Pokémon ins Spiel.
@@ -12345,7 +12642,7 @@ Der Typ der nächsten Energie wurde\ngeändert.
 Die Karte kann nicht zurückgenommen\nwerden, da die Hand voll ist.
 Bitte wähle das Pokémon aus, von dem du\nSchaden bewegen möchtest.
 [Text:AttackName id="0" ] kann nicht eingesetzt\nwerden.
-Attacken von [Text:CardName id="0" ] und [Text:CardName id="1" ]\nfügen dem Aktiven Pokémon des Gegners\n+[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Attacken von [Text:CardName id="0" ] oder [Text:CardName id="1" ]\nfügen dem Aktiven Pokémon des Gegners\n+[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 +[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]KP
 Durch Attacken von [Mst:EnergyTypeNamePokemon id="0" ]\nund [Mst:EnergyTypeNamePokemon id="1" ] werden\n−[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zugefügt.
 Verhindere alle Effekte der von Pokémon\ndes Gegners eingesetzten Attacken.
@@ -12419,14 +12716,14 @@ Kann nicht angreifen
 Unterstützerkarten können nicht gespielt werden
 Attacken fügen −[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zu
 Bei Einsatz einer Attacke wird 1[C:Nbsp ]Münze geworfen. Bei Zahl wird jene Attacke nicht ausgeführt.
-Attacken von [Text:CardName id="0" ], [Text:CardName id="1" ] und [Text:CardName id="2" ] fügen dem Aktiven Pokémon des Gegners +[C:Nbsp ][Num:Int id="3" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Attacken von [Text:CardName id="0" ], [Text:CardName id="1" ] oder [Text:CardName id="2" ] fügen dem Aktiven Pokémon des Gegners +[C:Nbsp ][Num:Int id="3" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 Attacken fügen dem Aktiven Pokémon des Gegners +[C:Nbsp ][Num:Int id="0" max_length="3"][C:Nbsp ]Schadenspunkte zu.
 Rückzugskosten sind um [Num:Int id="0" max_length="2" ][C:Nbsp ]verringert
 An [Mst:EnergyTypeNamePokemon id="0" ] angelegte Energie vom Typ [Mst:EnergyTypeName id="1" ] liefert 2 Energien.
 Es kann kein Pokémon von der Hand gespielt werden, um das Aktive Pokémon zu entwickeln.
 [Text:AttackName id="0" ] fügt +[C:Nbsp ][Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 [Text:AttackName id="0" ] kann nicht eingesetzt werden.
-Attacken von [Text:CardName id="0" ] und [Text:CardName id="1" ] fügen dem Aktiven Pokémon des Gegners +[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Attacken von [Text:CardName id="0" ] oder [Text:CardName id="1" ] fügen dem Aktiven Pokémon des Gegners +[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 +[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]KP
 Durch Attacken von [Mst:EnergyTypeNamePokemon id="0" ] und [Mst:EnergyTypeNamePokemon id="1" ] werden −[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zugefügt.
 Verhindere alle Effekte der von Pokémon des Gegners eingesetzten Attacken.
@@ -12473,7 +12770,7 @@ Verhindere allen durch Attacken zugefügten Schaden von [Text:EvolutionPokemon i
 Wenn Energie aus dem Energiebereich angelegt wird, [Text:SpecialCondition v0="wird das Pokémon {}" v1="{} das Pokémon ein" style="plain" ].
 Keine Schwäche
 Durch Attacken werden −[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zugefügt und das Pokémon hat keine Schwäche.
-Attacken von [Text:CardName id="0" ] und [Text:CardName id="1" ] fügen den Pokémon des Gegners +[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Attacken von [Text:CardName id="0" ] oder [Text:CardName id="1" ] fügen den Pokémon des Gegners +[C:Nbsp ][Num:Int id="2" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 Wenn [Text:CardName id="0" ] oder [Text:CardName id="1" ] durch Schaden einer Attacke kampfunfähig würde, sind seine verbleibenden KP stattdessen gleich [Num:Int id="2" max_length="3" ].
 Rückzugskosten sind um [Num:Int id="0" max_length="2" ] erhöht
 Es werden −[C:Nbsp ][Num:Int id="0" max_length="3"][C:Nbsp ]Schadenspunkte durch Attacken von Pokémon des Gegners zugefügt.
@@ -12513,11 +12810,17 @@ Bis zu [Num:Int id="0" max_length="2" ] [Gr:Count s="Pokémon-Ausrüstung" p="Po
 Wenn für einen Effekt der Trainerkarte des Spielers Münzen geworfen werden, kann der Spieler diese Münzen erneut werfen.
 Bei der Attacke [Text:AttackName id="0" ] wird 1 Pokémon des Gegners [Num:Int id="1" max_length="2" ] Mal mehr ausgewählt.
 [Gr:Count s="Das" p="Die" ] Pokémon auf [Num:Int id="0" visible="0" max_length="1" ][Gr:Count s="der ausgewählten Position" p="den ausgewählten Positionen" ] [Gr:Count s="wird" p="werden" ] am Ende des nächsten Zuges des Gegners kampfunfähig gemacht.
-Attacken von [Text:CardName id="0" ], [Text:CardName id="1" ] und [Text:CardName id="2" ] fügen den Pokémon des Gegners +[C:Nbsp ][Num:Int id="3" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Die Kosten der Attacken von [Text:CardName id="0" ] und [Text:CardName id="1" ] verringern sich um [Num:Int id="3" max_length="2" ][C:Nbsp ][Mst:EnergyTypeName id="2" ][C:Nbh ][Gr:Count s="Energie" p="Energien" ref="3" ].
+Attacken von [Text:CardName id="0" ], [Text:CardName id="1" ] oder [Text:CardName id="2" ] fügen den Pokémon des Gegners +[C:Nbsp ][Num:Int id="3" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
 [Text:AttackName id="0" ] fügt −[C:Nbsp ][Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Kann keine Punkte erhalten.
+Wird am Ende des nächsten Zuges des Gegners kampfunfähig gemacht.
 Wirf beim Einsatz von [Text:AttackName id="0" ] [Num:Int id="1" max_length="2" ][C:Nbsp ][Gr:Count s="Münze" p="Münzen" ref="1" ] mehr.
+Pokémon-Ausrüstung kann nicht von der Hand gespielt werden.
 Wirf eine Münze, wenn dein Pokémon kampfunfähig wird. Bei Kopf erhält dein Gegner dafür keine Punkte.
+Den Basis-Pokémon des Spielers werden durch Attacken von Pokémon des Gegners −[C:Nbsp ][Num:Int id="0" max_length="3" ][C:Nbsp ]Schadenspunkte zugefügt.
 Attacken von [Text:CardName id="0" ] fügen dem Aktiven Pokémon des Gegners +[C:Nbsp ][Num:Int id="1" max_length="3" ][C:Nbsp ]Schadenspunkte zu.
+Verhindere allen Schaden, der Pokémon auf der Bank durch Attacken oder Fähigkeiten des Gegners zugefügt wird.
 Ablagestapel des Gegners
 Dein Ablagestapel
 Keine abgelegten Karten
@@ -13719,6 +14022,7 @@ Für diese Mission gibt es keine Belohnungen.
 Belohnungen
 Mission versuchen
 Abschließen
+Freischalten durch\nMissionsabschluss
 Missionsdetails
 Missionen wurden aktualisiert.\nDu kehrst zum Titelbildschirm zurück.
 OK

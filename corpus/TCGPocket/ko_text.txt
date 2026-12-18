@@ -144,6 +144,10 @@
 이 포켓몬이 있는 한, 자신의 포켓몬이 사용하는 기술 「[Text:AttackName id="0" ]」[Gr:Patchim v="eu_" ]로 던지는 동전의 수를 [Num:Int id="1" max_length="2" ]번 많게 한다.
 자신의 차례에 이 카드를 패에서 꺼내서 진화시켰을 때 [Ctrl:NoBreak]1번[/Ctrl:NoBreak] 사용할 수 있다. 자신의 덱에서 「[Text:CardName id="0" ]」[Gr:Patchim v="eul_reul" ] 랜덤으로 [Ctrl:NoBreak][Num:Int id="1" max_length="1" ]장[/Ctrl:NoBreak] 벤치로 내보낸다.
 이 포켓몬이 있는 한, 자신의 [Img:Element id="0" ]포켓몬 전원이 상대의 포켓몬으로부터 받는 기술의 데미지를 -[Num:Int id="1" max_length="3" ]한다. 이 특성은 중복되지 않는다.
+자신의 차례에 1번 사용할 수 있다. 데미지를 받고 있는 상대의 포켓몬 전원에게 [Num:Int id="0" max_length="3" ]데미지를 준다.
+이 포켓몬이 있는 한, 자신의 [Ctrl:Bold]기본[/Ctrl:Bold] 포켓몬이 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +[Num:Int id="0" max_length="3" ]한다.
+이 포켓몬이 있는 한, 서로의 플레이어는 패에서 「포켓몬의 도구」를 꺼내서 붙일 수 없다.
+자신의 차례에 1번 사용할 수 있다. 자신의 덱을 [Num:Int id="0" max_length="2" ]장 뽑는다.
 파우더 힐
 향기의 덫
 반격
@@ -320,6 +324,11 @@ POWER
 스트라이크 백
 메탈 스크럼
 면역
+스미는 인분
+트랩 바디
+순풍 옐
+토우의 봉인
+마하 드로
 새벽의 날개
 알로라
 빗방울의 모습
@@ -682,6 +691,14 @@ POWER
 자신의 다음 차례에 이 포켓몬의 「[Text:AttackName id="0" ]」의 데미지를 -[Num:Int id="1" max_length="3" ]한다.
 이 포켓몬에서 에너지를 모두 벤치 포켓몬에게 원하는 대로 바꿔 붙인다.
 자신이 이미 가져온 포인트의 수 × [Num:Int id="0" max_length="3" ]데미지를 추가한다.
+동전을 1번 던져서 앞면이 나오면 자신의 트래쉬에서 카드를 랜덤으로 [Num:Int id="0" max_length="2" ]장 패로 가져온다.
+이 포켓몬의 [Img:Element id="0" ]에너지의 개수 × [Num:Int id="1" max_length="3" ]데미지를 준다.
+이 차례에 이 포켓몬이 벤치에서 배틀필드로 나왔다면 상대의 배틀 포켓몬을 [Ctrl:Bold][Text:SpecialCondition id="0" ][/Ctrl:Bold][Gr:Patchim v="eu_" ]로 만든다.
+서로의 플레이어는 각각 덱을 [Num:Int id="0" max_length="2" ]장 뽑는다.
+상대의 패의 앞면을 모두 보고 그 중에 있는 트레이너스의 장수 × [Num:Int id="0" max_length="3" ]데미지를 준다.
+상대의 다음 차례에 상대는 포인트를 가져갈 수 없다.
+이 포켓몬에서 에너지를 모두 트래쉬한다. 상대의 다음 차례 마지막에 이 기술을 받은 포켓몬을 [Ctrl:Bold]기절[/Ctrl:Bold]시킨다.
+상대의 포켓몬 [Num:Int id="0" max_length="1" ]마리에게 [Num:Int id="1" max_length="3" ]데미지를 준다.
 덩굴채찍
 잎날가르기
 메가드레인
@@ -1833,6 +1850,39 @@ V플레임
 필살래리엇
 사이킥 블래스터
 혼란시키기
+맹독애시드
+플레어슛
+냄새쫓기
+더블휩
+아머프레스
+들이밀치기
+유인불구슬
+미스틱플레어
+히트크롤러
+날카로운 지느러미
+아쿠아버스트
+갤럭시너클
+장난꾸러기 버블
+찌리리서핑
+아쿠아스파크
+전기자석파
+뇌전캐논
+삼연속찌르기
+파워잭
+데빌핸드
+듀얼드로
+폴터가이스트
+정권찌르기
+슈퍼세이브촙
+샌드할로우
+슬래시다운
+독액
+자박자박네일
+파멸의소원
+드래곤헤드
+드래곤애로
+바다의폭풍
+때려눕히기
 [Ctrl:Bold]잠듦[/Ctrl:Bold]
 자신의 포켓몬에게 에너지를 [Num:Int id="0" max_length="2" ]개 붙인다
 피카츄 실루엣 이펙트(배틀)
@@ -1968,6 +2018,8 @@ V플레임
 [Mst:CommonGroupName v="COMMON_GROUP_NAME_1" ]의 야망 엠블럼 이벤트
 듀얼 퓨전 엠블럼 이벤트
 듀얼 퓨전(C1) 한정 배틀
+은빛 바다의 전설 엠블럼 이벤트
+은빛 바다의 전설(C2)&C1 한정 배틀
 어니부기 덱(최강의 유전자)
 이상해풀 덱(최강의 유전자)
 리자드 덱(최강의 유전자)
@@ -2523,6 +2575,15 @@ V플레임
 [Text:CardName v="MEGAGEKKOUGA_EX" ] 덱
 [Text:CardName v="MEGABANGIRAS_EX" ] 덱
 [Text:CardName v="GIRATINA_EX" ] 덱
+[Text:CardName v="MARUYAKUDE" ] 덱
+[Text:CardName v="TAIRENAR" ] 덱
+[Text:CardName v="KINGDRA" ] 덱
+[Text:CardName v="MEGAMAHOXY_EX" ] 덱
+[Text:CardName v="MEGASHIBIRUDON_EX" ] 덱
+[Text:CardName v="LUGIA_EX" ] 덱
+[Text:CardName v="MEGASTARMIE_EX" ] 덱
+[Text:CardName v="ALOLARAICHU" ] 덱
+[Text:CardName v="GALARNYAIKING_EX" ] 덱
 이상해꽃 ex 덱(최강의 유전자)
 리자몽 ex 덱(최강의 유전자)
 거북왕 ex 덱(최강의 유전자)
@@ -2721,6 +2782,9 @@ V플레임
 [Text:CardName v="MEGABANGIRAS_EX" ] 덱
 꿀모으기 덱
 래빗점프 덱
+[Text:CardName v="LUGIA_EX" ] 덱
+[Text:CardName v="MEGAMAHOXY_EX" ] 덱
+[Text:CardName v="GIMA" ] 덱
 배틀에 사용할 수 있는 렌탈 덱입니다\n덱에 포함된 카드를 가지고 있지 않아도\n배틀에서 사용할 수 있습니다
 이상해꽃 ex 덱(최강의 유전자)
 리자몽 ex 덱(최강의 유전자)
@@ -3000,6 +3064,7 @@ Vickie
 랜덤 배틀(B4a)
 랜덤 배틀(B4b)
 랜덤 배틀(C1)
+랜덤 배틀(C2)
 [Ctrl:Bold]화상[/Ctrl:Bold]
 금색 프레임
 컬렉션 파일, 컬렉션 보드,\n배틀에서 표시할 수 있는 금색 프레임입니다
@@ -4420,6 +4485,23 @@ Vickie
 허름한 스탠드
 메가뮤츠Y ex
 게놈 컨버터Y
+메가우츠보트 ex
+노간주
+메가마폭시 ex
+킹드라
+메가아쿠스타 ex
+팽도리 ex
+메가저리더프 ex
+[Text:AdditionalName v="ADDITIONAL_NAME_Galar" type="region" space="post" ]나이킹 ex
+드라꼰
+드래런치
+드래펄트
+은빛깃털
+자이언트봄
+카나리
+블래리
+젊은 조사원
+가라앉은 신전
 캠페인에서 입수
 겟 챌린지에서 입수
 미션에서 입수
@@ -4448,6 +4530,9 @@ Vickie
 토오
 메가마기라스
 메가리자몽
+메가마폭시
+메가아쿠스타
+나이킹
 비기너 랭크1
 비기너 랭크2
 비기너 랭크3
@@ -4933,14 +5018,17 @@ TOP 10000
 시즌 A3a 비기너 랭크3
 랭크 매치 시즌 A3a에서 획득할 수 있는\n비기너 랭크4의 엠블럼입니다
 시즌 A3a 비기너 랭크4
+[Text:CardName v="POCHAMA" ](엠블럼)
 랭크 매치 시즌 A3b에서 획득할 수 있는\n마스터볼 랭크의 엠블럼입니다
 시즌 A3b 마스터볼 랭크
 몽환 퍼레이드 엠블럼 이벤트에서 획득할 수 있는\n참가상 엠블럼입니다
 몽환 퍼레이드 엠블럼 이벤트 참가상
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ](엠블럼)
 랭크 매치 시즌 A3b에서\nTOP 10000을 달성하면 획득할 수 있는\n마스터볼 랭크의 엠블럼입니다
 시즌 A3b 마스터볼 랭크(TOP 10000)
 몽환 퍼레이드 엠블럼 이벤트에서 획득할 수 있는\n동상 엠블럼입니다
 몽환 퍼레이드 엠블럼 이벤트 동상
+[Text:CardName v="LUGIA" ] Ver.2(엠블럼)
 랭크 매치 시즌 A3b에서\nTOP 5000을 달성하면 획득할 수 있는\n마스터볼 랭크의 엠블럼입니다
 시즌 A3b 마스터볼 랭크(TOP 5000)
 몽환 퍼레이드 엠블럼 이벤트에서 획득할 수 있는\n은상 엠블럼입니다
@@ -5167,12 +5255,20 @@ TOP 10000
 [Mst:ExpansionNameLong v="EXPANSION_NAME_LONG_25"] 엠블럼 이벤트 금상
 랭크 매치 시즌 A4b에서 획득할 수 있는\n비기너 랭크1의 엠블럼입니다
 시즌 A4b 비기너 랭크1
+[Mst:PackName v="PACK_NAME_C2_1"] 엠블럼 이벤트에서 획득할 수 있는\n참가상 엠블럼입니다
+[Mst:PackName v="PACK_NAME_C2_1"] 엠블럼 이벤트 참가상
 랭크 매치 시즌 A4b에서 획득할 수 있는\n비기너 랭크2의 엠블럼입니다
 시즌 A4b 비기너 랭크2
+[Mst:PackName v="PACK_NAME_C2_1"] 엠블럼 이벤트에서 획득할 수 있는\n동상 엠블럼입니다
+[Mst:PackName v="PACK_NAME_C2_1"] 엠블럼 이벤트 동상
 랭크 매치 시즌 A4b에서 획득할 수 있는\n비기너 랭크3의 엠블럼입니다
 시즌 A4b 비기너 랭크3
+[Mst:PackName v="PACK_NAME_C2_1"] 엠블럼 이벤트에서 획득할 수 있는\n은상 엠블럼입니다
+[Mst:PackName v="PACK_NAME_C2_1"] 엠블럼 이벤트 은상
 랭크 매치 시즌 A4b에서 획득할 수 있는\n비기너 랭크4의 엠블럼입니다
 시즌 A4b 비기너 랭크4
+[Mst:PackName v="PACK_NAME_C2_1"] 엠블럼 이벤트에서 획득할 수 있는\n금상 엠블럼입니다
+[Mst:PackName v="PACK_NAME_C2_1"] 엠블럼 이벤트 금상
 랭크 매치 시즌 B1에서 획득할 수 있는\n마스터볼 랭크의 엠블럼입니다
 시즌 B1 마스터볼 랭크
 랭크 매치 시즌 B1에서\nTOP 10000을 달성하면 획득할 수 있는\n마스터볼 랭크의 엠블럼입니다
@@ -5433,6 +5529,26 @@ TOP 10000
 시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"]
 시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"]
 시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:MainRankName v="MAIN_RANK_NAME_MASTERBALL"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] 마스터볼 랭크([Mst:CommonEventLabel v="COMMON_Master_TOP10000"])
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] 마스터볼 랭크([Mst:CommonEventLabel v="COMMON_Master_TOP5000"])
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] 마스터볼 랭크([Mst:CommonEventLabel v="COMMON_Master_TOP1000"])
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_01"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_02"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_03"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_04"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_01"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_02"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_03"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_04"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_01"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_02"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_03"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_04"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_01"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"]
+시즌 [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"]
 1주년
 스페셜 이벤트 2025 기념 엠블럼입니다
 스페셜 이벤트 2025(엠블럼)
@@ -5502,6 +5618,7 @@ B4a
 B4b
 C1
 SP1
+C2
 최강의 유전자
 환상이 있는 섬
 시공의 격투
@@ -5526,6 +5643,7 @@ SP1
 하이클래스팩 MEGA
 듀얼 퓨전
 스페셜 팩 첫 파트너
+은빛 바다의 전설
 #마이컬렉션
 #좋아하는포켓몬
 #마음에드는일러스트
@@ -7087,12 +7205,53 @@ UB의 일종. 이 세계의\n물건에 불결함을 느끼는 것인지\n전혀 
 메가진화 전보다 성질이 난폭하게 변했다.\n양팔의 낫으로 적을 갈기갈기 조각낸다.
 발광체를 깜빡여서\n상대의 의욕을 상실시키는 방식으로\n강적으로부터 몸을 지킨다.
 어마어마하게 강한 최면술을 쓴다.\n조종당한 상대는\n전후의 기억을 잃어버린다.
+주변에 움직이는 것이 있으면\n언제든지 바로 반응해서\n가느다란 덩굴을 뻗는다.
+용해액의 효능을 없애는\n액체도 분비하고 있어서\n자신은 녹지 않는다.
+흥분하기 쉬운 성격이다.\n체온도 과하게 오르기 때문에\n귀로 열을 내보내 냉정을 유지한다.
+하루 종일 먹이를 찾는다.\n뛰어난 후각을 가졌지만\n먹이를 찾는 일 외에는 사용하지 않는다.
+별명은 걸어 다니는 독초.\n밤이 되면 2개의 뿌리로\n300m나 걷는다고 한다.
+조금씩 배어 나오는 것은\n침이 아니다. 꿀 같은 즙으로\n먹잇감을 유인하는 것이다.
+태양의돌의 영향으로\n낮에 활동하게 되었다.\n양지에서 춤추는 것을 좋아한다.
+껍질 속에 열매가 비축되어 있다.\n공격받지 않도록 바위 밑에\n틀어박혀 꼼짝하지 않는다.
+상한 것이든 쓰레기든 닥치는 대로\n먹어 치우는 자연의 청소부.\n둥지 주변은 언제나 깨끗하다.
+이기기 위해서는 수단을 가리지 않는다.\n상대의 빈틈을 찌른 뒤 앞발의\n작은 발톱으로 마무리한다.
+해저를 떠도는 해초가\n침몰선의 부품을 거두어들여서\n고스트포켓몬으로 다시 태어났다.
+꼬리의 나뭇가지에 붙인 불꽃을 휘둘러서\n동료에게 신호를 보낸다.\n위험한 순간에는 빙글빙글 돌린다.
+몸속에 모아둔 가연성 가스로\n열을 낸다. 특히 배 쪽의\n노란 부분이 뜨겁다.
+발열 시의 체온은 약 800도.\n몸을 채찍처럼 휘면서\n덤벼든다.
+커다란 상대에게 습격당해도\n발달한 등지느러미를 사용해\n수중에서 자유롭게 도망친다.
+수컷이 새끼를 키운다.\n이때 접근하는 자가 있으면\n맹독을 띠는 가시로 쫓아낸다.
+힘을 비축하기 위해\n깊은 해저에서 잠들어 있는 듯하다.\n눈을 뜨면 회오리를 일으킨다고 전해진다.
+들이마신 바닷물을 눈 위의\n콧구멍으로 뿜어내어 어필한다.\n매일 1톤의 약어리를 먹는다.
+커다란 몸으로 파도 위에서\n점프해서 그 충격으로\n상대를 기절시킬 때가 있다.
+1마리로는 너무나도 허약해서\n무리를 지어 상대에게 맞서는\n능력을 습득했다.
+알로라지방의 기후와 풍토\n그리고 먹이가 이런 모습으로\n진화하게 된 원인으로 여겨지고 있다.
+빛이 닿지 않는 해저에 산다.\n촉수를 빛내 동료들과\n커뮤니케이션을 한다.
+먹이를 유인하기 위해\n눈부시게 빛나는 부분은\n등지느러미의 일부가 변화한 것이다.
+항상 씨앗을 먹으며 배고픔을\n억누르고 있으나, 너무 배가 고프면\n성격이 거칠고 난폭해진다.
+베일과도 같은 손발로 먹이를\n끌어안아 8000m 아래의\n심해로 끌고 들어간다.
+몸의 대부분이 바닷물과\n같은 성분으로 이루어져 있다.\n침몰선을 거처로 삼는다.
+공간을 뒤트는 링으로\n모든 것을 멀리 떨어진 곳으로\n날려버리고 마는 트러블메이커다.
+외롭게 죽은 자의 영혼이\n마시다 남은 홍차에 깃들었다.\n호텔이나 민가에 나타난다.
+홍차로 된 몸은\n독특하면서도 맛있지만\n너무 마시면 죽을 수도 있다.
+한 다리로 회전하면서\n이동한다. 거꾸로\n회전하는 오뚝군도 발견된다.
+2만 년 전 고대인이\n만든 진흙인형에서\n태어난 듯한 의문의 포켓몬.
+전투적인 해양 민족과\n지내는 동안 단련되어\n몸 여기저기가 강철로 변화했다.
+얌전한 얼굴로 상대를 방심하게\n만들고 큰 턱으로 덥석 문다.\n한번 물면 절대로 놓지 않는다.
+해 질 녘에 무리 지어\n바다 위를 고속으로 돌아다니며\n물속의 포켓몬을 쪼면서 논다.
+시속 200km로 날아다닌다.\n싸움에서 지면 드라꼰은\n금세 어딘가로 가 버린다.
+신경을 곤두세우면\n온몸을 투명하게 만들 수 있다.\n뿔 안의 드라꼰도 보이지 않게 된다.
+1000년에 한 번 밝고 맑은\n노랫소리를 듣고\n7일 동안 눈을 뜬다.
 고속 회전에 의해 떠 있는\n거대 수리검에 거꾸로 달라붙어서\n상대의 허를 찌른다.
 사이코 파워로 몸의 근육이 증가했다.\n악력은 1톤에 달하며\n100m를 2초에 달릴 수 있다.
 메가진화의 영향으로 더욱 난폭해졌다.\n트레이너의 명령이 제대로\n들리고 있는지도 불명확하다.
 비행 속도는 음속을 초월한다.\n충격파를 일으켜서 적을 날려 버린 뒤\n발톱으로 마무리를 짓는다.
 메가진화의 에너지 때문에\n상냥한 마음이 지나칠 정도로 파워업했다.\n자비로운 마음으로 적을 끝내 버린다.
 몸집은 작아졌지만 파워는\n상상을 초월한다. 가벼운 염력만으로\n고층 빌딩도 산산이 조각난다.
+메가진화로 인해 증가한 용해액이\n입속을 가득 채우고 있어서\n긴장이 풀리면 입 밖으로 넘치게 된다.
+움직임이 사람 같아졌다.\n의사소통을 시도하려는 것인지\n인간의 자리를 빼앗으려는 것인지는 불명.
+발전량은 메가진화 전의\n10배에 이른다. 점액으로 만든\n가짜 저리릴을 통해 방전한다.
+불이 붙은 가지를 조종해\n상대를 현혹시킨 다음\n커다란 불덩이를 날려 불태워 버린다.
 대기 중의 먼지가 먹이다.\n먼지에 포함된 성분에 따라\n코어의 색이 결정된다고 한다.
 발달한 턱은 파워풀해서\n뭐든지 깨물어 부수기 때문에\n어버이 트레이너라도 주의해야 한다.
 다리 뒤의 작은 가시를 박아\n수직인 벽을 올라갈 수 있다.\n굵은 꼬리로 힘껏 쳐서 공격한다.
@@ -7364,6 +7523,7 @@ Bun Toujo
 TOMATO MARKET
 ORBITALLINK Inc.
 Yoshiyuki Sadamoto
+Yoichi Takahashi
 Coming Soon
 챌린지 파워 대기 시간을 단축하는 플레이\n아이템입니다. 사용하면 겟 챌린지까지 필요한 시간이\n1시간 단축됩니다. 미션 정보 등에서 획득 가능합니다.
 일부 「혼자서」 배틀이나 이벤트에\n도전할 때 필요한 플레이 아이템입니다\n사용하면 도전하기까지 시간을 단축할 수 있습니다
@@ -7469,6 +7629,7 @@ EXP
 프로모 카드 교환 티켓(복각 PROMO 드롭 이벤트 2026)
 프로모 카드 교환 티켓(복각 PROMO 겟 챌린지 이벤트 2026）
 [Mst:Rarity v="RARITY_MSID_SSASR" ] 1장 확정 확장팩 교환 티켓
+프로모 카드 교환 티켓(프로모 카드 팩 C시리즈 제2탄)
 언젠가 쓰일 티켓
 비눗방울 물색 이펙트(반짝이)
 비눗방울 핑크 이펙트(반짝이)
@@ -7599,6 +7760,11 @@ EXP
 마스터볼 랭크
 몬스터볼 랭크
 슈퍼볼 랭크
+C2 특별 미션1을 달성하자
+C2 특별 미션1~3을 달성하자
+C2 특별 미션1~5를 달성하자
+C2 특별 미션1~7을 달성하자
+C2 특별 미션1~10을 달성하자
 팩 파워를 사용해 확장팩을 [Num:Int id="0" max_length="3" ]번 개봉하자
 겟 챌린지를 [Num:Int id="0" max_length="3" ]번 플레이하자
 닌텐도 어카운트 또는 스토어 어카운트와 연동하자
@@ -7635,6 +7801,11 @@ EXP
 겟 챌린지를 [Num:Int id="0" max_length="3" ]번 플레이하라!
 상대의 도감 미등록 카드나 갖고 싶은 카드를 [Num:Int id="0" max_length="3" ]번 나눠주기 하자
 【2주차】 로그인을 하자([Num:Int id="0" max_length="3" ]일차)
+[Text:CardName v="LUGIA" ] 목격 정보가 있는 섬에 도착했다.\n어떤 포켓몬이 있을지 기대된다!\n\n[[다음 미션을 달성하고\n스토리를 진행합시다]]
+와!\n포켓몬들이 즐겁게 놀고 있네.\n어라, 저기 섬 쪽\n구름의 움직임이 이상하지 않아?
+섬에 상륙해서 이런 대발견을 하다니!\n이 아름다운 「[Text:CardName v="GINIRONOHANE" ]」은 어쩌면...\n바다 쪽을 조사하러 가자!
+엄청난 폭풍이 일어난 것 같다.\n이런 폭풍을 일으킬 수 있는 건 역시...!\n무서워서 발을 뗄 수가 없어.\n하지만 포기할 수 없어.\n용기를 내자!
+조금 전 폭풍이 마치 없었던 것처럼\n바닷속 [Text:CardName v="LUGIA" ]는 고요하고 엄숙하다...!\n이걸로 조사를 마쳤다!\n너와 함께여서 다행이었어! 
 첫 선택
 에레브와 마그마
 상록숲
@@ -8106,17 +8277,38 @@ ex 컴플리트!
 알로라지방 파트너들
 가라르지방 파트너들
 팔데아지방 파트너들
-[Text:CardName v="MEGAMEWTWOX_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP5/5
-[Text:CardName v="PIKACHU_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP5/5
-[Text:CardName v="MEGAMEWTWOX_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP1/5
-[Text:CardName v="MEGAMEWTWOX_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP2/5
-[Text:CardName v="MEGAMEWTWOX_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP3/5
-[Text:CardName v="MEGAMEWTWOX_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP4/5
-[Text:CardName v="PIKACHU_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP1/5
-[Text:CardName v="PIKACHU_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP2/5
-[Text:CardName v="PIKACHU_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP3/5
-[Text:CardName v="PIKACHU_EX" ]([Mst:Rarity v="RARITY_MSID_IM" ])로의 길 STEP4/5
+C2 특별 미션1\n「은빛 바다의 전설」 카드를 5장 모으자
+모험의 시작
+C2 특별 미션2\n시작의 비치
+C2 특별 미션3\n[Text:CardName v="LAPLACE" ]를 타고 출발
+와와 비치
+C2 특별 미션4\n우거진 정글
+C2 특별 미션5\n깊은 숲속의 유적
+섬의 숨겨진 유적
+C2 특별 미션6\n가혹한 바다를 건너는 포켓몬
+C2 특별 미션7\n난파선에 서린 그림자
+폭풍의 해역
+C2 특별 미션8\n고요히 가라앉은 신전
+C2 특별 미션9\n심해 다이빙
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP5/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP5/5
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP1/5
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP2/5
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP3/5
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP4/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP1/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP2/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP3/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］로의 길 STEP4/5
 최강의 듀얼타입(초/격투)
+C2 특별 미션10\n바닷 속 빛나는 [Text:CardName v="GINIRONOHANE" ]①
+바닷 속 빛나는 [Text:CardName v="GINIRONOHANE" ]②
+전설이 숨쉬는 해저
+현혹의 불꽃
+은빛 바다의 전설 뮤지엄①
+은빛 바다의 전설 뮤지엄②
+[Text:CardName v="POCHAMA" ] 대모험
+습격! [Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ]!
 덱 미션
 덱 미션
 최강의 유전자 엠블럼 이벤트1
@@ -8232,6 +8424,12 @@ ex 스타트 덱 미션
 [Mst:Rarity v="RARITY_MSID_SSASR" ] 1장 확정 확장팩 미션
 브이브이! 이브이 미션
 브이브이! 이브이 미션
+빛의 릴레이\n테마 프로모 카드 이벤트
+빛의 릴레이\n테마 프로모 카드 이벤트
+은빛 바다의 전설 배틀 응원 미션
+은빛 바다의 전설 배틀 응원 미션
+뉴 이어 기프트 미션
+뉴 이어 기프트 미션
 초급
 고급
 일일
@@ -8340,6 +8538,7 @@ TOP 10000
 하이클래스팩 MEGA 확장팩
 듀얼 퓨전 [Mst:CommonCharacterName v="COMMON_CARD_NAME_19" ] 확장팩
 듀얼 퓨전 [Text:CardName v="PIKACHU" ] 확장팩
+은빛 바다의 전설 확장팩
 피카피카! 피카츄 미션에서 획득할 수 있는\n특별한 팩
 피카피카! 피카츄 미션에서 획득할 수 있는\n매우 특별한 팩
 브이브이! 이브이 미션에서 획득할 수 있는\n특별한 팩
@@ -8370,6 +8569,7 @@ B시리즈 제11탄 프로모 카드 팩
 B시리즈 제12탄 프로모 카드 팩
 B시리즈 제13탄 프로모 카드 팩
 C시리즈 제1탄 프로모 카드 팩
+C시리즈 제2탄 프로모 카드 팩
 스페셜 팩 첫 파트너의\n특별한 확장팩
 [Mst:Rarity v="RARITY_MSID_RR" ] 이상 1장 확정
 포켓몬 ex 1장 확정
@@ -8434,6 +8634,7 @@ C시리즈 제1탄 프로모 카드 팩
 하이클래스팩 MEGA
 듀얼 퓨전 [Mst:CommonCharacterName v="COMMON_CARD_NAME_19" ]
 듀얼 퓨전 [Text:CardName v="PIKACHU" ]
+은빛 바다의 전설
 피카피카! 피카츄 팩
 피카피카! 피카츄 팩 ex
 브이브이! 이브이 팩
@@ -8464,6 +8665,7 @@ C시리즈 제1탄 프로모 카드 팩
 프로모 카드 팩 B시리즈 제12탄
 프로모 카드 팩 [Mst:SeriesName v="SERIES_NAME_2"]시리즈 [Mst:CommonPackLabel v="COMMON_PACK_LABEL_013"]
 프로모 카드 팩 [Mst:SeriesName v="SERIES_NAME_3"]시리즈 [Mst:CommonPackLabel v="COMMON_PACK_LABEL_001"]
+프로모 카드 팩 [Mst:SeriesName v="SERIES_NAME_3"]시리즈 [Mst:CommonPackLabel v="COMMON_PACK_LABEL_002"]
 스페셜 팩 첫 파트너
 [Mst:Rarity v="RARITY_MSID_RR" ] 이상 확정
 기본 확률
@@ -8558,6 +8760,7 @@ C시리즈 제1탄 프로모 카드 팩
 전국도감No. 0069 꽃포켓몬 키：0.7m 몸무게：4.0kg
 전국도감No. 0070 파리잡이포켓몬 키：1.0m 몸무게：6.4kg
 전국도감No. 0071 파리잡이포켓몬 키：1.7m 몸무게：15.5kg
+전국도감No. 0071 파리잡이포켓몬 키：4.5m 몸무게：125.5kg
 전국도감No. 0072 해파리포켓몬 키：0.9m 몸무게：45.5kg
 전국도감No. 0073 해파리포켓몬 키：1.6m 몸무게：55.0kg
 전국도감No. 0074 암석포켓몬 키：0.4m 몸무게：20.0kg
@@ -8620,6 +8823,7 @@ C시리즈 제1탄 프로모 카드 팩
 전국도감No. 0119 금붕어포켓몬 키：1.3m 몸무게：39.0kg
 전국도감No. 0120 별포켓몬 키：0.8m 몸무게：34.5kg
 전국도감No. 0121 수수께끼포켓몬 키：1.1m 몸무게：80.0kg
+전국도감No. 0121 수수께끼포켓몬 키：2.3m 몸무게：80.0kg
 전국도감No. 0122 배리어포켓몬 키：1.3m 몸무게：54.5kg
 전국도감No. 0122 댄스포켓몬 키：1.4m 몸무게：56.8kg
 전국도감No. 0123 버마재비포켓몬 키：1.5m 몸무게：56.0kg
@@ -8745,6 +8949,7 @@ C시리즈 제1탄 프로모 카드 팩
 전국도감No. 0228 다크포켓몬 키：0.6m 몸무게：10.8kg
 전국도감No. 0229 다크포켓몬 키：1.4m 몸무게：35.0kg
 전국도감No. 0229 다크포켓몬 키：1.9m 몸무게：49.5kg
+전국도감No. 0230 드래곤포켓몬 키：1.8m 몸무게：152.0kg
 전국도감No. 0231 긴코포켓몬 키：0.5m 몸무게：33.5kg
 전국도감No. 0232 갑옷포켓몬 키：1.1m 몸무게：120.0kg
 전국도감No. 0233 가상포켓몬 키：0.6m 몸무게：32.5kg
@@ -9154,6 +9359,7 @@ C시리즈 제1탄 프로모 카드 팩
 전국도감No. 0602 전기물고기포켓몬 키：0.2m 몸무게：0.3kg
 전국도감No. 0603 전기물고기포켓몬 키：1.2m 몸무게：22.0kg
 전국도감No. 0604 전기물고기포켓몬 키：2.1m 몸무게：80.5kg
+전국도감No. 0604 전기물고기포켓몬 키：3.0m 몸무게：180.0kg
 전국도감No. 0605 브레인포켓몬 키：0.5m 몸무게：9.0kg
 전국도감No. 0606 브레인포켓몬 키：1.0m 몸무게：34.5kg
 전국도감No. 0607 양초포켓몬 키：0.3m 몸무게：3.1kg
@@ -9205,6 +9411,7 @@ C시리즈 제1탄 프로모 카드 팩
 전국도감No. 0652 가시갑옷포켓몬 키：1.6m 몸무게：90.0kg
 전국도감No. 0653 여우포켓몬 키：0.4m 몸무게：9.4kg
 전국도감No. 0654 여우포켓몬 키：1.0m 몸무게：14.5kg
+전국도감No. 0655 여우포켓몬 키：1.5m 몸무게：39.0kg
 전국도감No. 0655 여우포켓몬 키：1.5m 몸무게：39.0kg
 전국도감No. 0656 거품개구리포켓몬 키：0.3m 몸무게：7.0kg
 전국도감No. 0657 거품개구리포켓몬 키：0.6m 몸무게：10.9kg
@@ -9287,6 +9494,7 @@ C시리즈 제1탄 프로모 카드 팩
 전국도감No. 0719 보석포켓몬 키：0.7m 몸무게：8.8kg
 전국도감No. 0719 보석포켓몬 키：1.1m 몸무게：27.8kg
 전국도감No. 0720 장난포켓몬 키：0.5m 몸무게：9.0kg
+전국도감No. 0720 마신포켓몬 키：6.5m 몸무게：490.0kg
 전국도감No. 0721 스팀포켓몬 키：1.7m 몸무게：195.0kg
 전국도감No. 0722 풀깃포켓몬 키：0.3m 몸무게：1.5kg
 전국도감No. 0723 칼날깃포켓몬 키：0.7m 몸무게：16.0kg
@@ -9450,6 +9658,9 @@ C시리즈 제1탄 프로모 카드 팩
 전국도감No. 0878 동상포켓몬 키：1.2m 몸무게：100.0kg
 전국도감No. 0879 동상포켓몬 키：3.0m 몸무게：650.0kg
 전국도감No. 0884 합금포켓몬 키：1.8m 몸무게：40.0kg
+전국도감No. 0885 원망포켓몬 키：0.5m 몸무게：2.0kg
+전국도감No. 0886 돌보미포켓몬 키：1.4m 몸무게：11.0kg
+전국도감No. 0887 스텔스포켓몬 키：3.0m 몸무게：50.0kg
 전국도감No. 0891 권법포켓몬 키：0.6m 몸무게：12.0kg
 전국도감No. 0892 권법포켓몬 키：1.9m 몸무게：105.0kg
 전국도감No. 0892 권법포켓몬 키：1.9m 몸무게：105.0kg
@@ -9736,6 +9947,16 @@ C시리즈 제1탄 프로모 카드 팩
 [Text:CardName v="TRIMMIEN" ] 레이디컷(아이콘)
 [Text:CardName v="TRIMMIEN" ] 젠틀컷(아이콘)
 [Text:CardName v="TRIMMIEN" ] 퀸컷(아이콘)
+[Text:CardName v="LEPARDAS" ](아이콘)
+[Text:CardName v="KIREIHANA" ](아이콘)
+[Text:CardName v="DORAPULT" ](아이콘)
+[Text:CardName v="POCHAMA" ] Ver.2(아이콘)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_31" ](아이콘)
+[Text:CardName v="CANARI" ](아이콘)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ](아이콘)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ](아이콘)
+[Text:CardName v="HOERUKO" ](아이콘)
+[Text:CardName v="LANTERN" ](아이콘)
 잘 부탁해요
 초보입니다!
 귀여운 포켓몬을 좋아해요
@@ -10062,6 +10283,20 @@ PROMO-C
 3장 세트 보드 C1 윈터 홀리데이(세로)
 3장 세트 보드 C1 윈터 홀리데이(가로 보드)
 3장 세트 보드 C1 윈터 홀리데이(가로)
+3장 세트 보드 C2 금병풍(세로 보드)
+3장 세트 보드 C2 금병풍(세로)
+3장 세트 보드 C2 금병풍(가로 보드)
+3장 세트 보드 C2 금병풍(가로)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]&[Text:CardName v="ALOLARAICHU" ]&[Text:CardName v="SURFUGO" ](보드)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]&[Text:CardName v="ALOLARAICHU" ]&[Text:CardName v="SURFUGO" ]
+반짝이는 밤하늘(보드)
+반짝이는 밤하늘
+도일리(보드)
+도일리
+[Text:CardName v="LUGIA" ](보드)
+[Text:CardName v="LUGIA" ]
+[Text:CardName v="EIEVUI" ] 2027(보드)
+[Text:CardName v="EIEVUI" ] 2027
 컬렉션 보드 기능에서 사용할\n카드를 꾸미는 배경지입니다.
 이브이(포켓몬 동전)
 이브이
@@ -10173,6 +10408,11 @@ PROMO-C
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"](포켓몬 동전)
 [Text:CardName v="CHILI" ](포켓몬 동전)
 [Text:CardName v="GANGAR" ](포켓몬 동전)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ](포켓몬 동전)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ](포켓몬 동전)
+[Text:CardName v="LUGIA" ](포켓몬 동전)
+[Text:CardName v="POCHAMA" ] Ver.2(포켓몬 동전)
+[Text:CardName v="EIEVUI" ] Ver.3(포켓몬 동전)
 배틀 시에 사용할 수 있는 동전입니다.\n덱 기능에서 설정할 수 있습니다.
 이브이(카드 실드)
 이브이
@@ -10281,6 +10521,15 @@ PROMO-C
 시즌 C1 마스터볼 랭크(TOP 10000)(카드 실드)
 시즌 C1 마스터볼 랭크(TOP 5000)(카드 실드)
 시즌 C1 마스터볼 랭크(TOP 1000)(카드 실드)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ](카드 실드)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ](카드 실드)
+[Text:CardName v="LUGIA" ](카드 실드)
+시즌 C2 마스터볼 랭크(카드 실드)
+시즌 C2 마스터볼 랭크(TOP 10000)(카드 실드)
+시즌 C2 마스터볼 랭크(TOP 5000)(카드 실드)
+시즌 C2 마스터볼 랭크(TOP 1000)(카드 실드)
+[Text:CardName v="POCHAMA" ] Ver.2(카드 실드)
+[Text:CardName v="EIEVUI" ] 2027(카드 실드)
 카드에 붙일 수 있는 주변 상품입니다\n덱 기능에서 설정할 수 있습니다
 컬렉션 파일 기능에서 사용하는\n파일의 표지입니다
 이브이(파일)
@@ -10437,6 +10686,15 @@ PROMO-C
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"](파일)
 [Text:CardName v="CHILI" ]&[Mst:CommonCharacterName v="COMMON_CARD_NAME_22"](파일)
 스페셜 세트03(파일)
+은빛 바다의 전설 [Text:CardName v="LUGIA" ](파일)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ](파일)
+[Text:CardName v="LUGIA" ](파일)
+[Text:CardName v="EIEVUI" ] 2027(파일)
+와와 비치(파일)
+섬의 숨겨진 유적(파일)
+폭풍의 해역(파일)
+전설이 숨쉬는 해저(파일)
+맹독 패닉!?(파일)
 이브이(플레이매트)
 이브이
 나옹(플레이매트)
@@ -10541,6 +10799,11 @@ PROMO-C
 [Text:CardName v="CHILI" ]&[Mst:CommonCharacterName v="COMMON_CARD_NAME_22"](플레이매트)
 스페셜 세트03(플레이매트)
 [Text:CardName v="GANGAR" ](플레이매트)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ](플레이매트)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ](플레이매트)
+[Text:CardName v="LUGIA" ](플레이매트)
+[Text:CardName v="POCHAMA" ](플레이매트)
+[Text:CardName v="EIEVUI" ] 2027(플레이매트)
 배틀 시에 필드에 펼치는 주변 상품입니다\n덱 기능에서 설정할 수 있습니다
 자신의 필드에 기본 포켓몬을 [Num:Int id="0" max_length="2" ]마리 낸다
 자신의 필드에 포켓몬 ex를 [Num:Int id="0" max_length="2" ]마리 낸다
@@ -10581,6 +10844,7 @@ B4
 B4a
 B4b SP
 C1
+C2
 [Num:Int id="0" max_length="3" ]포인트 이상을 획득한다
 [Num:Int id="0" max_length="5" ]데미지 이상을 준다
 [Num:Int id="0" max_length="3" ]번 이상 승리한다
@@ -11202,6 +11466,21 @@ ex 스타트 덱
 [Mst:CardCharacterName v="CARD_NAME_1183"](094/P-B)
 [Mst:CardCharacterName v="CARD_NAME_33"](101/P-B)
 [Mst:CardCharacterName v="CARD_NAME_583"](102/P-B)
+[Mst:PeripheralGoodsName v="PeripheralGoods_COIN_101180_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_PLAYMAT_100980_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_DECKSHIELD_101050_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_BOARD_101810_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_FILE_101440_LUGIA"]
+[Mst:CardCharacterName v="CARD_NAME_1424"](017/P-C)
+[Mst:CardCharacterName v="CARD_NAME_17"](014/P-C)
+[Mst:CardCharacterName v="CARD_NAME_242"](019/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1425"](023/P-C)
+[Mst:CardCharacterName v="CARD_NAME_18"](015/P-C)
+[Mst:CardCharacterName v="CARD_NAME_19"](016/P-C)
+[Mst:CardCharacterName v="CARD_NAME_411"](018/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1345"](020/P-C)
+[Mst:CardCharacterName v="CARD_NAME_772"](021/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1122"](022/P-C)
 [Mst:CardCharacterName v="CARD_NAME_21" ](060/P-A)
 [Mst:CardCharacterName v="CARD_NAME_87" ](061/P-A)
 [Mst:CardCharacterName v="CARD_NAME_198" ](062/P-A)
@@ -11271,6 +11550,8 @@ ex 스타트 덱
 2주년 기념 특별 포켓골드(유료)×100
 2주년 기념 특별 포켓골드(유료)×200
 포켓골드(유료)×115 + 주변 상품 「[Text:CardName v="PIKACHU" ]와 동료들」
+포켓골드(유료)×115 + 주변 상품 「[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]」
+포켓골드(유료)×50 + 주변 상품 「[Text:CardName v="EIEVUI" ] 2027」
 초특별 포켓골드(유료)×5 + 증정분 포켓골드(무료) 55개!
 신규 확장팩 스타트 대시! 특별 포켓골드(유료)×35
 포켓골드(유료)×35
@@ -11482,6 +11763,13 @@ ex 스타트 덱
 이 카드는 자신의 필드의 포켓몬의 타입이 [Num:Int id="0" max_length="1" ]종류 이상일 때만 사용할 수 있다.\n\n자신의 배틀 포켓몬을 벤치 포켓몬과 교체한다.
 서로의 플레이어는 자신의 차례에 1번 사용할 수 있다. 동전을 1번 던져서 앞면이 나오면 자신의 덱을 [Num:Int id="0" max_length="2" ]장 뽑는다.
 자신의 벤치의 [Img:Element id="0" ]포켓몬 1마리로부터 [Img:Element id="1" ]에너지를 모두 배틀필드의 「[Text:CardName id="2" ]」에게 바꿔 붙인다.
+이 차례에 자신의 「[Text:CardName id="0" ]」「[Text:CardName id="1" ]」[Gr:Patchim v="i_ga" ] 기술을 사용하기 위한 에너지를 [Img:Element id="2" ]에너지 [Num:Int id="3" max_length="2" ]개만큼 적게 만든다.
+자신의 트래쉬에서 [Img:Element id="0" ]에너지를 [Num:Int id="1" max_length="2" ]개 배틀필드의 「[Text:CardName id="2" ]」에게 붙인다.
+포켓몬에게 붙어 있는 이 카드는 상대의 차례 마지막에 트래쉬한다.\n\n이 카드를 붙이고 있는 포켓몬이 배틀필드에서 상대의 포켓몬으로부터 [Num:Int id="0" max_length="3" ]이상의 기술의 데미지를 받았을 때 기술을 사용한 포켓몬에게 [Num:Int id="1" max_length="3" ]데미지를 준다.
+자신의 덱에서 [Ctrl:NoBreak][Img:Element id="0" ]타[/Ctrl:NoBreak]입의 [Ctrl:Bold]기본[/Ctrl:Bold] 포켓몬을 랜덤으로 [Ctrl:NoBreak][Num:Int id="1" max_length="2" ]장[/Ctrl:NoBreak] 패로 가져온다.
+동전을 1번 던져서 앞면이 나오면 이 차례에 자신의 「[Text:CardName id="0" ]」「[Text:CardName id="1" ]」[Gr:Patchim v="i_ga" ] 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +[Num:Int id="2" max_length="3" ]한다.
+상대의 다음 차례에 자신의 [Ctrl:Bold]기본[/Ctrl:Bold] 포켓몬 전원이 상대의 포켓몬으로부터 받는 기술의 데미지를 -[Num:Int id="0" max_length="3" ]한다.
+서로의 벤치 포켓몬 전원은 상대의 기술이나 특성의 데미지를 받지 않는다.
 포켓몬의 도구
 아이템(화석)
 아이템
@@ -11531,6 +11819,8 @@ ex 스타트 덱
 상대에게 1포인트도 주지 않고 승리한다
 [Mst:ActivityMissionsDescription]
 [Mst:AdditionalName]
+[Mst:ArtworkMissionsClearConditionText]
+[Mst:ArtworkMissionsFlavor]
 [Mst:BotNameNoTranslation]
 [Mst:CardAbilityDescription]
 [Mst:CardAbilityName]
@@ -12299,12 +12589,19 @@ HP가 회복되지 않는다
 바꿔 붙이고 싶은 에너지가 붙어 있는\n포켓몬을 선택해 주십시오
 바꿔 붙인 에너지를 모두 확정하겠습니까?
 상대의 포켓몬이 사용하는\n기술의 데미지와 효과를 받지 않는다
+「[Text:CardName id="0" ]」\n「[Text:CardName id="1" ]」\n[Gr:Patchim v="i_ga" ] 기술을 사용하기 위한 [Mst:EnergyTypeName id="2" ]에너지를 -[Num:Int id="3" max_length="2" ]
 「[Text:CardName id="0" ]」「[Text:CardName id="1" ]」\n「[Text:CardName id="2" ]」의 상대의 포켓몬 전원에게\n기술로 주는 데미지를 +[Num:Int id="3" max_length="3" ]
+트래쉬에 카드가 없었습니다
 「[Text:AttackName id="0" ]」[Gr:Patchim v="eu_" ]로\n주는 데미지를 -[Num:Int id="1" max_length="3" ]
+포인트를 가져갈 수 없다
+상대의 다음 차례 마지막에 기절한다
 「[Text:AttackName id="0" ]」[Gr:Patchim v="eu_" ]로\n던지는 동전의 수를 [Num:Int id="1" max_length="2" ]번 많게 한다
+패에서 「포켓몬의 도구」를 꺼내서 붙일 수 없다
 [Num:Int id="0" visible="0" max_length="1" ]에너지를 붙일 [Num:Int id="1" visible="0" max_length="1" ]포켓몬을 선택해 주십시오
 기절할 때 동전을 1번 던져서\n앞면이 나오면 상대는 포인트를 가져갈 수 없다
+자신의 기본 포켓몬이 상대의 포켓몬으로부터 받는\n기술의 데미지를 -[Num:Int id="0" max_length="3" ]
 「[Text:CardName id="0" ]」[Gr:Patchim v="i_ga" ]\n사용하는 기술이 상대의 배틀 포켓몬에게\n주는 데미지를 +[Num:Int id="1" max_length="3" ]
+벤치 포켓몬이\n상대의 기술이나 특성의 데미지를 받지 않는다
 기본 포켓몬을 배틀필드로 내보내 주십시오
 기본 포켓몬 이외에는 선택할 수 없습니다
 포켓몬을 필드로 내보내 주십시오
@@ -12419,7 +12716,7 @@ VS
 서포트를 사용할 수 없다
 기술로 주는 데미지를 -[Num:Int id="0" max_length="3" ]
 기술을 사용할 때 1번 동전을 던져서 뒷면이 나오면 실패한다
-「[Text:CardName id="0" ]」「[Text:CardName id="1" ]」「[Text:CardName id="2" ]」의 상대의 배틀 포켓몬에게 기술로 주는 데미지를 +[Num:Int id="3" max_length="3" ]
+「[Text:CardName id="0" ]」「[Text:CardName id="1" ]」\n「[Text:CardName id="2" ]」의 상대의 배틀 포켓몬에게 기술로 주는 데미지를 +[Num:Int id="3" max_length="3" ]
 상대 배틀 포켓몬에게 기술로 주는 데미지를 +[Num:Int id="0" max_length="3" ]
 후퇴에 필요한 에너지를 -[Num:Int id="0" max_length="2" ]
 [Mst:EnergyTypeNamePokemon id="0" ]의 [Mst:EnergyTypeName id="1" ]에너지가 2개분으로 작용한다
@@ -12513,11 +12810,17 @@ HP가 회복되지 않는다
 자신의 트레이너스로 동전을 던졌을 때 처음부터 동전을 다시 던질 수 있다
 「[Text:AttackName id="0" ]」[Gr:Patchim v="eu_" ]로 상대의 포켓몬이 선택되는 횟수를 +[Num:Int id="1" max_length="2" ]
 상대의 다음 차례 마지막에 선택한 [Num:Int id="0" visible="0" max_length="1" ]장소에 있는 포켓몬을 기절시킨다
+「[Text:CardName id="0" ]」「[Text:CardName id="1" ]」[Gr:Patchim v="i_ga" ] 기술을 사용하기 위한 [Mst:EnergyTypeName id="2" ]에너지를 -[Num:Int id="3" max_length="2" ]
 「[Text:CardName id="0" ]」「[Text:CardName id="1" ]」「[Text:CardName id="2" ]」의 상대의 포켓몬 전원에게 기술로 주는 데미지를 +[Num:Int id="3" max_length="3" ]
 「[Text:AttackName id="0" ]」[Gr:Patchim v="eu_" ]로 주는 데미지를 -[Num:Int id="1" max_length="3" ]
+포인트를 가져갈 수 없다
+상대의 다음 차례 마지막에 기절한다
 「[Text:AttackName id="0" ]」[Gr:Patchim v="eu_" ]로 던지는 동전의 수를 [Num:Int id="1" max_length="2" ]번 많게 한다
+패에서 「포켓몬의 도구」를 꺼내서 붙일 수 없다
 기절할 때 동전을 1번 던져서 앞면이 나오면 상대는 포인트를 가져갈 수 없다
+자신의 기본 포켓몬이 상대의 포켓몬으로부터 받는 기술의 데미지를 -[Num:Int id="0" max_length="3" ]
 「[Text:CardName id="0" ]」[Gr:Patchim v="i_ga" ] 사용하는 기술이 상대의 배틀 포켓몬에게 주는 데미지를 +[Num:Int id="1" max_length="3" ]
+벤치 포켓몬이 상대의 기술이나 특성의 데미지를 받지 않는다
 상대의 트래쉬
 자신의 트래쉬
 카드는 없습니다
@@ -12846,7 +13149,7 @@ OK
 덱을 복사해서 생성하겠습니까?
 취소
 OK
-덱을 복사
+덱 복사
 아래 조건을 만족하지 않아\n이 덱을 사용할 수 없는 상태입니다\n・덱 장수가 정확히 20장이다\n・기본 포켓몬을 1장 이상 넣는다\n・가지고 있는 카드만으로 편성한다\n・에너지를 설정했다
 보유하지 않은 카드를 「갖고 싶다!」로\n등록하겠습니까?\n\n등록하면 「트레이드」나 「나눠주기」에서\n상대에게 갖고 싶은 카드가 표시됩니다
 아니요
@@ -13719,6 +14022,7 @@ Complete!
 보상
 도전하기
 달성
+미션을 달성하면\n오픈
 미션 상세
 미션이 갱신되었습니다\n타이틀로 돌아갑니다
 OK

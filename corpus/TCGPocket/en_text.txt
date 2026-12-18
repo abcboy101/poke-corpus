@@ -144,6 +144,10 @@ Once during your turn, you may use this Ability. Put [Num:Int id="1" plural_only
 As long as this Pokémon is in play, flip [Num:Int id="1" max_length="2"] more [Gr:Count s="coin" p="coins" id="2" ref="1"] for the [Text:AttackName id="0"] attack used by your Pokémon.
 Once during your turn, when you play this card from your hand to evolve 1 of your Pokémon, you may use this Ability. Put [Num:Int id="1" plural_only=" " ][Gr:Count s="a " id="2" ref="1"]random [Text:CardName id="0"] from your deck onto your Bench.
 As long as this Pokémon is in play, all of your [Img:Element id="0"] Pokémon take −[Num:Int id="1" max_length="3"] damage from attacks from your opponent’s Pokémon. This effect doesn’t stack.
+Once during your turn, you may use this Ability. Do [Num:Int id="0" max_length="3"] damage to each of your opponent’s Pokémon that has damage on it.
+As long as this Pokémon is in play, attacks used by your Basic Pokémon do +[Num:Int id="0" max_length="3"] damage to your opponent’s Active Pokémon.
+As long as this Pokémon is in play, each player can’t attach any Pokémon Tools from their hand.
+Once during your turn, you may use this Ability. Draw [Num:Int id="0" max_length="2" plural_only=" "][Gr:Count s="a card" p="cards" id="1" ref="0" ].
 Powder Heal
 Fragrance Trap
 Counterattack
@@ -320,6 +324,11 @@ Electrocreation
 Reflexive Retaliation
 Metal Scrum
 Immunity
+Stinging Scales
+Body Trap
+Cheering Tailwind
+Seal in Clay
+Mach Draw
 Dawn Wings
 Alolan
 Rainy Form
@@ -682,6 +691,14 @@ Your opponent’s Active Pokémon is now [Text:SpecialCondition id="0" ]. Your o
 During your next turn, this Pokémon’s [Text:AttackName id="0" ] does −[Num:Int id="1" max_length="3" ] damage.
 Move all Energy from this Pokémon to your Benched Pokémon in any way you like.
 This attack does [Num:Int id="0" max_length="3"] more damage for each point you have gotten.
+Flip a coin. If heads, put [Gr:Count s="a " id="1" ref="0" ][Num:Int id="0" max_length="2" plural_only=" " ]random [Gr:Count s="card" p="cards" id="2" ref="0" ] from your discard pile into your hand.
+This attack does [Num:Int id="1" max_length="3"] damage for each [Img:Element id="0"] Energy attached to this Pokémon.
+During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent’s Active Pokémon is now [Text:SpecialCondition id="0"].
+Each player draws [Num:Int id="0" max_length="2" plural_only=" "][Gr:Count s="a card" p="cards" id="1" ref="0" ].
+Look at your opponent’s hand, and this attack does [Num:Int id="0" max_length="3"] damage for each Trainer card you find there.
+During your opponent’s next turn, they can’t get any points.
+Discard all Energy from this Pokémon. At the end of your opponent’s next turn, Knock Out the Defending Pokémon.
+This attack does [Num:Int id="1" max_length="3" ] damage to [Num:Int id="0" max_length="1" ] of your opponent’s Pokémon.
 Vine Whip
 Razor Leaf
 Mega Drain
@@ -1833,6 +1850,39 @@ Powered Ball
 Hyper Lariat
 Psychic Blaster
 Perplex
+Noxious Acid
+Flare Shot
+Follow the Scent
+Double Whip
+Armor Press
+Push Down
+Alluring Fireball
+Mystic Flare
+Heat Crawler
+Sharp Fin
+Aqua Burst
+Galaxy Knuckle
+Bratty Bubble
+Zip-Zap Surfing
+Aqua Spark
+Thunder Wave
+Thunderstrike Cannon
+Triple Strike
+Powerjack
+Devilish Hands
+Dual Draw
+Poltergeist
+Beatdown
+Goal-Saving Chop
+Spooky Sand
+Slashing Strike
+Spit Poison
+Scritch-Scratch Nails
+Doom Desire
+Dragon Headbutt
+Dragon Darts
+Sea Guardian’s Storm
+Whap Down
 Asleep
 Attach [Num:Int id="0" max_length="2" ] Energy to your Pokémon
 Pikachu Silhouettes Flair (Battle)
@@ -1968,6 +2018,8 @@ Deluxe Pack: Mega Emblem Event
 [Mst:CommonGroupName v="COMMON_GROUP_NAME_1" ]’s Ambition Emblem Event
 Dual Fusion Emblem Event
 Dual Fusion (C1) Limited Battles
+Legend of the Silver Ocean Emblem Event
+Legend of the Silver Ocean (C2) & C1 Limited Battles
 Wartortle Deck (Genetic Apex)
 Ivysaur Deck (Genetic Apex)
 Charmeleon Deck (Genetic Apex)
@@ -2523,6 +2575,15 @@ Last Respects Deck (Paldean Wonders)
 [Text:CardName v="MEGAGEKKOUGA_EX" ] Deck
 [Text:CardName v="MEGABANGIRAS_EX" ] Deck
 [Text:CardName v="GIRATINA_EX" ] Deck
+[Text:CardName v="MARUYAKUDE" ] Deck
+[Text:CardName v="TAIRENAR" ] Deck
+[Text:CardName v="KINGDRA" ] Deck
+[Text:CardName v="MEGAMAHOXY_EX" ] Deck
+[Text:CardName v="MEGASHIBIRUDON_EX" ] Deck
+[Text:CardName v="LUGIA_EX" ] Deck
+[Text:CardName v="MEGASTARMIE_EX" ] Deck
+[Text:CardName v="ALOLARAICHU" ] Deck
+[Text:CardName v="GALARNYAIKING_EX" ] Deck
 Venusaur ex Deck (Genetic Apex)
 Charizard ex Deck (Genetic Apex)
 Blastoise ex Deck (Genetic Apex)
@@ -2721,6 +2782,9 @@ Elite Deck ([Text:CardName v="MEGALUCARIO_EX" ])
 [Text:CardName v="MEGABANGIRAS_EX" ] Deck
 Honey Gather Deck
 Rabbit Jumping Deck
+[Text:CardName v="LUGIA_EX" ] Deck
+[Text:CardName v="MEGAMAHOXY_EX" ] Deck
+[Text:CardName v="GIMA" ] Deck
 A rental deck that you can use in battles.\nThis deck can be used in battle even if you do not\nown all of the cards included in it.
 Venusaur ex Deck (Genetic Apex)
 Charizard ex Deck (Genetic Apex)
@@ -3000,6 +3064,7 @@ Random Battles (B4)
 Random Battles (B4a)
 Random Battles (B4b)
 Random Battles (C1)
+Random Battles (C2)
 Burned
 Gold Frame
 A gold frame that is displayed in your binders,\ndisplay boards, and battles.
@@ -4420,6 +4485,23 @@ Rising Star
 Abandoned Station
 Mega Mewtwo Y ex
 Genome Converter Y
+Mega Victreebel ex
+Alder
+Mega Delphox ex
+Kingdra
+Mega Starmie ex
+Piplup ex
+Mega Eelektross ex
+[Text:AdditionalName v="ADDITIONAL_NAME_Galar" type="region" space="post" ]Perrserker ex
+Dreepy
+Drakloak
+Dragapult
+Silver Feather
+Giant Bomb
+Canari
+Grimsley
+Young Expeditioner
+Sunken Temple
 Obtained from a campaign
 Obtained from a wonder pick
 Obtained from a mission
@@ -4448,6 +4530,9 @@ Mega Dragonite
 Clodsire
 Mega Tyranitar
 Mega Charizard
+Mega Delphox
+Mega Starmie
+Perrserker
 Beginner Rank 1
 Beginner Rank 2
 Beginner Rank 3
@@ -4933,14 +5018,17 @@ A Beginner Rank 3 emblem that can be obtained in\nRanked Match Season A3a.
 Season A3a Beginner Rank 3
 A Beginner Rank 4 emblem that can be obtained in\nRanked Match Season A3a.
 Season A3a Beginner Rank 4
+[Text:CardName v="POCHAMA" ] (emblem)
 A Master Ball Rank emblem that can be obtained\nin Ranked Match Season A3b.
 Season A3b Master Ball Rank
 A participation emblem that can be obtained from\nthe Fantastical Parade Emblem Event.
 Fantastical Parade Emblem Event Participation Emblem
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (emblem)
 A Master Ball Rank emblem that can be obtained\nby ranking in the TOP 10,000 for Ranked Match\nSeason A3b.
 Season A3b Master Ball Rank (TOP[C:Nbsp ]10,000)
 A bronze emblem that can be obtained from\nthe Fantastical Parade Emblem Event.
 Fantastical Parade Emblem Event Bronze Emblem
+[Text:CardName v="LUGIA" ] ver.[C:Nbsp ]2 (emblem)
 A Master Ball Rank emblem that can be obtained\nby ranking in the TOP 5,000 for Ranked Match\nSeason A3b.
 Season A3b Master Ball Rank (TOP[C:Nbsp ]5,000)
 A silver emblem that can be obtained from\nthe Fantastical Parade Emblem Event.
@@ -5167,12 +5255,20 @@ A gold emblem that can be obtained from\nthe [Mst:ExpansionNameLong v="EXPANSION
 [Mst:ExpansionNameLong v="EXPANSION_NAME_LONG_25"] Emblem Event Gold Emblem
 A Beginner Rank 1 emblem that can be obtained in\nRanked Match Season A4b.
 Season A4b Beginner Rank 1
+A participation emblem that can be obtained from\nthe [Mst:PackName v="PACK_NAME_C2_1"] Emblem Event.
+[Mst:PackName v="PACK_NAME_C2_1"] Emblem Event Participation Emblem
 A Beginner Rank 2 emblem that can be obtained in\nRanked Match Season A4b.
 Season A4b Beginner Rank 2
+A bronze emblem that can be obtained from the\n[Mst:PackName v="PACK_NAME_C2_1"] Emblem Event.
+[Mst:PackName v="PACK_NAME_C2_1"] Emblem Event Bronze Emblem
 A Beginner Rank 3 emblem that can be obtained in\nRanked Match Season A4b.
 Season A4b Beginner Rank 3
+A silver emblem that can be obtained from the\n[Mst:PackName v="PACK_NAME_C2_1"] Emblem Event.
+[Mst:PackName v="PACK_NAME_C2_1"] Emblem Event Silver Emblem
 A Beginner Rank 4 emblem that can be obtained in\nRanked Match Season A4b.
 Season A4b Beginner Rank 4
+A gold emblem that can be obtained from the\n[Mst:PackName v="PACK_NAME_C2_1"] Emblem Event.
+[Mst:PackName v="PACK_NAME_C2_1"] Emblem Event Gold Emblem
 A Master Ball Rank emblem that can be obtained\nin Ranked Match Season B1.
 Season B1 Master Ball Rank
 A Master Ball Rank emblem that can be obtained\nby ranking in the TOP 10,000 for Ranked Match\nSeason B1.
@@ -5433,6 +5529,26 @@ Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:
 Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"]
 Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"]
 Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:MainRankName v="MAIN_RANK_NAME_MASTERBALL"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] Master Ball Rank ([Mst:CommonEventLabel v="COMMON_Master_TOP10000"])
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] Master Ball Rank ([Mst:CommonEventLabel v="COMMON_Master_TOP5000"])
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] Master Ball Rank ([Mst:CommonEventLabel v="COMMON_Master_TOP1000"])
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_01"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_02"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_03"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_04"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_01"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_02"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_03"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_04"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_01"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_02"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_03"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_04"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_01"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"]
+Season [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"]
 1st\nAnniv.
 A commemorative emblem from\nSpecial Event 2025.
 Special Event 2025 (emblem)
@@ -5502,6 +5618,7 @@ B4a
 B4b
 C1
 SP1
+C2
 Genetic Apex
 Mythical Island
 Space-Time Smackdown
@@ -5526,6 +5643,7 @@ Ruler of the Skies
 Deluxe Pack: Mega
 Dual Fusion
 Special Pack: First Partners
+Legend of the Silver Ocean
 #MyCollection
 #FavoritePokemon
 #FavoriteIllustrations
@@ -7087,12 +7205,53 @@ Houndoom’s entire body generates heat when it\nMega Evolves. Its intense, fier
 Its disposition is more vicious than before its\nMega Evolution. Garchomp carves its opponents\nup with the scythes on both arms.
 It protects itself from tough foes by flashing its\nluminescent spots to discourage them.
 Its hypnotic powers are dangerously strong.\nAnyone who falls under Malamar’s control\nloses their memories surrounding the event.
+No matter what Bellsprout is doing, if it detects\nmovement nearby, it will immediately react by\nreaching out with its thin vines.
+Even though it is filled with acid, it does not melt\nbecause it also oozes a protective fluid.
+This Pokémon gets worked up easily. Its body\ncan also overheat, so it uses its ears to dissipate\nthe heat and calm down.
+It searches for food all day. It possesses a keen\nsense of smell but doesn’t use it for anything\nother than foraging.
+Its scientific name is Oddium wanderus. It is said\nto cover distances as far as 1,000 feet when\nnight falls, walking on its two roots.
+The fluid that oozes from its mouth isn’t drool.\nIt is a nectar that is used to attract prey.
+Due to the effects of the Sun Stone, it is now\nactive during the daytime. It likes to dance in\npools of sunlight.
+It stores berries inside its shell. To avoid attacks,\nit hides beneath rocks and remains completely still.
+It’s nature’s cleaner—it eats anything and\neverything, including garbage and rotten things.\nThe ground near its nest is always clean.
+It will do anything to win, taking advantage of\nevery opening and finishing opponents off with\nthe small claws on its front legs.
+After a piece of seaweed merged with debris\nfrom a sunken ship, it was reborn as this\nghost Pokémon.
+It ignites the twig from its tail and waves the twig\naround to signal its allies. To indicate danger,\nit draws circles in the air with the twig’s flame.
+It stores flammable gas in its body and uses it to\ngenerate heat. The yellow sections on its belly\nget particularly hot.
+When it heats up, its body temperature reaches\nabout 1,500 degrees Fahrenheit. It lashes its\nbody like a whip and launches itself at enemies.
+If attacked—even by a large enemy—Horsea\neffortlessly swims to safety by utilizing its\nwell-developed dorsal fin.
+The male raises the young. If it is approached\nwhile caring for young, it will use its toxic spines\nto fend off the intruder.
+It sleeps deep on the ocean floor to build its\nenergy. It is said to cause tornadoes as it wakes.
+It shows off by spraying jets of seawater from\nthe nostrils above its eyes. It eats a solid ton of\nWishiwashi every day.
+It can sometimes knock out opponents\nwith the shock created by breaching and\ncrashing its big body onto the water.
+Individually, they’re incredibly weak. It’s by\ngathering up into schools that they’re able\nto confront opponents.
+It’s believed that the weather, climate, and food\nof the Alola region all play a part in causing\nPikachu to evolve into this form of Raichu.
+It lives in ocean depths beyond the reach\nof sunlight. It flashes lights on its antennae\nto communicate with others of its kind.
+Portions of its dorsal fin mutated, becoming the\nparts that glow brightly to lure prey.
+Morpeko eats seeds constantly to keep its hunger\nat bay. If it’s hungry for too long, it grows wild\nand brutish.
+It envelops its prey in its veillike arms and draws\nit down to the deeps, five miles below the\nocean’s surface.
+Most of this Pokémon’s body composition is\nidentical to sea water. It makes sunken ships\nits lair.
+This troublemaker sends anything\nand everything to faraway places\nusing its loop, which can warp space.
+The soul of someone who died alone possessed\nsome leftover tea. This Pokémon appears in\nhotels and houses.
+The tea that composes Polteageist’s body has a\ndistinct and enjoyable flavor. Drinking too much,\nhowever, can be fatal.
+It moves while spinning around on its single foot.\nSome Baltoy have been seen spinning on\ntheir heads.
+This mysterious Pokémon started life as an ancient\nclay figurine made over 20,000 years ago.
+Living with a savage, seafaring people has\ntoughened this Pokémon’s body so much that\nparts of it have turned to iron.
+It uses its docile-looking face to lull foes into\ncomplacency, then bites with its huge,\nrelentless jaws.
+In the evening, groups of Dreepy will fly at high\nspeeds over the ocean and poke at Pokémon in\nthe water for fun.
+This Pokémon flies around at over 120 miles per\nhour. If a Drakloak is defeated in a battle, its\nDreepy will wander off without a second thought.
+Dragapult can make its whole body transparent\nby clearing its mind and focusing. Even the\nDreepy in Dragapult’s horns become invisible.
+Once every 1,000 years, the singing of a pure\nvoice will rouse this Pokémon from its near-\nperpetual slumber. It wakes for only seven days.
 This Pokémon spins a giant shuriken at high\nspeed to make it float, then clings to it upside\ndown to catch opponents unawares.
 Psychic power has augmented its muscles. It has\na grip strength of one ton and can sprint 100\nmeters in two seconds flat!
 The effects of Mega Evolution make it more\nferocious than ever. It’s unclear whether it can\neven hear its Trainer’s orders.
 It flies faster than the speed of sound. After\nwhipping up shock waves to send enemies flying,\nit finishes them off with its talons.
 Mega Evolution has excessively powered up this\nPokémon’s feelings of kindness. It finishes off its\nopponents with mercy in its heart.
 Despite its diminished size, its mental power has\ngrown phenomenally. With a mere thought, it can\nsmash a skyscraper to smithereens.
+The volume of this Pokémon’s acid has increased\ndue to Mega Evolution, filling its mouth. If it’s\nnot careful, the acid will overflow and spill out.
+Its movements have become more humanlike.\nWhether it’s simply trying to communicate or\nwants to supplant humanity is unclear.
+It now generates 10 times the electricity it did\nbefore Mega Evolving. It discharges this electricity\nfrom its false Eelektrik, which are made of mucus.
+It wields flaming branches to dazzle its opponents\nbefore incinerating them with a huge fireball.
 It feeds on dust in the atmosphere. The color\nof its core is said to be determined by the\ncomposition of the dust it eats.
 Its powerful, well-developed jaws are capable\nof crushing anything. Even its Trainer must be\ncareful.
 Treecko has small hooks on the bottom of its feet that enable\nit to scale vertical walls. This Pokémon attacks by slamming\nfoes with its thick tail.
@@ -7364,6 +7523,7 @@ Bun Toujo
 TOMATO MARKET
 ORBITALLINK Inc.
 Yoshiyuki Sadamoto
+Yoichi Takahashi
 Coming Soon
 Used to reduce the time to get wonder stamina.\nReduces the time to wonder pick by one hour.\nObtainable as mission rewards and so forth.
 Used to attempt select solo battles or events.\nThis item can reduce the time it takes for these\nbattles to become available again.
@@ -7469,6 +7629,7 @@ Promo Card Exchange Tickets (Promo Pack C Series Vol. 1)󱀀Promo Card Exchange 
 Promo Card Exchange Ticket (PROMO Reissue Drop Event 2026)󱀀Promo Card Exchange Tickets (PROMO Reissue Drop Event 2026)
 Promo Card Exchange Tickets (PROMO Reissue Wonder Pick Event 2026)󱀀Promo Card Exchange Ticket (PROMO Reissue Wonder Pick Event 2026)
 1 [Mst:Rarity v="RARITY_MSID_SSASR" ] Card Guaranteed Booster Pack Exchange Ticket󱀀1 [Mst:Rarity v="RARITY_MSID_SSASR" ] Card Guaranteed Booster Pack Exchange Tickets
+Promo Card Exchange Ticket (Promo Pack C Series Vol. 2)
 Advance Ticket
 Bubbles Flair: Light blue (Cosmetic)
 Bubbles Flair: Pink (Cosmetic)
@@ -7599,6 +7760,11 @@ Ultra Ball Rank
 Master Ball Rank
 Poké Ball Rank
 Great Ball Rank
+Complete C2 special mission 1
+Complete C2 special missions 1–3
+Complete C2 special missions 1–5
+Complete C2 special missions 1–7
+Complete C2 special missions 1–10
 Use pack stamina to open [Num:Int id="0" max_length="3" ] booster [Gr:Count s="pack" p="packs" ]
 Wonder pick [Num:Int id="0" max_length="3" ] [Gr:Count s="time" p="times" ]
 Link your Nintendo Account or app store account
@@ -7635,6 +7801,11 @@ Assignment: Participate in [Num:Int id="0" max_length="3" ] [Gr:Count s="battle"
 Assignment: Wonder pick [Num:Int id="0" max_length="3" ] [Gr:Count s="time" p="times" id="1" ]!
 Share a card that’s on your share partner’s wishlist or not in their card dex [Num:Int id="0" max_length="3" ] [Gr:Count s="time" p="times" id="1" ]
 Week 2 log in (Day [Num:Int id="0" max_length="3" ])
+We’ve reached the island where there have\nbeen reports of [Text:CardName v="LUGIA" ] sightings. I can’t wait to\nsee what we’ll find!\n\n[C:Lsb ]Complete the missions that follow and\nprogress through the story![C:Rsb ]
+Aww!\nLooks like the Pokémon are having lots of fun!\nBut wait... Something seems off with the clouds\naround that island over there...
+We just landed on the island and already made\nan amazing discovery!\nThis beautiful [Text:CardName v="GINIRONOHANE" ]... Could it be?\nQuick, let’s head toward the sea and investigate!
+A huge storm must have blown through here!\nI can only think of one thing that could cause a\nstorm like this...\nI’m scared stiff, but I can’t give up now.\nLet’s do this!
+[Text:CardName v="LUGIA" ] is so tranquil and majestic in the sea...\nCould it really have caused that storm?\nI never thought I’d get the chance to meet a\nLegendary Pokémon... This feels like a dream!\nWell, I guess that’s the end of our expedition.\nI was lucky to have you as my partner. Really!
 First Choice
 Electabuzz and Magmar
 Viridian Forest
@@ -8106,17 +8277,38 @@ Kalos Region Partners
 Alola Region Partners
 Galar Region Partners
 Paldea Region Partners
-The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 5/5
-The Path to [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 5/5
-The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 1/5
-The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 2/5
-The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 3/5
-The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 4/5
-The Path to [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 1/5
-The Path to [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 2/5
-The Path to [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 3/5
-The Path to [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ]) Step 4/5
+C2 Special Mission 1\nCollect 5 Legend of the Silver Ocean cards
+An Adventure Awaits
+C2 Special Mission 2\nThe Beach of Beginnings
+C2 Special Mission 3\nHop On [Text:CardName v="LAPLACE" ] and Set Off!
+Vibrant Beach
+C2 Special Mission 4\nThe Overgrown Jungle
+C2 Special Mission 5\nThe Ruins Beyond the Forest
+Island’s Hidden Ruins
+C2 Special Mission 6\nPokémon Crossing the Harsh Seas
+C2 Special Mission 7\nShadows Lurking in the Shipwreck
+Storm’s Aftermath
+C2 Special Mission 8\nThe Silent, Sunken Temple
+C2 Special Mission 9\nDeep-Sea Diving
+The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 5/5
+The Path to [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 5/5
+The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 1/5
+The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 2/5
+The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 3/5
+The Path to [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 4/5
+The Path to [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 1/5
+The Path to [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 2/5
+The Path to [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 3/5
+The Path to [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ] Step 4/5
 The Strongest Dual Type (Fighting/Psychic)
+C2 Special Mission 10\n[Text:CardName v="GINIRONOHANE" ]s Shining in the Sea 1
+[Text:CardName v="GINIRONOHANE" ]s Shining in the Sea 2
+Seabed Where Legends Dwell
+Dazzling Flames
+Legend of the Silver Ocean Museum 1
+Legend of the Silver Ocean Museum 2
+[Text:CardName v="POCHAMA" ]’s Big Adventure
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ]’s Fierce Assault!
 Deck Missions
 Deck Missions
 Genetic Apex\nEmblem Event 1
@@ -8232,6 +8424,12 @@ PROMO Reissue Wonder Pick Event 2026 Missions
 1 [Mst:Rarity v="RARITY_MSID_SSASR" ] Card Guaranteed Booster Pack Missions
 Vee Vee! Eevee Missions
 Vee Vee! Eevee Missions
+Light-Up Relay\nThemed Promo Card Event
+Light-Up Relay Themed Promo Card Event
+Legend of the Silver Ocean\nBattle Rally Missions
+Legend of the Silver Ocean Battle Rally Missions
+New Year Gift Missions
+New Year Gift Missions
 Beginner
 Advanced
 Daily
@@ -8340,6 +8538,7 @@ Ruler of the Skies booster pack
 Deluxe Pack: Mega booster pack
 Dual Fusion: [Mst:CommonCharacterName v="COMMON_CARD_NAME_19" ] booster pack
 Dual Fusion: [Text:CardName v="PIKACHU" ] booster pack
+Legend of the Silver Ocean booster pack
 A special pack that can be obtained from\nPika Pika! Pikachu missions
 A very special pack that can be obtained from\nPika Pika! Pikachu missions
 A special pack that can be obtained from\nVee Vee! Eevee missions
@@ -8370,6 +8569,7 @@ A B series vol. 11 promo pack
 A B series vol. 12 promo pack
 A B series vol. 13 promo pack
 A C series vol. 1 promo pack
+A C series vol. 2 promo pack
 Special Pack: First Partners\nspecial booster pack
 1 [Mst:Rarity v="RARITY_MSID_RR" ] or higher\ncard guaranteed
 1 Pokémon ex\ncard guaranteed
@@ -8434,6 +8634,7 @@ Ruler of the Skies
 Deluxe Pack: Mega
 Dual Fusion: [Mst:CommonCharacterName v="COMMON_CARD_NAME_19" ]
 Dual Fusion: [Text:CardName v="PIKACHU" ]
+Legend of the Silver Ocean
 Pika Pika! Pikachu Packs󱀀Pika Pika! Pikachu Pack
 Pika Pika! Pikachu Pack ex󱀀Pika Pika! Pikachu Packs ex
 Vee Vee! Eevee Packs󱀀Vee Vee! Eevee Pack
@@ -8464,6 +8665,7 @@ Promo Pack B Series Vol. 11
 Promo Pack B Series Vol. 12
 Promo Pack [Mst:SeriesName v="SERIES_NAME_2" ] Series [Mst:CommonPackLabel v="COMMON_PACK_LABEL_013" ]
 Promo Pack [Mst:SeriesName v="SERIES_NAME_3" ] Series [Mst:CommonPackLabel v="COMMON_PACK_LABEL_001" ]
+Promo Pack [Mst:SeriesName v="SERIES_NAME_3"] Series [Mst:CommonPackLabel v="COMMON_PACK_LABEL_002"]
 Special Pack: First Partners
 [Mst:Rarity v="RARITY_MSID_RR" ] or higher guaranteed
 Regular pack
@@ -8558,6 +8760,7 @@ NO. 0068 Superpower Pokémon HT: 5'3" WT: 286.6 lbs.
 NO. 0069 Flower Pokémon HT: 2'4" WT: 8.8 lbs.
 NO. 0070 Flycatcher Pokémon HT: 3'3" WT: 14.1 lbs.
 NO. 0071 Flycatcher Pokémon HT: 5'7" WT: 34.2 lbs.
+NO. 0071 Flycatcher Pokémon HT: 14'9" WT: 276.7 lbs.
 NO. 0072 Jellyfish Pokémon HT: 2'11" WT: 100.3 lbs.
 NO. 0073 Jellyfish Pokémon HT: 5'3" WT: 121.3 lbs.
 NO. 0074 Rock Pokémon HT: 1'4" WT: 44.1 lbs.
@@ -8620,6 +8823,7 @@ NO. 0118 Goldfish Pokémon HT: 2' WT: 33.1 lbs.
 NO. 0119 Goldfish Pokémon HT: 4'3" WT: 86 lbs.
 NO. 0120 Star Shape Pokémon HT: 2'7" WT: 76.1 lbs.
 NO. 0121 Mysterious Pokémon HT: 3'7" WT: 176.4 lbs.
+NO. 0121 Mysterious Pokémon HT: 7'7" WT: 176.4 lbs.
 NO. 0122 Barrier Pokémon HT: 4'3" WT: 120.2 lbs.
 NO. 0122 Dancing Pokémon HT: 4'7" WT: 125.2 lbs.
 NO. 0123 Mantis Pokémon HT: 4'11" WT: 123.5 lbs.
@@ -8745,6 +8949,7 @@ NO. 0227 Armor Bird Pokémon HT: 5'7" WT: 89.1 lbs.
 NO. 0228 Dark Pokémon HT: 2' WT: 23.8 lbs.
 NO. 0229 Dark Pokémon HT: 4'7" WT: 77.2 lbs.
 NO. 0229 Dark Pokémon HT: 6'3" WT: 109.1 lbs.
+NO. 0230 Dragon Pokémon HT: 5'11" WT: 335.1 lbs.
 NO. 0231 Long Nose Pokémon HT: 1'8" WT: 73.9 lbs.
 NO. 0232 Armor Pokémon HT: 3'7" WT: 264.6 lbs.
 NO. 0233 Virtual Pokémon HT: 2' WT: 71.7 lbs.
@@ -9154,6 +9359,7 @@ NO. 0601 Gear Pokémon HT: 2' WT: 178.6 lbs.
 NO. 0602 EleFish Pokémon HT: 8" WT: 0.7 lbs.
 NO. 0603 EleFish Pokémon HT: 3'11" WT: 48.5 lbs.
 NO. 0604 EleFish Pokémon HT: 6'11" WT: 177.5 lbs.
+NO. 0604 EleFish Pokémon HT: 9'10" WT: 396.8 lbs.
 NO. 0605 Cerebral Pokémon HT: 1'8" WT: 19.8 lbs.
 NO. 0606 Cerebral Pokémon HT: 3'3" WT: 76.1 lbs.
 NO. 0607 Candle Pokémon HT: 1' WT: 6.8 lbs.
@@ -9205,6 +9411,7 @@ NO. 0651 Spiny Armor Pokémon HT: 2'4" WT: 63.9 lbs.
 NO. 0652 Spiny Armor Pokémon HT: 5'3" WT: 198.4 lbs.
 NO. 0653 Fox Pokémon HT: 1'4" WT: 20.7 lbs.
 NO. 0654 Fox Pokémon HT: 3'3" WT: 32 lbs.
+NO. 0655 Fox Pokémon HT: 4'11" WT: 86 lbs.
 NO. 0655 Fox Pokémon HT: 4'11" WT: 86 lbs.
 NO. 0656 Bubble Frog Pokémon HT: 1' WT: 15.4 lbs.
 NO. 0657 Bubble Frog Pokémon HT: 2' WT: 24 lbs.
@@ -9287,6 +9494,7 @@ NO. 0718 Order Pokémon HT: 3'11" WT: 73.9 lbs.
 NO. 0719 Jewel Pokémon HT: 2'4" WT: 19.4 lbs.
 NO. 0719 Jewel Pokémon HT: 3'7" WT: 61.3 lbs.
 NO. 0720 Mischief Pokémon HT: 1'8" WT: 19.8 lbs.
+NO. 0720 Djinn Pokémon HT: 21'4" WT: 1080.3 lbs.
 NO. 0721 Steam Pokémon HT: 5'7" WT: 429.9 lbs.
 NO. 0722 Grass Quill Pokémon HT: 1' WT: 3.3 lbs.
 NO. 0723 Blade Quill Pokémon HT: 2'4" WT: 35.3 lbs.
@@ -9450,6 +9658,9 @@ NO. 0877 Two-Sided Pokémon HT: 1' WT: 6.6 lbs.
 NO. 0878 Copperderm Pokémon HT: 3'11" WT: 220.5 lbs.
 NO. 0879 Copperderm Pokémon HT: 9'10" WT: 1433 lbs.
 NO. 0884 Alloy Pokémon HT: 5'11" WT: 88.2 lbs.
+NO. 0885 Lingering Pokémon HT: 1'8" WT: 4.4 lbs.
+NO. 0886 Caretaker Pokémon HT: 4'7" WT: 24.3 lbs.
+NO. 0887 Stealth Pokémon HT: 9'10" WT: 110.2 lbs.
 NO. 0891 Wushu Pokémon HT: 2' WT: 26.5 lbs.
 NO. 0892 Wushu Pokémon HT: 6'3" WT: 231.5 lbs.
 NO. 0892 Wushu Pokémon HT: 6'3" WT: 231.5 lbs.
@@ -9736,6 +9947,16 @@ Ruler of the Skies: [Mst:CommonCharacterName v="COMMON_CARD_NAME_14" ] (icon)
 [Text:CardName v="TRIMMIEN" ] Debutante Trim (icon)
 [Text:CardName v="TRIMMIEN" ] Dandy Trim (icon)
 [Text:CardName v="TRIMMIEN" ] La Reine Trim (icon)
+[Text:CardName v="LEPARDAS" ] (icon)
+[Text:CardName v="KIREIHANA" ] (icon)
+[Text:CardName v="DORAPULT" ] (icon)
+[Text:CardName v="POCHAMA" ] ver.[C:Nbsp ]2 (icon)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_31" ] (icon)
+[Text:CardName v="CANARI" ] (icon)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (icon)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (icon)
+[Text:CardName v="HOERUKO" ] (icon)
+[Text:CardName v="LANTERN" ] (icon)
 Nice to meet you
 I’m a beginner!
 I like cute Pokémon
@@ -10062,6 +10283,20 @@ Three-Card-Set Backdrop (C1) − Winter Holidays (portrait backdrop)
 Three-Card-Set Backdrop (C1) − Winter Holidays (portrait)
 Three-Card-Set Backdrop (C1) − Winter Holidays (landscape backdrop)
 Three-Card-Set Backdrop (C1) − Winter Holidays (landscape)
+Three-Card-Set Backdrop (C2) − Golden Screen (portrait backdrop)
+Three-Card-Set Backdrop (C2) − Golden Screen (portrait)
+Three-Card-Set Backdrop (C2) − Golden Screen (landscape backdrop)
+Three-Card-Set Backdrop (C2) − Golden Screen (landscape)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ], [Text:CardName v="ALOLARAICHU" ], and [Text:CardName v="SURFUGO" ] (backdrop)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ], [Text:CardName v="ALOLARAICHU" ], and [Text:CardName v="SURFUGO" ]
+Twinkling Night Sky (backdrop)
+Twinkling Night Sky
+Crochet (backdrop)
+Crochet
+[Text:CardName v="LUGIA" ] (backdrop)
+[Text:CardName v="LUGIA" ]
+[Text:CardName v="EIEVUI" ] 2027 (backdrop)
+[Text:CardName v="EIEVUI" ] 2027
 A backdrop used to place cards on when using the\nDisplay Boards feature.
 Eevee (Pokémon coin)
 Eevee
@@ -10173,6 +10408,11 @@ Special Set 03 (Pokémon coin)
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20" ] (Pokémon coin)
 [Text:CardName v="CHILI" ] (Pokémon coin)
 [Text:CardName v="GANGAR" ] (Pokémon coin)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (Pokémon coin)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (Pokémon coin)
+[Text:CardName v="LUGIA" ] (Pokémon coin)
+[Text:CardName v="POCHAMA" ] ver.[C:Nbsp ]2 (Pokémon coin)
+[Text:CardName v="EIEVUI" ] ver.[C:Nbsp ]3 (Pokémon coin)
 A coin that can be used during battle.\nYou can select it when using the Decks feature.
 Eevee (card sleeve)
 Eevee
@@ -10281,6 +10521,15 @@ Season C1 Master Ball Rank (card sleeve)
 Season C1 Master Ball Rank (TOP[C:Nbsp ]10,000) (card sleeve)
 Season C1 Master Ball Rank (TOP[C:Nbsp ]5,000) (card sleeve)
 Season C1 Master Ball Rank (TOP[C:Nbsp ]1,000) (card sleeve)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (card sleeve)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (card sleeve)
+[Text:CardName v="LUGIA" ] (card sleeve)
+Season C2 Master Ball Rank (card sleeve)
+Season C2 Master Ball Rank (TOP[C:Nbsp ]10,000) (card sleeve)
+Season C2 Master Ball Rank (TOP[C:Nbsp ]5,000) (card sleeve)
+Season C2 Master Ball Rank (TOP[C:Nbsp ]1,000) (card sleeve)
+[Text:CardName v="POCHAMA" ] ver.[C:Nbsp ]2 (card sleeve)
+[Text:CardName v="EIEVUI" ] 2027 (card sleeve)
 An accessory that is attached to cards.\nYou can select it when using the Decks feature.
 A cover for binders that can be used when\nusing the Binders feature.
 Eevee (cover)
@@ -10437,6 +10686,15 @@ Deluxe Pack: Mega (cover)
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20" ] (cover)
 [Text:CardName v="CHILI" ] & [Mst:CommonCharacterName v="COMMON_CARD_NAME_22" ] (cover)
 Special Set 03 (cover)
+Legend of the Silver Ocean: [Text:CardName v="LUGIA" ] (cover)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (cover)
+[Text:CardName v="LUGIA" ] (cover)
+[Text:CardName v="EIEVUI" ] 2027 (cover)
+Vibrant Beach (cover)
+Island’s Hidden Ruins (cover)
+Storm’s Aftermath (cover)
+Seabed Where Legends Dwell (cover)
+Noxious Nightmare?! (cover)
 Eevee (playmat)
 Eevee
 Meowth (playmat)
@@ -10541,6 +10799,11 @@ Pokémon 30th Celebration Design (playmat)
 [Text:CardName v="CHILI" ] & [Mst:CommonCharacterName v="COMMON_CARD_NAME_22" ] (playmat)
 Special Set 03 (playmat)
 [Text:CardName v="GANGAR" ] (playmat)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ] (playmat)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ] (playmat)
+[Text:CardName v="LUGIA" ] (playmat)
+[Text:CardName v="POCHAMA" ] (playmat)
+[Text:CardName v="EIEVUI" ] 2027 (playmat)
 An accessory that is laid out on the in-play zone\nduring battle.\nYou can select it when using the Decks feature.
 Put [Num:Int max_length="2" plural_only=" " ][Gr:Count s="a Basic Pokémon" p="Basic Pokémon" ] into play
 Put [Num:Int max_length="2" plural_only=" " ][Gr:Count s="a Pokémon ex" p="Pokémon ex" ] into play
@@ -10581,6 +10844,7 @@ B4
 B4a
 B4b SP
 C1
+C2
 Get [Num:Int id="0" max_length="3" ] or more points
 Deal [Num:Int id="0" max_length="5" ] or more damage
 Win [Num:Int id="0" max_length="3" ] or more battles
@@ -11202,6 +11466,21 @@ Team Rocket Grunt’s Socks
 [Mst:CardCharacterName v="CARD_NAME_1183" ] (094/P-B)
 [Mst:CardCharacterName v="CARD_NAME_33" ] (101/P-B)
 [Mst:CardCharacterName v="CARD_NAME_583" ] (102/P-B)
+[Mst:PeripheralGoodsName v="PeripheralGoods_COIN_101180_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_PLAYMAT_100980_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_DECKSHIELD_101050_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_BOARD_101810_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_FILE_101440_LUGIA" ]
+[Mst:CardCharacterName v="CARD_NAME_1424" ] (017/P-C)
+[Mst:CardCharacterName v="CARD_NAME_17" ] (014/P-C)
+[Mst:CardCharacterName v="CARD_NAME_242" ] (019/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1425" ] (023/P-C)
+[Mst:CardCharacterName v="CARD_NAME_18" ] (015/P-C)
+[Mst:CardCharacterName v="CARD_NAME_19" ] (016/P-C)
+[Mst:CardCharacterName v="CARD_NAME_411" ] (018/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1345" ] (020/P-C)
+[Mst:CardCharacterName v="CARD_NAME_772" ] (021/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1122" ] (022/P-C)
 [Mst:CardCharacterName v="CARD_NAME_21" ] (060/P-A)
 [Mst:CardCharacterName v="CARD_NAME_87" ] (061/P-A)
 [Mst:CardCharacterName v="CARD_NAME_198" ] (062/P-A)
@@ -11271,6 +11550,8 @@ Poké Gold (paid) ×115 + Accessories ([Text:CardName v="THUNDER" ], [Text:CardN
 2nd Anniv.: Poké Gold (paid) ×100 Deal
 2nd Anniv.: Poké Gold (paid) ×200 Deal
 Poké Gold (paid) ×115 + Accessories ([Text:CardName v="PIKACHU" ] & Friends)
+Poké Gold (paid) ×115 + Accessories ([Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ])
+Poké Gold (paid) ×50 + Accessories ([Text:CardName v="EIEVUI" ] 2027)
 Poké Gold (paid) ×5 Super Deal + 55 Bonus Poké Gold (non-paid)!
 New Booster Pack Jump Start! Poké Gold (paid) ×35 Deal
 Poké Gold (paid) ×35
@@ -11482,6 +11763,13 @@ Produce [Gr:Count s="a " id="4" ref="1" ][Num:Int id="1" plural_only=" " max_len
 You can use this card only if you have [Num:Int id="0" max_length="1"] or more different Pokémon types in play.\n\nSwitch your Active Pokémon with 1 of your Benched Pokémon.
 Once during each player’s turn, that player may use this effect. Flip a coin. If heads, draw [Gr:Count s="a " id="1" ref="0" ][Num:Int id="0" plural_only=" " max_length="2" ][Gr:Count s="card" p="cards" id="2" ref="0" ].
 Move all [Img:Element id="1"] Energy from 1 of your Benched [Img:Element id="0"] Pokémon to your [Text:CardName id="2"] in the Active Spot.
+During this turn, attacks used by your [Text:CardName id="0"] and [Text:CardName id="1"] cost [Num:Int id="3" max_length="2"] less [Img:Element id="2"] Energy.
+Attach [Num:Int id="1" max_length="2" plural_only=" "][Gr:Count s="a " id="3" ref="1" ][Img:Element id="0"] Energy from your discard pile to your Active [Text:CardName id="2"].
+If this card is attached to a Pokémon, discard it at the end of your opponent’s turn.\n\nIf the Pokémon this card is attached to is in the Active Spot and takes [Num:Int id="0" max_length="3"] or more damage from an attack from your opponent’s Pokémon, do [Num:Int id="1" max_length="3"] damage to the Attacking Pokémon.
+Put [Gr:Count s="a " id="2" ref="1" ][Num:Int id="1" max_length="2" plural_only=" " ]random Basic [Img:Element id="0"] Pokémon from your deck into your hand.
+Flip a coin. If heads, during this turn, attacks used by your [Text:CardName id="0"] or [Text:CardName id="1"] do +[Num:Int id="2" max_length="3"] damage to your opponent’s Active Pokémon.
+During your opponent’s next turn, all of your Basic Pokémon take −[Num:Int id="0" max_length="3"] damage from attacks from your opponent’s Pokémon.
+Prevent all damage done to Benched Pokémon [Ctrl:Italic](both yours and your opponent’s)[/Ctrl:Italic] by the opponent’s attacks and Abilities.
 Pokémon Tool
 Item (Fossil)
 Item
@@ -11531,6 +11819,8 @@ Win this battle by turn 14
 Win this battle without your opponent getting any points
 [Mst:ActivityMissionsDescription]
 [Mst:AdditionalName]
+[Mst:ArtworkMissionsClearConditionText]
+[Mst:ArtworkMissionsFlavor]
 [Mst:BotNameNoTranslation]
 [Mst:CardAbilityDescription]
 [Mst:CardAbilityName]
@@ -12154,7 +12444,7 @@ Take −[Num:Int id="0" max_length="3" ] damage from attacks
 Can’t use Supporter cards
 [Mst:EnergyTypeName id="1" ] Energy attached to [Mst:EnergyTypeNamePokemon id="0" ]\nprovides 2 Energy
 Can’t play Pokémon from the hand to evolve\nActive Pokémon
-Attacks by [Text:CardName id="0" ], [Text:CardName id="1" ],\nand [Text:CardName id="2" ] do +[Num:Int id="3" max_length="3" ] damage to the\nopponent’s Active Pokémon
+Attacks by [Text:CardName id="0" ], [Text:CardName id="1" ],\nor [Text:CardName id="2" ] do +[Num:Int id="3" max_length="3" ] damage to the\nopponent’s Active Pokémon
 Attacks do +[Num:Int id="0" max_length="3" ] damage to the opponent's\nActive Pokémon
 Retreat Cost is [Num:Int id="0" max_length="2" ] less
 Prevent all damage from—and effects\nof—attacks
@@ -12232,7 +12522,7 @@ Will be [Text:SpecialCondition id="0" style="plain" ] if Energy is attached\nfro
 No Weakness
 Take −[Num:Int id="0" max_length="3" ] damage from attacks;\nno Weakness
 Unable to get any points
-Attacks by [Text:CardName id="0" ] and\n[Text:CardName id="1" ] do +[Num:Int id="2" max_length="3" ] damage\nto the opponent’s Pokémon
+Attacks by [Text:CardName id="0" ] or\n[Text:CardName id="1" ] do +[Num:Int id="2" max_length="3" ] damage\nto the opponent’s Pokémon
 If [Text:CardName id="0" ] or [Text:CardName id="1" ]\nwould be Knocked Out by damage from an\nattack, its remaining HP becomes [Num:Int id="2" max_length="3" ]
 Retreat Cost is [Num:Int id="0" max_length="2" ] more
 Take −[Num:Int id="0" max_length="3" ] damage from attacks from the\nopponent’s Pokémon
@@ -12299,12 +12589,19 @@ There are no Pokémon that can have Energy\nmoved
 Please choose a Pokémon that has Energy you\nwould like to move attached to it
 Confirm movement of all Energy?
 Prevent all damage from—and effects\nof—attacks used by the opponent’s Pokémon
-Attacks by [Text:CardName id="0" ], [Text:CardName id="1" ],\nand [Text:CardName id="2" ] do +[Num:Int id="3" max_length="3" ] damage\nto the opponent’s Pokémon
+Attacks used by [Text:CardName id="0" ]\nand [Text:CardName id="1" ] cost [Num:Int id="3" max_length="2" ] less\n[Mst:EnergyTypeName id="2" ] Energy
+Attacks by [Text:CardName id="0" ], [Text:CardName id="1" ],\nor [Text:CardName id="2" ] do +[Num:Int id="3" max_length="3" ] damage\nto the opponent’s Pokémon
+There are no cards in the discard pile
 [Text:AttackName id="0" ] does −[Num:Int id="1" max_length="3" ] damage
+Can’t get any points
+Will be Knocked Out at the end of the\nopponent’s next turn
 Flip [Num:Int id="1" max_length="2" ] more [Gr:Count s="coin" p="coins" id="2" ref="1" ] for\n[Text:AttackName id="0" ]
+Can’t attach Pokémon Tools from hand
 Please choose [Gr:Count s="a " id="2" ref="1" ][Num:Int id="1" visible="0" max_length="1" ]Pokémon to attach [Gr:Count s="an " id="3" ][Num:Int id="0" visible="0" max_length="1" ]Energy to
 Flip a coin when Knocked Out. If heads, the\nopponent can’t get any points for it
+The player’s Basic Pokémon take −[Num:Int id="0" max_length="3" ] damage\nfrom attacks from the opponent’s Pokémon
 Attacks used by [Text:CardName id="0" ]\ndo +[Num:Int id="1" max_length="3" ] damage to the opponent’s\nActive Pokémon
+Prevent all damage done to Benched Pokémon\nby the opponent’s attacks and Abilities
 Please put a Basic Pokémon in the\nActive Spot.
 Only Basic Pokémon can be chosen.
 Please put a Pokémon in play.
@@ -12345,7 +12642,7 @@ Changed the type of the\nnext Energy generated
 Hand full; unable to return card
 Please choose a Pokémon to move\ndamage from
 Can’t use [Text:AttackName id="0" ]
-Attacks by [Text:CardName id="0" ] and [Text:CardName id="1" ]\ndo +[Num:Int id="2" max_length="3" ] damage to the opponent’s\nActive Pokémon
+Attacks by [Text:CardName id="0" ] or [Text:CardName id="1" ]\ndo +[Num:Int id="2" max_length="3" ] damage to the opponent’s\nActive Pokémon
 +[Num:Int id="0" max_length="3" ] HP
 Take −[Num:Int id="2" max_length="3" ] damage from attacks from\n[Mst:EnergyTypeNamePokemon id="0" ] and\n[Mst:EnergyTypeNamePokemon id="1" ]
 Prevent all effects of attacks used by the\nopponent’s Pokémon
@@ -12419,14 +12716,14 @@ Can’t attack
 Can’t use Supporter cards
 Attacks do −[Num:Int id="0" max_length="3" ] damage
 Flip a coin when attacking, and if tails, that attack doesn’t happen
-Attacks by [Text:CardName id="0" ], [Text:CardName id="1" ], and [Text:CardName id="2" ] do +[Num:Int id="3" max_length="3" ] damage to the opponent’s Active Pokémon
+Attacks by [Text:CardName id="0" ], [Text:CardName id="1" ], or [Text:CardName id="2" ] do +[Num:Int id="3" max_length="3" ] damage to the opponent’s Active Pokémon
 Attacks do +[Num:Int id="0" max_length="3" ] damage to the opponent’s Active Pokémon
 Retreat Cost is [Num:Int id="0" max_length="2" ] less
 [Mst:EnergyTypeName id="1" ] Energy attached to [Mst:EnergyTypeNamePokemon id="0" ] provides 2 Energy
 Can’t play Pokémon from the hand to evolve Active Pokémon
 [Text:AttackName id="0" ] does +[Num:Int id="1" max_length="3" ] damage
 Can’t use [Text:AttackName id="0" ]
-Attacks by [Text:CardName id="0" ] and [Text:CardName id="1" ] do +[Num:Int id="2" max_length="3" ] damage to the opponent’s Active Pokémon
+Attacks by [Text:CardName id="0" ] or [Text:CardName id="1" ] do +[Num:Int id="2" max_length="3" ] damage to the opponent’s Active Pokémon
 +[Num:Int id="0" max_length="3" ] HP
 Take −[Num:Int id="2" max_length="3" ] damage from attacks from [Mst:EnergyTypeNamePokemon id="0" ] and [Mst:EnergyTypeNamePokemon id="1" ]
 Prevent all effects of attacks used by the opponent’s Pokémon
@@ -12473,7 +12770,7 @@ Prevent all damage done by attacks from [Text:EvolutionPokemon id="0" style="pla
 Will be [Text:SpecialCondition id="0" style="plain" ] if Energy is attached from Energy Zone
 No Weakness
 Take −[Num:Int id="0" max_length="3" ] damage from attacks; no Weakness
-Attacks by [Text:CardName id="0" ] and [Text:CardName id="1" ] do +[Num:Int id="2" max_length="3" ] damage to the opponent’s Pokémon
+Attacks by [Text:CardName id="0" ] or [Text:CardName id="1" ] do +[Num:Int id="2" max_length="3" ] damage to the opponent’s Pokémon
 If [Text:CardName id="0" ] or [Text:CardName id="1" ] would be Knocked Out by damage from an attack, its remaining HP becomes [Num:Int id="2" max_length="3" ]
 Retreat Cost is [Num:Int id="0" max_length="2" ] more
 Take −[Num:Int id="0" max_length="3" ] damage from attacks from the opponent’s Pokémon
@@ -12513,11 +12810,17 @@ Can have up to [Num:Int id="0" max_length="2" ] Pokémon Tool cards attached
 If any coins are flipped for an effect of the player’s Trainer card, they may begin flipping those coins again
 1 of the opponent’s Pokémon is chosen [Num:Int id="1" max_length="2" ] more [Gr:Count s="time" p="times" id="2" ref="1" ] for the [Text:AttackName id="0" ] attack
 At the end of the opponent’s next turn, Knock Out the Pokémon in the chosen [Num:Int id="0" visible="0" max_length="1" ][Gr:Count s="spot" p="spots" id="1" ]
-Attacks by [Text:CardName id="0" ], [Text:CardName id="1" ], and [Text:CardName id="2" ] do +[Num:Int id="3" max_length="3" ] damage to the opponent’s Pokémon
+Attacks used by [Text:CardName id="0" ] and [Text:CardName id="1" ] cost [Num:Int id="3" max_length="2" ] less [Mst:EnergyTypeName id="2" ] Energy
+Attacks by [Text:CardName id="0" ], [Text:CardName id="1" ], or [Text:CardName id="2" ] do +[Num:Int id="3" max_length="3" ] damage to the opponent’s Pokémon
 [Text:AttackName id="0" ] does −[Num:Int id="1" max_length="3" ] damage
+Can’t get any points
+Will be Knocked Out at the end of the opponent’s next turn
 Flip [Num:Int id="1" max_length="2" ] more [Gr:Count s="coin" p="coins" id="2" ref="1" ] for [Text:AttackName id="0" ]
+Can’t attach Pokémon Tools from hand
 Flip a coin when Knocked Out. If heads, the opponent can’t get any points for it
+The player’s Basic Pokémon take −[Num:Int id="0" max_length="3" ] damage from attacks from the opponent’s Pokémon
 Attacks used by [Text:CardName id="0" ] do +[Num:Int id="1" max_length="3" ] damage to the opponent’s Active Pokémon
+Prevent all damage done to Benched Pokémon by the opponent’s attacks and Abilities
 Your opponent’s discard pile
 Your discard pile
 No discarded cards
@@ -13719,6 +14022,7 @@ This mission does not have any rewards.
 Rewards
 Try It
 Complete
+Unlocks when you\ncomplete the mission
 Mission Details
 Missions have been updated.\nReturning to the title screen.
 OK

@@ -144,6 +144,10 @@ Una vez durante tu turno, puedes usar esta habilidad. Pon [Num:Int id="1" max_le
 Mientras este Pokémon esté en juego, lanza [Num:Int id="1" max_length="2" ][C:Nbsp ]moneda[Gr:Count p="s" ref="1" ] más para el ataque [Text:AttackName id="0" ] de tus Pokémon.
 Una vez durante tu turno, cuando juegas esta carta de tu mano para hacer evolucionar a uno de tus Pokémon, puedes usar esta habilidad. Pon [Num:Int id="1" max_length="1" ] [Text:CardName id="0" ] aleatorio[Gr:Count p="s" ref="1" ] de tu baraja en tu Banca.
 Mientras este Pokémon esté en juego, los ataques de los Pokémon de tu rival hacen [C:Nbh ][Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño a todos tus Pokémon[C:Nbsp ][Img:Element id="0" ]. Este efecto no se acumula.
+Una vez durante tu turno, puedes usar esta habilidad. Haz [Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño a cada uno de los Pokémon de tu rival que ya tenga daño.
+Mientras este Pokémon esté en juego, los ataques de tus Pokémon Básicos hacen [Ctrl:NoBreak ]+[Num:Int id="0" max_length="3" ] puntos[/Ctrl:NoBreak] de daño al Pokémon Activo de tu rival.
+Mientras este Pokémon esté en juego, los jugadores no pueden unir ninguna Herramienta Pokémon de su mano.
+Una vez durante tu turno, puedes usar esta habilidad. Roba [Num:Int id="0" max_length="2" ][C:Nbsp ]carta[Gr:Count p="s" ].
 Polvo Sanador
 Trampa Fragancia
 Contragolpe
@@ -320,6 +324,11 @@ Electrocreación
 Venganza Meditada
 Melé Metálica
 Inmunidad
+Escamas Irritantes
+Trampa Corporal
+Viento Afín Alentador
+Sello de Barro
+Robo Mach
 Alas del Alba
 de Alola
 Forma Lluvia
@@ -682,6 +691,14 @@ El Pokémon Activo de tu rival pasa a estar [Text:SpecialCondition id="0" ]. Tu 
 Durante tu próximo turno, el ataque [Text:AttackName id="0" ] de este Pokémon hace [C:Nbh ][Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño.
 Mueve todas las Energías de este Pokémon a tus Pokémon en Banca de la manera que desees.
 Este ataque hace [Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño más por cada punto que hayas conseguido.
+Lanza 1[C:Nbsp ]moneda. Si sale cara, pon [Num:Int id="0" max_length="2" ] carta[Gr:Count p="s" ref="0" ] aleatoria[Gr:Count p="s" ref="0" ] de tu pila de descartes en tu mano.
+Este ataque hace [Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño por cada Energía[C:Nbsp ][Img:Element id="0" ] unida a este Pokémon.
+Si este Pokémon se ha movido de tu Banca al Puesto Activo en este turno, el Pokémon Activo de tu rival pasa a estar [Text:SpecialCondition id="0" ].
+Cada jugador roba [Num:Int id="0" max_length="2" ] carta[Gr:Count p="s" ref="0" ].
+Mira las cartas de la mano de tu rival. Este ataque hace [Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño por cada carta de Entrenador que encuentres entre ellas.
+Durante el próximo turno de tu rival, este no puede obtener ningún punto.
+Descarta todas las Energías de este Pokémon. Al final del próximo turno de tu rival, deja Fuera de Combate al Pokémon Defensor.
+Este ataque hace [Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño a [Num:Int id="0" max_length="1" ] de los Pokémon de tu rival.
 Látigo Cepa
 Hoja Afilada
 Megaagotar
@@ -1833,6 +1850,39 @@ Bola Cargada
 Hiperlazo
 Psicoestruendo
 Desconcierto
+Ácido Nocivo
+Disparo Llamarada
+Señuelo Aroma
+Doble Latigazo
+Presión Armadura
+Oprimir
+Bola de Fuego Cautivadora
+Llamarada Mística
+Serpenteo Candente
+Cortaleta
+Estallido Acuático
+Nudillo Galáctico
+Burbuja Revoltosa
+Surfeo Electrizante
+Chispa Aqua
+Onda Trueno
+Cañón Rayo
+Triple Impacto
+Levantapoder
+Manos Diabólicas
+Doble Robo
+Poltergeist
+Derrumbar
+Golpe Paradón
+Arena Embrujada
+Golpe Cuchillazo
+Escupir Veneno
+Rasguñas
+Deseo Oculto
+Cabezazo Dragón
+Dracoflechas
+Tormenta del Guardián
+Zurrar
 Dormido󱀀Dormidos
 Une [Num:Int id="0" max_length="2" ] Energía[Gr:Count p="s" ] a tus Pokémon.
 Efecto en partida siluetas de Pikachu
@@ -1968,6 +2018,8 @@ Evento emblema Sobre Deluxe Mega
 Evento emblema La Ambición del [Mst:CommonGroupName v="COMMON_GROUP_NAME_1" ]
 Evento emblema Fusión Dual
 Partidas limitadas Fusión Dual (C1)
+Evento emblema La Leyenda del Mar Plateado
+Partidas limitadas La Leyenda del Mar Plateado (C2) y C1
 Baraja Wartortle (Genes Formidables)
 Baraja Ivysaur (Genes Formidables)
 Baraja Charmeleon (Genes Formidables)
@@ -2523,6 +2575,15 @@ Baraja [Text:CardName v="ALOLANASSY_EX" ]
 Baraja [Text:CardName v="MEGAGEKKOUGA_EX" ]
 Baraja [Text:CardName v="MEGABANGIRAS_EX" ]
 Baraja [Text:CardName v="GIRATINA_EX" ]
+Baraja [Text:CardName v="MARUYAKUDE" ]
+Baraja [Text:CardName v="TAIRENAR" ]
+Baraja [Text:CardName v="KINGDRA" ]
+Baraja [Text:CardName v="MEGAMAHOXY_EX" ]
+Baraja [Text:CardName v="MEGASHIBIRUDON_EX" ]
+Baraja [Text:CardName v="LUGIA_EX" ]
+Baraja [Text:CardName v="MEGASTARMIE_EX" ]
+Baraja [Text:CardName v="ALOLARAICHU" ]
+Baraja [Text:CardName v="GALARNYAIKING_EX" ]
 Baraja Venusaur ex (Genes Formidables)
 Baraja Charizard ex (Genes Formidables)
 Baraja Blastoise ex (Genes Formidables)
@@ -2721,6 +2782,9 @@ Baraja [Text:CardName v="MEGAGEKKOUGA_EX" ]
 Baraja [Text:CardName v="MEGABANGIRAS_EX" ]
 Baraja Recogemiel
 Baraja Brinconejo
+Baraja [Text:CardName v="LUGIA_EX" ]
+Baraja [Text:CardName v="MEGAMAHOXY_EX" ]
+Baraja [Text:CardName v="GIMA" ]
 Baraja de préstamo que puede usarse en partidas,\nincluso si no tienes todas las cartas incluidas en la\nbaraja.
 Baraja Venusaur ex (Genes Formidables)
 Baraja Charizard ex (Genes Formidables)
@@ -3000,6 +3064,7 @@ Partidas aleatorias (B4)
 Partidas aleatorias (B4a)
 Partidas aleatorias (B4b)
 Partidas aleatorias (C1)
+Partidas aleatorias (C2)
 Quemados󱀀Quemado
 Marco dorado
 Marco dorado que se aplica en álbumes, vitrinas\ny durante las partidas.
@@ -4420,6 +4485,23 @@ Entrenadores Promesa
 Estación Abandonada
 Mega-Mewtwo Y ex
 Conversor Genoma Y
+Mega-Victreebel ex
+Mirto
+Mega-Delphox ex
+Kingdra
+Mega-Starmie ex
+Piplup ex
+Mega-Eelektross ex
+Perrserker[Text:AdditionalName v="ADDITIONAL_NAME_Galar" type="region" space="pre" ] ex
+Dreepy
+Drakloak
+Dragapult
+Pluma Plateada󱀀Plumas Plateadas
+Bomba Gigante
+Naria
+Aza
+Joven Explorador
+Templo Sumergido
 En promociones
 En elecciones mágicas
 En misiones
@@ -4448,6 +4530,9 @@ Mega-Dragonite
 Clodsire
 Mega-Tyranitar
 Mega-Charizard
+Mega-Delphox
+Mega-Starmie
+Perrserker
 Rango Principiante 1
 Rango Principiante 2
 Rango Principiante 3
@@ -4933,14 +5018,17 @@ Emblema del rango Principiante 3 que se consigue\nen la temporada A3a de encuent
 Rango Principiante 3 temporada A3a
 Emblema del rango Principiante 4 que se consigue\nen la temporada A3a de encuentros clasificatorios.
 Rango Principiante 4 temporada A3a
+Emblema [Text:CardName v="POCHAMA" ]
 Emblema del rango Master Ball que se consigue\nen la temporada A3b de encuentros clasificatorios.
 Rango Master Ball temporada A3b
 Emblema de participación que se puede conseguir\nen el evento emblema Desfile de Ensueño.
 Emblema de participación Desfile de Ensueño
+Emblema [Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ]
 Emblema del rango Master Ball que se consigue\nal figurar en el top 10[C:Nnbsp ]000 de la temporada A3b\nde encuentros clasificatorios.
 Rango Master Ball TOP 10[C:Nnbsp ]000 temporada A3b
 Emblema de bronce que se puede conseguir en el\nevento emblema Desfile de Ensueño.
 Emblema de bronce Desfile de Ensueño
+Emblema [Text:CardName v="LUGIA" ] v.[C:Nbsp ]2
 Emblema del rango Master Ball que se consigue\nal figurar en el top 5000 de la temporada A3b\nde encuentros clasificatorios.
 Rango Master Ball TOP 5000 temporada A3b
 Emblema de plata que se puede conseguir en el\nevento emblema Desfile de Ensueño.
@@ -5167,12 +5255,20 @@ Emblema de oro que se puede conseguir en el\nevento emblema [Mst:ExpansionNameLo
 Emblema de oro [Mst:ExpansionNameLong v="EXPANSION_NAME_LONG_25"]
 Emblema del rango Principiante 1 que se consigue\nen la temporada A4b de encuentros clasificatorios.
 Rango Principiante 1 temporada A4b
+Emblema de participación que se puede conseguir\nen el evento emblema [Mst:PackName v="PACK_NAME_C2_1"].
+Emblema de participación [Mst:PackName v="PACK_NAME_C2_1"]
 Emblema del rango Principiante 2 que se consigue\nen la temporada A4b de encuentros clasificatorios.
 Rango Principiante 2 temporada A4b
+Emblema de bronce que se puede conseguir en el\nevento emblema [Mst:PackName v="PACK_NAME_C2_1"].
+Emblema de bronce [Mst:PackName v="PACK_NAME_C2_1"]
 Emblema del rango Principiante 3 que se consigue\nen la temporada A4b de encuentros clasificatorios.
 Rango Principiante 3 temporada A4b
+Emblema de plata que se puede conseguir en el\nevento emblema [Mst:PackName v="PACK_NAME_C2_1"].
+Emblema de plata [Mst:PackName v="PACK_NAME_C2_1"]
 Emblema del rango Principiante 4 que se consigue\nen la temporada A4b de encuentros clasificatorios.
 Rango Principiante 4 temporada A4b
+Emblema de oro que se puede conseguir en el\nevento emblema [Mst:PackName v="PACK_NAME_C2_1"].
+Emblema de oro [Mst:PackName v="PACK_NAME_C2_1"]
 Emblema del rango Master Ball que se consigue\nen la temporada B1 de encuentros clasificatorios.
 Rango Master Ball temporada B1
 Emblema del rango Master Ball que se consigue\nal figurar en el top 10[C:Nnbsp ]000 de la temporada B1\nde encuentros clasificatorios.
@@ -5433,6 +5529,26 @@ Rango Master Ball [Mst:CommonEventLabel v="COMMON_Master_TOP1000" ] temporada [M
 [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"]
 [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"]
 [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"]
+[Mst:MainRankName v="MAIN_RANK_NAME_MASTERBALL"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+Rango Master Ball [Mst:CommonEventLabel v="COMMON_Master_TOP10000"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+Rango Master Ball [Mst:CommonEventLabel v="COMMON_Master_TOP5000"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+Rango Master Ball [Mst:CommonEventLabel v="COMMON_Master_TOP1000"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_01"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_02"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_03"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_04"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Super_01"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Super_02"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Super_03"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Super_04"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_01"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_02"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_03"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_04"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_01"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
+[Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"] temporada [Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"]
 1 año
 Emblema conmemorativo del evento especial\n2025.
 Emblema evento especial 2025
@@ -5502,6 +5618,7 @@ B4a
 B4b
 C1
 SP1
+C2
 Genes Formidables
 La Isla Singular
 Pugna Espaciotemporal
@@ -5526,6 +5643,7 @@ La Ambición del [Mst:CommonGroupName v="COMMON_GROUP_NAME_1" ]
 Sobre Deluxe Mega
 Fusión Dual
 Sobre extraordinario Primeros Compañeros
+La Leyenda del Mar Plateado
 #MiColeccion
 #PokemonFavoritos
 #IlustracionesFavoritas
@@ -7087,12 +7205,53 @@ La energía de la megaevolución hace que su\ncuerpo desprenda un calor ardiente
 La megaevolución exacerba su agresividad.\nHace jirones al enemigo con sus\nextremidades en forma de guadañas.
 Los destellos de luz intermitente que emiten\nsus órganos luminosos aplacan el ánimo del rival,\nlo que le permite protegerse de enemigos fuertes.
 Sus potentes poderes hipnóticos no tienen\nrival. Aquellos a los que controla no recuerdan\nen absoluto haber estado sometidos a su voluntad.
+Si detecta algún movimiento a su alrededor,\nsea cuando sea, reacciona enseguida\nextendiendo sus finas lianas en esa dirección.
+Rezuma un fluido neutralizante que\nimpide que su propio ácido lo disuelva.
+Tiende a exaltarse con facilidad. Su temperatura\ncorporal también aumenta en exceso, por lo que\nexpulsa el calor por las orejas para calmarse.
+Posee un olfato muy desarrollado que\nemplea únicamente para buscar comida,\nactividad a la que dedica el día entero.
+Su nombre científico es Oddium viandantis.\nSe dice que, cuando cae la noche, puede llegar\na desplazarse hasta 300 m con sus dos raíces.
+El fluido que le cae lentamente de la boca\nno es saliva, sino una especie de néctar\nque utiliza para atraer a sus presas.
+Se ha vuelto diurno gracias a la influencia de la Piedra\nSolar. Le gusta bailar en lugares bañados por el sol.
+Almacena bayas dentro de su concha. Para evitar\nataques, se esconde inmóvil bajo las rocas.
+Hace de barrendero natural al ir devorándolo\ntodo, basura y podredumbre incluidas. Alrededor\nde su nido reina siempre la mayor pulcritud.
+Hace lo que sea por conseguir la victoria. Si el\nrival se descuida, aprovecha para asestarle un\ngolpe letal con sus pequeñas garras frontales.
+Este Pokémon de tipo Fantasma no es sino la\nreencarnación de las algas que flotan a la deriva\ny arrastran consigo vestigios de barcos hundidos.
+Agita la rama candente de la cola para enviar\nseñales a sus compañeros. En caso de peligro,\nla mueve describiendo una trayectoria circular.
+Genera calor consumiendo el gas inflamable que\nalmacena en su cuerpo. Los círculos amarillos del\nabdomen están particularmente calientes.
+Cuando genera calor, su temperatura corporal\nalcanza aproximadamente los 800 ºC. Usa el\ncuerpo a modo de látigo para lanzarse al ataque.
+Si es atacado por un enemigo, por muy\ngrande que sea, nada veloz a un lugar\nseguro gracias a su fornida aleta dorsal.
+En esta especie, es el macho quien se ocupa\nde cuidar a las crías, a las que defiende con sus\npúas venenosas de cualquiera que se les acerque.
+Se dice que duerme en el fondo del\nocéano para recargar energía y que\ncrea remolinos cuando despierta.
+Wailmer se come una tonelada de Wishiwashi\ncada día. Le gusta llamar la atención expulsando\nchorros de agua marina por su espiráculo.
+Puede dejar fuera de combate a sus\noponentes con el impacto de su enorme\ncuerpo al caer en el agua tras uno de sus saltos.
+Debido a su manifiesta debilidad cuando van\nsolos, han adquirido la capacidad de agruparse\nen bancos a la hora de enfrentarse a un enemigo.
+Se cree que Raichu adoptó esta forma en Alola\ndebido a las distintas condiciones topográficas,\nmeteorológicas y alimentarias de la región.
+Vive en lo más profundo del océano, donde\nya no alcanza la luz. Se comunica con los de\nsu especie emitiendo luces con las antenas.
+Las esferas luminiscentes con las que atrae\na sus presas son en realidad el resultado\nde la mutación parcial de su aleta dorsal.
+Come semillas continuamente para aplacar el\napetito, pero, cuando tiene demasiada hambre,\npierde los estribos y se pone hecho una furia.
+Atenaza a las presas con sus tentáculos en forma\nde velo y las sumerge a 8000 m de profundidad.
+Su cuerpo está compuesto en su mayor parte de\nagua salada. Crea su guarida con navíos hundidos.
+Este problemático Pokémon envía cualquier\nobjeto a lugares remotos mediante unos\nanillos que deforman el espacio.
+Surgen cuando el alma de alguien que haya\nmuerto en soledad posee un té a medio\nbeber. Aparecen en hoteles y residencias.
+Su cuerpo, hecho de té, tiene un sabor\nparticular pero agradable. Sin embargo,\nbeber demasiado puede resultar mortal.
+Se mueve girando una única extremidad.\nSe han avistado algunos ejemplares\ncapaces de hacerlo cabeza abajo.
+Al parecer, este misterioso Pokémon nació\na partir de una figurilla de barro creada por\nuna civilización de hace más de 20 000 años.
+Algunas partes de su cuerpo se volvieron\nmetálicas tras una larga convivencia con\naguerrida gente del mar.
+Con su cara inocente hace que el rival se confíe\ny, al bajar la guardia, le da un mordisco con sus\nenormes fauces del que no se puede liberar.
+Al atardecer, recorren en manada la superficie\nmarina a toda velocidad y juegan a darles\ngolpecitos a los Pokémon que hay en el agua.
+Vuela a 200 km/h. Si pierde un combate,\nel Dreepy que lo acompaña no dudará\nun segundo en emprender la huida.
+Es capaz de volver todo su cuerpo transparente\nal agudizar la mente. Los Dreepy que residen\nen sus cuernos también se vuelven invisibles.
+El son de un canto puro y cristalino\npuede despertarlo de su sueño durante\nsiete días una vez cada mil años.
 Hace girar un enorme shuriken a tal velocidad\nque queda suspendido en el aire, y se adhiere a él\nboca abajo para atacar por sorpresa al enemigo.
 Su poder psíquico ha incrementado su masa\nmuscular. Posee una fuerza de agarre de una\ntonelada y puede correr 100 m en dos segundos.
 La megaevolución lo vuelve aún más\nviolento que de costumbre. Es difícil\nsaber si oye las órdenes de su Entrenador.
 Vuela a velocidad supersónica. Las ondas\nde choque que provoca alzan en volandas\nal rival, al que remata con las garras.
 La energía de la megaevolución eleva su piedad\nhasta cotas inusitadas. Hace gala de una gran\ncompasión al dar el golpe de gracia a sus rivales.
 Aunque su cuerpo se ha encogido, el poder\ntan extraordinario que atesora le permite reducir\na escombros un rascacielos con solo pensarlo.
+Tras la megaevolución, el volumen de ácido\nha aumentado hasta llenarle la boca por\ncompleto. Si se descuida, le rebosa.
+Sus movimientos se han vuelto más humanos.\nSe desconoce si es para comunicarse con las\npersonas o si busca reemplazar a la humanidad.
+Genera diez veces más electricidad que antes de\nmegaevolucionar. Libera descargas a través de\nlos Eelektrik falsos creados con su secreción.
+Hechiza a su oponente controlando\nunas ramas llameantes y lo calcina\ncon una bola de fuego descomunal.
 Su alimentación se basa en partículas que\nflotan en la atmósfera. Dicen que el color de\nsu núcleo depende de la composición de estas.
 Sus desarrolladas y potentes mandíbulas\npueden triturar cualquier cosa, por lo que hasta\nsu propio Entrenador debe andarse con cuidado.
 Treecko tiene unos ganchos pequeños en las plantas de\nlos pies con los que puede escalar superficies verticales.\nEste Pokémon ataca dando un golpetazo con la cola.
@@ -7364,6 +7523,7 @@ Bun Toujo
 TOMATO MARKET
 ORBITALLINK Inc.
 Yoshiyuki Sadamoto
+Yoichi Takahashi
 Coming Soon
 Reduce en una hora el tiempo de recuperación de\nenergía mágica para realizar elecciones mágicas.\nSe consigue, por ejemplo, al completar misiones.
 Se puede usar para participar en algunas partidas\nindividuales o eventos. Este objeto hace que esas\npartidas vuelvan a estar disponibles más pronto.
@@ -7469,6 +7629,7 @@ Cupón de carta de promoción (sobre de promoción serie C vol. 1)
 Cupón de carta de promoción (evento botín bis PROMO 2026)
 Cupón de carta de promoción (evento elección mágica bis PROMO 2026)
 Cupón de sobre de mejora con 1 carta de rareza [Mst:Rarity v="RARITY_MSID_SSASR" ] garantizada󱀀Cupones de sobre de mejora con 1 carta de rareza [Mst:Rarity v="RARITY_MSID_SSASR" ] garantizada
+Cupón de carta de promoción (sobre de promoción serie C vol. 2)
 Cupón futuro
 Efecto cosmético burbujas azul claro
 Efecto cosmético burbujas rosas
@@ -7599,6 +7760,11 @@ Rango Ultra Ball
 Rango Master Ball
 Rango Poké Ball
 Rango Super Ball
+Completa C2: misión especial 1
+Completa C2: misiones especiales 1-3
+Completa C2: misiones especiales 1-5
+Completa C2: misiones especiales 1-7
+Completa C2: misiones especiales 1-10
 Usa energía de sobre para abrir [Num:Int id="0" max_length="3" ] sobre[Gr:Count p="s" ] de mejora
 Realiza [Num:Int id="0" max_length="3" ] [Gr:Count s="elección mágica" p="elecciones mágicas" ]
 Vincula tu cuenta Nintendo o tu cuenta de la tienda de aplicaciones
@@ -7635,6 +7801,11 @@ Encargo: ¡Juega [Num:Int id="0" max_length="3" ] partida[Gr:Count p="s" ref="0"
 Encargo: ¡Usa la elección mágica [Num:Int id="0" max_length="3" ] [Gr:Count s="vez" p="veces" ]!
 Comparte [Num:Int id="0" max_length="3" ] ve[Gr:Count s="z" p="ces" ] una carta deseada por la otra parte, o no presente en su índice de cartas
 [[2.ª semana]] Inicia sesión (día [Num:Int id="0" max_length="3" ])
+Hemos llegado a la isla donde se ha avistado a\n[Text:CardName v="LUGIA" ], según los informes. ¡Estoy impaciente por\nver qué nos depara!\n\n[C:Lsb ]¡Completa las misiones posteriores para\navanzar en la historia![C:Rsb ]
+Los Pokémon parecen estar divirtiéndose de lo\nlindo, ¡qué entrañable! Pero las nubes en torno\na aquella isla no auguran nada bueno...
+Nada más pisar tierra firme, ¡la isla nos ha\nrecibido con un hallazgo sublime!\nEsta [Text:CardName v="GINIRONOHANE" ] tan bella... ¿No será...?\n¡Venga, dirijámonos hacia el mar para investigar!
+¡Por aquí tiene que haber causado estragos una\ntormenta colosal!\nY solo se me ocurre un posible causante...\nSiento como el miedo se apodera de mí, pero\nno puedo rendirme ahora. ¡Vamos allá!
+[Text:CardName v="LUGIA" ] emana un aura tan serena y majestuosa en\nel mar... ¿Habrá causado realmente la tormenta?\nTener el honor de conocer a un Pokémon\nlegendario es un sueño hecho realidad.\n¡No hay mejor colofón para nuestra expedición!\n¡Contar con tu compañía ha sido una fortuna!
 Primera elección
 Electabuzz y Magmar
 Bosque Verde
@@ -8106,17 +8277,38 @@ Compañeros de Kalos
 Compañeros de Alola
 Compañeros de Galar
 Compañeros de Paldea
-Paso 5/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
-Paso 5/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
-Paso 1/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
-Paso 2/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
-Paso 3/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
-Paso 4/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
-Paso 1/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
-Paso 2/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
-Paso 3/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
-Paso 4/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] ([Mst:Rarity v="RARITY_MSID_IM" ])
+C2: Misión especial 1\nConsigue 5 cartas de La Leyenda del Mar Plateado
+Comienza la aventura
+C2: Misión especial 2\nLa playa de partida
+C2: Misión especial 3\n¡Zarpando a lomos de [Text:CardName v="LAPLACE" ]!
+Playa animada
+C2: Misión especial 4\nLa jungla frondosa
+C2: Misión especial 5\nLas ruinas allende el bosque
+Ruinas isleñas recónditas
+C2: Misión especial 6\nLos Pokémon cruzan los mares procelosos
+C2: Misión especial 7\nSombras acechantes del naufragio
+Tras la tempestad
+C2: Misión especial 8\nEl templo sumergido y silente
+C2: Misión especial 9\nBuceo abisal
+Paso 5/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
+Paso 5/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
+Paso 1/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
+Paso 2/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
+Paso 3/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
+Paso 4/5: El camino que lleva a [Text:CardName v="MEGAMEWTWOX_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
+Paso 1/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
+Paso 2/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
+Paso 3/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
+Paso 4/5: El camino que lleva a [Text:CardName v="PIKACHU_EX" ] [C:Lsb ][Mst:Rarity v="RARITY_MSID_IM" ][C:Rsb ]
 El Pokémon de dos tipos más fuerte (Psíquico/Lucha)
+C2: Misión especial 10\n[Text:CardName v="GINIRONOHANE" plural="1" ] que brillan en el mar 1
+[Text:CardName v="GINIRONOHANE" plural="1" ] que brillan en el mar 2
+Leyendas abisales
+Llamas hechizantes
+Museo La Leyenda del Mar Plateado 1
+Museo La Leyenda del Mar Plateado 2
+La gran aventura de [Text:CardName v="POCHAMA" ]
+¡El ataque implacable de [Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ]!
 Misiones de baraja
 Misiones de baraja
 Evento emblema\nGenes Formidables 1
@@ -8232,6 +8424,12 @@ Misiones de sobre de mejora:\n1 carta garantizada de rareza [Mst:Rarity v="RARIT
 Misiones de sobre de mejora: 1 carta garantizada de rareza [Mst:Rarity v="RARITY_MSID_SSASR" ]
 Misiones Eevee vii vii
 Misiones Eevee vii vii
+Evento cartas de promoción\ntemáticas: relevo de luz
+Evento cartas de promoción\ntemáticas: relevo de luz
+Misiones incentivadoras: La\nLeyenda del Mar Plateado
+Misiones incentivadoras: La\nLeyenda del Mar Plateado
+Misiones regalo de año\nnuevo
+Misiones regalo de año nuevo
 Principiante
 Avanzadas
 Diarias
@@ -8340,6 +8538,7 @@ Un sobre de mejora especial de la expansión\n[Mst:PackName v="PACK_NAME_B4a_1" 
 Un sobre de mejora de la expansión Sobre Deluxe\nMega.
 Un sobre de mejora de [Mst:CommonCharacterName v="COMMON_CARD_NAME_19" ] de la\nexpansión Fusión Dual.
 Un sobre de mejora de [Text:CardName v="PIKACHU" ] de la expansión\nFusión Dual.
+Un sobre de mejora de la expansión La Leyenda\ndel Mar Plateado.
 Un sobre particular que se puede conseguir\nen las misiones Pikachu pika pika.
 Un sobre muy particular que se puede conseguir\nen las misiones Pikachu pika pika.
 Un sobre particular que se puede conseguir\nen las misiones Eevee vii vii.
@@ -8370,6 +8569,7 @@ Un sobre de promoción del volumen 11 de la\nserie B.
 Un sobre de promoción del volumen 12 de la\nserie B.
 Un sobre de promoción del volumen 13 de la\nserie B.
 Un sobre de promoción del volumen 1 de la\nserie C.
+Un sobre de promoción del volumen 2 de la\nserie C.
 Un sobre extraordinario de la expansión Primeros\nCompañeros.
 1 carta garantizada\nde rareza [Mst:Rarity v="RARITY_MSID_RR" ]\no superior
 1 Pokémon ex\ngarantizado
@@ -8434,6 +8634,7 @@ La Ambición del [Mst:CommonGroupName v="COMMON_GROUP_NAME_1" ]
 Sobre Deluxe Mega
 Fusión Dual: [Mst:CommonCharacterName v="COMMON_CARD_NAME_19" ]
 Fusión Dual: [Text:CardName v="PIKACHU" ]
+La Leyenda del Mar Plateado
 Sobres Pikachu pika pika󱀀Sobre Pikachu pika pika
 Sobre Pikachu pika pika ex󱀀Sobres Pikachu pika pika ex
 Sobres Eevee vii vii󱀀Sobre Eevee vii vii
@@ -8464,6 +8665,7 @@ Sobre de promoción serie B vol. 11
 Sobre de promoción serie B vol. 12
 Sobre de promoción serie [Mst:SeriesName v="SERIES_NAME_2"] [Mst:CommonPackLabel v="COMMON_PACK_LABEL_013"]
 Sobre de promoción serie [Mst:SeriesName v="SERIES_NAME_3"] [Mst:CommonPackLabel v="COMMON_PACK_LABEL_001"]󱀀Sobres de promoción serie [Mst:SeriesName v="SERIES_NAME_3" ] [Mst:CommonPackLabel v="COMMON_PACK_LABEL_001" ]
+Sobres de promoción serie [Mst:SeriesName v="SERIES_NAME_3" ] [Mst:CommonPackLabel v="COMMON_PACK_LABEL_002" ]󱀀Sobre de promoción serie [Mst:SeriesName v="SERIES_NAME_3"] [Mst:CommonPackLabel v="COMMON_PACK_LABEL_002"]
 Sobre extraordinario Primeros Compañeros
 [Mst:Rarity v="RARITY_MSID_RR" ] o mayor garantizada
 Sobre normal
@@ -8558,6 +8760,7 @@ N.º 0068 Pokémon Superpoder Altura: 1,6 m Peso: 130,0 kg
 N.º 0069 Pokémon Flor Altura: 0,7 m Peso: 4,0 kg
 N.º 0070 Pokémon Atrapamoscas Altura: 1,0 m Peso: 6,4 kg
 N.º 0071 Pokémon Atrapamoscas Altura: 1,7 m Peso: 15,5 kg
+N.º 0071 Pokémon Atrapamoscas Altura: 4,5 m Peso: 125,5 kg
 N.º 0072 Pokémon Medusa Altura: 0,9 m Peso: 45,5 kg
 N.º 0073 Pokémon Medusa Altura: 1,6 m Peso: 55,0 kg
 N.º 0074 Pokémon Roca Altura: 0,4 m Peso: 20,0 kg
@@ -8620,6 +8823,7 @@ N.º 0118 Pokémon Pez Color Altura: 0,6 m Peso: 15,0 kg
 N.º 0119 Pokémon Pez Color Altura: 1,3 m Peso: 39,0 kg
 N.º 0120 Pokémon Estrella Altura: 0,8 m Peso: 34,5 kg
 N.º 0121 Pokémon Misterioso Altura: 1,1 m Peso: 80,0 kg
+N.º 0121 Pokémon Misterioso Altura: 2,3 m Peso: 80,0 kg
 N.º 0122 Pokémon Barrera Altura: 1,3 m Peso: 54,5 kg
 N.º 0122 Pokémon Danza Altura: 1,4 m Peso: 56,8 kg
 N.º 0123 Pokémon Mantis Altura: 1,5 m Peso: 56,0 kg
@@ -8745,6 +8949,7 @@ N.º 0227 Pokémon Coraza Ave Altura: 1,7 m Peso: 40,4 kg
 N.º 0228 Pokémon Siniestro Altura: 0,6 m Peso: 10,8 kg
 N.º 0229 Pokémon Siniestro Altura: 1,4 m Peso: 35,0 kg
 N.º 0229 Pokémon Siniestro Altura: 1,9 m Peso: 49,5 kg
+N.º 0230 Pokémon Dragón Altura: 1,8 m Peso: 152,0 kg
 N.º 0231 Pokémon Narizotas Altura: 0,5 m Peso: 33,5 kg
 N.º 0232 Pokémon Coraza Altura: 1,1 m Peso: 120,0 kg
 N.º 0233 Pokémon Virtual Altura: 0,6 m Peso: 32,5 kg
@@ -9154,6 +9359,7 @@ N.º 0601 Pokémon Engranaje Altura: 0,6 m Peso: 81,0 kg
 N.º 0602 Pokémon Electropez Altura: 0,2 m Peso: 0,3 kg
 N.º 0603 Pokémon Electropez Altura: 1,2 m Peso: 22,0 kg
 N.º 0604 Pokémon Electropez Altura: 2,1 m Peso: 80,5 kg
+N.º 0604 Pokémon Electropez Altura: 3,0 m Peso: 180,0 kg
 N.º 0605 Pokémon Cerebro Altura: 0,5 m Peso: 9,0 kg
 N.º 0606 Pokémon Cerebro Altura: 1,0 m Peso: 34,5 kg
 N.º 0607 Pokémon Vela Altura: 0,3 m Peso: 3,1 kg
@@ -9205,6 +9411,7 @@ N.º 0651 Pokémon Corazaespín Altura: 0,7 m Peso: 29,0 kg
 N.º 0652 Pokémon Corazaespín Altura: 1,6 m Peso: 90,0 kg
 N.º 0653 Pokémon Zorro Altura: 0,4 m Peso: 9,4 kg
 N.º 0654 Pokémon Zorro Altura: 1,0 m Peso: 14,5 kg
+N.º 0655 Pokémon Zorro Altura: 1,5 m Peso: 39,0 kg
 N.º 0655 Pokémon Zorro Altura: 1,5 m Peso: 39,0 kg
 N.º 0656 Pokémon Burburrana Altura: 0,3 m Peso: 7,0 kg
 N.º 0657 Pokémon Burburrana Altura: 0,6 m Peso: 10,9 kg
@@ -9287,6 +9494,7 @@ N.º 0718 Pokémon Equilibrio Altura: 1,2 m Peso: 33,5 kg
 N.º 0719 Pokémon Joya Altura: 0,7 m Peso: 8,8 kg
 N.º 0719 Pokémon Joya Altura: 1,1 m Peso: 27,8 kg
 N.º 0720 Pokémon Travesura Altura: 0,5 m Peso: 9,0 kg
+N.º 0720 Pokémon Genio Burlón Altura: 6,5 m Peso: 490,0 kg
 N.º 0721 Pokémon Vapor Altura: 1,7 m Peso: 195,0 kg
 N.º 0722 Pokémon Pluma Hoja Altura: 0,3 m Peso: 1,5 kg
 N.º 0723 Pokémon Pluma Filo Altura: 0,7 m Peso: 16,0 kg
@@ -9450,6 +9658,9 @@ N.º 0877 Pokémon Dos Caras Altura: 0,3 m Peso: 3,0 kg
 N.º 0878 Pokémon Broncefante Altura: 1,2 m Peso: 100,0 kg
 N.º 0879 Pokémon Broncefante Altura: 3,0 m Peso: 650,0 kg
 N.º 0884 Pokémon Aleación Altura: 1,8 m Peso: 40,0 kg
+N.º 0885 Pokémon Resentido Altura: 0,5 m Peso: 2,0 kg
+N.º 0886 Pokémon Cuidador Altura: 1,4 m Peso: 11,0 kg
+N.º 0887 Pokémon Furtivo Altura: 3,0 m Peso: 50,0 kg
 N.º 0891 Pokémon Kung-Fu Altura: 0,6 m Peso: 12,0 kg
 N.º 0892 Pokémon Kung-Fu Altura: 1,9 m Peso: 105,0 kg
 N.º 0892 Pokémon Kung-Fu Altura: 1,9 m Peso: 105,0 kg
@@ -9736,6 +9947,16 @@ Icono [Text:CardName v="TRIMMIEN" ] Corte Rombo
 Icono [Text:CardName v="TRIMMIEN" ] Corte Señorita
 Icono [Text:CardName v="TRIMMIEN" ] Corte Caballero
 Icono [Text:CardName v="TRIMMIEN" ] Corte Aristocrático
+Icono [Text:CardName v="LEPARDAS" ]
+Icono [Text:CardName v="KIREIHANA" ]
+Icono [Text:CardName v="DORAPULT" ]
+Icono [Text:CardName v="POCHAMA" ] v.[C:Nbsp ]2
+Icono [Mst:CommonCharacterName v="COMMON_CARD_NAME_31" ]
+Icono [Text:CardName v="CANARI" ]
+Icono [Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]
+Icono [Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ]
+Icono [Text:CardName v="HOERUKO" ]
+Icono [Text:CardName v="LANTERN" ]
 ¡Un placer conocerte!
 Soy principiante
 Me gustan los Pokémon monos
@@ -10062,6 +10283,20 @@ Fondo set tres cartas (C1): festividad invernal (vertical)
 Fondo set tres cartas (C1): festividad invernal (vertical)
 Fondo set tres cartas (C1): festividad invernal (horizontal)
 Fondo set tres cartas (C1): festividad invernal (horizontal)
+Fondo set tres cartas (C2): biombo dorado (vertical)
+Fondo set tres cartas (C2): biombo dorado (vertical)
+Fondo set tres cartas (C2): biombo dorado (horizontal)
+Fondo set tres cartas (C2): biombo dorado (horizontal)
+Fondo [Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ], [Text:CardName v="ALOLARAICHU" ] y [Text:CardName v="SURFUGO" ]
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ], [Text:CardName v="ALOLARAICHU" ] y [Text:CardName v="SURFUGO" ]
+Fondo firmamento titilante
+Firmamento titilante
+Fondo ganchillo
+Ganchillo
+Fondo [Text:CardName v="LUGIA" ]
+[Text:CardName v="LUGIA" ]
+Fondo [Text:CardName v="EIEVUI" ] 2027
+[Text:CardName v="EIEVUI" ] 2027
 Fondo sobre el que colocar las cartas en las\nvitrinas.
 Moneda Eevee
 Eevee
@@ -10173,6 +10408,11 @@ Moneda set especial 03
 Moneda [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"]
 Moneda [Text:CardName v="CHILI" ]
 Moneda [Text:CardName v="GANGAR" ]
+Moneda [Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]
+Moneda [Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ]
+Moneda [Text:CardName v="LUGIA" ]
+Moneda [Text:CardName v="POCHAMA" ] v.[C:Nbsp ]2
+Moneda [Text:CardName v="EIEVUI" ] v.[C:Nbsp ]3
 Moneda que se puede usar durante las partidas.\nPuedes seleccionarla desde tu baraja.
 Fundas Eevee
 Eevee
@@ -10281,6 +10521,15 @@ Fundas rango Master Ball temporada C1
 Fundas rango Master Ball TOP 10[C:Nnbsp ]000 temporada C1
 Fundas rango Master Ball TOP 5000 temporada C1
 Fundas rango Master Ball TOP 1000 temporada C1
+Fundas [Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]
+Fundas [Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ]
+Fundas [Text:CardName v="LUGIA" ]
+Fundas rango Master Ball temporada C2
+Fundas rango Master Ball TOP 10[C:Nnbsp ]000 temporada C2
+Fundas rango Master Ball TOP 5000 temporada C2
+Fundas rango Master Ball TOP 1000 temporada C2
+Fundas [Text:CardName v="POCHAMA" ] v.[C:Nbsp ]2
+Fundas [Text:CardName v="EIEVUI" ] 2027
 Accesorio en el que se meten las cartas.\nPuedes seleccionarlo desde tu baraja.
 Portada que se puede usar en los álbumes.
 Portada Eevee
@@ -10437,6 +10686,15 @@ Portada [Text:CardName v="PIKACHU" ] y amigos
 Portada [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"]
 Portada [Text:CardName v="CHILI" ] y [Mst:CommonCharacterName v="COMMON_CARD_NAME_22"]
 Portada set especial 03
+Portada La Leyenda del Mar Plateado: [Text:CardName v="LUGIA" ]
+Portada [Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]
+Portada [Text:CardName v="LUGIA" ]
+Portada [Text:CardName v="EIEVUI" ] 2027
+Portada playa animada
+Portada ruinas isleñas recónditas
+Portada tras la tempestad
+Portada leyendas abisales
+Portada pesadilla tóxica
 Tapete Eevee
 Eevee
 Tapete Meowth
@@ -10541,6 +10799,11 @@ Tapete [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"]
 Tapete [Text:CardName v="CHILI" ] y [Mst:CommonCharacterName v="COMMON_CARD_NAME_22"]
 Tapete set especial 03
 Tapete [Text:CardName v="GANGAR" ]
+Tapete [Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]
+Tapete [Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ]
+Tapete [Text:CardName v="LUGIA" ]
+Tapete [Text:CardName v="POCHAMA" ]
+Tapete [Text:CardName v="EIEVUI" ] 2027
 Accesorio que se coloca en la zona de juego\ndurante las partidas. Puedes seleccionarlo desde\ntu baraja.
 Pon [Num:Int max_length="2" ] Pokémon Básico[Gr:Count p="s" ] en juego.
 Pon [Num:Int max_length="2" ] Pokémon ex en juego.
@@ -10581,6 +10844,7 @@ B4
 B4a
 B4b SP
 C1
+C2
 Obtén al menos [Num:Int id="0" max_length="3" ] punto[Gr:Count p="s" ].
 Inflige al menos [Num:Int id="0" max_length="5" ] punto[Gr:Count p="s" ] de daño.
 Gana al menos [Num:Int id="0" max_length="3" ] partida[Gr:Count p="s" ].
@@ -11202,6 +11466,21 @@ Calcetines de Recluta del Team Rocket
 [Mst:CardCharacterName v="CARD_NAME_1183" ] (094/P-B)
 [Mst:CardCharacterName v="CARD_NAME_33" ] (101/P-B)
 [Mst:CardCharacterName v="CARD_NAME_583" ] (102/P-B)
+[Mst:PeripheralGoodsName v="PeripheralGoods_COIN_101180_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_PLAYMAT_100980_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_DECKSHIELD_101050_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_BOARD_101810_LUGIA" ]
+[Mst:PeripheralGoodsName v="PeripheralGoods_FILE_101440_LUGIA" ]
+[Mst:CardCharacterName v="CARD_NAME_1424" ] (017/P-C)
+[Mst:CardCharacterName v="CARD_NAME_17" ] (014/P-C)
+[Mst:CardCharacterName v="CARD_NAME_242" ] (019/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1425" ] (023/P-C)
+[Mst:CardCharacterName v="CARD_NAME_18" ] (015/P-C)
+[Mst:CardCharacterName v="CARD_NAME_19" ] (016/P-C)
+[Mst:CardCharacterName v="CARD_NAME_411" ] (018/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1345" ] (020/P-C)
+[Mst:CardCharacterName v="CARD_NAME_772" ] (021/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1122" ] (022/P-C)
 [Mst:CardCharacterName v="CARD_NAME_21" ] (060/P-A)
 [Mst:CardCharacterName v="CARD_NAME_87" ] (061/P-A)
 [Mst:CardCharacterName v="CARD_NAME_198" ] (062/P-A)
@@ -11271,6 +11550,8 @@ Pokélingote (de pago)[C:Nbsp ]×115 + accesorios [Text:CardName v="THUNDER" ], 
 Pokélingote (de pago) - segundo aniversario ×100
 Pokélingote (de pago) - segundo aniversario ×200
 Pokélingote (de pago) ×115 + accesorios [Text:CardName v="PIKACHU" ] y amigos
+Pokélingote (de pago)[C:Nbsp ]×115 + accesorios [Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]
+Pokélingote (de pago)[C:Nbsp ]×50 + accesorios [Text:CardName v="EIEVUI" ] 2027
 Pokélingote (de pago)[C:Nbsp ]×5 + 55 Pokélingotes (sin coste) extra. ¡Ofertón!
 Pokélingote (de pago)[C:Nbsp ]×35: ¡oferta de impulso para el nuevo sobre de mejora!
 Pokélingote (de pago)[C:Nbsp ]×35
@@ -11482,6 +11763,13 @@ Une [Num:Int id="1" max_length="2" ] Energía[Gr:Count p="s" ref="1" ][C:Nbsp ][
 Puedes usar esta carta solo si tienes [Num:Int id="0" max_length="1" ] o más Pokémon de diferentes tipos en juego.\n\nCambia tu Pokémon Activo por 1 de tus Pokémon en Banca.
 Una vez durante el turno de cada jugador, ese jugador puede usar este efecto. Lanza 1[C:Nbsp ]moneda. Si sale cara, roba [Num:Int id="0" max_length="2" ] carta[Gr:Count p="s" ref="0" ].
 Mueve todas las Energías[C:Nbsp ][Img:Element id="1" ] de 1 de tus Pokémon[C:Nbsp ][Img:Element id="0" ] en Banca a tu [Text:CardName id="2" ] en el Puesto Activo.
+Durante este turno, los ataques de tu [Text:CardName id="0" ] o tu [Text:CardName id="1" ] cuestan [Num:Int id="3" max_length="2" ] Energía[Gr:Count p="s" ref="3" ][C:Nbsp ][Img:Element id="2" ] menos.
+Une [Num:Int id="1" max_length="2" ] Energía[Gr:Count p="s" ref="1" ][C:Nbsp ][Img:Element id="0" ] de tu pila de descartes a tu [Text:CardName id="2" ] Activo.
+Si esta carta está unida a un Pokémon, descártala al final del turno de tu rival.\n\nSi el Pokémon al que está unida esta carta está en el Puesto Activo y recibe [Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño o más de un ataque de los Pokémon de tu rival, el Pokémon Atacante sufre [Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño.
+Pon [Num:Int id="1" max_length="2" ] Pokémon[C:Nbsp ][Img:Element id="0" ] Básico[Gr:Count p="s" ref="1" ] aleatorio[Gr:Count p="s" ref="1" ] de tu baraja en tu mano.
+Lanza 1[C:Nbsp ]moneda. Si sale cara, durante este turno los ataques de tu [Text:CardName id="0" ] o tu [Text:CardName id="1" ] hacen [Ctrl:NoBreak ]+[Num:Int id="2" max_length="3" ] puntos[/Ctrl:NoBreak] de daño al Pokémon Activo de tu rival.
+Durante el próximo turno de tu rival, los ataques de los Pokémon de tu rival hacen [C:Nbh ][Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño a todos tus Pokémon Básicos.
+Evita todo el daño infligido a los Pokémon en Banca [Ctrl:Italic ](tanto tuyos como de tu rival)[/Ctrl:Italic] por los ataques y habilidades del rival.
 Herramienta Pokémon
 Objeto (Fósil)
 Objeto
@@ -11531,6 +11819,8 @@ Gana la partida en 14 turnos o menos.
 Gana la partida sin que tu rival consiga ningún punto.
 [Mst:ActivityMissionsDescription]
 [Mst:AdditionalName]
+[Mst:ArtworkMissionsClearConditionText]
+[Mst:ArtworkMissionsFlavor]
 [Mst:BotNameNoTranslation]
 [Mst:CardAbilityDescription]
 [Mst:CardAbilityName]
@@ -12154,7 +12444,7 @@ Los ataques del rival hacen [C:Nbh ][Num:Int id="0" max_length="3" ][C:Nbsp ]pun
 No se pueden jugar cartas de Partidario.
 La Energía [Mst:EnergyTypeName id="1" ] unida a\n[Mst:EnergyTypeNamePokemon id="0" ]\nproporciona 2 Energías.
 No se pueden jugar Pokémon de la mano para\nhacer evolucionar al Pokémon Activo.
-Los ataques de [Text:CardName id="0" ], [Text:CardName id="1" ] y\n[Text:CardName id="2" ] hacen +[Num:Int id="3" max_length="3" ][C:Nbsp ]puntos de daño\nal Pokémon Activo del rival.
+Los ataques de [Text:CardName id="0" ], [Text:CardName id="1" ] o\n[Text:CardName id="2" ] hacen +[Num:Int id="3" max_length="3" ][C:Nbsp ]puntos de daño\nal Pokémon Activo del rival.
 Los ataques hacen +[Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño al\nPokémon Activo del rival.
 El Coste de Retirada es de [Num:Int id="0" max_length="2" ] Energía[Gr:Count p="s" ] menos.
 Evita todo el daño y todos los efectos de\nlos ataques.
@@ -12232,7 +12522,7 @@ Pasará a estar [Text:SpecialCondition id="0" style="plain" ] si se une Energía
 No tiene ninguna Debilidad.
 Los ataques le hacen [C:Nbh ][Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño;\nno tiene ninguna Debilidad.
 No se ha podido obtener ningún punto.
-Los ataques de [Text:CardName id="0" ] y\n[Text:CardName id="1" ] hacen +[Num:Int id="2" max_length="3" ][C:Nbsp ]puntos\nde daño a los Pokémon del rival.
+Los ataques de [Text:CardName id="0" ] o\n[Text:CardName id="1" ] hacen +[Num:Int id="2" max_length="3" ][C:Nbsp ]puntos\nde daño a los Pokémon del rival.
 Si [Text:CardName id="0" ] o [Text:CardName id="1" ] fuese a\nquedar Fuera de Combate por un ataque,\nsus PS restantes pasan a ser [Num:Int id="2" max_length="3" ].
 El Coste de Retirada es de [Num:Int id="0" max_length="2" ] Energía[Gr:Count p="s" ] más.
 Los ataques de los Pokémon del rival le hacen\n[C:Nbh ][Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño.
@@ -12299,12 +12589,19 @@ No hay ningún Pokémon cuya Energía se\npueda mover.
 Elige un Pokémon cuya Energía unida quieras\nmover.
 ¿Confirmas el movimiento de Energía?
 Evita todo el daño y todos los efectos de los\nataques usados por los Pokémon del rival.
-Los ataques de [Text:CardName id="0" ], [Text:CardName id="1" ]\ny [Text:CardName id="2" ] hacen +[Num:Int id="3" max_length="3" ][C:Nbsp ]puntos\nde daño a los Pokémon del rival.
+El coste de Energía[C:Nbsp ][Mst:EnergyTypeName id="2" ] de los ataques de\n[Text:CardName id="0" ] y [Text:CardName id="1" ] se reduce en [Num:Int id="3" max_length="2" ].
+Los ataques de [Text:CardName id="0" ], [Text:CardName id="1" ]\no [Text:CardName id="2" ] hacen +[Num:Int id="3" max_length="3" ][C:Nbsp ]puntos\nde daño a los Pokémon del rival.
+No quedan cartas en la pila de descartes.
 [Text:AttackName id="0" ] hace [C:Nbh ][Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño.
+No puede obtener ningún punto.
+Quedará Fuera de Combate al final del\npróximo turno del rival.
 Lanza [Num:Int id="1" max_length="2" ][C:Nbsp ]moneda[Gr:Count p="s" ref="1" ] más para\n[Text:AttackName id="0" ].
+No puede unir Herramientas Pokémon de la\nmano.
 Elige a qué [Num:Int id="1" visible="0" max_length="1" ]Pokémon quieres unir [Num:Int id="0" visible="0" max_length="1" ]Energía[Gr:Count p="s" ref="0" ].
 Lanza 1 moneda cuando quede Fuera de\nCombate. Si sale cara, tu rival no puede\nobtener ningún punto por ello.
+Los ataques de los Pokémon del rival hacen\n[C:Nbh ][Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño a los Pokémon Básicos\ndel jugador.
 Los ataques de [Text:CardName id="0" ]\nhacen +[Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño al Pokémon\nActivo del rival.
+Evita todo el daño infligido a los Pokémon en\nBanca por los ataques y habilidades del rival.
 Pon un Pokémon Básico en el Puesto Activo.
 Solo puedes elegir Pokémon Básicos.
 Pon un Pokémon en juego.
@@ -12345,7 +12642,7 @@ Se ha cambiado el tipo de la próxima Energía.
 No se ha devuelto la carta porque la mano\nestá llena.
 Elige el Pokémon del que quieres mover el\ndaño.
 No se puede usar [Text:AttackName id="0" ].
-Los ataques de [Text:CardName id="0" ] y [Text:CardName id="1" ]\nhacen +[Num:Int id="2" max_length="3" ][C:Nbsp ]puntos de daño al Pokémon\nActivo del rival.
+Los ataques de [Text:CardName id="0" ] o [Text:CardName id="1" ]\nhacen +[Num:Int id="2" max_length="3" ][C:Nbsp ]puntos de daño al Pokémon\nActivo del rival.
 Ha obtenido +[Num:Int id="0" max_length="3" ][C:Nbsp ]PS.
 Los ataques de [Mst:EnergyTypeNamePokemon id="0" ]\ny [Mst:EnergyTypeNamePokemon id="1" ] le hacen\n[C:Nbh ][Num:Int id="2" max_length="3" ] puntos de daño.
 Evita todos los efectos de los ataques usados\npor los Pokémon del rival.
@@ -12419,14 +12716,14 @@ No puede atacar.
 No se pueden jugar cartas de Partidario.
 Los ataques hacen -[Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño.
 Se lanza una moneda al atacar. Si sale cruz, el ataque no se lleva a cabo.
-Los ataques de [Text:CardName id="0" ], [Text:CardName id="1" ] y [Text:CardName id="2" ] hacen +[Num:Int id="3" max_length="3" ][C:Nbsp ]puntos de daño al Pokémon Activo del rival.
+Los ataques de [Text:CardName id="0" ], [Text:CardName id="1" ] o [Text:CardName id="2" ] hacen +[Num:Int id="3" max_length="3" ][C:Nbsp ]puntos de daño al Pokémon Activo del rival.
 Los ataques hacen +[Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño al Pokémon Activo del rival.
 El Coste de Retirada es de [Num:Int id="0" max_length="2" ] Energía[Gr:Count p="s" ] menos.
 La Energía [Mst:EnergyTypeName id="1" ] unida a [Mst:EnergyTypeNamePokemon id="0" ] proporciona 2 Energías.
 No se pueden jugar Pokémon de la mano para hacer evolucionar al Pokémon Activo.
 [Text:AttackName id="0" ] hace +[Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño.
 No se puede usar [Text:AttackName id="0" ].
-Los ataques de [Text:CardName id="0" ] y [Text:CardName id="1" ] hacen +[Num:Int id="2" max_length="3" ][C:Nbsp ]puntos de daño al Pokémon Activo del rival.
+Los ataques de [Text:CardName id="0" ] o [Text:CardName id="1" ] hacen +[Num:Int id="2" max_length="3" ][C:Nbsp ]puntos de daño al Pokémon Activo del rival.
 Ha obtenido +[Num:Int id="0" max_length="3" ][C:Nbsp ]PS.
 Los ataques de [Mst:EnergyTypeNamePokemon id="0" ] y [Mst:EnergyTypeNamePokemon id="1" ] le hacen [C:Nbh ][Num:Int id="2" max_length="3" ][C:Nbsp ]puntos de daño.
 Evita todos los efectos de los ataques usados por los Pokémon del rival.
@@ -12473,7 +12770,7 @@ Evita todo el daño infligido por ataques de [Text:EvolutionPokemon plural="1" s
 Pasará a estar [Text:SpecialCondition id="0" style="plain" ] si se une Energía del área de Energía.
 No tiene ninguna Debilidad.
 Los ataques le hacen [C:Nbh ][Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño; no tiene ninguna Debilidad.
-Los ataques de [Text:CardName id="0" ] y [Text:CardName id="1" ] hacen [Ctrl:NoBreak ]+[Num:Int id="2" max_length="3" ] puntos[/Ctrl:NoBreak] de daño a los Pokémon del rival.
+Los ataques de [Text:CardName id="0" ] o [Text:CardName id="1" ] hacen [Ctrl:NoBreak ]+[Num:Int id="2" max_length="3" ] puntos[/Ctrl:NoBreak] de daño a los Pokémon del rival.
 Si [Text:CardName id="0" ] o [Text:CardName id="1" ] fuese a quedar Fuera de Combate por un ataque, sus PS restantes pasan a ser [Num:Int id="2" max_length="3" ].
 El Coste de Retirada es de [Num:Int id="0" max_length="2" ] Energía[Gr:Count p="s" ] más.
 Los ataques de los Pokémon del rival le hacen [C:Nbh ][Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño.
@@ -12513,11 +12810,17 @@ Puede tener hasta [Num:Int id="0" max_length="2" ] cartas de Herramienta Pokémo
 Si se lanza cualquier moneda para un efecto de la carta de Entrenador del jugador, puede volver a lanzar esas monedas de nuevo.
 Se elige [Num:Int id="1" max_length="2" ][C:Nbsp ]ve[Gr:Count s="z" p="ces" ref="1" ] más a un Pokémon del rival para el ataque [Text:AttackName id="0" ].
 Al final del próximo turno del rival, deja Fuera de Combate [Num:Int id="0" visible="0" max_length="1" ][Gr:Count s="al" p="a los" ] Pokémon [Gr:Count s="del" p="de los" ] puesto[Gr:Count p="s" ref="0" ] elegido[Gr:Count p="s" ref="0" ].
-Los ataques de [Text:CardName id="0" ], [Text:CardName id="1" ] y [Text:CardName id="2" ] hacen [Ctrl:NoBreak ]+[Num:Int id="3" max_length="3" ] puntos[/Ctrl:NoBreak] de daño a los Pokémon del rival.
+El coste de Energía[C:Nbsp ][Mst:EnergyTypeName id="2" ] de los ataques de [Text:CardName id="0" ] y [Text:CardName id="1" ] se reduce en [Num:Int id="3" max_length="2" ].
+Los ataques de [Text:CardName id="0" ], [Text:CardName id="1" ] o [Text:CardName id="2" ] hacen [Ctrl:NoBreak ]+[Num:Int id="3" max_length="3" ] puntos[/Ctrl:NoBreak] de daño a los Pokémon del rival.
 [Text:AttackName id="0" ] hace [C:Nbh ][Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño.
+No puede obtener ningún punto.
+Quedará Fuera de Combate al final del próximo turno del rival.
 Lanza [Num:Int id="1" max_length="2" ][C:Nbsp ]moneda[Gr:Count p="s" ref="1" ] más para [Text:AttackName id="0" ].
+No puede unir Herramientas Pokémon de la mano.
 Lanza 1 moneda cuando quede Fuera de Combate. Si sale cara, tu rival no puede obtener ningún punto por ello.
+Los ataques de los Pokémon del rival hacen [C:Nbh ][Num:Int id="0" max_length="3" ][C:Nbsp ]puntos de daño a los Pokémon Básicos del jugador.
 Los ataques de [Text:CardName id="0" ] hacen +[Num:Int id="1" max_length="3" ][C:Nbsp ]puntos de daño al Pokémon Activo del rival.
+Evita todo el daño infligido a los Pokémon en Banca por los ataques y habilidades del rival.
 Pila de descartes de tu rival
 Tu pila de descartes
 No hay cartas descartadas.
@@ -13719,6 +14022,7 @@ Esta misión no ofrece ninguna recompensa.
 Recompensa
 Afrontar
 Completar
+Se desbloquea al\ncompletar la misión.
 Detalles de la misión
 Se han actualizado las misiones.\nSe va a regresar a la pantalla del título.
 Vale

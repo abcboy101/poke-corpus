@@ -144,6 +144,10 @@
 只要這隻寶可夢在場上，自己的寶可夢使用的招式「[Text:AttackName id="0"]」擲硬幣的次數增加[Num:Int id="1" max_length="2"]次。
 在自己的回合，當從手牌使出這張卡並完成進化時，可使用[Ctrl:NoBreak]1次[/Ctrl:NoBreak]。從自己的牌庫隨機將[Ctrl:NoBreak][Num:Int id="1" max_length="1" ]張[/Ctrl:NoBreak]「[Text:CardName id="0" ]」放置於備戰區。
 只要這隻寶可夢在場上，自己的所有[Img:Element id="0" ]寶可夢受到對手的寶可夢招式的傷害-[Num:Int id="1" max_length="3" ]點。這個特性不會重複。
+在自己的回合時，可使用1次。對手有受到傷害的所有寶可夢受到[Ctrl:NoBreak ][Num:Int id="0" max_length="3" ]點[/Ctrl:NoBreak]傷害。
+只要這隻寶可夢在場上，自己的[Ctrl:Bold]基礎[/Ctrl:Bold]寶可夢使用的招式，對對手的戰鬥寶可夢造成的傷害[Ctrl:NoBreak ]+[Num:Int id="0" max_length="3" ]點。[/Ctrl:NoBreak]
+只要這隻寶可夢在場上，雙方玩家無法從手牌附上「寶可夢道具」卡。
+在自己的回合時，可使用1次。從自己的牌庫抽出[Ctrl:NoBreak ][Num:Int id="0" max_length="2" ]張卡。[/Ctrl:NoBreak]
 粉療
 芳香陷阱
 反擊
@@ -320,6 +324,11 @@ POWER
 反擊回去
 金屬聯防
 免疫
+滲傷鱗粉
+陷阱之軀
+順風聲援
+泥偶封印
+音速抽出
 拂曉之翼
 阿羅拉
 雨水的樣子
@@ -682,6 +691,14 @@ POWER
 在下個自己的回合，這隻寶可夢「[Text:AttackName id="0" ]」的傷害-[Num:Int id="1" max_length="3" ]點。
 將這隻寶可夢身上的能量，全部以任意方式改附於備戰寶可夢身上。
 增加自己已經獲得的分數×[Num:Int id="0" max_length="3" ]點傷害。
+擲1次硬幣若為正面，則從自己的棄牌區隨機將[Num:Int id="0" max_length="2" ]張卡牌加入手牌。
+造成這隻寶可夢身上的[Img:Element id="0" ]能量的數量×[Num:Int id="1" max_length="3" ]點傷害。
+在這個回合，若從備戰區將這隻寶可夢放置於戰鬥場，則將對手的戰鬥寶可夢[Ctrl:Bold][Text:SpecialCondition id="0" ][/Ctrl:Bold]。
+雙方玩家各從牌庫抽出[Num:Int id="0" max_length="2" ]張卡。
+查看對手所有手牌的正面，造成其中訓練家卡的張數×[Num:Int id="0" max_length="3" ]點傷害。
+在下個對手的回合，對手無法得分。
+將這隻寶可夢身上的能量全部丟棄。在下個對手的回合結束時，將受到這個招式的寶可夢[Ctrl:Bold]昏厥[/Ctrl:Bold]。
+對手的[Num:Int id="0" max_length="1" ]隻寶可夢受到[Num:Int id="1" max_length="3" ]點傷害。
 藤鞭
 飛葉快刀
 超級吸取
@@ -1833,6 +1850,39 @@ V型火焰
 必殺金勾臂
 超能爆破
 蠱惑
+劇毒酸液
+閃焰射擊
+探尋氣味
+雙重鞭打
+盔甲壓制
+推倒
+誘導火球
+神秘閃焰
+高溫爬蟲
+銳利鰭
+水暴流
+銀河拳擊
+淘氣泡沫
+麻麻衝浪
+水流電光
+電磁波
+雷電加農炮
+三連撞
+力量劫持
+魔神之手
+雙雙抽出
+靈騷
+正拳突
+神勇撲救劈
+沙之陰森
+猛擊在地
+毒液
+嚓喀銳爪
+破滅之願
+龍之頭擊
+龍箭
+海神風暴
+擊倒
 [Ctrl:Bold]睡眠[/Ctrl:Bold]
 將[Num:Int id="0" max_length="2" ]個能量附於自己的寶可夢身上。
 對戰特效：皮卡丘剪影
@@ -1968,6 +2018,8 @@ V型火焰
 [Mst:CommonGroupName v="COMMON_GROUP_NAME_1"]的野心 勳章活動
 雙元融合 勳章活動
 雙元融合（C1）限定對戰
+銀海傳說 勳章活動
+銀海傳說（C2）＆C1限定對戰
 卡咪龜牌組（最強的基因）
 妙蛙草牌組（最強的基因）
 火恐龍牌組（最強的基因）
@@ -2523,6 +2575,15 @@ V型火焰
 [Text:CardName v="MEGAGEKKOUGA_EX" ]牌組
 [Text:CardName v="MEGABANGIRAS_EX" ]牌組
 [Text:CardName v="GIRATINA_EX" ]牌組
+[Text:CardName v="MARUYAKUDE" ]牌組
+[Text:CardName v="TAIRENAR" ]牌組
+[Text:CardName v="KINGDRA" ]牌組
+[Text:CardName v="MEGAMAHOXY_EX" ]牌組
+[Text:CardName v="MEGASHIBIRUDON_EX" ]牌組
+[Text:CardName v="LUGIA_EX" ]牌組
+[Text:CardName v="MEGASTARMIE_EX" ]牌組
+[Text:CardName v="ALOLARAICHU" ]牌組
+[Text:CardName v="GALARNYAIKING_EX" ]牌組
 妙蛙花ex牌組（最強的基因）
 噴火龍ex牌組（最強的基因）
 水箭龜ex牌組（最強的基因）
@@ -2721,6 +2782,9 @@ V型火焰
 [Text:CardName v="MEGABANGIRAS_EX" ]牌組
 採蜜牌組
 兔兒跳牌組
+[Text:CardName v="LUGIA_EX" ]牌組
+[Text:CardName v="MEGAMAHOXY_EX" ]牌組
+[Text:CardName v="GIMA" ]牌組
 可用來對戰的租用牌組。\n即使未持有包含在牌組中的卡牌，\n也可在對戰使用。
 妙蛙花ex牌組（最強的基因）
 噴火龍ex牌組（最強的基因）
@@ -3000,6 +3064,7 @@ Vickie
 隨機對戰（B4a）
 隨機對戰（B4b）
 隨機對戰（C1）
+隨機對戰（C2）
 [Ctrl:Bold]灼傷[/Ctrl:Bold]
 金邊
 可在收藏冊／收藏板／\n對戰中顯示的金邊。
@@ -4420,6 +4485,23 @@ Vickie
 蕭條的休息站
 超級超夢Yex
 基因轉換器Y
+超級大食花ex
+阿戴克
+超級妖火紅狐ex
+刺龍王
+超級寶石海星ex
+波加曼ex
+超級麻麻鰻魚王ex
+[Text:AdditionalName v="ADDITIONAL_NAME_Galar" type="region" space="post" ]喵頭目ex
+多龍梅西亞
+多龍奇
+多龍巴魯托
+銀色之羽
+巨型炸彈
+卡娜莉
+越橘
+年輕調查員
+沉沒的神殿
 透過活動獲得
 透過得卡挑戰獲得
 透過任務獲得
@@ -4448,6 +4530,9 @@ Vickie
 土王
 超級班基拉斯
 超級噴火龍
+超級妖火紅狐
+超級寶石海星
+喵頭目
 新手級1
 新手級2
 新手級3
@@ -4933,14 +5018,17 @@ TOP10000
 賽季A3a 新手級3
 可在「級別對戰賽 賽季A3a」獲得的\n新手級4勳章。
 賽季A3a 新手級4
+[Text:CardName v="POCHAMA" ]（勳章）
 可在「級別對戰賽 賽季A3b」獲得的\n大師球級勳章。
 賽季A3b 大師球級
 可在「幻夢遊行 勳章活動」獲得的\n參加獎勳章。
 幻夢遊行 勳章活動 參加獎
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"]（勳章）
 在「級別對戰賽 賽季A3b」\n進入排名TOP10000\n即可獲得的大師球級勳章。
 賽季A3b 大師球級（TOP10000）
 可在「幻夢遊行 勳章活動」獲得的\n銅獎勳章。
 幻夢遊行 勳章活動 銅獎
+[Text:CardName v="LUGIA" ]Ver.2（勳章）
 在「級別對戰賽 賽季A3b」\n進入排名TOP5000\n即可獲得的大師球級勳章。
 賽季A3b 大師球級（TOP5000）
 可在「幻夢遊行 勳章活動」獲得的\n銀獎勳章。
@@ -5167,12 +5255,20 @@ TOP10000
 [Mst:ExpansionNameLong v="EXPANSION_NAME_LONG_25"] 勳章活動 金獎
 可在「級別對戰賽 賽季A4b」獲得的\n新手級1勳章。
 賽季A4b 新手級1
+可在「[Mst:PackName v="PACK_NAME_C2_1" ] 勳章活動」獲得的\n參加獎勳章。
+[Mst:PackName v="PACK_NAME_C2_1"] 勳章活動 參加獎
 可在「級別對戰賽 賽季A4b」獲得的\n新手級2勳章。
 賽季A4b 新手級2
+可在「[Mst:PackName v="PACK_NAME_C2_1" ] 勳章活動」獲得的\n銅獎勳章。
+[Mst:PackName v="PACK_NAME_C2_1"] 勳章活動 銅獎
 可在「級別對戰賽 賽季A4b」獲得的\n新手級3勳章。
 賽季A4b 新手級3
+可在「[Mst:PackName v="PACK_NAME_C2_1" ] 勳章活動」獲得的\n銀獎勳章。
+[Mst:PackName v="PACK_NAME_C2_1"] 勳章活動 銀獎
 可在「級別對戰賽 賽季A4b」獲得的\n新手級4勳章。
 賽季A4b 新手級4
+可在「[Mst:PackName v="PACK_NAME_C2_1" ] 勳章活動」獲得的\n金獎勳章。
+[Mst:PackName v="PACK_NAME_C2_1"] 勳章活動 金獎
 可在「級別對戰賽 賽季B1」獲得的\n大師球級勳章。
 賽季B1 大師球級
 在「級別對戰賽 賽季B1」\n進入排名TOP10000\n即可獲得的大師球級勳章。
@@ -5433,6 +5529,26 @@ TOP10000
 賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"]
 賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"]
 賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:MainRankName v="MAIN_RANK_NAME_MASTERBALL"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] 大師球級（[Mst:CommonEventLabel v="COMMON_Master_TOP10000"]）
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] 大師球級（[Mst:CommonEventLabel v="COMMON_Master_TOP5000"]）
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] 大師球級（[Mst:CommonEventLabel v="COMMON_Master_TOP1000"]）
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_01"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_02"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_03"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_04"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_01"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_02"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_03"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_04"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_01"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_02"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_03"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_04"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_01"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"]
+賽季[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"]
 1週年
 特別活動2025的紀念勳章。
 特別活動2025（勳章）
@@ -5502,6 +5618,7 @@ B4a
 B4b
 C1
 SP1
+C2
 最強的基因
 幻遊島
 時空激鬥
@@ -5526,6 +5643,7 @@ SP1
 高級擴充包MEGA
 雙元融合
 特別包 最初的夥伴
+銀海傳說
 #我的收藏
 #喜歡的寶可夢
 #我的最愛的插畫
@@ -7087,12 +7205,53 @@ SP1
 性情比超級進化之前\n更加兇暴。會用雙臂的\n鐮刀把敵人切成碎片。
 會閃爍發光體讓對手\n提不起勁，從而保護\n自己免受強敵襲擊。
 由於牠的催眠術過於強大，\n導致被操控的對手會失去\n在那前後的記憶。
+只要周圍有會動的東西，\n不論何時都會立即作出反應，\n將細細的藤蔓伸往該處去。
+由於牠同時也會分泌\n消除溶解液效果的液體，\n因此自己不會被溶化。
+擁有容易亢奮的性情。\n由於體溫也容易變得過高，\n因此會從耳朵散熱來冷靜下來。
+一整天都在覓食。\n雖然擁有優秀的嗅覺，\n但卻只被用在覓食上。
+別名謎行草。\n據說每到夜裡，牠會用２條根\n走上長達３００公尺的距離。
+從口中緩緩滲出的不是口水，\n而是類似花蜜的汁液，\n被牠用來引誘獵物接近。
+在日之石的影響下，\n變成了會在白天活動。\n喜歡在暖暖的陽光下跳舞。
+甲殼裡儲存著樹果。\n為了避免受到襲擊，\n會一動不動地躲在岩石下面。
+無論是腐爛的東西還是垃圾\n都能吃光光，是大自然的清道夫。\n巢穴附近總是保持乾淨。
+為了勝利不擇手段。\n會看準敵人疏忽的時機，\n用前腳上的小爪子解決對方。
+在海底飄蕩的海藻\n吸收了沉船的零件後\n轉生而成的幽靈寶可夢。
+會揮動尾巴的樹枝點燃的\n火焰，向夥伴發送信號。\n身陷危險時會轉動樹枝畫圈。
+靠儲存在體內的可燃氣體\n來發熱。熱度最高的是\n腹部的黃色部分。
+發熱時的體溫大約有８００度。\n會像鞭子那樣彎曲身體，\n朝著敵人彈跳過去。
+即使被體型大的對手襲擊，\n也能操控發達的背鰭，\n在水中自由自在地逃跑。
+是由雄性來養育孩子。\n育兒時會用帶有劇毒的刺\n趕走靠近牠們的對象。
+似乎會在深海的海底沉睡，\n藉此積蓄自身的力量。據說，\n當牠醒來就會刮起龍捲風。
+把喝入的海水從眼睛上方的\n鼻孔中噴出來吸引他人。\n每天要吃１噸弱丁魚。
+有時會讓大大的身體\n在波浪上跳躍，藉此\n製造出衝擊讓對手昏迷。
+單獨１隻十分弱小，\n所以學會了透過群體行動，\n來對抗敵人的能力。
+人們認為，牠會進化成這個樣子，\n是受到了阿羅拉地區的氣候、\n風土以及食物的影響。
+在光線無法觸及的海底生活。\n讓觸手發光來與夥伴們交流。
+為了引誘食物上門而\n發出耀眼亮光的部分，\n是由背鰭的一部分變化而成。
+總是靠吃種子來抑制飢餓感。\n但若是餓肚子餓過了頭，\n就會心煩意亂，變得粗暴。
+會用薄紗般的手腳\n纏住獵物，將對手拖進\n８０００公尺深的海中。
+身體的絕大部分都由\n與海水相同的成分組成。\n會把沉船當成自己的城堡。
+用扭曲空間的圓環\n將各種東西扔到遠處的\n麻煩製造者。
+死於孤獨的死者之魂\n附在了喝剩的紅茶上。\n會在旅館或民宅出現。
+以紅茶構成的身體\n風味獨特卻不失美味，\n但飲用過量可能致死。
+用單腳一邊旋轉一邊移動。\n有時候也能看到\n顛倒過來旋轉的天秤偶。
+似乎是由２萬年前的\n古代人製作的泥偶\n蛻變而來的謎之寶可夢。
+和好戰的海洋民族一起生活，\n久而久之身體的各個地方\n就都變成了黑鐵。
+用溫順的長相讓對手大意，\n然後用大顎一口咬住對手。\n咬住後就絕不會鬆口。
+傍晚時會成群結隊\n飛快地環繞在海上，\n戳著水裡的寶可夢玩。
+能以時速２００公里四處飛行。\n一旦輸了對戰，多龍梅西亞\n就會二話不說地消失無蹤。
+只要集中精神，就能夠\n讓全身變透明。甚至連角裡的\n多龍梅西亞也會變得看不見。
+每１０００年讓牠聽一次\n清澈的歌聲，就能讓牠\n維持７天的清醒。
 利用高速旋轉讓巨大的手裡劍\n浮在空中，自己倒貼在上面\n出其不意地攻擊對手。
 精神力量增強了牠身上的肌肉。\n牠的握力強達１噸，１００公尺的\n距離只要２秒就能跑完。
 在超級進化的影響之下變得\n更加兇暴，就連牠聽不聽得見\n訓練家的命令都不清楚。
 飛行速度超越音速。\n會掀起衝擊波震飛敵人，\n並用爪子給予致命一擊。
 超級進化的能量過度\n提升了牠的善良心地。\n會以慈悲的心終結敵人。
 雖然身體變小，力量卻大到\n難以估計。只要稍微使出一些\n念力就能將高樓大廈化成灰燼。
+口中充滿了因超級進化\n而增量的溶解液。\n一不留神就會從口中溢出。
+動作變得越來越像人類。\n究竟牠是試圖溝通或打算\n取代人類，仍是個謎。
+發電量是超級進化前的１０倍。\n會從用黏液形成的\n假麻麻鰻放電。
+會操控點燃火焰的枝條\n來迷惑對手，並丟出\n大火球將其燃燒殆盡。
 以大氣中的塵埃為食物。\n據說核心的顏色會根據\n塵埃所含的成分而定。
 發達的雙顎充滿了力量，\n不管什麼東西都能咬碎，\n因此就算是牠的訓練家也要當心。
 能夠用腳底的小刺鉤住垂直的牆壁攀爬。\n會甩動粗粗的尾巴擊打對手。
@@ -7364,6 +7523,7 @@ Bun Toujo
 TOMATO MARKET
 ORBITALLINK Inc.
 Yoshiyuki Sadamoto
+Yoichi Takahashi
 Coming Soon
 可用來縮短挑戰力等待時間的道具。\n使用後，可再度遊玩得卡挑戰的時間會縮短1小時。\n此道具可透過任務報酬等方式來獲得。
 可用來挑戰部分「單人對戰」的對戰\n或活動的道具。\n使用後，可再度挑戰的時間會縮短。
@@ -7469,6 +7629,7 @@ EXP
 特典卡兌換券（復刻PROMO掉落活動2026）
 特典卡兌換券（復刻PROMO得卡挑戰活動2026）
 必得1張[Mst:Rarity v="RARITY_MSID_SSASR"]卡牌擴充包兌換券
+特典卡兌換券（特典卡牌包 C系列第2波）
 有朝一日券
 炫閃特效：泡泡（藍）
 炫閃特效：泡泡（粉紅）
@@ -7599,6 +7760,11 @@ EXP
 大師球級
 精靈球級
 超級球級
+達成C2特別任務1
+達成C2特別任務1～3
+達成C2特別任務1～5
+達成C2特別任務1～7
+達成C2特別任務1～10
 使用開包力開封[Num:Int id="0" max_length="3"]次擴充包
 遊玩[Num:Int id="0" max_length="3" ]次得卡挑戰
 和Nintendo Account或商店帳號連結
@@ -7635,6 +7801,11 @@ EXP
 遊玩[Num:Int id="0" max_length="3" ]次得卡挑戰！
 分送[Num:Int id="0" max_length="3" ]次對方未登錄到圖鑑的卡牌或對方想要的卡牌。
 【第2週】登入遊戲（第[Num:Int id="0" max_length="3" ]天）
+抵達傳出[Text:CardName v="LUGIA" ]目擊情報的小島了。\n好期待這裡會有什麼樣的寶可夢！\n\n［達成下個任務，\n讓劇情進展下去吧］
+哇！\n寶可夢們好像玩得很開心呢。\n咦，那座島那裡的天色\n是不是怪怪的？
+真沒想到會在我們登陸的\n這座島上有了大發現！\n這根美麗的「[Text:CardName v="GINIRONOHANE" ]」該不會是……\n我們去海邊調查一下吧！
+好像颳起了大得驚人的暴風雨。\n能引發這種暴風雨的果然是……！\n我害怕得腳一直無法往前。\n但是不可以就此放棄，\n要拿出勇氣來！
+剛才的暴風雨就像沒發生過一樣，\n海中的[Text:CardName v="LUGIA" ]既靜謐又神聖……！\n能遇見傳說的寶可夢，就像在作夢一樣！\n這樣一來調查就結束了！\n能跟你搭檔實在太好了！
 最初的選擇
 電擊獸和鴨嘴火獸
 常青森林
@@ -8106,17 +8277,38 @@ ex收藏／無
 阿羅拉地區的夥伴們
 伽勒爾地區的夥伴們
 帕底亞地區的夥伴們
-[Text:CardName v="MEGAMEWTWOX_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP5/5
-[Text:CardName v="PIKACHU_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP5/5
-[Text:CardName v="MEGAMEWTWOX_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP1/5
-[Text:CardName v="MEGAMEWTWOX_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP2/5
-[Text:CardName v="MEGAMEWTWOX_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP3/5
-[Text:CardName v="MEGAMEWTWOX_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP4/5
-[Text:CardName v="PIKACHU_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP1/5
-[Text:CardName v="PIKACHU_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP2/5
-[Text:CardName v="PIKACHU_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP3/5
-[Text:CardName v="PIKACHU_EX" ]（[Mst:Rarity v="RARITY_MSID_IM" ]）之路 STEP4/5
+C2特別任務1\n收藏5張「銀海傳說」的卡牌
+冒險的開始
+C2特別任務2\n起始海灘
+C2特別任務3\n乘著[Text:CardName v="LAPLACE" ]出發
+歡樂海灘
+C2特別任務4\n茂密的叢林
+C2特別任務5\n森林盡頭的遺跡
+島上的隱密遺跡
+C2特別任務6\n穿越險惡海域的寶可夢
+C2特別任務7\n潛伏於遇難船隻中的影子
+暴風雨後的海域
+C2特別任務8\n安靜的沉沒的神殿
+C2特別任務9\n深海潛水
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP5/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP5/5
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP1/5
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP2/5
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP3/5
+[Text:CardName v="MEGAMEWTWOX_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP4/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP1/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP2/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP3/5
+[Text:CardName v="PIKACHU_EX" ]［[Mst:Rarity v="RARITY_MSID_IM" ]］之路 STEP4/5
 最強的雙屬性（超／鬥）
+C2特別任務10\n在海中發光的[Text:CardName v="GINIRONOHANE" ]①
+在海中發光的[Text:CardName v="GINIRONOHANE" ]②
+傳說生息的海底
+迷惑之火
+「銀海傳說」美術館①
+「銀海傳說」美術館②
+[Text:CardName v="POCHAMA" ]大冒險
+猛攻！[Mst:CommonCharacterName v="COMMON_CARD_NAME_30" ]！
 牌組任務
 牌組任務
 最強的基因 勳章活動1
@@ -8232,6 +8424,12 @@ ex初階牌組任務
 必得1張[Mst:Rarity v="RARITY_MSID_SSASR" ]卡牌擴充包任務
 布伊布伊！伊布任務
 布伊布伊！伊布任務
+光之傳承\n主題特典卡活動
+光之傳承\n主題特典卡活動
+銀海傳說 對戰聲援任務
+銀海傳說 對戰聲援任務
+新年禮物任務
+新年禮物任務
 初級
 高級
 每日
@@ -8340,6 +8538,7 @@ TOP10000
 「高級擴充包MEGA」的擴充包。
 「雙元融合 [Mst:CommonCharacterName v="COMMON_CARD_NAME_19" ]」的擴充包。
 「雙元融合 [Text:CardName v="PIKACHU" ]」的擴充包。
+「銀海傳說」的擴充包。
 能透過「皮卡皮卡！皮卡丘任務」獲得的\n特別卡牌包。
 能透過「皮卡皮卡！皮卡丘任務」獲得的\n超特別卡牌包。
 能透過「布伊布伊！伊布任務」獲得的特別卡牌包。
@@ -8370,6 +8569,7 @@ B系列 第11波的特典卡牌包。
 B系列 第12波的特典卡牌包。
 B系列 第13波的特典卡牌包。
 C系列 第1波的特典卡牌包。
+C系列 第2波的特典卡牌包。
 「特別包 最初的夥伴」的特別擴充包。
 必得1張[Mst:Rarity v="RARITY_MSID_RR"]以上卡牌
 必得1張寶可夢ex
@@ -8434,6 +8634,7 @@ C系列 第1波的特典卡牌包。
 高級擴充包MEGA
 雙元融合 [Mst:CommonCharacterName v="COMMON_CARD_NAME_19"]
 雙元融合 [Text:CardName v="PIKACHU" ]
+銀海傳說
 皮卡皮卡！皮卡丘卡牌包
 皮卡皮卡！皮卡丘卡牌包ex
 布伊布伊！伊布卡牌包
@@ -8464,6 +8665,7 @@ C系列 第1波的特典卡牌包。
 特典卡牌包 B系列第12波
 特典卡牌包 [Mst:SeriesName v="SERIES_NAME_2"]系列[Mst:CommonPackLabel v="COMMON_PACK_LABEL_013"]
 特典卡牌包 [Mst:SeriesName v="SERIES_NAME_3"]系列[Mst:CommonPackLabel v="COMMON_PACK_LABEL_001"]
+特典卡牌包 [Mst:SeriesName v="SERIES_NAME_3"]系列[Mst:CommonPackLabel v="COMMON_PACK_LABEL_002"]
 特別包 最初的夥伴
 必得[Mst:Rarity v="RARITY_MSID_RR" ]以上卡牌
 一般封入
@@ -8558,6 +8760,7 @@ C系列 第1波的特典卡牌包。
 全國圖鑑NO.0069　花寶可夢　身高：0.7m　體重：4.0kg
 全國圖鑑NO.0070　捕蠅寶可夢　身高：1.0m　體重：6.4kg
 全國圖鑑NO.0071　捕蠅寶可夢　身高：1.7m　體重：15.5kg
+全國圖鑑NO.0071　捕蠅寶可夢　身高：4.5m　體重：125.5kg
 全國圖鑑NO.0072　水母寶可夢　身高：0.9m　體重：45.5kg
 全國圖鑑NO.0073　水母寶可夢　身高：1.6m　體重：55.0kg
 全國圖鑑NO.0074　岩石寶可夢　身高：0.4m　體重：20.0kg
@@ -8620,6 +8823,7 @@ C系列 第1波的特典卡牌包。
 全國圖鑑NO.0119　金魚寶可夢　身高：1.3m　體重：39.0kg
 全國圖鑑NO.0120　星形寶可夢　身高：0.8m　體重：34.5kg
 全國圖鑑NO.0121　謎寶可夢　身高：1.1m　體重：80.0kg
+全國圖鑑NO.0121　謎寶可夢　身高：2.3m　體重：80.0kg
 全國圖鑑NO.0122　屏障寶可夢　身高：1.3m　體重：54.5kg
 全國圖鑑NO.0122　舞蹈寶可夢　身高：1.4m　體重：56.8kg
 全國圖鑑NO.0123　螳螂寶可夢　身高：1.5m　體重：56.0kg
@@ -8745,6 +8949,7 @@ C系列 第1波的特典卡牌包。
 全國圖鑑NO.0228　陰暗寶可夢　身高：0.6m　體重：10.8kg
 全國圖鑑NO.0229　陰暗寶可夢　身高：1.4m　體重：35.0kg
 全國圖鑑NO.0229　陰暗寶可夢　身高：1.9m　體重：49.5kg
+全國圖鑑NO.0230　龍寶可夢　身高：1.8m　體重：152.0kg
 全國圖鑑NO.0231　長鼻寶可夢　身高：0.5m　體重：33.5kg
 全國圖鑑NO.0232　鎧甲寶可夢　身高：1.1m　體重：120.0kg
 全國圖鑑NO.0233　虛擬寶可夢　身高：0.6m　體重：32.5kg
@@ -9154,6 +9359,7 @@ C系列 第1波的特典卡牌包。
 全國圖鑑NO.0602　電魚寶可夢　身高：0.2m　體重：0.3kg
 全國圖鑑NO.0603　電魚寶可夢　身高：1.2m　體重：22.0kg
 全國圖鑑NO.0604　電魚寶可夢　身高：2.1m　體重：80.5kg
+全國圖鑑NO.0604　電魚寶可夢　身高：3.0m　體重：180.0kg
 全國圖鑑NO.0605　腦寶可夢　身高：0.5m　體重：9.0kg
 全國圖鑑NO.0606　腦寶可夢　身高：1.0m　體重：34.5kg
 全國圖鑑NO.0607　蠟燭寶可夢　身高：0.3m　體重：3.1kg
@@ -9205,6 +9411,7 @@ C系列 第1波的特典卡牌包。
 全國圖鑑NO.0652　刺鎧寶可夢　身高：1.6m　體重：90.0kg
 全國圖鑑NO.0653　狐狸寶可夢　身高：0.4m　體重：9.4kg
 全國圖鑑NO.0654　狐狸寶可夢　身高：1.0m　體重：14.5kg
+全國圖鑑NO.0655　狐狸寶可夢　身高：1.5m　體重：39.0kg
 全國圖鑑NO.0655　狐狸寶可夢　身高：1.5m　體重：39.0kg
 全國圖鑑NO.0656　泡蛙寶可夢　身高：0.3m　體重：7.0kg
 全國圖鑑NO.0657　泡蛙寶可夢　身高：0.6m　體重：10.9kg
@@ -9287,6 +9494,7 @@ C系列 第1波的特典卡牌包。
 全國圖鑑NO.0719　寶石寶可夢　身高：0.7m　體重：8.8kg
 全國圖鑑NO.0719　寶石寶可夢　身高：1.1m　體重：27.8kg
 全國圖鑑NO.0720　頑童寶可夢　身高：0.5m　體重：9.0kg
+全國圖鑑NO.0720　魔神寶可夢　身高：6.5m　體重：490.0kg
 全國圖鑑NO.0721　蒸汽寶可夢　身高：1.7m　體重：195.0kg
 全國圖鑑NO.0722　草羽寶可夢　身高：0.3m　體重：1.5kg
 全國圖鑑NO.0723　刃羽寶可夢　身高：0.7m　體重：16.0kg
@@ -9450,6 +9658,9 @@ C系列 第1波的特典卡牌包。
 全國圖鑑NO.0878　像銅寶可夢　身高：1.2m　體重：100.0kg
 全國圖鑑NO.0879　像銅寶可夢　身高：3.0m　體重：650.0kg
 全國圖鑑NO.0884　合金寶可夢　身高：1.8m　體重：40.0kg
+全國圖鑑NO.0885　哀怨寶可夢　身高：0.5m　體重：2.0kg
+全國圖鑑NO.0886　保姆寶可夢　身高：1.4m　體重：11.0kg
+全國圖鑑NO.0887　隱形寶可夢　身高：3.0m　體重：50.0kg
 全國圖鑑NO.0891　拳法寶可夢　身高：0.6m　體重：12.0kg
 全國圖鑑NO.0892　拳法寶可夢　身高：1.9m　體重：105.0kg
 全國圖鑑NO.0892　拳法寶可夢　身高：1.9m　體重：105.0kg
@@ -9736,6 +9947,16 @@ C系列 第1波的特典卡牌包。
 [Text:CardName v="TRIMMIEN" ] 淑女造型（頭像）
 [Text:CardName v="TRIMMIEN" ] 紳士造型（頭像）
 [Text:CardName v="TRIMMIEN" ] 女王造型（頭像）
+[Text:CardName v="LEPARDAS" ]（頭像）
+[Text:CardName v="KIREIHANA" ]（頭像）
+[Text:CardName v="DORAPULT" ]（頭像）
+[Text:CardName v="POCHAMA" ]Ver.2（頭像）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_31"]（頭像）
+[Text:CardName v="CANARI" ]（頭像）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]（頭像）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"]（頭像）
+[Text:CardName v="HOERUKO" ]（頭像）
+[Text:CardName v="LANTERN" ]（頭像）
 請多多指教
 我是新手！
 我喜歡可愛的寶可夢
@@ -10062,6 +10283,20 @@ PROMO-C
 3張組合收藏板（C1）：冬日佳節（縱向）
 3張組合收藏板（C1）：冬日佳節（橫向收藏板）
 3張組合收藏板（C1）：冬日佳節（橫向）
+3張組合收藏板（C2）：金屏風（縱向收藏板）
+3張組合收藏板（C2）：金屏風（縱向）
+3張組合收藏板（C2）：金屏風（橫向收藏板）
+3張組合收藏板（C2）：金屏風（橫向）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]＆[Text:CardName v="ALOLARAICHU" ]＆[Text:CardName v="SURFUGO" ]（收藏板）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]＆[Text:CardName v="ALOLARAICHU" ]＆[Text:CardName v="SURFUGO" ]
+璀璨夜空（收藏板）
+璀璨夜空
+編織品（收藏板）
+編織品
+[Text:CardName v="LUGIA" ]（收藏板）
+[Text:CardName v="LUGIA" ]
+[Text:CardName v="EIEVUI" ]2027（收藏板）
+[Text:CardName v="EIEVUI" ]2027
 可在收藏板功能中用來展示卡牌的背板。
 伊布（寶可夢幣）
 伊布
@@ -10173,6 +10408,11 @@ PROMO-C
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"]（寶可夢幣）
 [Text:CardName v="CHILI" ]（寶可夢幣）
 [Text:CardName v="GANGAR" ]（寶可夢幣）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]（寶可夢幣）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"]（寶可夢幣）
+[Text:CardName v="LUGIA" ]（寶可夢幣）
+[Text:CardName v="POCHAMA" ]Ver.2（寶可夢幣）
+[Text:CardName v="EIEVUI" ]Ver.3（寶可夢幣）
 對戰時使用的硬幣。\n可在牌組功能中進行設定。
 伊布（牌組護套）
 伊布
@@ -10281,6 +10521,15 @@ PROMO-C
 賽季C1 大師球級（TOP10000）（牌組護套）
 賽季C1 大師球級（TOP5000）（牌組護套）
 賽季C1 大師球級（TOP1000）（牌組護套）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]（牌組護套）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"]（牌組護套）
+[Text:CardName v="LUGIA" ]（牌組護套）
+賽季C2 大師球級（牌組護套）
+賽季C2 大師球級（TOP10000）（牌組護套）
+賽季C2 大師球級（TOP5000）（牌組護套）
+賽季C2 大師球級（TOP1000）（牌組護套）
+[Text:CardName v="POCHAMA" ]Ver.2（牌組護套）
+[Text:CardName v="EIEVUI" ]2027（牌組護套）
 裝備在卡牌上的周邊物品。\n可在牌組功能中進行設定。
 可在收藏冊功能中使用的收藏冊封面。
 伊布（收藏冊）
@@ -10437,6 +10686,15 @@ PROMO-C
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"]（收藏冊）
 [Text:CardName v="CHILI" ]＆[Mst:CommonCharacterName v="COMMON_CARD_NAME_22"]（收藏冊）
 特別組合03（收藏冊）
+銀海傳說 [Text:CardName v="LUGIA" ]（收藏冊）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]（收藏冊）
+[Text:CardName v="LUGIA" ]（收藏冊）
+[Text:CardName v="EIEVUI" ]2027（收藏冊）
+歡樂海灘（收藏冊）
+島上的隱密遺跡（收藏冊）
+暴風雨後的海域（收藏冊）
+傳說生息的海底（收藏冊）
+劇毒恐慌！？（收藏冊）
 伊布（對戰桌墊）
 伊布
 喵喵（對戰桌墊）
@@ -10541,6 +10799,11 @@ PROMO-C
 [Text:CardName v="CHILI" ]＆[Mst:CommonCharacterName v="COMMON_CARD_NAME_22"]（對戰桌墊）
 特別組合03（對戰桌墊）
 [Text:CardName v="GANGAR" ]（對戰桌墊）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]（對戰桌墊）
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"]（對戰桌墊）
+[Text:CardName v="LUGIA" ]（對戰桌墊）
+[Text:CardName v="POCHAMA" ]（對戰桌墊）
+[Text:CardName v="EIEVUI" ]2027（對戰桌墊）
 對戰時可放置在場上的周邊物品。\n可在牌組功能中進行設定。
 在自己的場上放置[Num:Int id="0" max_length="2" ]隻基礎寶可夢。
 在自己的場上放置[Num:Int id="0" max_length="2" ]隻寶可夢ex。
@@ -10581,6 +10844,7 @@ B4
 B4a
 B4b SP
 C1
+C2
 獲得分數達到[Num:Int id="0" max_length="3" ]分以上。
 造成的傷害達到[Num:Int id="0" max_length="5" ]點以上。
 獲得勝利數達到[Num:Int id="0" max_length="3" ]次以上。
@@ -11202,6 +11466,21 @@ ex初階牌組
 [Mst:CardCharacterName v="CARD_NAME_1183"]（094/P-B）
 [Mst:CardCharacterName v="CARD_NAME_33"]（101/P-B）
 [Mst:CardCharacterName v="CARD_NAME_583"]（102/P-B）
+[Mst:PeripheralGoodsName v="PeripheralGoods_COIN_101180_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_PLAYMAT_100980_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_DECKSHIELD_101050_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_BOARD_101810_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_FILE_101440_LUGIA"]
+[Mst:CardCharacterName v="CARD_NAME_1424"]（017/P-C）
+[Mst:CardCharacterName v="CARD_NAME_17"]（014/P-C）
+[Mst:CardCharacterName v="CARD_NAME_242"]（019/P-C）
+[Mst:CardCharacterName v="CARD_NAME_1425"]（023/P-C）
+[Mst:CardCharacterName v="CARD_NAME_18"]（015/P-C）
+[Mst:CardCharacterName v="CARD_NAME_19"]（016/P-C）
+[Mst:CardCharacterName v="CARD_NAME_411"]（018/P-C）
+[Mst:CardCharacterName v="CARD_NAME_1345"]（020/P-C）
+[Mst:CardCharacterName v="CARD_NAME_772"]（021/P-C）
+[Mst:CardCharacterName v="CARD_NAME_1122"]（022/P-C）
 [Mst:CardCharacterName v="CARD_NAME_21"]（060/P-A）
 [Mst:CardCharacterName v="CARD_NAME_87"]（061/P-A）
 [Mst:CardCharacterName v="CARD_NAME_198"]（062/P-A）
@@ -11271,6 +11550,8 @@ ex初階牌組
 2週年紀念　超值寶可金塊（付費）×100
 2週年紀念　超值寶可金塊（付費）×200
 寶可金塊（付費）（附贈周邊物品「[Text:CardName v="PIKACHU" ]與夥伴們」）×115
+寶可金塊（付費）（附贈周邊物品「[Mst:CommonCharacterName v="COMMON_CARD_NAME_27" ]」）×115
+寶可金塊（付費）（附贈周邊物品「[Text:CardName v="EIEVUI" ]2027」）×50
 附贈55個寶可金塊（免費）！超超值寶可金塊（付費）×5
 新擴充包搶鮮衝刺！超值寶可金塊（付費）×35
 寶可金塊（付費）×35
@@ -11482,6 +11763,13 @@ ex初階牌組
 這張卡只有在自己的場上寶可夢的屬性有[Num:Int id="0" max_length="1" ]種以上時才可使用。\n\n將自己的戰鬥寶可夢與備戰寶可夢互換。
 雙方玩家在自己的回合時，可使用1次。擲1次硬幣若為正面，則從自己的牌庫抽出[Num:Int id="0" max_length="2" ]張卡。
 將自己的備戰區的1隻[Img:Element id="0" ]寶可夢身上的[Img:Element id="1" ]能量，全部改附於戰鬥場的「[Text:CardName id="2" ]」身上。
+在這個回合，自己的「[Text:CardName id="0" ]」「[Text:CardName id="1" ]」使用招式所需的能量減少[Num:Int id="3" max_length="2" ]個[Img:Element id="2" ]能量。
+從自己的棄牌區將[Num:Int id="1" max_length="2" ]個[Img:Element id="0" ]能量附於戰鬥場的「[Text:CardName id="2" ]」身上。
+將寶可夢身上所附有的這張卡，在對手的回合結束時丟棄。\n\n附有這張卡的寶可夢在戰鬥場上受到對手的寶可夢的[Num:Int id="0" max_length="3" ]點以上的招式的傷害時，使用招式的寶可夢受到[Num:Int id="1" max_length="3" ]點傷害。
+從自己的牌庫隨機將[Ctrl:NoBreak][Num:Int id="1" max_length="2" ]張[/Ctrl:NoBreak][Img:Element id="0" ][Ctrl:NoBreak]屬[/Ctrl:NoBreak]性的[Ctrl:Bold]基礎[/Ctrl:Bold]寶可夢卡加入手牌。
+擲1次硬幣若為正面，則在這個回合，自己的「[Text:CardName id="0" ]」「[Text:CardName id="1" ]」使用的招式，對對手的戰鬥寶可夢造成的傷害+[Num:Int id="2" max_length="3" ]點。
+在下個對手的回合，自己的所有[Ctrl:Bold]基礎[/Ctrl:Bold]寶可夢受到對手的寶可夢招式的傷害-[Num:Int id="0" max_length="3" ]點。
+雙方的所有備戰寶可夢不會受到對手的招式與特性的傷害。
 寶可夢道具
 物品（化石）
 物品
@@ -11531,6 +11819,8 @@ ex初階牌組
 在完全未讓對手得分的情況下獲勝。
 [Mst:ActivityMissionsDescription]
 [Mst:AdditionalName]
+[Mst:ArtworkMissionsClearConditionText]
+[Mst:ArtworkMissionsFlavor]
 [Mst:BotNameNoTranslation]
 [Mst:CardAbilityDescription]
 [Mst:CardAbilityName]
@@ -12299,12 +12589,19 @@ HP無法恢復。
 請選擇身上附有\n想轉移的能量的寶可夢。
 要確定所有要轉移的能量了嗎？
 不會受到對手的寶可夢\n使用招式的傷害與效果的影響。
-「[Text:CardName id="0" ]」、「[Text:CardName id="1" ]」、\n「[Text:CardName id="2" ]」以招式對對手的\n所有寶可夢造成的傷害+[Num:Int id="3" max_length="3" ]點。
+「[Text:CardName id="0"]」、\n「[Text:CardName id="1"]」\n使用招式所需的[Mst:EnergyTypeName id="2"]能量-[Num:Int id="3" max_length="2"]。
+「[Text:CardName id="0" ]」、「[Text:CardName id="1" ]」、\n「[Text:CardName id="2" ]」以招式對對手的所有寶可夢\n造成的傷害+[Num:Int id="3" max_length="3" ]點。
+棄牌區中沒有卡牌。
 因「[Text:AttackName id="0"]」造成的傷害-[Num:Int id="1" max_length="3"]點。
+無法得分。
+在下個對手的回合結束時昏厥。
 因「[Text:AttackName id="0"]」\n擲硬幣的次數增加[Num:Int id="1" max_length="2"]次。
+無法從手牌附上「寶可夢道具」卡。
 請選擇要附加[Num:Int id="0" visible="0" max_length="1" ]能量的[Num:Int id="1" visible="0" max_length="1" ]寶可夢。
 昏厥時擲1次硬幣，\n若為正面，則對手無法得分。
+自己的基礎寶可夢受到對手的寶可夢\n招式的傷害-[Num:Int id="0" max_length="3" ]點。
 「[Text:CardName id="0" ]」使用的招式\n對對手的戰鬥寶可夢造成的傷害+[Num:Int id="1" max_length="3" ]點。
+備戰寶可夢\n不會受到對手的招式與特性的傷害。
 請將基礎寶可夢放置於戰鬥場。
 無法選擇基礎寶可夢以外的卡牌。
 請將寶可夢放置於戰鬥場。
@@ -12513,11 +12810,17 @@ HP無法恢復
 因自己的訓練家卡而擲硬幣時，可重新擲硬幣
 對手的寶可夢因「[Text:AttackName id="0" ]」被選擇的次數+[Num:Int id="1" max_length="2" ]
 在下個對手的回合結束時，將位於所選[Num:Int id="0" visible="0" max_length="1" ]位置的寶可夢昏厥
+「[Text:CardName id="0"]」、「[Text:CardName id="1"]」使用招式所需的[Mst:EnergyTypeName id="2"]能量-[Num:Int id="3" max_length="2"]
 「[Text:CardName id="0" ]」、「[Text:CardName id="1" ]」、「[Text:CardName id="2" ]」以招式對對手的所有寶可夢造成的傷害+[Num:Int id="3" max_length="3" ]點
 因「[Text:AttackName id="0"]」\n造成的傷害-[Num:Int id="1" max_length="3"]點
+無法得分
+在下個對手的回合結束時昏厥
 因「[Text:AttackName id="0"]」擲硬幣的次數增加[Num:Int id="1" max_length="2"]次
+無法從手牌附上「寶可夢道具」卡
 昏厥時擲1次硬幣，若為正面，則對手無法得分
+自己的基礎寶可夢受到對手的寶可夢招式的傷害-[Num:Int id="0" max_length="3" ]點
 「[Text:CardName id="0" ]」使用的招式對對手的戰鬥寶可夢造成的傷害+[Num:Int id="1" max_length="3" ]點
+備戰寶可夢不會受到對手的招式與特性的傷害
 對手的棄牌區
 自己的棄牌區
 沒有卡牌
@@ -13719,6 +14022,7 @@ Complete!
 報酬
 挑戰
 達成！
+達成任務後開放
 任務詳情
 任務已更新。\n將回到標題畫面。
 OK

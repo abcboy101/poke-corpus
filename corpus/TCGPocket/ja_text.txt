@@ -144,6 +144,10 @@
 このポケモンがいるかぎり、自分のポケモンが使うワザ「[Text:AttackName id="0"]」で投げるコインの数を、[Num:Int id="1" max_length="2"]回多くする。
 自分の番に、このカードを手札から出して進化させたとき、[Ctrl:NoBreak]1回[/Ctrl:NoBreak]使える。自分の山札から「[Text:CardName id="0"]」をランダムに[Ctrl:NoBreak][Num:Int id="1" max_length="1"]枚[/Ctrl:NoBreak]、ベンチに出す。
 このポケモンがいるかぎり、自分の[Img:Element id="0"]ポケモン全員が、相手のポケモンから受けるワザのダメージを-[Num:Int id="1" max_length="3"]する。この特性は重ならない。
+自分の番に1回使える。ダメージを受けている相手のポケモン全員に[Num:Int id="0" max_length="3"]ダメージ。
+このポケモンがいるかぎり、自分の[Ctrl:Bold]たね[/Ctrl:Bold]ポケモンが使うワザの、相手のバトルポケモンへのダメージを+[Num:Int id="0" max_length="3"]する。
+このポケモンがいるかぎり、おたがいのプレイヤーは、手札から「ポケモンのどうぐ」を出してつけられない。
+自分の番に1回使える。自分の山札を[Num:Int id="0" max_length="2"]枚引く。
 パウダーヒール
 かおりのわな
 はんげき
@@ -320,6 +324,11 @@ POWER
 ストライクバック
 メタルスクラム
 めんえき
+しみるりんぷん
+トラップボディ
+おいかぜエール
+どぐうのふういん
+マッハドロー
 あかつきのつばさ
 アローラ
 あまみずのすがた
@@ -682,6 +691,14 @@ POWER
 次の自分の番、このポケモンの「[Text:AttackName id="0"]」のダメージを-[Num:Int id="1" max_length="3"]する。
 このポケモンからエネルギーをすべて、ベンチポケモンに好きなようにつけ替える。
 自分がすでにとったポイントの数×[Num:Int id="0" max_length="3"]ダメージ追加。
+コインを1回投げオモテなら、自分のトラッシュからカードをランダムに[Num:Int id="0" max_length="2"]枚、手札に加える。
+このポケモンの[Img:Element id="0"]エネルギーの数×[Num:Int id="1" max_length="3"]ダメージ。
+この番、このポケモンがベンチからバトル場に出ていたなら、相手のバトルポケモンを[Ctrl:Bold][Text:SpecialCondition id="0"][/Ctrl:Bold]にする。
+おたがいのプレイヤーは、それぞれ山札を[Num:Int id="0" max_length="2"]枚引く。
+相手の手札のオモテをすべて見て、その中にあるトレーナーズの枚数×[Num:Int id="0" max_length="3"]ダメージ。
+次の相手の番、相手はポイントをとれない。
+このポケモンからエネルギーをすべてトラッシュ。次の相手の番の終わりに、このワザを受けたポケモンを[Ctrl:Bold]きぜつ[/Ctrl:Bold]させる。
+相手のポケモン[Num:Int id="0" max_length="1"]匹に[Num:Int id="1" max_length="3"]ダメージ。
 つるのムチ
 はっぱカッター
 メガドレイン
@@ -1833,6 +1850,39 @@ Vフレイム
 ひっさつラリアット
 サイキックブラスター
 まどわす
+ゲキドクアシッド
+フレアシュート
+においをたどる
+ダブルウィップ
+アーマープレス
+つきとばす
+さそうひのたま
+ミスティックフレア
+ヒートクローラー
+するどいひれ
+アクアバースト
+ギャラクシーナックル
+わんぱくバブル
+ビリビリサーフ
+アクアスパーク
+でんじは
+ライデンキャノン
+さんれんづき
+パワージャック
+デビルハンド
+どっちもドロー
+ポルターガイスト
+せいけんづき
+スーパーセーブチョップ
+サンドホロウ
+スラッシュダウン
+どくえき
+ザクザクネイル
+はめつのねがい
+リューズヘッド
+ドラゴンアロー
+わだつみのあらし
+はりたおす
 [Ctrl:Bold]ねむり[/Ctrl:Bold]
 自分のポケモンにエネルギーを[Num:Int id="0" max_length="2"]個つける
 ピカチュウのシルエット エフェクト(バトル)
@@ -1968,6 +2018,8 @@ Vフレイム
 [Mst:CommonGroupName v="COMMON_GROUP_NAME_1"]の野望 エンブレムイベント
 デュアルフュージョン エンブレムイベント
 デュアルフュージョン(C1)限定バトル
+銀海の伝説 エンブレムイベント
+銀海の伝説(C2)＆C1限定バトル
 カメールデッキ(最強の遺伝子)
 フシギソウデッキ(最強の遺伝子)
 リザードデッキ(最強の遺伝子)
@@ -2523,6 +2575,15 @@ Vフレイム
 [Text:CardName v="MEGAGEKKOUGA_EX"]デッキ
 [Text:CardName v="MEGABANGIRAS_EX"]デッキ
 [Text:CardName v="GIRATINA_EX"]デッキ
+[Text:CardName v="MARUYAKUDE"]デッキ
+[Text:CardName v="TAIRENAR"]デッキ
+[Text:CardName v="KINGDRA"]デッキ
+[Text:CardName v="MEGAMAHOXY_EX"]デッキ
+[Text:CardName v="MEGASHIBIRUDON_EX"]デッキ
+[Text:CardName v="LUGIA_EX"]デッキ
+[Text:CardName v="MEGASTARMIE_EX"]デッキ
+[Text:CardName v="ALOLARAICHU"]デッキ
+[Text:CardName v="GALARNYAIKING_EX"]デッキ
 フシギバナexデッキ(最強の遺伝子)
 リザードンexデッキ(最強の遺伝子)
 カメックスexデッキ(最強の遺伝子)
@@ -2721,6 +2782,9 @@ Vフレイム
 [Text:CardName v="MEGABANGIRAS_EX"]デッキ
 みつあつめデッキ
 ラビットジャンプデッキ
+[Text:CardName v="LUGIA_EX"]デッキ
+[Text:CardName v="MEGAMAHOXY_EX"]デッキ
+[Text:CardName v="GIMA"]デッキ
 バトルで使えるレンタルデッキです\nデッキに含まれるカードを所持していなくても\nバトルで使用できます
 フシギバナexデッキ(最強の遺伝子)
 リザードンexデッキ(最強の遺伝子)
@@ -3000,6 +3064,7 @@ Vickie
 ランダムバトル(B4a)
 ランダムバトル(B4b)
 ランダムバトル(C1)
+ランダムバトル(C2)
 [Ctrl:Bold]やけど[/Ctrl:Bold]
 金フレーム
 コレクションファイル・コレクションボード・\nバトルで表示できる金フレームです
@@ -4420,6 +4485,23 @@ Vickie
 さびれたスタンド
 メガミュウツーYex
 ゲノムコンバーターY
+メガウツボットex
+アデク
+メガマフォクシーex
+キングドラ
+メガスターミーex
+ポッチャマex
+メガシビルドンex
+[Text:AdditionalName v="ADDITIONAL_NAME_Galar" type="region" space="post"]ニャイキングex
+ドラメシヤ
+ドロンチ
+ドラパルト
+ぎんいろのはね
+ジャイアントボム
+カナリィ
+ギーマ
+若手調査員
+しずんだ神殿
 キャンペーンで入手
 ゲットチャレンジで入手
 ミッションで入手
@@ -4448,6 +4530,9 @@ Vickie
 ドオー
 メガバンギラス
 メガリザードン
+メガマフォクシー
+メガスターミー
+ニャイキング
 ビギナーランク1
 ビギナーランク2
 ビギナーランク3
@@ -4933,14 +5018,17 @@ TOP10000
 シーズンA3a ビギナーランク3
 ランクマッチ シーズンA3aで獲得できる\nビギナーランク4のエンブレムです
 シーズンA3a ビギナーランク4
+[Text:CardName v="POCHAMA"](エンブレム)
 ランクマッチ シーズンA3bで獲得できる\nマスターボールランクのエンブレムです
 シーズンA3b マスターボールランク
 夢幻パレード エンブレムイベントで獲得できる\n参加賞のエンブレムです
 夢幻パレード エンブレムイベント 参加賞
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"](エンブレム)
 ランクマッチ シーズンA3bで\nTOP10000にランクインすると獲得できる\nマスターボールランクのエンブレムです
 シーズンA3b マスターボールランク(TOP10000)
 夢幻パレード エンブレムイベントで獲得できる\n銅賞のエンブレムです
 夢幻パレード エンブレムイベント 銅賞
+[Text:CardName v="LUGIA"] Ver.2(エンブレム)
 ランクマッチ シーズンA3bで\nTOP5000にランクインすると獲得できる\nマスターボールランクのエンブレムです
 シーズンA3b マスターボールランク(TOP5000)
 夢幻パレード エンブレムイベントで獲得できる\n銀賞のエンブレムです
@@ -5167,12 +5255,20 @@ TOP10000
 [Mst:ExpansionNameLong v="EXPANSION_NAME_LONG_25"] エンブレムイベント 金賞
 ランクマッチ シーズンA4bで獲得できる\nビギナーランク1のエンブレムです
 シーズンA4b ビギナーランク1
+[Mst:PackName v="PACK_NAME_C2_1"] エンブレムイベントで獲得できる\n参加賞のエンブレムです
+[Mst:PackName v="PACK_NAME_C2_1"] エンブレムイベント 参加賞
 ランクマッチ シーズンA4bで獲得できる\nビギナーランク2のエンブレムです
 シーズンA4b ビギナーランク2
+[Mst:PackName v="PACK_NAME_C2_1"] エンブレムイベントで獲得できる\n銅賞のエンブレムです
+[Mst:PackName v="PACK_NAME_C2_1"] エンブレムイベント 銅賞
 ランクマッチ シーズンA4bで獲得できる\nビギナーランク3のエンブレムです
 シーズンA4b ビギナーランク3
+[Mst:PackName v="PACK_NAME_C2_1"] エンブレムイベントで獲得できる\n銀賞のエンブレムです
+[Mst:PackName v="PACK_NAME_C2_1"] エンブレムイベント 銀賞
 ランクマッチ シーズンA4bで獲得できる\nビギナーランク4のエンブレムです
 シーズンA4b ビギナーランク4
+[Mst:PackName v="PACK_NAME_C2_1"] エンブレムイベントで獲得できる\n金賞のエンブレムです
+[Mst:PackName v="PACK_NAME_C2_1"] エンブレムイベント 金賞
 ランクマッチ シーズンB1で獲得できる\nマスターボールランクのエンブレムです
 シーズンB1 マスターボールランク
 ランクマッチ シーズンB1で\nTOP10000にランクインすると獲得できる\nマスターボールランクのエンブレムです
@@ -5433,6 +5529,26 @@ TOP10000
 シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"]
 シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"]
 シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00190"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:MainRankName v="MAIN_RANK_NAME_MASTERBALL"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] マスターボールランク([Mst:CommonEventLabel v="COMMON_Master_TOP10000"])
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] マスターボールランク([Mst:CommonEventLabel v="COMMON_Master_TOP5000"])
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] マスターボールランク([Mst:CommonEventLabel v="COMMON_Master_TOP1000"])
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_01"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_02"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_03"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Hyper_04"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_01"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_02"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_03"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Super_04"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_01"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_02"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_03"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Monster_04"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_01"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_02"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_03"]
+シーズン[Mst:RankMatchSeasonNameNoTranslation v="RATING_SEASON_NAME_00210"] [Mst:CommonEventLabel v="COMMON_EMBLEM_Beginner_04"]
 1周年
 スペシャルイベント2025の記念エンブレムです
 スペシャルイベント2025(エンブレム)
@@ -5502,6 +5618,7 @@ B4a
 B4b
 C1
 SP1
+C2
 最強の遺伝子
 幻のいる島
 時空の激闘
@@ -5526,6 +5643,7 @@ SP1
 ハイクラスパック MEGA
 デュアルフュージョン
 スペシャルパック はじまりのパートナー
+銀海の伝説
 #マイコレクション
 #好きなポケモン
 #お気に入りのイラスト
@@ -7087,12 +7205,53 @@ SP1
 メガシンカ前より　凶暴な\n性質｡　両腕の　カマで\n敵を　ズタズタに　切り刻む｡
 発光体を　点滅させて\n相手の　やる気を　なくさせることで\n強敵から　身を　守っている｡
 強力すぎる　さいみんじゅつ｡\n操られていた　相手は\n前後の　記憶を　失っている｡
+まわりで　動くものが　あると\nどんなときでも　すぐに　反応して\n細い　ツルを　伸ばしてくる｡
+溶解液の　効き目を　なくす\n液体も　分泌しているので\n自分は　溶けたりしないのだ｡
+気持ちが　昂りやすい　性格｡\n体温も　上がり過ぎるので　耳で\n放熱して　冷静になるのだ｡
+一日中　エサを　探す｡\n優れた　嗅覚を　持つが\nエサ探し　以外に　使わない｡
+別名　アルキメンデス｡\n夜になると　２本の　根っこで\n３００メートルも　歩くという｡
+少しずつ　染みだしてくるのは\nよだれではない｡　蜜のような汁で\n獲物を　おびき寄せているのだ｡
+たいようのいしの　影響で\n昼に　活動するように　なった｡\n陽だまりのなかで　踊るのが　好き｡
+甲羅に　木の実を　たくわえている｡\n襲われないように　岩の　下に\nこもって　じっとしている｡
+腐ったものや　ゴミでも　なんでも\n食べまわる　自然の　掃除屋｡\n巣の　まわりは　いつも　きれい｡
+勝つためには　手段を　問わない｡\n相手の　隙を　ついて　前脚の\n小さな　ツメで　とどめを　刺す｡
+海底を　漂う　藻屑が\n沈没船の　部品を　取りこんで\nゴーストポケモンに　生まれ変わった｡
+尻尾の　木の枝に　つけた　火を\n振って　仲間に　合図を　送る｡\n危険なときは　クルクル　回す｡
+体に　溜めた　可燃ガスで\n発熱｡　とくに　お腹の\n黄色い　部分が　熱いのだ｡
+発熱時の　体温は　およそ\n８００度｡　体を　鞭のように\nしならせて　跳びかかってくるぞ｡
+大きな　相手に　襲われても\n発達した　背びれを　操り\n水中を　自由に　逃げる｡
+オスが　子供を　育てる｡\nそのとき　近づくものは　猛毒の\nトゲを　使って　追い払う｡
+力を　蓄えるため　深い\n海底で　眠っているらしい｡\n目覚めると　竜巻に　なるという｡
+飲みこんだ　海水を　目の　上の\n鼻の　穴から　噴き出し　アピール｡\n毎日　１トンの　ヨワシを　食う｡
+大きな　体を　波の上で\nジャンプさせ　衝撃を　生みだし\n相手を　気絶　させることがある｡
+１匹では　とても　ひ弱なため\n群れることで　敵に　立ち向かう\n能力を　獲得した｡
+アローラ地方の　気候と　風土と\nエサが　原因で　この　姿に\n進化すると　考えられている｡
+光の　届かない　海底に\n暮らす｡　触手を　光らせ\n仲間と　コミュニケーション｡
+エサを　誘き寄せるために\n眩しく　輝く　部分は\n背びれの　一部が　変化したもの｡
+いつも　タネを　食べて　空腹を\n抑えているが　空腹が　過ぎると\n心が　荒んで　粗暴になる｡
+ベールの　ような　手足で　獲物を\n抱きかかえ　８０００メートルの\n深海へと　引きずり込む｡
+体の　ほとんどが　海水と\n同じ　成分で　できている｡\n沈没船を　根城にする｡
+空間を　ゆがめる　リングで\nあらゆる　ものを　離れた　場所へ\n飛ばしてしまう　トラブルメーカー｡
+寂しく　死んだ者の　魂が\n飲み残しの　紅茶に　取り憑いた｡\nホテルや　民家に　現れる｡
+紅茶で　できた　体は\nクセは　あるものの　美味しいが\n飲みすぎると　死んでしまうことも｡
+一本足で　回転しながら　移動する｡\n逆さまに　なって\n回転する　ヤジロンも　見かける｡
+２万年前の　古代人が\nつくった　泥人形から\n生まれたらしい　謎の　ポケモン｡
+戦闘的な　海洋民族と\n暮らすうちに　鍛えられ　体の\nあちこちが　黒鉄に　変化した｡
+おとなしい　顔で　相手を　油断\nさせてから　おおあごで　がぶり｡\n噛みつくと　絶対に　放さない｡
+夕暮れに　群れで　海の上を\n高速で　回遊し　水中の\nポケモンを　つついて　遊ぶ｡
+時速　２００キロで　飛びまわる｡\n戦いに　負けると　ドラメシヤは\nあっさり　どこかへ　行ってしまう｡
+意識を　研ぎ澄ますと　全身を\n透明に　できる｡　ツノの　中の\nドラメシヤも　見えなくなるのだ｡
+１０００年に　一度　清らかな\n歌声を　聞くことで　７日の\nあいだ　だけ　目を　覚ます｡
 高速回転　させて　浮かぶ\n巨大手裏剣に　逆さまに\n貼りつき　相手の　虚を　突く｡
 サイコパワーが　体の　筋肉を\n増強｡　握力は　１トン｡\n１００ｍを　２秒で　走れるぞ｡
 メガシンカの　影響で　さらに\n凶暴に　なった｡　トレーナーの\n命令も　聞こえているか　不明｡
 飛行速度は　音速を　超える｡\n衝撃波を　巻き起こして　敵を\n吹き飛ばし　ツメで　とどめを　刺す｡
 メガシンカのエネルギーが　優しい\n気持ちを　過剰に　パワーアップ｡\n慈悲の　心で　敵を　葬る｡
 体は　小さくなったが　パワーは\nケタはずれ｡　軽く　念じるだけで\n高層ビルも　木っ端微塵　だ｡
+メガシンカにより　増量した\n溶解液が　口内を　満たす｡\n気を抜くと　口から　溢れだす｡
+動きが　人間らしくなってきた｡\n意思疎通を　図ろうとしているのか\n人に　成り代わるつもりかは　謎｡
+発電量は　メガシンカ前の\n１０倍｡　粘液で　できている\n偽シビビールから　放電する｡
+炎を　灯した　枝を　操り\n相手を　幻惑　させて　大きな\n火の玉を　ぶつけ　燃やし尽くす｡
 大気中の　チリが　エサ｡\nチリに　含まれる　成分によって\nコアの　色が　決まるという｡
 発達した　あごは　パワフルで\nなんでも　噛み砕いて　しまうので\n親のトレーナーでも　要注意｡
 足の　裏の　小さな　トゲを　引っ掛けて\n垂直の　カベを　登ることが　できる｡\n太い　尻尾を　たたきつけて　攻撃する｡
@@ -7364,6 +7523,7 @@ Bun Toujo
 TOMATO MARKET
 ORBITALLINK Inc.
 Yoshiyuki Sadamoto
+Yoichi Takahashi
 Coming Soon
 チャレンジパワーを待ち時間短縮するアイテムです\n使用するとゲットチャレンジまでの時間が1時間\n短縮します　ミッション報酬などで入手できます
 一部の「ひとりで」のバトルやイベントに\n挑戦するためのアイテムです\n使用すると挑戦までの時間を短縮します
@@ -7469,6 +7629,7 @@ EXP
 プロモカード交換チケット(復刻PROMOドロップイベント2026)
 プロモカード交換チケット(復刻PROMOゲットチャレンジイベント2026)
 [Mst:Rarity v="RARITY_MSID_SSASR"]1枚確定拡張パック交換チケット
+プロモカード交換チケット(プロモカードパック Cシリーズ 第2弾)
 いつかのチケット
 シャボン玉 水色 エフェクト(キラ)
 シャボン玉 ピンク エフェクト(キラ)
@@ -7599,6 +7760,11 @@ EXP
 マスターボールランク
 モンスターボールランク
 スーパーボールランク
+C2特別ミッション1を達成しよう
+C2特別ミッション1～3を達成しよう
+C2特別ミッション1～5を達成しよう
+C2特別ミッション1～7を達成しよう
+C2特別ミッション1～10を達成しよう
 パックパワーを使って拡張パックを[Num:Int id="0" max_length="3"]回開封しよう
 ゲットチャレンジを[Num:Int id="0" max_length="3"]回プレイしよう
 ニンテンドーアカウントかストアアカウントと連携しよう
@@ -7635,6 +7801,11 @@ EXP
 ゲットチャレンジを[Num:Int id="0" max_length="3"]回プレイせよ！
 相手の図鑑未登録カードかほしいカードを[Num:Int id="0" max_length="3"]回おすそわけしよう
 【2週目】ログインをしよう([Num:Int id="0" max_length="3"]日目)
+[Text:CardName v="LUGIA"]の目撃情報がある島に到着した。\nどんなポケモンがいるか楽しみだ！\n\n［次のミッションを達成して\nストーリーをすすめましょう］
+わあ！\nポケモンたちが楽しそうに遊んでるね\nおや、あの島の方、\n雲行きが怪しくない？
+上陸した島で、まさかの大発見！\nこの美しい「[Text:CardName v="GINIRONOHANE"]」はもしかして…。\n海の方へ調査に行こう！
+とてつもない嵐が起きたみたいだ。\nこんな嵐を起こせるのはやっぱり…！\n怖くて足が前にすすまない。\nでもあきらめるわけにはいかない\n勇気を出すんだ！
+さっきの嵐がうそみたいに\n海中の[Text:CardName v="LUGIA"]は静かで神々しい…！\n伝説のポケモンに会えるなんて、夢みたい！\nこれで調査は終わりだね！\nキミと組めて、よかったよ！
 はじめての選択
 エレブーとブーバー
 トキワの森
@@ -8106,17 +8277,38 @@ exコンプリート！
 アローラ地方のパートナーたち
 ガラル地方のパートナーたち
 パルデア地方のパートナーたち
-[Text:CardName v="MEGAMEWTWOX_EX"]([Mst:Rarity v="RARITY_MSID_IM"]) への道 STEP5/5
-[Text:CardName v="PIKACHU_EX"]([Mst:Rarity v="RARITY_MSID_IM"])  への道 STEP5/5
-[Text:CardName v="MEGAMEWTWOX_EX"]([Mst:Rarity v="RARITY_MSID_IM"])  への道 STEP1/5
-[Text:CardName v="MEGAMEWTWOX_EX"]([Mst:Rarity v="RARITY_MSID_IM"])  への道 STEP2/5
-[Text:CardName v="MEGAMEWTWOX_EX"]([Mst:Rarity v="RARITY_MSID_IM"])  への道 STEP3/5
-[Text:CardName v="MEGAMEWTWOX_EX"]([Mst:Rarity v="RARITY_MSID_IM"])  への道 STEP4/5
-[Text:CardName v="PIKACHU_EX"]([Mst:Rarity v="RARITY_MSID_IM"])  への道 STEP1/5
-[Text:CardName v="PIKACHU_EX"]([Mst:Rarity v="RARITY_MSID_IM"])  への道 STEP2/5
-[Text:CardName v="PIKACHU_EX"]([Mst:Rarity v="RARITY_MSID_IM"])  への道 STEP3/5
-[Text:CardName v="PIKACHU_EX"]([Mst:Rarity v="RARITY_MSID_IM"])  への道 STEP4/5
+C2特別ミッション1\n「銀海の伝説」のカードを5枚集めよう
+冒険のはじまり
+C2特別ミッション2\nはじまりのビーチ
+C2特別ミッション3\n[Text:CardName v="LAPLACE"]に乗って出発
+わいわいビーチ
+C2特別ミッション4\n生い茂るジャングル
+C2特別ミッション5\n森の先にある遺跡
+島の隠れ遺跡
+C2特別ミッション6\n過酷な海を渡るポケモン
+C2特別ミッション7\n難破船に潜む影
+嵐が起きた海域
+C2特別ミッション8\n静かなしずんだ神殿
+C2特別ミッション9\n深海ダイビング
+[Text:CardName v="MEGAMEWTWOX_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP5/5
+[Text:CardName v="PIKACHU_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP5/5
+[Text:CardName v="MEGAMEWTWOX_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP1/5
+[Text:CardName v="MEGAMEWTWOX_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP2/5
+[Text:CardName v="MEGAMEWTWOX_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP3/5
+[Text:CardName v="MEGAMEWTWOX_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP4/5
+[Text:CardName v="PIKACHU_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP1/5
+[Text:CardName v="PIKACHU_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP2/5
+[Text:CardName v="PIKACHU_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP3/5
+[Text:CardName v="PIKACHU_EX"]［[Mst:Rarity v="RARITY_MSID_IM"]］への道 STEP4/5
 最強のデュアルタイプ(超/闘)
+C2特別ミッション10\n海中に光る[Text:CardName v="GINIRONOHANE"]①
+海中に光る[Text:CardName v="GINIRONOHANE"]②
+伝説が息づく海底
+幻惑の炎
+銀海の伝説ミュージアム①
+銀海の伝説ミュージアム②
+[Text:CardName v="POCHAMA"]大冒険
+強襲！[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"]！
 デッキミッション
 デッキミッション
 最強の遺伝子 エンブレムイベント1
@@ -8232,6 +8424,12 @@ exスタートデッキミッション
 [Mst:Rarity v="RARITY_MSID_SSASR"]1枚確定拡張パックミッション
 ブイブイ！イーブイミッション
 ブイブイ！イーブイミッション
+ひかりのリレー\nテーマプロモカードイベント
+ひかりのリレー\nテーマプロモカードイベント
+銀海の伝説 バトル応援ミッション
+銀海の伝説 バトル応援ミッション
+ニューイヤーギフトミッション
+ニューイヤーギフトミッション
 初級
 上級
 デイリー
@@ -8340,6 +8538,7 @@ TOP10000
 ハイクラスパック MEGAの拡張パック
 デュアルフュージョン [Mst:CommonCharacterName v="COMMON_CARD_NAME_19"]の拡張パック
 デュアルフュージョン [Text:CardName v="PIKACHU"]の拡張パック
+銀海の伝説の拡張パック
 ピカピカ！ピカチュウミッションで手に入る\n特別なパック
 ピカピカ！ピカチュウミッションで手に入る\nとても特別なパック
 ブイブイ！イーブイミッションで手に入る\n特別なパック
@@ -8370,6 +8569,7 @@ Bシリーズ 第11弾のプロモカードパック
 Bシリーズ 第12弾のプロモカードパック 
 Bシリーズ 第13弾のプロモカードパック 
 Cシリーズ 第1弾のプロモカードパック 
+Cシリーズ 第2弾のプロモカードパック 
 スペシャルパック はじまりのパートナーの\n特別な拡張パック
 [Mst:Rarity v="RARITY_MSID_RR"]以上1枚確定
 ポケモンex1枚確定
@@ -8434,6 +8634,7 @@ Cシリーズ 第1弾のプロモカードパック
 ハイクラスパック MEGA
 デュアルフュージョン [Mst:CommonCharacterName v="COMMON_CARD_NAME_19"]
 デュアルフュージョン [Text:CardName v="PIKACHU"]
+銀海の伝説
 ピカピカ！ピカチュウパック
 ピカピカ！ピカチュウパックex
 ブイブイ！イーブイパック
@@ -8464,6 +8665,7 @@ Cシリーズ 第1弾のプロモカードパック
 プロモカードパック Bシリーズ 第12弾
 プロモカードパック [Mst:SeriesName v="SERIES_NAME_2"]シリーズ [Mst:CommonPackLabel v="COMMON_PACK_LABEL_013"]
 プロモカードパック [Mst:SeriesName v="SERIES_NAME_3"]シリーズ [Mst:CommonPackLabel v="COMMON_PACK_LABEL_001"]
+プロモカードパック [Mst:SeriesName v="SERIES_NAME_3"]シリーズ [Mst:CommonPackLabel v="COMMON_PACK_LABEL_002"]
 スペシャルパック はじまりのパートナー
 [Mst:Rarity v="RARITY_MSID_RR"]以上確定
 通常封入
@@ -8558,6 +8760,7 @@ Cシリーズ 第1弾のプロモカードパック
 全国図鑑NO.0069　フラワーポケモン　高さ：0.7m　重さ：4.0kg
 全国図鑑NO.0070　ハエとりポケモン　高さ：1.0m　重さ：6.4kg
 全国図鑑NO.0071　ハエとりポケモン　高さ：1.7m　重さ：15.5kg
+全国図鑑NO.0071　ハエとりポケモン　高さ：4.5m　重さ：125.5kg
 全国図鑑NO.0072　くらげポケモン　高さ：0.9m　重さ：45.5kg
 全国図鑑NO.0073　くらげポケモン　高さ：1.6m　重さ：55.0kg
 全国図鑑NO.0074　がんせきポケモン　高さ：0.4m　重さ：20.0kg
@@ -8620,6 +8823,7 @@ Cシリーズ 第1弾のプロモカードパック
 全国図鑑NO.0119　きんぎょポケモン　高さ：1.3m　重さ：39.0kg
 全国図鑑NO.0120　ほしがたポケモン　高さ：0.8m　重さ：34.5kg
 全国図鑑NO.0121　なぞのポケモン　高さ：1.1m　重さ：80.0kg
+全国図鑑NO.0121　なぞのポケモン　高さ：2.3m　重さ：80.0kg
 全国図鑑NO.0122　バリアーポケモン　高さ：1.3m　重さ：54.5kg
 全国図鑑NO.0122　ダンスポケモン　高さ：1.4m　重さ：56.8kg
 全国図鑑NO.0123　かまきりポケモン　高さ：1.5m　重さ：56.0kg
@@ -8745,6 +8949,7 @@ Cシリーズ 第1弾のプロモカードパック
 全国図鑑NO.0228　ダークポケモン　高さ：0.6m　重さ：10.8kg
 全国図鑑NO.0229　ダークポケモン　高さ：1.4m　重さ：35.0kg
 全国図鑑NO.0229　ダークポケモン　高さ：1.9m　重さ：49.5kg
+全国図鑑NO.0230　ドラゴンポケモン　高さ：1.8m　重さ：152.0kg
 全国図鑑NO.0231　ながはなポケモン　高さ：0.5m　重さ：33.5kg
 全国図鑑NO.0232　よろいポケモン　高さ：1.1m　重さ：120.0kg
 全国図鑑NO.0233　バーチャルポケモン　高さ：0.6m　重さ：32.5kg
@@ -9154,6 +9359,7 @@ Cシリーズ 第1弾のプロモカードパック
 全国図鑑NO.0602　でんきうおポケモン　高さ：0.2m　重さ：0.3kg
 全国図鑑NO.0603　でんきうおポケモン　高さ：1.2m　重さ：22.0kg
 全国図鑑NO.0604　でんきうおポケモン　高さ：2.1m　重さ：80.5kg
+全国図鑑NO.0604　でんきうおポケモン　高さ：3.0m　重さ：180.0kg
 全国図鑑NO.0605　ブレインポケモン　高さ：0.5m　重さ：9.0kg
 全国図鑑NO.0606　ブレインポケモン　高さ：1.0m　重さ：34.5kg
 全国図鑑NO.0607　ろうそくポケモン　高さ：0.3m　重さ：3.1kg
@@ -9205,6 +9411,7 @@ Cシリーズ 第1弾のプロモカードパック
 全国図鑑NO.0652　とげよろいポケモン　高さ：1.6m　重さ：90.0kg
 全国図鑑NO.0653　キツネポケモン　高さ：0.4m　重さ：9.4kg
 全国図鑑NO.0654　キツネポケモン　高さ：1.0m　重さ：14.5kg
+全国図鑑NO.0655　キツネポケモン　高さ：1.5m　重さ：39.0kg
 全国図鑑NO.0655　キツネポケモン　高さ：1.5m　重さ：39.0kg
 全国図鑑NO.0656　あわがえるポケモン　高さ：0.3m　重さ：7.0kg
 全国図鑑NO.0657　あわがえるポケモン　高さ：0.6m　重さ：10.9kg
@@ -9287,6 +9494,7 @@ Cシリーズ 第1弾のプロモカードパック
 全国図鑑NO.0719　ほうせきポケモン　高さ：0.7m　重さ：8.8kg
 全国図鑑NO.0719　ほうせきポケモン　高さ：1.1m　重さ：27.8kg
 全国図鑑NO.0720　いたずらポケモン　高さ：0.5m　重さ：9.0kg
+全国図鑑NO.0720　まじんポケモン　高さ：6.5m　重さ：490.0kg
 全国図鑑NO.0721　スチームポケモン　高さ：1.7m　重さ：195.0kg
 全国図鑑NO.0722　くさばねポケモン　高さ：0.3m　重さ：1.5kg
 全国図鑑NO.0723　はばねポケモン　高さ：0.7m　重さ：16.0kg
@@ -9450,6 +9658,9 @@ Cシリーズ 第1弾のプロモカードパック
 全国図鑑NO.0878　どうぞうポケモン　高さ：1.2m　重さ：100.0kg
 全国図鑑NO.0879　どうぞうポケモン　高さ：3.0m　重さ：650.0kg
 全国図鑑NO.0884　ごうきんポケモン　高さ：1.8m　重さ：40.0kg
+全国図鑑NO.0885　うらめしポケモン　高さ：0.5m　重さ：2.0kg
+全国図鑑NO.0886　せわやくポケモン　高さ：1.4m　重さ：11.0kg
+全国図鑑NO.0887　ステルスポケモン　高さ：3.0m　重さ：50.0kg
 全国図鑑NO.0891　けんぽうポケモン　高さ：0.6m　重さ：12.0kg
 全国図鑑NO.0892　けんぽうポケモン　高さ：1.9m　重さ：105.0kg
 全国図鑑NO.0892　けんぽうポケモン　高さ：1.9m　重さ：105.0kg
@@ -9736,6 +9947,16 @@ Cシリーズ 第1弾のプロモカードパック
 [Text:CardName v="TRIMMIEN"] レディカット(アイコン)
 [Text:CardName v="TRIMMIEN"] ジェントルカット(アイコン)
 [Text:CardName v="TRIMMIEN"] クイーンカット(アイコン)
+[Text:CardName v="LEPARDAS"](アイコン)
+[Text:CardName v="KIREIHANA"](アイコン)
+[Text:CardName v="DORAPULT"](アイコン)
+[Text:CardName v="POCHAMA"] Ver.2(アイコン)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_31"](アイコン)
+[Text:CardName v="CANARI"](アイコン)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"](アイコン)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"](アイコン)
+[Text:CardName v="HOERUKO"](アイコン)
+[Text:CardName v="LANTERN"](アイコン)
 よろしくお願いします
 初心者です！
 かわいいポケモンが好き
@@ -10062,6 +10283,20 @@ PROMO-C
 3枚セットボード C1 ウィンターホリデー(縦)
 3枚セットボード C1 ウィンターホリデー(横ボード)
 3枚セットボード C1 ウィンターホリデー(横)
+3枚セットボード C2 金びょうぶ(縦ボード)
+3枚セットボード C2 金びょうぶ(縦)
+3枚セットボード C2 金びょうぶ(横ボード)
+3枚セットボード C2 金びょうぶ(横)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]＆[Text:CardName v="ALOLARAICHU"]＆[Text:CardName v="SURFUGO"](ボード)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]＆[Text:CardName v="ALOLARAICHU"]＆[Text:CardName v="SURFUGO"]
+きらめく夜空(ボード)
+きらめく夜空
+編み物(ボード)
+編み物
+[Text:CardName v="LUGIA"](ボード)
+[Text:CardName v="LUGIA"]
+[Text:CardName v="EIEVUI"]2027(ボード)
+[Text:CardName v="EIEVUI"]2027
 コレクションボード機能で使う\nカードを飾るための台紙です
 イーブイ(ポケモンコイン)
 イーブイ
@@ -10173,6 +10408,11 @@ PROMO-C
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"](ポケモンコイン)
 [Text:CardName v="CHILI"](ポケモンコイン)
 [Text:CardName v="GANGAR"](ポケモンコイン)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"](ポケモンコイン)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"](ポケモンコイン)
+[Text:CardName v="LUGIA"](ポケモンコイン)
+[Text:CardName v="POCHAMA"] Ver.2(ポケモンコイン)
+[Text:CardName v="EIEVUI"] Ver.3(ポケモンコイン)
 バトル時に使用できるコインです\nデッキ機能で設定できます
 イーブイ(デッキシールド)
 イーブイ
@@ -10281,6 +10521,15 @@ PROMO-C
 シーズンC1 マスターボールランク(TOP10000)(デッキシールド)
 シーズンC1 マスターボールランク(TOP5000)(デッキシールド)
 シーズンC1 マスターボールランク(TOP1000)(デッキシールド)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"](デッキシールド)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"](デッキシールド)
+[Text:CardName v="LUGIA"](デッキシールド)
+シーズンC2 マスターボールランク(デッキシールド)
+シーズンC2 マスターボールランク(TOP10000)(デッキシールド)
+シーズンC2 マスターボールランク(TOP5000)(デッキシールド)
+シーズンC2 マスターボールランク(TOP1000)(デッキシールド)
+[Text:CardName v="POCHAMA"] Ver.2(デッキシールド)
+[Text:CardName v="EIEVUI"]2027(デッキシールド)
 カードに装着する周辺グッズです\nデッキ機能で設定できます
 コレクションファイル機能で使う\nファイルの表紙です
 イーブイ(ファイル)
@@ -10437,6 +10686,15 @@ PROMO-C
 [Mst:CommonCharacterName v="COMMON_CARD_NAME_20"](ファイル)
 [Text:CardName v="CHILI"]＆[Mst:CommonCharacterName v="COMMON_CARD_NAME_22"](ファイル)
 スペシャルセット03(ファイル)
+銀海の伝説 [Text:CardName v="LUGIA"](ファイル)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"](ファイル)
+[Text:CardName v="LUGIA"](ファイル)
+[Text:CardName v="EIEVUI"]2027(ファイル)
+わいわいビーチ(ファイル)
+島の隠れ遺跡(ファイル)
+嵐が起きた海域(ファイル)
+伝説が息づく海底(ファイル)
+ゲキドクパニック！？(ファイル)
 イーブイ(プレイマット)
 イーブイ
 ニャース(プレイマット)
@@ -10541,6 +10799,11 @@ PROMO-C
 [Text:CardName v="CHILI"]＆[Mst:CommonCharacterName v="COMMON_CARD_NAME_22"](プレイマット)
 スペシャルセット03(プレイマット)
 [Text:CardName v="GANGAR"](プレイマット)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"](プレイマット)
+[Mst:CommonCharacterName v="COMMON_CARD_NAME_30"](プレイマット)
+[Text:CardName v="LUGIA"](プレイマット)
+[Text:CardName v="POCHAMA"](プレイマット)
+[Text:CardName v="EIEVUI"]2027(プレイマット)
 バトル時に場に広げる周辺グッズです\nデッキ機能で設定できます
 自分の場にたねポケモンを[Num:Int id="0" max_length="2"]匹出す
 自分の場にポケモンexを[Num:Int id="0" max_length="2"]匹出す
@@ -10581,6 +10844,7 @@ B4
 B4a
 B4b SP
 C1
+C2
 獲得したポイント数が[Num:Int id="0" max_length="3"]ポイント以上になる
 与えたダメージが[Num:Int id="0" max_length="5"]ダメージ以上になる
 獲得した勝利数が[Num:Int id="0" max_length="3"]回以上になる
@@ -11202,6 +11466,21 @@ exスタートデッキ
 [Mst:CardCharacterName v="CARD_NAME_1183"](094/P-B)
 [Mst:CardCharacterName v="CARD_NAME_33"](101/P-B)
 [Mst:CardCharacterName v="CARD_NAME_583"](102/P-B)
+[Mst:PeripheralGoodsName v="PeripheralGoods_COIN_101180_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_PLAYMAT_100980_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_DECKSHIELD_101050_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_BOARD_101810_LUGIA"]
+[Mst:PeripheralGoodsName v="PeripheralGoods_FILE_101440_LUGIA"]
+[Mst:CardCharacterName v="CARD_NAME_1424"](017/P-C)
+[Mst:CardCharacterName v="CARD_NAME_17"](014/P-C)
+[Mst:CardCharacterName v="CARD_NAME_242"](019/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1425"](023/P-C)
+[Mst:CardCharacterName v="CARD_NAME_18"](015/P-C)
+[Mst:CardCharacterName v="CARD_NAME_19"](016/P-C)
+[Mst:CardCharacterName v="CARD_NAME_411"](018/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1345"](020/P-C)
+[Mst:CardCharacterName v="CARD_NAME_772"](021/P-C)
+[Mst:CardCharacterName v="CARD_NAME_1122"](022/P-C)
 [Mst:CardCharacterName v="CARD_NAME_21"](060/P-A)
 [Mst:CardCharacterName v="CARD_NAME_87"](061/P-A)
 [Mst:CardCharacterName v="CARD_NAME_198"](062/P-A)
@@ -11271,6 +11550,8 @@ exスタートデッキ
 2周年記念　お得なポケゴールド(有償)×100
 2周年記念　お得なポケゴールド(有償)×200
 周辺グッズ「[Text:CardName v="PIKACHU"]と仲間たち」つきポケゴールド(有償)×115
+周辺グッズ「[Mst:CommonCharacterName v="COMMON_CARD_NAME_27"]」つきポケゴールド(有償)×115
+周辺グッズ「[Text:CardName v="EIEVUI"]2027」つきポケゴールド(有償)×50
 おまけポケゴールド(無償)55個つき！超お得なポケゴールド(有償)×5
 新拡張パックスタートダッシュ！お得なポケゴールド(有償)×35
 ポケゴールド(有償)×35
@@ -11482,6 +11763,13 @@ exスタートデッキ
 このカードは、自分の場のポケモンのタイプが[Num:Int id="0" max_length="1"]種類以上のときにしか使えない。\n\n自分のバトルポケモンを、ベンチポケモンと入れ替える。
 おたがいのプレイヤーは、自分の番に1回使える。コインを1回投げオモテなら、自分の山札を[Num:Int id="0" max_length="2"]枚引く。
 自分のベンチの[Img:Element id="0"]ポケモン1匹から[Img:Element id="1"]エネルギーをすべて、バトル場の「[Text:CardName id="2"]」につけ替える。
+この番、自分の「[Text:CardName id="0"]」「[Text:CardName id="1"]」がワザを使うためのエネルギーを、[Img:Element id="2"]エネルギー[Num:Int id="3" max_length="2"]個ぶん少なくする。
+自分のトラッシュから[Img:Element id="0"]エネルギーを[Num:Int id="1" max_length="2"]個、バトル場の「[Text:CardName id="2"]」につける。
+ポケモンについているこのカードは、相手の番の終わりにトラッシュ。\n\nこのカードをつけているポケモンが、バトル場で相手のポケモンから[Num:Int id="0" max_length="3"]以上のワザのダメージを受けたとき、ワザを使ったポケモンに[Num:Int id="1" max_length="3"]ダメージ。
+自分の山札から[Ctrl:NoBreak][Img:Element id="0"]タ[/Ctrl:NoBreak]イプの[Ctrl:Bold]たね[/Ctrl:Bold]ポケモンをランダムに[Ctrl:NoBreak][Num:Int id="1" max_length="2"]枚[/Ctrl:NoBreak]、手札に加える。
+コインを1回投げオモテなら、この番、自分の「[Text:CardName id="0"]」「[Text:CardName id="1"]」が使うワザの、相手のバトルポケモンへのダメージを+[Num:Int id="2" max_length="3"]する。
+次の相手の番、自分の[Ctrl:Bold]たね[/Ctrl:Bold]ポケモン全員が、相手のポケモンから受けるワザのダメージを-[Num:Int id="0" max_length="3"]する。
+おたがいのベンチポケモン全員は、相手のワザや特性のダメージを受けない。
 ポケモンのどうぐ
 グッズ(化石)
 グッズ
@@ -11531,6 +11819,8 @@ exスタートデッキ
 相手に1ポイントも取られずに勝利する
 [Mst:ActivityMissionsDescription]
 [Mst:AdditionalName]
+[Mst:ArtworkMissionsClearConditionText]
+[Mst:ArtworkMissionsFlavor]
 [Mst:BotNameNoTranslation]
 [Mst:CardAbilityDescription]
 [Mst:CardAbilityName]
@@ -12299,12 +12589,19 @@ HPが回復しない
 つけ替えたいエネルギーがついている\nポケモンを選んでください
 エネルギーのつけ替えをすべて確定させますか？
 相手のポケモンが使う\nワザのダメージと効果を受けない
+「[Text:CardName id="0"]」\n「[Text:CardName id="1"]」\nがワザを使うための[Mst:EnergyTypeName id="2"]エネルギーを-[Num:Int id="3" max_length="2"]
 「[Text:CardName id="0"]」「[Text:CardName id="1"]」\n「[Text:CardName id="2"]」の相手のポケモン全員へ\nワザで与えるダメージを+[Num:Int id="3" max_length="3"]
+トラッシュにカードがありませんでした
 「[Text:AttackName id="0"]」で\n与えるダメージを-[Num:Int id="1" max_length="3"]
+ポイントをとれない
+次の相手の番の終わりにきぜつする
 「[Text:AttackName id="0"]」で\n投げるコインの数を[Num:Int id="1" max_length="2"]回多くする
+手札から「ポケモンのどうぐ」を出してつけられない
 [Num:Int id="0" visible="0" max_length="1"]エネルギーをつける[Num:Int id="1" visible="0" max_length="1"]ポケモンを選んでください
 きぜつするときコインを1回投げ\nオモテなら相手はポイントをとれない
+自分のたねポケモンが相手のポケモンから受ける\nワザのダメージを-[Num:Int id="0" max_length="3"]
 「[Text:CardName id="0"]」が使うワザの\n相手のバトルポケモンへのダメージを+[Num:Int id="1" max_length="3"]
+ベンチポケモンが\n相手のワザや特性のダメージを受けない
 たねポケモンをバトル場に出してください
 たねポケモン以外は選べません
 ポケモンを場に出してください
@@ -12513,11 +12810,17 @@ HPが回復しない
 自分のトレーナーズでコインを投げたときはじめからコインを投げなおすことができる
 「[Text:AttackName id="0"]」で相手のポケモンが選ばれる回数を+[Num:Int id="1" max_length="2"]
 次の相手の番の終わりに選んだ[Num:Int id="0" visible="0" max_length="1"]場所にいるポケモンをきぜつさせる
+「[Text:CardName id="0"]」「[Text:CardName id="1"]」がワザを使うための[Mst:EnergyTypeName id="2"]エネルギーを-[Num:Int id="3" max_length="2"]
 「[Text:CardName id="0"]」「[Text:CardName id="1"]」「[Text:CardName id="2"]」の相手のポケモン全員へワザで与えるダメージを+[Num:Int id="3" max_length="3"]
 「[Text:AttackName id="0"]」で与えるダメージを-[Num:Int id="1" max_length="3"]
+ポイントをとれない
+次の相手の番の終わりにきぜつする
 「[Text:AttackName id="0"]」で投げるコインの数を[Num:Int id="1" max_length="2"]回多くする
+手札から「ポケモンのどうぐ」を出してつけられない
 きぜつするときコインを1回投げオモテなら相手はポイントをとれない
+自分のたねポケモンが相手のポケモンから受けるワザのダメージを-[Num:Int id="0" max_length="3"]
 「[Text:CardName id="0"]」が使うワザの相手のバトルポケモンへのダメージを+[Num:Int id="1" max_length="3"]
+ベンチポケモンが相手のワザや特性のダメージを受けない
 相手のトラッシュ
 自分のトラッシュ
 カードはありません
@@ -13719,6 +14022,7 @@ Complete!
 報酬
 挑戦する
 達成
+ミッション達成で\nオープン
 ミッション詳細
 ミッションが更新されました\nタイトル画面にもどります
 OK
