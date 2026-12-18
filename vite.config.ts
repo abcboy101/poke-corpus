@@ -1,5 +1,6 @@
 import { defineConfig } from 'vitest/config';
-import react from '@vitejs/plugin-react';
+import react, { reactCompilerPreset } from '@vitejs/plugin-react';
+import babel from '@rolldown/plugin-babel';
 import autoprefixer from 'autoprefixer';
 import eslint from 'vite-plugin-eslint2';
 import stylelint from 'vite-plugin-stylelint';
@@ -33,12 +34,9 @@ function manualChunks(id: string) {
 export default defineConfig({
   base: '/poke-corpus/',
   plugins: [
-    react({
-      babel: {
-        plugins: [
-          ["babel-plugin-react-compiler", {}],
-        ],
-      },
+    react(),
+    babel({
+      presets: [reactCompilerPreset()]
     }),
     eslint({ cache: false }),
     stylelint(),
@@ -62,6 +60,8 @@ export default defineConfig({
   test: {
     globals: true,
     environment: 'jsdom',
+    pool: 'vmThreads',
+    maxWorkers: 3,
     setupFiles: './src/setupTests.ts',
     css: false,
     reporters: ['verbose'],

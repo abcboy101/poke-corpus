@@ -146,16 +146,16 @@ function Results({corpus, language, status, progress, results, showId = true, ri
   const resultsToggle = (
     <div className="results-toggle">
       <button className={showVariables !== 2 ? 'button-square active' : 'button-square'} disabled={!richText} onClick={() => { setShowVariables((showVariables + 1) % 3); }} title={t('showVariables')}>
-        <span translate='no'>{t('icons:showVariables', {context: showVariables})}</span>
+        <span translate='no'>{t('icons:showVariables', {context: showVariables.toString()})}</span>
       </button>
       <button className={showAllCharacters ? 'button-square active' : 'button-square'} disabled={!richText} onClick={() => { setShowAllCharacters(!showAllCharacters); }} title={t('showAllCharacters')}>
         <span translate='no'>{t('icons:showAllCharacters')}</span>
       </button>
       <button className={showGender !== 2 ? 'button-square active' : 'button-square'} disabled={!richText} onClick={() => { setShowGender((showGender + 1) % 3); }} title={t('showGender')}>
-        <span translate='no'>{t('icons:showGender', {context: showGender})}</span>
+        <span translate='no'>{t('icons:showGender', {context: showGender.toString()})}</span>
       </button>
       <button className={showPlural !== 0 ? 'button-square active' : 'button-square'} disabled={!richText} onClick={() => { setShowPlural((showPlural + 1) % 3); }} title={t('showPlural')}>
-        <span translate='no'>{t('icons:showPlural', {context: showPlural})}</span>
+        <span translate='no'>{t('icons:showPlural', {context: showPlural.toString()})}</span>
       </button>
       <button className={showGrammar ? 'button-square active' : 'button-square'} disabled={!richText} onClick={() => { setShowGrammar(!showGrammar); }} title={t('showGrammar')}>
         <span translate='no'>{t('icons:showGrammar')}</span>

@@ -14,9 +14,10 @@ export default [
       "dev-dist/",
       "coverage/",
       "eslint.config.js",
-      "gen-static.js",
+      "gen-static.ts",
       "vite-env.d.ts",
       "vite.config.ts",
+      "vitest.config.ts",
     ]
   },
   { files: ["**/*.{js,mjs,cjs,ts,jsx,tsx}"] },

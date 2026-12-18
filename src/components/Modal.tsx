@@ -21,7 +21,7 @@ interface ModalCheckbox {
 export interface ModalArguments {
   readonly classes?: readonly string[],
   readonly message?: TKey,
-  readonly messageOptions?: TOptions,
+  readonly messageOptions?: Omit<TOptions, "context">,
   readonly messageElement?: ReactElement,
   readonly buttons?: readonly ModalButton[],
   readonly checkbox?: ModalCheckbox,
@@ -87,7 +87,7 @@ function Modal({closeCallback, classes, message = '', messageOptions, messageEle
     return null;
   }
 
-  const modalMessage = <div className="modal-message">{ messageElement ?? t(message, messageOptions) }</div>;
+  const modalMessage = <div className="modal-message">{ messageElement ?? (messageOptions ? t(message, messageOptions) : t(message)) }</div>;
   const modalCheckbox = checkbox && (
     <div className="modal-checkbox">
       <div>
